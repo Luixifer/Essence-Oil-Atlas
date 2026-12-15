@@ -71,6 +71,20 @@ const dest = path.resolve('build/ui-previews');
      await page.locator('[data-close-photo]').click();
      if(['cantueso','albahaca','helicriso'].includes(id))await capture('05-'+id);
    }
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('[data-go="families"]').click();
+   assert.equal(await page.locator('[data-family-open]').count(),6);
+   await capture('06-familias');
+   await page.locator('[data-family-open="Floral"]').click();
+   assert.match(await page.locator('#count').innerText(),/9 de 75/);
+   await capture('07-familia-floral');
+   await page.locator('#results [data-oil="rosa-damasco"]').click();
+   assert.match(await page.locator('h1').innerText(),/Rosa de Damasco/);
+   assert.equal(await page.locator('.related-family [data-oil]').count(),4);
+   assert.equal(await page.locator('.photo-open').count(),0);
+   await capture('08-rosa-ficha');
+   await page.locator('[data-family-open="Floral"]').click();
+   assert.match(await page.locator('#count').innerText(),/9 de 75/);
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
