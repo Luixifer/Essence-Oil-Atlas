@@ -1,0 +1,43 @@
+package com.lusanstudios.essenceoilatlas;
+import android.app.Activity;
+import android.os.Bundle;
+import android.webkit.*;
+import android.content.Intent;
+import android.net.Uri;
+import android.view.WindowInsets;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.Toast;
+public class MainActivity extends Activity {
+  private WebView web;
+  @Override public void onCreate(Bundle state) {
+    super.onCreate(state);
+    FrameLayout root=new FrameLayout(this);
+    web=new WebView(this);
+    root.addView(web,new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,ViewGroup.LayoutParams.MATCH_PARENT));
+    setContentView(root);
+    root.setOnApplyWindowInsetsListener((v,insets)->{
+      if(android.os.Build.VERSION.SDK_INT>=30){ android.graphics.Insets bars=insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime()); v.setPadding(bars.left,bars.top,bars.right,bars.bottom); }
+      return insets;
+    });
+    root.requestApplyInsets();
+    WebSettings settings=web.getSettings();
+    settings.setJavaScriptEnabled(true); settings.setDomStorageEnabled(true);
+    settings.setAllowFileAccess(false); settings.setAllowContentAccess(false);
+    settings.setAllowFileAccessFromFileURLs(false); settings.setAllowUniversalAccessFromFileURLs(false);
+    settings.setBlockNetworkLoads(true); settings.setSupportMultipleWindows(false);
+    web.setWebChromeClient(new WebChromeClient());
+    web.setWebViewClient(new WebViewClient(){
+      @Override public boolean shouldOverrideUrlLoading(WebView v,WebResourceRequest request){
+        Uri u=request.getUrl();
+        if(request.isForMainFrame() && "https".equals(u.getScheme()) && ("www.poison.org".equals(u.getHost()) || "www.nccih.nih.gov".equals(u.getHost()))){
+          try{startActivity(new Intent(Intent.ACTION_VIEW,u));}catch(Exception e){Toast.makeText(MainActivity.this,"No hay navegador disponible",Toast.LENGTH_SHORT).show();}
+        }
+        return true;
+      }
+    });
+    web.loadUrl("file:///android_asset/index.html");
+  }
+  @Override public void onBackPressed(){web.evaluateJavascript("window.atlasBack && window.atlasBack()",value->{if(!"true".equals(value))finish();});}
+  @Override protected void onDestroy(){if(web!=null){web.destroy();web=null;}super.onDestroy();}
+}
