@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,catalogMatches,catalogRank})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -23,6 +23,8 @@ const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(ids.has(id),'
 function image(id){const b=fs.readFileSync(path.join(root,'photos',id+'.webp'));assert.equal(b.toString('ascii',0,4),'RIFF',id);assert.equal(b.toString('ascii',8,12),'WEBP',id);}
 for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
+for(const key of ['salida','corazon','fondo']){const group=d.perfumeNotes[key];assert.ok(group&&group.length&&new Set(group).size===group.length&&group.every(id=>oilIds.has(id)),'Invalid perfume notes '+key);}
+sourceExists('perfumeNotes');sourceExists('perfumeOils');
 for(const b of d.blendProfiles){assert.ok(b.ids.length>=2&&b.ids.every(id=>oilIds.has(id)));}
 for(const [q,expected] of [['azahar','neroli'],['lavanda linalool','lavanda'],['rosmarinus officinalis','romero'],['apiaceae','anis']])assert.ok(d.oils.some(o=>o.id===expected&&d.catalogMatches(o,q)),q);
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
