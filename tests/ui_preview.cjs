@@ -1,0 +1,68 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const http = require('node:http');
+const root = path.resolve('app/src/main/assets');
+const dest = path.resolve('build/ui-previews');
+(async()=>{
+ await fs.mkdir(dest,{recursive:true});
+ const server=http.createServer(async(req,res)=>{
+   try{
+     const rel=new URL(req.url,'http://localhost').pathname.slice(1)||'index.html';
+     const file=path.resolve(root,rel);
+     if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end();}
+     const data=await fs.readFile(file);
+     res.writeHead(200,{'Content-Type':file.endsWith('.html')?'text/html; charset=utf-8':file.endsWith('.webp')?'image/webp':'application/octet-stream'});
+     res.end(data);
+   }catch{res.writeHead(404);res.end();}
+ });
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ let browser;
+ try{
+   browser=await chromium.launch({headless:true});
+   const page=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const errors=[];
+   page.on('pageerror',e=>errors.push(String(e)));
+   await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   const capture=async name=>{await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:path.join(dest,name+'.png')});};
+   const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
+   await page.goto('http://127.0.0.1:'+server.address().port);
+   await capture('01-inicio');
+   await openJournal();
+   await page.locator('[data-journal-new]').click();
+   await page.locator('#journalTitle').fill('Bosque verde');
+   await page.locator('#journalOil0').selectOption('cedro');
+   await page.locator('#journalOil1').selectOption('lavanda');
+   await page.locator('[name=journalRating][value="5"]').check();
+   await page.locator('#journalNote').fill('Madera seca y facetas florales. Observación ficticia para pruebas.');
+   await capture('02-editor-diario');
+   await page.locator('#journalForm button[type=submit]').click();
+   assert.match(await page.locator('#journalCount').innerText(),/1 de 1/);
+   await capture('03-diario');
+   await page.reload();
+   await openJournal();
+   assert.match(await page.locator('#journalCount').innerText(),/1 de 1/);
+   await page.locator('#journalSearch').fill('lavanda');
+   assert.match(await page.locator('#journalCount').innerText(),/1 de 1/);
+   await page.locator('#journalSearch').fill('sin coincidencia');
+   assert.match(await page.locator('#journalCount').innerText(),/0 de 1/);
+   await page.locator('#journalSearch').fill('');
+   await page.locator('[data-journal-edit]').click();
+   await page.locator('#journalTitle').fill('Bosque revisado');
+   await page.locator('[name=journalRating][value="3"]').check();
+   await page.locator('#journalForm button[type=submit]').click();
+   assert.match(await page.locator('#journalResults').innerText(),/Bosque revisado/);
+   await page.locator('#journalFilter').selectOption('liked');
+   assert.match(await page.locator('#journalCount').innerText(),/0 de 1/);
+   await page.locator('#journalFilter').selectOption('all');
+   page.once('dialog',d=>d.accept());
+   await page.locator('[data-journal-delete]').click();
+   assert.match(await page.locator('#journalCount').innerText(),/0 de 0/);
+   await page.locator('#nav [data-go="blends"]').click();
+   await page.locator('[data-go="perfume"]').click();
+   await capture('04-perfumeria');
+   assert.deepEqual(errors,[]);
+   console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
+ }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
+})().catch(e=>{console.error(e);process.exitCode=1;});
