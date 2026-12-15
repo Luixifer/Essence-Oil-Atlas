@@ -62,6 +62,15 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#nav [data-go="blends"]').click();
    await page.locator('[data-go="perfume"]').click();
    await capture('04-perfumeria');
+   for(const id of ["lavandin","espliego","cantueso","hierbabuena","menta-campo","cajeput","albahaca","tulsi","manzanilla-alemana","helicriso","cilantro-hoja"]) {
+     await page.evaluate(id=>detail(id),id);
+     await page.locator('.detail-photo').waitFor();
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
+     await page.locator('[data-photo="'+id+'"]').click();
+     await page.locator('#photoViewer[open]').waitFor();
+     await page.locator('[data-close-photo]').click();
+     if(['cantueso','albahaca','helicriso'].includes(id))await capture('05-'+id);
+   }
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
