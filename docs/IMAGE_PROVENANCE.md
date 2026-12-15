@@ -28,3 +28,7 @@ Ocho recreaciones editoriales generadas por IA, optimizadas a WebP. Oliva, giras
 - carrier-oliva.webp
 - carrier-girasol.webp
 - carrier-aguacate.webp
+
+## Nuevas recreaciones 0.1.10
+
+Clavo, orégano, tomillo y salvia: cuatro escenas generadas por IA, separadas de una cuadrícula y exportadas a WebP. Pendientes de revisión botánica.
