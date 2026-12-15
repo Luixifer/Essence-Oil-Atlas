@@ -67,3 +67,21 @@ Nueve recreaciones generadas por IA, recortadas de una cuadrícula para eliminar
 - comino.webp
 - alcaravea.webp
 - enebro.webp
+
+
+## 0.1.23
+
+Doce recreaciones fotorrealistas de portadores generadas por IA, extraídas de una cuadrícula sin texto, exportadas como WebP individuales. No acreditan la identidad botánica, la composición ni la pureza del producto. Revisión profesional pendiente.
+
+- carrier-sesamo.webp
+- carrier-cartamo.webp
+- carrier-borraja.webp
+- carrier-onagra.webp
+- carrier-arroz.webp
+- carrier-calabaza.webp
+- carrier-soja.webp
+- carrier-colza.webp
+- carrier-marula.webp
+- carrier-kukui.webp
+- carrier-sacha-inchi.webp
+- carrier-karite.webp
