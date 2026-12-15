@@ -1,5 +1,6 @@
 package com.lusanstudios.essenceoilatlas;
-import android.app.Activity;
+import androidx.activity.ComponentActivity;
+import androidx.activity.OnBackPressedCallback;
 import android.os.Bundle;
 import android.webkit.*;
 import android.content.Intent;
@@ -8,7 +9,7 @@ import android.view.WindowInsets;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.Toast;
-public class MainActivity extends Activity {
+public class MainActivity extends ComponentActivity {
   private WebView web;
   @Override public void onCreate(Bundle state) {
     super.onCreate(state);
@@ -36,8 +37,13 @@ public class MainActivity extends Activity {
         return true;
       }
     });
+    getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+      @Override public void handleOnBackPressed() {
+        if (web == null) { finish(); return; }
+        web.evaluateJavascript("window.atlasBack && window.atlasBack()", value -> { if (!"true".equals(value)) finish(); });
+      }
+    });
     web.loadUrl("file:///android_asset/index.html");
   }
-  @Override public void onBackPressed(){web.evaluateJavascript("window.atlasBack && window.atlasBack()",value->{if(!"true".equals(value))finish();});}
   @Override protected void onDestroy(){if(web!=null){web.destroy();web=null;}super.onDestroy();}
 }
