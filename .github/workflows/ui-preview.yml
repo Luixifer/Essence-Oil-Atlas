@@ -1,0 +1,29 @@
+name: Mobile UI previews
+on:
+  push:
+    paths:
+      - 'app/src/main/assets/**'
+      - 'tests/ui_preview.cjs'
+      - '.github/workflows/ui-preview.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.52.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/ui_preview.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mobile-ui-previews
+          path: build/ui-previews/*.png
+          retention-days: 3
+          if-no-files-found: warn
