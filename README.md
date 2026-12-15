@@ -1,6 +1,6 @@
 # Essence Oil Atlas · LUSAN STUDIOS
 
-Prototipo 0.1.0 para Android (API 26+, target/compile 36), interfaz HTML local empaquetada en WebView, sin permiso INTERNET, con favoritos, notas, inventario, comparador, búsqueda, filtros y calculadora matemática. Ningún dato se envía a servidores. Los enlaces a fuentes se abren en navegador externo. El prototipo no contiene fotografías: los marcadores tipográficos son temporales.
+Prototipo 0.1.3 para Android (API 26+, target/compile 36), interfaz HTML local empaquetada en WebView, sin permiso INTERNET, con favoritos, notas, inventario, comparador, búsqueda, filtros y calculadora matemática. Ningún dato se envía a servidores. Los enlaces a fuentes se abren en navegador externo. El prototipo incorpora 13 recreaciones botánicas fotorrealistas generadas por IA (12 fichas y portada), optimizadas como WebP. No son referencias verificadas para identificar especies.
 
 ## Ejecutar
 Abre `app/src/main/assets/index.html` en un navegador moderno para probar la interfaz. Para Android, instala JDK 17, Android SDK 36 y Gradle 8.13; ejecuta `gradle :app:assembleDebug`. La acción incluida genera APK debug y ejecuta lint. No hay Gradle wrapper; el flujo CI instala Gradle. No se ha compilado aquí por falta de SDK. Verificar los requisitos Play vigentes antes de publicar.
