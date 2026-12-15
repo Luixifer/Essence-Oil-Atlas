@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,journalValid,journalMatch,journalCard,store,load})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -27,4 +27,14 @@ for(const key of ['salida','corazon','fondo']){const group=d.perfumeNotes[key];a
 sourceExists('perfumeNotes');sourceExists('perfumeOils');
 for(const b of d.blendProfiles){assert.ok(b.ids.length>=2&&b.ids.every(id=>oilIds.has(id)));}
 for(const [q,expected] of [['azahar','neroli'],['lavanda linalool','lavanda'],['rosmarinus officinalis','romero'],['apiaceae','anis']])assert.ok(d.oils.some(o=>o.id===expected&&d.catalogMatches(o,q)),q);
+const journalEntry={id:'test',date:'2026-12-15',title:'Bosque verde',ids:['cedro','lavanda'],rating:5,note:'Madera y flores'};
+assert.ok(d.journalValid(journalEntry));
+assert.ok(!d.journalValid({...journalEntry,ids:['cedro','cedro']}));
+assert.ok(!d.journalValid({...journalEntry,ids:['unknown']}));
+assert.ok(!d.journalValid({...journalEntry,rating:6}));
+assert.ok(!d.journalValid({...journalEntry,date:'2026-02-30'}));
+assert.ok(d.journalMatch(journalEntry,'bosque lavanda','all'));
+assert.ok(d.journalMatch(journalEntry,'','liked')&&!d.journalMatch({...journalEntry,rating:3},'','liked'));
+assert.ok(d.journalCard({...journalEntry,title:'<script>'}).includes('&lt;script&gt;'));
+assert.ok(d.store('journal',[journalEntry])&&d.load('journal',[])[0].id==='test');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
