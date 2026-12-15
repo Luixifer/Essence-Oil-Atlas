@@ -45,3 +45,7 @@ Ocho recreaciones generadas por IA, extraídas de paneles y optimizadas en WebP;
 - vetiver.webp
 - citronela.webp
 - cipres.webp
+
+## 0.1.16
+
+Cuatro nuevas recreaciones editoriales generadas por IA, extraídas de cuatro paneles sin texto: neroli, petitgrain, palmarosa y hierba-limon. Cada una se conserva en un archivo WebP independiente. Pendientes de revisión botánica; no aptas para identificación de especies.
