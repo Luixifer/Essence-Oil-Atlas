@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],sources:SOURCES,academyModules,blendProfiles,catalogMatches,catalogRank})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,sources:SOURCES,academyModules,blendProfiles,catalogMatches,catalogRank})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -17,7 +17,8 @@ const sourceExists=k=>assert.ok(d.sources[k]&&/^https:\/\//.test(d.sources[k][1]
 for(const o of d.oils){assert.ok(d.labels[o.id]&&d.families[o.id],'Incomplete identity: '+o.id);for(const k of o.sources)sourceExists(k);if(d.labels[o.id][4])sourceExists(d.labels[o.id][4]);}
 for(const [id,q] of Object.entries(d.qualitativeChemistry)){assert.ok(oilIds.has(id));sourceExists(q.source);assert.ok(q.names.length);}
 for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
-const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(oilIds.has(id),'Unknown pending image');
+for(const c of d.carriers){assert.ok(c.name&&c.latin&&c.part&&c.kind&&c.check,'Incomplete carrier '+c.id);sourceExists(d.carrierSources[c.id]||'skinBarrier');}
+const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(ids.has(id),'Unknown pending image');
 function image(id){const b=fs.readFileSync(path.join(root,'photos',id+'.webp'));assert.equal(b.toString('ascii',0,4),'RIFF',id);assert.equal(b.toString('ascii',8,12),'WEBP',id);}
 for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
