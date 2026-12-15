@@ -32,3 +32,16 @@ Ocho recreaciones editoriales generadas por IA, optimizadas a WebP. Oliva, giras
 ## Nuevas recreaciones 0.1.10
 
 Clavo, orégano, tomillo y salvia: cuatro escenas generadas por IA, separadas de una cuadrícula y exportadas a WebP. Pendientes de revisión botánica.
+
+## 0.1.12
+
+Ocho recreaciones generadas por IA, extraídas de paneles y optimizadas en WebP; las cuatro últimas se recortaron para eliminar rótulos. No son especímenes verificados ni herramientas de identificación. Revisión botánica pendiente; especialmente la distinción visual entre gramíneas aromáticas.
+
+- pachuli.webp
+- incienso.webp
+- mirra.webp
+- ylang-ylang.webp
+- sandalo.webp
+- vetiver.webp
+- citronela.webp
+- cipres.webp
