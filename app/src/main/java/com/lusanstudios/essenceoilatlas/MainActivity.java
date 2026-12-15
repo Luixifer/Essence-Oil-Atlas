@@ -31,7 +31,7 @@ public class MainActivity extends ComponentActivity {
     web.setWebViewClient(new WebViewClient(){
       @Override public boolean shouldOverrideUrlLoading(WebView v,WebResourceRequest request){
         Uri u=request.getUrl();
-        if(request.isForMainFrame() && "https".equals(u.getScheme()) && ("www.poison.org".equals(u.getHost()) || "www.nccih.nih.gov".equals(u.getHost()) || "www.ema.europa.eu".equals(u.getHost()))){
+        if(request.isForMainFrame() && "https".equals(u.getScheme()) && ("www.poison.org".equals(u.getHost()) || "www.nccih.nih.gov".equals(u.getHost()) || "www.ema.europa.eu".equals(u.getHost()) || "pmc.ncbi.nlm.nih.gov".equals(u.getHost()) || "www.mdpi.com".equals(u.getHost()))){
           try{startActivity(new Intent(Intent.ACTION_VIEW,u));}catch(Exception e){Toast.makeText(MainActivity.this,"No hay navegador disponible",Toast.LENGTH_SHORT).show();}
         }
         return true;
