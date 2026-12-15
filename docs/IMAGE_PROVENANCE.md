@@ -15,3 +15,16 @@
 - jengibre.webp
 - manzanilla.webp
 - portada.webp
+
+## Imágenes de portadores · 0.1.6
+
+Ocho recreaciones editoriales generadas por IA, optimizadas a WebP. Oliva, girasol y aguacate se recortaron de una composición de tres paneles y se guardaron individualmente sin bordes. Todas pendientes de revisión botánica; no demuestran pureza, composición ni identidad del producto.
+
+- carrier-almendra.webp
+- carrier-jojoba.webp
+- carrier-argan.webp
+- carrier-uva.webp
+- carrier-coco.webp
+- carrier-oliva.webp
+- carrier-girasol.webp
+- carrier-aguacate.webp
