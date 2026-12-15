@@ -1,0 +1,26 @@
+// Offline catalog integrity check (Node, no external dependencies).
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
+const root=process.argv[2]||'app/src/main/assets';
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+const clean=script.replace(/;render\(\);\s*$/,';');
+assert.notEqual(clean,script,'Expected final render()');
+const memory=new Map();
+const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
+vm.createContext(ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],sources:SOURCES,academyModules,blendProfiles,catalogMatches,catalogRank})',ctx);
+const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
+assert.equal(ids.size,all.length,'Duplicate profile ID');
+const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
+unique(d.academyModules,'id');unique(d.blendProfiles,'id');
+const sourceExists=k=>assert.ok(d.sources[k]&&/^https:\/\//.test(d.sources[k][1]),'Missing or invalid source: '+k);
+for(const o of d.oils){assert.ok(d.labels[o.id]&&d.families[o.id],'Incomplete identity: '+o.id);for(const k of o.sources)sourceExists(k);if(d.labels[o.id][4])sourceExists(d.labels[o.id][4]);}
+for(const [id,q] of Object.entries(d.qualitativeChemistry)){assert.ok(oilIds.has(id));sourceExists(q.source);assert.ok(q.names.length);}
+for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
+const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(oilIds.has(id),'Unknown pending image');
+function image(id){const b=fs.readFileSync(path.join(root,'photos',id+'.webp'));assert.equal(b.toString('ascii',0,4),'RIFF',id);assert.equal(b.toString('ascii',8,12),'WEBP',id);}
+for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
+for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
+for(const b of d.blendProfiles){assert.ok(b.ids.length>=2&&b.ids.every(id=>oilIds.has(id)));}
+for(const [q,expected] of [['azahar','neroli'],['lavanda linalool','lavanda'],['rosmarinus officinalis','romero'],['apiaceae','anis']])assert.ok(d.oils.some(o=>o.id===expected&&d.catalogMatches(o,q)),q);
+console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);

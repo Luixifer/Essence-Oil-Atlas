@@ -53,3 +53,17 @@ Cuatro nuevas recreaciones editoriales generadas por IA, extraídas de cuatro pa
 ## 0.1.17
 
 Cuatro recreaciones generadas por IA, exportadas como WebP individuales desde una cuadrícula. Pendientes de revisión botánica: cardamomo, pimienta negra, salvia esclarea y mejorana.
+
+## 0.1.19
+
+Nueve recreaciones generadas por IA, recortadas de una cuadrícula para eliminar los rótulos, exportadas como WebP. Pendientes de revisión por especialista, especialmente las especies de Apiaceae visualmente similares. No aptas para identificación de plantas ni para evaluar la composición de un producto.
+
+- anis.webp
+- hinojo.webp
+- zanahoria.webp
+- apio.webp
+- eneldo.webp
+- cilantro.webp
+- comino.webp
+- alcaravea.webp
+- enebro.webp
