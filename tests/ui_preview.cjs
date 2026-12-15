@@ -81,10 +81,18 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#results [data-oil="rosa-damasco"]').click();
    assert.match(await page.locator('h1').innerText(),/Rosa de Damasco/);
    assert.equal(await page.locator('.related-family [data-oil]').count(),4);
-   assert.equal(await page.locator('.photo-open').count(),0);
+   assert.equal(await page.locator('.photo-open').count(),1);
    await capture('08-rosa-ficha');
    await page.locator('[data-family-open="Floral"]').click();
    assert.match(await page.locator('#count').innerText(),/9 de 75/);
+   for(const id of ["alerce-europeo","canela-corteza","canela-hoja","curcuma","douglas","eucalipto-limon","eucalipto-radiata","galanga","hisopo","laurel","litsea","picea-comun","picea-negra","rosa-damasco"]) {
+     await page.evaluate(id=>detail(id),id);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
+     await page.locator('[data-photo="'+id+'"]').click();
+     await page.locator('#photoViewer[open]').waitFor();
+     await page.locator('[data-close-photo]').click();
+     if(['rosa-damasco','curcuma','picea-negra'].includes(id))await capture('09-'+id);
+   }
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
