@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -33,6 +33,7 @@ assert.ok(d.oils.find(o=>o.id==='tagetes-minuta').sources.includes('tagetesSafet
 assert.ok(d.carriers.length>=30,'Carrier library regression');
 for(const id of ["carrier-linaza","carrier-canamo","carrier-comino-negro","carrier-albaricoque","carrier-melocoton","carrier-ciruela","carrier-rosa-mosqueta","carrier-nuez","carrier-macadamia","carrier-avellana"]){const c=d.carriers.find(c=>c.id===id);assert.ok(c&&d.carrierLipids[id].acids.length>=2);assert.equal(d.carrierSources[id],d.carrierLipids[id].source);}
 const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(ids.has(id),'Unknown pending image');
+for(const c of d.carriers){assert.ok(d.carrierPhotoMatches(c,'all'));assert.equal(d.carrierPhotoMatches(c,'photo'),!pending.has(c.id));assert.equal(d.carrierPhotoMatches(c,'missing-photo'),pending.has(c.id));assert.ok(!d.carrierPhotoMatches(c,'invalid'));}
 for(const o of d.oils){
  assert.equal(d.catalogFilterMatches(o,'photo'),!pending.has(o.id));
  assert.equal(d.catalogFilterMatches(o,'missing-photo'),pending.has(o.id));
@@ -43,7 +44,12 @@ for(const o of d.oils){
  assert.ok(!d.catalogFilterMatches(o,'unknown'));
 }
 function image(id){const b=fs.readFileSync(path.join(root,'photos',id+'.webp'));assert.equal(b.toString('ascii',0,4),'RIFF',id);assert.equal(b.toString('ascii',8,12),'WEBP',id);}
-for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
+for(const o of all){if(!pending.has(o.id))image(o.id);else assert.ok(!fs.existsSync(path.join(root,'photos',o.id+'.webp')),'Image present but still marked pending '+o.id);}image('portada');
+const photoImport=require('../scripts/photo_import.cjs'),crypto=require('node:crypto');
+const sample=fs.readFileSync(path.join(root,'photos','lavanda.webp'));const [w,h]=photoImport.webpDimensions(sample);assert.ok(w>0&&h>0);
+const fixture={schema:1,images:[{id:'sample-test',origin:'ai-editorial',width:w,height:h,sha256:crypto.createHash('sha256').update(sample).digest('hex'),data:sample.toString('base64')}]};
+if(w===h&&w>=480&&w<=2048){assert.equal(photoImport.validateManifest(fixture,new Set(['sample-test'])).length,1);assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],sha256:'bad'}]},new Set(['sample-test'])));}
+assert.throws(()=>photoImport.validateManifest(fixture,new Set()));assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],id:'../test'}]},new Set(['../test'])));
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
 for(const key of ['salida','corazon','fondo']){const group=d.perfumeNotes[key];assert.ok(group&&group.length&&new Set(group).size===group.length&&group.every(id=>oilIds.has(id)),'Invalid perfume notes '+key);}
 sourceExists('perfumeNotes');sourceExists('perfumeOils');
