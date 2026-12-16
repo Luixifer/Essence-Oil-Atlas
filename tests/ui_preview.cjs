@@ -29,6 +29,46 @@ const dest = path.resolve('build/ui-previews');
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
    await page.goto('http://127.0.0.1:'+server.address().port);
    await capture('01-inicio');
+   // Inventory integrates with both profile types and isolates exact profile filters.
+   const showStockProfile=async id=>page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+   for(const [id,brand] of [['lavanda','Lote prueba A'],['carrier-jojoba','Lote prueba B']]){
+     await showStockProfile(id);
+     assert.match(await page.locator('#profileStockCount').innerText(),/0 frascos/);
+     await page.locator('[data-stock-new="'+id+'"]').click();
+     assert.equal(await page.locator('#invOil').inputValue(),id);
+     await page.locator('#brand').fill(brand);
+     await page.locator('#amount').fill('10');
+     await page.locator('#inventoryForm button[type=submit]').click();
+     assert.ok(await page.locator('.stock-card').filter({hasText:brand}).count());
+   }
+   await page.reload();
+   for(const [id,brand] of [['lavanda','Lote prueba A'],['carrier-jojoba','Lote prueba B']]){
+     await showStockProfile(id);
+     assert.match(await page.locator('#profileStockCount').innerText(),/1 frasco registrado/);
+     await page.locator('[data-stock-profile="'+id+'"]').click();
+     assert.equal(await page.locator('.stock-card').count(),1);
+     assert.match(await page.locator('.stock-card').innerText(),new RegExp(brand));
+     await page.locator('.stock-card [data-'+(id.startsWith('carrier-')?'carrier':'oil')+'="'+id+'"]').click();
+     assert.equal(await page.locator('#profileStockCount').count(),1);
+     await page.locator('[data-stock-profile="'+id+'"]').click();
+     await page.locator('[data-stock-profile-clear]').click();
+     assert.equal(await page.locator('.stock-card').count(),2);
+   }
+   await page.locator('#stockFilter').selectOption('essential');
+   assert.equal(await page.locator('.stock-card').count(),1);
+   await page.locator('#stockFilter').selectOption('carrier');
+   assert.equal(await page.locator('.stock-card').count(),1);
+   await page.locator('#stockFilter').selectOption('all');
+   await page.locator('#stockSearch').fill('lote B');
+   assert.equal(await page.locator('.stock-card').count(),1);
+   await page.locator('#stockSearch').fill('');
+   await capture('50-inventario-conectado');
+   for(let i=0;i<2;i++){
+     page.once('dialog',d=>d.accept());
+     await page.locator('.stock-card [data-remove]').first().click();
+   }
+   assert.equal(await page.locator('.stock-card').count(),0);
+   await page.locator('#nav [data-go="home"]').click();
    // Safety references must return to the exact originating profile or home.
    for(const [id,origin] of [['lavanda','detail'],['carrier-jojoba','carrier-detail']]){
      await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
