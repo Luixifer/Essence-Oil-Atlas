@@ -188,16 +188,16 @@ const dest = path.resolve('build/ui-previews');
      if(['cedro-virginia','eucalipto-dives','incienso-india'].includes(id))await capture('19-'+id);
    }
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 105/);
+   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 126/);
    await page.locator('[data-lesson="identidad"]').first().click();
    await page.locator('.lesson-actions [data-quiz-start="identidad"]').click();
    assert.match(await page.locator('h1').innerText(),/Identidad botánica/);
-   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 5/i);
+   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 6/i);
    await page.locator('[data-quiz-choice="1"]').click();
    await page.locator('[data-quiz-submit]').click();
    assert.match(await page.locator('.quiz-feedback').innerText(),/Respuesta correcta/);
    await page.locator('[data-quiz-next]').click();
-   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 2 de 5/i);
+   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 2 de 6/i);
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
