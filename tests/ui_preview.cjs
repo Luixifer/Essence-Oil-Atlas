@@ -46,6 +46,36 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('#main .back').getAttribute('data-go'),'home');
    assert.equal(await page.evaluate(()=>window.atlasBack()),true);
    assert.equal(await page.evaluate(()=>screen),'home');
+   // Unsaved notes are isolated by profile and survive navigation, not a reload.
+   const showNote=async id=>page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+   for(const id of ['lavanda','carrier-jojoba']){
+     await showNote(id);
+     await page.locator('#note').fill('Borrador '+id);
+     assert.match(await page.locator('#noteDraftStatus').innerText(),/sin guardar/);
+     await page.locator('#main [data-go="safety"]').click();
+     await page.locator('#main .back').click();
+     assert.equal(await page.locator('#note').inputValue(),'Borrador '+id);
+   }
+   await page.locator('#nav [data-go="collection"]').click();
+   assert.match(await page.locator('#private-note-count').innerText(),/0 fichas/);
+   assert.doesNotMatch(await page.locator('#main').innerText(),/Borrador lavanda/);
+   for(const id of ['lavanda','carrier-jojoba']){
+     await showNote(id);
+     assert.equal(await page.locator('#note').inputValue(),'Borrador '+id);
+     if(id==='lavanda'){
+       await page.locator('#noteDiscard').click();
+       assert.equal(await page.locator('#note').inputValue(),'');
+     }else{
+       await page.locator('[data-note="'+id+'"]').click();
+       assert.equal(await page.locator('#noteDiscard').isVisible(),false);
+       await page.reload();
+       await showNote(id);
+       assert.equal(await page.locator('#note').inputValue(),'Borrador '+id);
+       await page.locator('#note').fill('');
+       await page.locator('[data-note="'+id+'"]').click();
+     }
+     assert.equal(await page.locator('#noteDiscard').isVisible(),false);
+   }
    // Toggling favorites must not replace the note editor or silently discard its draft.
    for(const id of ['lavanda','carrier-jojoba']){
      await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
