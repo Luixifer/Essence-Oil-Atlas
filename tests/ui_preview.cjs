@@ -119,7 +119,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('[data-family-open]').count(),6);
    await capture('06-familias');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 115/);
+   assert.match(await page.locator('#count').innerText(),/9 de 120/);
    await capture('07-familia-floral');
    await page.locator('#results [data-oil="rosa-damasco"]').click();
    assert.match(await page.locator('h1').innerText(),/Rosa de Damasco/);
@@ -127,7 +127,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('.photo-open').count(),1);
    await capture('08-rosa-ficha');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 115/);
+   assert.match(await page.locator('#count').innerText(),/9 de 120/);
    for(const id of ["alerce-europeo","canela-corteza","canela-hoja","curcuma","douglas","eucalipto-limon","eucalipto-radiata","galanga","hisopo","laurel","litsea","picea-comun","picea-negra","rosa-damasco"]) {
      await page.evaluate(id=>detail(id),id);
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
@@ -353,6 +353,17 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('[data-catalog-reset]').click();
    await page.locator('#search').fill('turkish oregano');
    assert.equal(await page.locator('#results [data-oil="oregano-turco"]').count(),1);
+   for(const id of ["pino-mugo","abeto-blanco","pino-cembro","enebro-oxicedro","enebro-marino"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('.detail-hero h1').count(),1);
+     assert.ok(await page.locator('#chemistry [data-component]').count()>0);
+     if(await page.evaluate(id=>noPhoto.has(id),id))assert.equal(await page.locator('.detail-hero .missing-photo').count(),1);
+     if(id==='pino-mugo'||id==='enebro-oxicedro')await capture('36-'+id);
+   }
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('[data-catalog-reset]').click();
+   await page.locator('#search').fill('swiss stone pine');
+   assert.equal(await page.locator('#results [data-oil="pino-cembro"]').count(),1);
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
