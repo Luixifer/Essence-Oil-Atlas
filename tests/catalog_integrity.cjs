@@ -41,7 +41,10 @@ for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
 for(const key of ['salida','corazon','fondo']){const group=d.perfumeNotes[key];assert.ok(group&&group.length&&new Set(group).size===group.length&&group.every(id=>oilIds.has(id)),'Invalid perfume notes '+key);}
 sourceExists('perfumeNotes');sourceExists('perfumeOils');
-for(const b of d.blendProfiles){assert.ok(b.ids.length>=2&&b.ids.every(id=>oilIds.has(id)));}
+assert.equal(d.blendProfiles.length,150,'Expected 150 aromatic ideas');
+for(const b of d.blendProfiles){assert.ok(b.name&&b.description&&b.ids.length>=2&&b.ids.length<=4&&new Set(b.ids).size===b.ids.length&&b.ids.every(id=>oilIds.has(id)));assert.ok(['Floral','Cítrico','Herbal','Amaderado','Especiado','Resinoso'].includes(b.family));}
+const earlierBlendKeys=new Set(d.blendProfiles.slice(0,100).map(b=>b.ids.slice().sort().join('|')));
+for(const b of d.blendProfiles.slice(100)){const key=b.ids.slice().sort().join('|');assert.ok(!earlierBlendKeys.has(key),'Duplicate ingredients '+b.id);earlierBlendKeys.add(key);assert.ok(b.ids.every(id=>!pending.has(id)),'Missing image '+b.id);}
 for(const [q,expected] of [['azahar','neroli'],['lavanda linalool','lavanda'],['rosmarinus officinalis','romero'],['apiaceae','anis']])assert.ok(d.oils.some(o=>o.id===expected&&d.catalogMatches(o,q)),q);
 const journalEntry={id:'test',date:'2026-12-15',title:'Bosque verde',ids:['cedro','lavanda'],rating:5,note:'Madera y flores'};
 assert.ok(d.journalValid(journalEntry));

@@ -153,7 +153,7 @@ const dest = path.resolve('build/ui-previews');
        return bad?[card.querySelector('h2').textContent]:[];
      }));
      assert.deepEqual(failures,[],'Overlapping blend cards at '+width+'px');
-     assert.equal(await page.locator('#blendIdeas .blend-card').count(),100);
+     assert.equal(await page.locator('#blendIdeas .blend-card').count(),150);
    }
    await page.setViewportSize({width:393,height:852});
    await page.locator('[data-blend-filter="Floral"]').click();
@@ -318,6 +318,15 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('.carrier-compare .panel').count(),2);
    assert.match(await page.locator('.carrier-compare').innerText(),/Palmitoleico/);
    await capture('31-comparador-portadores');
+   await page.locator('#nav [data-go="blends"]').click();
+   await page.locator('[data-blend-filter="Todas"]').click();
+   await page.locator('#blendSearch').fill('Azahar sobre raíces');
+   assert.equal(await page.locator('#blendIdeas .blend-card').count(),1);
+   assert.match(await page.locator('#blendIdeas').innerText(),/Neroli.*Vetiver/s);
+   await capture('32-nueva-composicion');
+   await page.locator('#blendSearch').fill('');
+   assert.match(await page.locator('#blendResultsCount').innerText(),/150 de 150/);
+   await capture('33-composiciones-150');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
