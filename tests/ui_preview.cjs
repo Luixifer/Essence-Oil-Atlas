@@ -231,16 +231,16 @@ const dest = path.resolve('build/ui-previews');
      if(['cedro-virginia','eucalipto-dives','incienso-india'].includes(id))await capture('19-'+id);
    }
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 204/);
+   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 300/);
    await page.locator('[data-lesson="identidad"]').first().click();
    await page.locator('.lesson-actions [data-quiz-start="identidad"]').click();
    assert.match(await page.locator('h1').innerText(),/Identidad botánica/);
-   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 6/i);
+   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 10/i);
    await page.locator('[data-quiz-choice="1"]').click();
    await page.locator('[data-quiz-submit]').click();
    assert.match(await page.locator('.quiz-feedback').innerText(),/Respuesta correcta/);
    await page.locator('[data-quiz-next]').click();
-   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 2 de 6/i);
+   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 2 de 10/i);
    await page.locator('#nav [data-go="academy"]').click();
    for(const id of ["citricos-identidad","fototoxicidad","lectura-estudios"]){
      await page.locator('[data-lesson="'+id+'"]').first().click();
@@ -258,7 +258,7 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.reload();
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 204/);
+   assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 300/);
    assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 30 lecciones leídas/);
    await capture('24-academia-ampliada');
    for(const id of ["cromatogramas","oxidacion-terpenos","etiquetado-alergenos","exposiciones-accidentales","adaptacion-olfativa","oxidacion-portadores"]){
@@ -268,7 +268,7 @@ const dest = path.resolve('build/ui-previews');
      await capture('25-'+id);
      await page.locator('[data-lesson-read="'+id+'"]').click();
      await page.locator('.lesson-actions [data-quiz-start="'+id+'"]').click();
-     assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 8/i);
+     assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 10/i);
      await page.locator('[data-quiz-choice="0"]').click();
      await page.locator('[data-quiz-submit]').click();
      assert.match(await page.locator('.quiz-feedback').innerText(),/Respuesta correcta/);
@@ -276,9 +276,26 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.reload();
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/10 \/ 204/);
+   assert.match(await page.locator('.academy-hero').innerText(),/10 \/ 300/);
    assert.match(await page.locator('.academy-hero').innerText(),/10 \/ 30 lecciones leídas/);
    await capture('26-academia-30-lecciones');
+   await page.locator('[data-lesson="identidad"]').first().click();
+   await page.locator('.lesson-actions [data-quiz-start="identidad"]').click();
+   for(let i=0;i<10;i++){
+     assert.match(await page.locator('.eyebrow').last().innerText(),new RegExp('Pregunta '+(i+1)+' de 10','i'));
+     const right=await page.evaluate(i=>academyModules.find(m=>m.id==='identidad').questions[i][2],i);
+     await page.locator('[data-quiz-choice="'+right+'"]').click();
+     await page.locator('[data-quiz-submit]').click();
+     assert.match(await page.locator('.quiz-feedback').innerText(),/Respuesta correcta/);
+     if(i===9)await capture('27-pregunta-nueva');
+     await page.locator('[data-quiz-next]').click();
+   }
+   assert.match(await page.locator('.quiz-result').innerText(),/10 \/ 10/);
+   await capture('28-cuestionario-completado');
+   await page.reload();
+   await page.locator('#nav [data-go="academy"]').click();
+   assert.match(await page.locator('.academy-hero').innerText(),/19 \/ 300/);
+   await capture('29-academia-300-preguntas');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
