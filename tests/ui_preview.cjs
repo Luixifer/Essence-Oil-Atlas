@@ -110,7 +110,7 @@ const dest = path.resolve('build/ui-previews');
        return bad?[card.querySelector('h2').textContent]:[];
      }));
      assert.deepEqual(failures,[],'Overlapping blend cards at '+width+'px');
-     assert.equal(await page.locator('#blendIdeas .blend-card').count(),75);
+     assert.equal(await page.locator('#blendIdeas .blend-card').count(),100);
    }
    await page.setViewportSize({width:393,height:852});
    await page.locator('[data-blend-filter="Floral"]').click();
