@@ -469,6 +469,20 @@ const dest = path.resolve('build/ui-previews');
      await capture('45-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
+   for(const id of ["tomillo-blanco","serpol","tomillo-marroqui","salvia-espanola","salvia-griega"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('.detail-hero .missing-photo').count(),0);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
+     await page.locator('.detail-hero [data-photo="'+id+'"]').click();
+     await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
+     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     await capture('46-foto-'+id);
+     await page.locator('[data-close-photo]').click();
+   }
+   const imageAudit=await page.evaluate(async()=>{const ids=[...oils,...carriers].map(o=>o.id).concat('portada'),bad=[];for(let i=0;i<ids.length;i+=12){await Promise.all(ids.slice(i,i+12).map(id=>new Promise(resolve=>{const img=new Image();img.onload=()=>{if(!img.naturalWidth||!img.naturalHeight)bad.push(id);resolve();};img.onerror=()=>{bad.push(id);resolve();};img.src='photos/'+id+'.webp';})));}return {total:ids.length,bad};});
+   assert.equal(imageAudit.total,await page.evaluate(()=>oils.length+carriers.length+1));
+   assert.deepEqual(imageAudit.bad,[]);
+   console.log('PASS: decoded all '+imageAudit.total+' catalog and cover images');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
