@@ -93,6 +93,29 @@ const dest = path.resolve('build/ui-previews');
      await page.locator('[data-close-photo]').click();
      if(['rosa-damasco','curcuma','picea-negra'].includes(id))await capture('09-'+id);
    }
+   // Regression for portrait botanical images overflowing the blend card.
+   await page.locator('#nav [data-go="blends"]').click();
+   await page.locator('[data-blend-filter="Todas"]').click();
+   for(const width of [320,360,393,480]) {
+     await page.setViewportSize({width,height:852});
+     await page.locator('#blendIdeas img').evaluateAll(imgs=>{imgs.forEach(img=>img.loading='eager');});
+     await page.waitForFunction(()=>[...document.querySelectorAll('#blendIdeas img')].every(i=>i.complete&&i.naturalWidth>0));
+     const failures=await page.locator('#blendIdeas .blend-card').evaluateAll(cards=>cards.flatMap(card=>{
+       const photos=card.querySelector('.blend-pictures').getBoundingClientRect();
+       const body=card.querySelector('.blend-body').getBoundingClientRect();
+       const rect=card.getBoundingClientRect();
+       const bad=body.top<photos.bottom-1||photos.height>133||[...card.querySelectorAll('.blend-pictures img,.blend-pictures .missing-photo')].some(el=>{
+         const b=el.getBoundingClientRect();return b.bottom>photos.bottom+1||b.top<photos.top-1||b.right>photos.right+1||b.left<photos.left-1;
+       })||rect.right>document.documentElement.clientWidth+1;
+       return bad?[card.querySelector('h2').textContent]:[];
+     }));
+     assert.deepEqual(failures,[],'Overlapping blend cards at '+width+'px');
+     assert.equal(await page.locator('#blendIdeas .blend-card').count(),50);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await page.locator('[data-blend-filter="Floral"]').click();
+   await page.locator('#blendIdeas .blend-card').first().scrollIntoViewIfNeeded();
+   await page.screenshot({path:path.join(dest,'10-mezclas-florales.png')});
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
