@@ -115,3 +115,13 @@ Cinco recreaciones editoriales IA generadas individualmente y redimensionadas a 
 - hinoki-hojas.webp · SHA-256 `6ad85f6bfe92d35ca5e17e2a0ab7f1219c4fc6ce2fc5f449593cc0ebe19cf782`
 - sandalo-australiano.webp · SHA-256 `2bbface9b8f1f4930bdd12006e9aabfdbea12bce3bc51bd453f8d6469f5b4458`
 - palo-santo.webp · SHA-256 `4dc635ae40fe655970af1543b465df0f50c1bb9f727ce9d4b02d1736c8dda7ef`
+
+## 0.1.73
+
+Cinco recreaciones editoriales IA generadas individualmente y redimensionadas a WebP de 508 × 508 px. Se registran prompts, fuentes botánicas y huellas en `editorial/next-oils-150.json`. No son fotografías botánicas verificadas; requieren revisión especializada y no sirven para identificar especies.
+
+- mirto-limon.webp · SHA-256 `9bfa8798bd4dfa1d48bbdfa22169f6fab3ae3345de54c50e7358bebf115c3cb0`
+- manuka.webp · SHA-256 `46d2c381bd6bfcc71b20da2fb8b6b97c0cae703a793688099438e42f17bb14d9`
+- pimienta-jamaica.webp · SHA-256 `98891cf8a43af237991f1cd28a8a14f197f17af0465a3ef09f9fef595c8566fb`
+- lippia-alba.webp · SHA-256 `717cab229188433c103a8167a5753b529745e72e4394142821d952b1a1b7106c`
+- jengibre-blanco-rizoma.webp · SHA-256 `dee7afb13f3c3a9c5c4ef5f200c01272b037d85baa74f7cd2b4cc1a9d4db180d`

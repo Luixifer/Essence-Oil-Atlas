@@ -1,5 +1,5 @@
 {
-  "status": "editorial-draft-not-in-app",
+  "status": "integrated-editorial-draft",
   "goal": 150,
   "requirements": [
     "Confirmar identidad taxonómica y denominación comercial; cada entrada corresponde a una especie ausente del catálogo. Revisión profesional de seguridad pendiente.",
@@ -64,11 +64,19 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "mirto-limon.webp",
         "brief": "Rama fresca de Backhousia citriodora, hojas simples opuestas elípticas o estrechamente elípticas verde oscuro, nervadura clara; pequeños ramilletes terminales de flores blanco crema con numerosos estambres, sin limones. Frasco ámbar sin etiqueta y tapón negro, luz natural, cuadrada.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 61330,
+        "sha256": "9bfa8798bd4dfa1d48bbdfa22169f6fab3ae3345de54c50e7358bebf115c3cb0",
+        "gitBlob": "16f2b3cf4878a7eedf8e2a5174c32a0aa2b59709",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Backhousia citriodora (Australian lemon myrtle), authentic living branch with simple, opposite paired smooth dark-green elliptical to narrow-elliptical leaves, pointed tip and clear pale central vein, small cream-white flowers in airy terminal clusters with numerous delicate ivory stamens. Emphasize leaves as the distilled plant part. No lemon fruit, no citrus leaves, no common myrtle berries. Small amber vial resting on weathered wood amid natural greenery.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     },
     {
@@ -106,12 +114,21 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "manuka.webp",
         "brief": "Ramas finas leñosas con hojas pequeñas, estrechas, rígidas y de ápice agudo; flores blancas individuales de cinco pétalos redondeados y centro de numerosos estambres, cápsulas leñosas discretas si aparecen. No miel, no abejas ni flores de Melaleuca. Frasco ámbar con tapón negro, imagen cuadrada.",
         "origin": "ai-editorial",
-        "review": "pending"
-      }
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 56932,
+        "sha256": "46d2c381bd6bfcc71b20da2fb8b6b97c0cae703a793688099438e42f17bb14d9",
+        "gitBlob": "57a0d1ac47baafabc08cd24c9bc6daedd5e47281",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Leptospermum scoparium (New Zealand mānuka), thin woody twig bearing many very small stiff narrow pointed leaves (about 4–12 mm long), a few small single wild white flowers with exactly five rounded petals visibly separated around a dark green-pink central disc and many delicate stamens, a few persistent small round woody capsules; shrub background. No double-petaled cultivar, no honey, no bees, no Melaleuca bottlebrush flowers.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      },
+      "qualitativeContext": "Componentes enumerados por la guía de composición TGA para un perfil específico rico en β-tricetonas. Otros quimiotipos presentan composiciones distintas. No se muestran rangos de aceptación ni porcentajes de muestra."
     },
     {
       "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente. Contiene eugenol y metileugenol en la muestra publicada; no deducir una concentración segura ni una indicación de uso a partir del análisis.",
@@ -170,11 +187,19 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "pimienta-jamaica.webp",
         "brief": "Rama con hojas simples opuestas, oblongas elípticas, enteras y brillantes, racimos de frutitos esféricos con superficie glandular; unas pocas bayas secas color marrón con textura fina, sin granos negros de Piper ni clavos. Frasco ámbar con tapón negro.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 58536,
+        "sha256": "98891cf8a43af237991f1cd28a8a14f197f17af0465a3ef09f9fef595c8566fb",
+        "gitBlob": "17e109c6d66cd7044c710e62dc48d5753808028f",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Pimenta dioica (allspice) fruit, living branch showing simple opposite smooth oblong-elliptic dark green leaves, small globose closely clustered green fruits about 5–10 mm across with tiny persistent calyx at tip; foreground a modest handful of dried reddish brown rough-textured allspice berries, clearly not black pepper, no cloves, beside amber bottle on weathered timber in humid tropical garden.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     },
     {
@@ -223,11 +248,19 @@
       "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141020-2/general-information",
       "supplementalReferences": [],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "lippia-alba.webp",
         "brief": "Arbusto realista con hojas simples opuestas de contorno ovalado-elíptico, margen serrulado y nervaduras marcadas, pelos finos; pequeñas cabezuelas florales globosas o cilíndricas cortas con diminutas flores pálidas rosa-lila, no espigas largas de lavanda. Frasco ámbar sin etiqueta y tapa negra.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 60866,
+        "sha256": "717cab229188433c103a8167a5753b529745e72e4394142821d952b1a1b7106c",
+        "gitBlob": "c1d576ec576fae0b7367a8994076a5f7b125d8ec",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Lippia alba (juanilama), natural living shrub with oval to oblong-elliptic simple opposite leaves with fine serrated margins, rugose venation and subtle fine hairs; several diminutive rounded or short cylindrical flowerheads on short peduncles, each bearing many tiny pale pink-lavender tubular florets. No long lavender spikes, no lemon verbena leaves, no daisies. Emphasize authentic leaves and amber vial.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     },
     {
@@ -295,11 +328,19 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "jengibre-blanco-rizoma.webp",
         "brief": "Protagonista: rizomas nudosos de Hedychium coronarium con sección interna crema y fibras naturales, acompañados de una rama con hojas largas lanceoladas y una inflorescencia de flores blancas semejantes a mariposas, como contexto botánico, sin dar a entender que la flor es la parte destilada. Frasco ámbar y tapa negra.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 58506,
+        "sha256": "dee7afb13f3c3a9c5c4ef5f200c01272b037d85baa74f7cd2b4cc1a9d4db180d",
+        "gitBlob": "6dce8100682340ecfa0457c96323163271f16949",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Hedychium coronarium (white butterfly ginger lily) RHIZOME essential oil profile. Foreground focal point: a few fresh knobby beige underground rhizome sections with natural branching, pale cream cut surfaces and subtle fibers; behind, a real white butterfly ginger plant with long broad lanceolate parallel-veined green leaves on upright pseudostems, one terminal cluster of pristine white butterfly-like blossoms with broad lobes and prominent stamens. Flowers are botanical context, rhizome is essential oil source. Amber vial placed beside rhizomes. No turmeric orange flesh, no vase or artificial arrangement.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     }
   ]

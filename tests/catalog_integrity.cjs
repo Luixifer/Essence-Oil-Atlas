@@ -71,6 +71,33 @@ assert.ok(!batch145.profiles.some(p=>p.editorialBlocker));
 
 assert.ok(d.oils.some(o=>o.id==='tanaceto-azul'&&d.catalogMatches(o,'Vogtia annua')));
 assert.ok(d.oils.some(o=>o.id==='tanaceto-azul'&&d.catalogMatches(o,'Tanacetum annuum')));
+const batch150=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/next-oils-150.json'),'utf8'));
+assert.equal(batch150.status,'integrated-editorial-draft');
+assert.equal(batch150.goal,150);
+assert.equal(batch150.profiles.length,5);
+assert.equal(new Set(batch150.profiles.map(p=>p.id)).size,5);
+for(const p of batch150.profiles){
+ const live=d.oils.find(o=>o.id===p.id);
+ assert.ok(live&&live.latin===p.latin&&d.oils.filter(o=>o.latin===p.latin).length===1,p.id);
+ assert.equal(live.method,p.method);
+ assert.equal(live.part,p.part);
+ assert.equal(d.families[p.id],p.botanicalFamily);
+ assert.equal(d.qualitativeChemistry[p.id].source,p.sourceKey);
+ assert.equal(JSON.stringify(d.qualitativeChemistry[p.id].names),JSON.stringify(p.components));
+ assert.ok(d.catalogMatches(live,p.alias)&&d.catalogMatches(live,p.latin));
+ assert.ok(live.sources.includes(p.sourceKey)&&d.sources[p.sourceKey][1]===p.url);
+ assert.equal(p.image.filename,p.id+'.webp');
+ assert.equal(p.image.status,'integrated-ai-editorial');
+ const s=p.quantitativeSample;
+ if(s){assert.ok(s.doi&&s.context&&s.locator&&s.unit==='%'&&s.values.length,p.id);assert.equal(d.chemistrySources[p.id],p.sourceKey);assert.equal(JSON.stringify(d.chemistry[p.id]),JSON.stringify(s.values));assert.ok(s.values.every(([n,v])=>p.components.includes(n)&&Number.isFinite(v)&&v>0&&v<=100));assert.ok(s.values.reduce((sum,x)=>sum+x[1],0)<=100.01);}
+ else {assert.equal(d.chemistry[p.id],undefined,'No invented percentages for '+p.id);assert.equal(d.chemistrySources[p.id],undefined);}
+}
+assert.ok(!batch150.profiles.some(p=>p.editorialBlocker));
+
+assert.equal(d.oils.length,150,'Initial essential-oil catalog milestone');
+assert.ok(d.oils.some(o=>o.id==='manuka'&&d.catalogMatches(o,'mānuka')));
+assert.ok(d.oils.some(o=>o.id==='pimienta-jamaica'&&d.catalogMatches(o,'allspice')));
+assert.ok(d.qualitativeChemistry.manuka.context.includes('No se muestran rangos'));
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
 unique(d.academyModules,'id');unique(d.blendProfiles,'id');
 const sourceExists=k=>assert.ok(d.sources[k]&&/^https:\/\//.test(d.sources[k][1]),'Missing or invalid source: '+k);
@@ -81,7 +108,7 @@ for(const o of d.oils){const keys=d.profileReferenceKeys(o);assert.equal(new Set
 for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));sourceExists(d.chemistrySources[id]);assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
 for(const c of d.carriers){assert.ok(c.name&&c.latin&&c.part&&c.kind&&c.check,'Incomplete carrier '+c.id);sourceExists(d.carrierSources[c.id]||'skinBarrier');}
 for(const c of d.carriers){const l=d.carrierLipids[c.id];assert.ok(l&&l.state&&l.summary&&l.process,'Missing lipid profile '+c.id);sourceExists(l.source);for(const [n,lo,hi] of l.acids)assert.ok(n&&Number.isFinite(lo)&&Number.isFinite(hi)&&lo>=0&&hi<=100&&lo<=hi,'Invalid lipid range '+c.id);}
-assert.ok(d.oils.length>=145,'Essential oil catalog regression');
+assert.ok(d.oils.length>=150,'Essential oil catalog regression');
 for(const id of ["helicriso-madagascar","oregano-compacto","monarda-silvestre","hisopo-anisado","albahaca-africana"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin));assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));assert.ok(d.labels[id]&&d.families[id]);}
 for(const [q,id] of [['rambiazina','helicriso-madagascar'],['moroccan oregano','oregano-compacto'],['wild bergamot','monarda-silvestre'],['anise hyssop','hisopo-anisado'],['clove basil','albahaca-africana']])assert.ok(d.oils.some(o=>o.id===id&&d.catalogMatches(o,q)),q);
 for(const id of ["tomillo-blanco","serpol","tomillo-marroqui","salvia-espanola","salvia-griega"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&o.family==='Herbal'&&d.families[id]==='Lamiaceae'&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin));assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));}
@@ -129,11 +156,17 @@ const stagedValidationBatch={status:'editorial-draft-not-in-app',profiles:staged
 for(const p of staged.profiles){const bytes=fs.readFileSync(path.join(root,'photos',p.image.filename));assert.equal(bytes.length,p.image.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.image.sha256);assert.deepEqual(photoImport.webpDimensions(bytes),[508,508]);}
 for(const p of batch140.profiles){const bytes=fs.readFileSync(path.join(root,'photos',p.image.filename));assert.equal(bytes.length,p.image.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.image.sha256);assert.deepEqual(photoImport.webpDimensions(bytes),[508,508]);}
 for(const p of batch145.profiles){const bytes=fs.readFileSync(path.join(root,'photos',p.image.filename));assert.equal(bytes.length,p.image.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.image.sha256);assert.deepEqual(photoImport.webpDimensions(bytes),[508,508]);}
+for(const p of batch150.profiles){const bytes=fs.readFileSync(path.join(root,'photos',p.image.filename));assert.equal(bytes.length,p.image.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.image.sha256);assert.deepEqual(photoImport.webpDimensions(bytes),[508,508]);}
 // Newly integrated photographs must not duplicate any other catalog asset.
 const latestPhotoNames=new Set(batch145.profiles.map(p=>p.image.filename));
 const priorPhotoHashes=new Set(fs.readdirSync(path.join(root,'photos')).filter(n=>n.endsWith('.webp')&&!latestPhotoNames.has(n)).map(n=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'photos',n))).digest('hex')));
 const latestPhotoHashes=new Set();
 for(const p of batch145.profiles){assert.ok(!priorPhotoHashes.has(p.image.sha256)&&!latestPhotoHashes.has(p.image.sha256),'Duplicate new image: '+p.id);latestPhotoHashes.add(p.image.sha256);}
+// Newly integrated photographs must not duplicate any other catalog asset.
+const finalBatchNames=new Set(batch150.profiles.map(p=>p.image.filename));
+const priorFinalHashes=new Set(fs.readdirSync(path.join(root,'photos')).filter(n=>n.endsWith('.webp')&&!finalBatchNames.has(n)).map(n=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'photos',n))).digest('hex')));
+const finalBatchHashes=new Set();
+for(const p of batch150.profiles){assert.ok(!priorFinalHashes.has(p.image.sha256)&&!finalBatchHashes.has(p.image.sha256),'Duplicate final batch image: '+p.id);finalBatchHashes.add(p.image.sha256);}
 const stagedFixture={schema:1,images:staged.profiles.map((p,i)=>{
  const b=fs.readFileSync(path.join(root,'photos',['hierba-luisa','melisa','mirto','pachuli-heyneanus','tagetes-minuta'][i]+'.webp'));
  const [width,height]=photoImport.webpDimensions(b);
