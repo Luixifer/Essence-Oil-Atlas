@@ -1,0 +1,146 @@
+{
+  "status": "editorial-draft-not-in-app",
+  "goal": 135,
+  "requirements": [
+    "Revisión profesional de seguridad y taxonomía",
+    "Generar una recreación editorial individual WebP, no reutilizada, con frasco ámbar y tapón negro",
+    "Verificar imagen, SHA-256, dimensiones, referencias e integración antes de contabilizar"
+  ],
+  "profiles": [
+    {
+      "id": "menta-silvestre",
+      "name": "Menta silvestre",
+      "latin": "Mentha longifolia",
+      "botanicalFamily": "Lamiaceae",
+      "family": "Herbal",
+      "part": "Hojas",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, mentolado (orientativo)",
+      "components": [
+        "Óxido de piperitenona",
+        "Óxido de carvona"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "El estudio de 2026 analizó hojas secas procedentes de Marruecos. Entre los componentes identificados destacó el óxido de piperitenona. El perfil de la muestra no permite deducir la composición de otros lotes. No demuestra eficacia clínica.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "labelCheck": "Distinguir de especies afines; verificar nombre científico, órgano y documentación del lote.",
+      "reference": "Tourabi et al. (2026), Frontiers in Chemistry 14:1848118",
+      "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1848118/full",
+      "alias": "horse mint",
+      "image": {
+        "status": "pending",
+        "filename": "menta-silvestre.webp",
+        "brief": "Hojas estrechas, lanceoladas, serradas, gris verdosas, espigas florales lilas."
+      }
+    },
+    {
+      "id": "menta-acuatica",
+      "name": "Menta acuática",
+      "latin": "Mentha aquatica",
+      "botanicalFamily": "Lamiaceae",
+      "family": "Herbal",
+      "part": "Hojas",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, fresco (orientativo)",
+      "components": [
+        "Elemol",
+        "Linalool",
+        "α-terpineol",
+        "Acetato de linalilo"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "El estudio comparativo de 2026 identificó elemol y linalool entre los constituyentes principales de una muestra marroquí de hojas secas. No generalizar a otros orígenes. No demuestra eficacia clínica.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "labelCheck": "Distinguir de especies afines; verificar nombre científico, órgano y documentación del lote.",
+      "reference": "Tourabi et al. (2026), Frontiers in Chemistry 14:1848118",
+      "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1848118/full",
+      "alias": "water mint",
+      "image": {
+        "status": "pending",
+        "filename": "menta-acuatica.webp",
+        "brief": "Hojas opuestas, ovaladas y serradas, cabezuelas florales rosadas o lilas, ambiente húmedo."
+      }
+    },
+    {
+      "id": "mastranzo",
+      "name": "Mastranzo",
+      "latin": "Mentha suaveolens",
+      "botanicalFamily": "Lamiaceae",
+      "family": "Herbal",
+      "part": "Hojas",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, mentolado (orientativo)",
+      "components": [
+        "Óxido de piperitenona",
+        "Viridiflorol"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "El análisis de hojas secas de Marruecos publicado en 2026 encontró una elevada proporción de óxido de piperitenona en la muestra estudiada. No equivale al perfil de otras mentas. No demuestra eficacia clínica.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "labelCheck": "Distinguir de especies afines; verificar nombre científico, órgano y documentación del lote.",
+      "reference": "Tourabi et al. (2026), Frontiers in Chemistry 14:1848118",
+      "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1848118/full",
+      "alias": "apple mint",
+      "image": {
+        "status": "pending",
+        "filename": "mastranzo.webp",
+        "brief": "Hojas redondeadas, rugosas, vellosas, verde claro y espigas blanquecinas o rosadas."
+      }
+    },
+    {
+      "id": "monarda-roja",
+      "name": "Monarda roja",
+      "latin": "Monarda didyma",
+      "botanicalFamily": "Lamiaceae",
+      "family": "Herbal",
+      "part": "Partes aéreas floridas",
+      "method": "Destilación",
+      "aroma": "Herbal, especiado (orientativo)",
+      "components": [
+        "Timol",
+        "p-cimeno",
+        "Terpinoleno"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "Un análisis de 2017 de plantas cultivadas en Italia encontró un perfil dominado por timol, con p-cimeno y terpinoleno. El trabajo evaluó efectos sobre semillas vegetales en laboratorio, no resultados clínicos. No demuestra eficacia clínica.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "labelCheck": "Distinguir de especies afines; verificar nombre científico, órgano y documentación del lote.",
+      "reference": "Molecules (2017), 22(2), 222",
+      "url": "https://www.mdpi.com/1420-3049/22/2/222",
+      "alias": "scarlet bee balm",
+      "image": {
+        "status": "pending",
+        "filename": "monarda-roja.webp",
+        "brief": "Flores tubulares escarlata agrupadas en cabezuelas, hojas verdes opuestas, lanceoladas."
+      }
+    },
+    {
+      "id": "lavanda-dentada",
+      "name": "Lavanda dentada",
+      "latin": "Lavandula dentata",
+      "botanicalFamily": "Lamiaceae",
+      "family": "Herbal",
+      "part": "Partes aéreas",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, floral y alcanforado (orientativo)",
+      "components": [
+        "Linalool",
+        "Alcanfor",
+        "Borneol",
+        "1,8-cineol"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "Un hidrodestilado de plantas de Marruecos analizado en 2022 presentó linalool como componente más abundante, seguido de alcanfor y borneol. El artículo señala perfiles diferentes en otros orígenes. No demuestra eficacia clínica.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "labelCheck": "Distinguir de especies afines; verificar nombre científico, órgano y documentación del lote.",
+      "reference": "Plants (2022), 11(3), 311",
+      "url": "https://www.mdpi.com/2223-7747/11/3/311",
+      "alias": "french lavender",
+      "image": {
+        "status": "pending",
+        "filename": "lavanda-dentada.webp",
+        "brief": "Hojas estrechas gris verdes con margen claramente dentado, flores violetas en espigas cortas."
+      }
+    }
+  ]
+}

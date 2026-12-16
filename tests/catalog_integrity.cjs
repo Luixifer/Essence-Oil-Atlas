@@ -11,6 +11,12 @@ vm.createContext(ctx);
 const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
+const staged=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/next-oils-135.json'),'utf8'));
+assert.equal(staged.status,'editorial-draft-not-in-app');
+assert.equal(staged.profiles.length,5);
+assert.equal(new Set(staged.profiles.map(o=>o.id)).size,5);
+for(const o of staged.profiles){assert.ok(!ids.has(o.id),'Staged profile already integrated: '+o.id);assert.ok(!d.oils.some(x=>x.latin===o.latin),'Staged duplicate species: '+o.latin);assert.ok(o.components.length&&o.reference&&o.url.startsWith('https://')&&o.image.filename===o.id+'.webp'&&o.image.status==='pending');}
+
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
 unique(d.academyModules,'id');unique(d.blendProfiles,'id');
 const sourceExists=k=>assert.ok(d.sources[k]&&/^https:\/\//.test(d.sources[k][1]),'Missing or invalid source: '+k);
@@ -43,6 +49,7 @@ for(const o of d.oils){
  assert.equal(d.catalogFilterMatches(o,'undocumented'),!d.catalogFilterMatches(o,'documented'));
  assert.equal(d.catalogFilterMatches(o,'chem'),Boolean(d.chemistry[o.id]));
  assert.ok(d.catalogFilterMatches(o,'all'));
+ assert.equal(d.catalogFilterMatches(o,'notes'),false);
  assert.ok(!d.catalogFilterMatches(o,'unknown'));
 }
 function image(id){const b=fs.readFileSync(path.join(root,'photos',id+'.webp'));assert.equal(b.toString('ascii',0,4),'RIFF',id);assert.equal(b.toString('ascii',8,12),'WEBP',id);}

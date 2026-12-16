@@ -50,6 +50,31 @@ const dest = path.resolve('build/ui-previews');
      await favorite.click();
      assert.equal(await favorite.getAttribute('aria-pressed'),'false');
    }
+   // A saved note is discoverable in the respective library, without revealing its contents in cards.
+   for(const id of ['lavanda','carrier-jojoba']){
+     const carrier=id.startsWith('carrier-');
+     const open=()=>page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+     await open();
+     await page.locator('#note').fill('Mi observación privada de prueba');
+     await page.locator('[data-note="'+id+'"]').click();
+     await page.reload();
+     await page.evaluate(carrier=>go(carrier?'carriers':'library'),carrier);
+     const filter=page.locator(carrier?'#carrierFilter':'#catalogFilter');
+     await filter.selectOption('notes');
+     const results=page.locator(carrier?'#carrierResults':'#results');
+     assert.equal(await results.locator('[data-'+(carrier?'carrier':'oil')+'="'+id+'"]').count(),1);
+     assert.match(await results.innerText(),/Nota privada/);
+     assert.doesNotMatch(await results.innerText(),/Mi observación privada de prueba/);
+     await capture(carrier?'48-notas-portadores':'48-notas-esenciales');
+     await open();
+     assert.equal(await page.locator('#note').inputValue(),'Mi observación privada de prueba');
+     await page.locator('#note').fill('   ');
+     await page.locator('[data-note="'+id+'"]').click();
+     await page.evaluate(carrier=>go(carrier?'carriers':'library'),carrier);
+     await page.locator(carrier?'#carrierFilter':'#catalogFilter').selectOption('notes');
+     assert.equal(await page.locator(carrier?'#carrierResults .carrier-entry':'#results .catalog-card').count(),0);
+     await page.locator(carrier?'#carrierFilter':'#catalogFilter').selectOption('all');
+   }
    for(const id of ["naranja-amarga","pummelo","calamondin","mano-buda","lima-dedo"]){
      await page.evaluate(id=>detail(id),id);
      assert.equal(await page.locator('.detail-hero h1').count(),1);
