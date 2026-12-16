@@ -459,6 +459,16 @@ const dest = path.resolve('build/ui-previews');
      await capture('44-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
+   for(const id of ["pino-mugo","abeto-blanco","pino-cembro","enebro-oxicedro","enebro-marino"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('.detail-hero .missing-photo').count(),0);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
+     await page.locator('.detail-hero [data-photo="'+id+'"]').click();
+     await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
+     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     await capture('45-foto-'+id);
+     await page.locator('[data-close-photo]').click();
+   }
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
