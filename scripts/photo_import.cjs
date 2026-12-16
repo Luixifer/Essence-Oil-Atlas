@@ -1,6 +1,6 @@
 'use strict';
 // Imports an explicitly selected, locally available editorial-image manifest.
-// Usage: node scripts/photo_import.cjs FILE.json [--apply]
+// Usage: node scripts/photo_import.cjs FILE.json [--apply | --staged EDITORIAL.json]
 // Without --apply, validates only. Never fetches remote URLs.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 function webpDimensions(b){
@@ -64,9 +64,11 @@ function importPhotos(file,apply=false,root=path.join(__dirname,'..','app','src'
 }
 module.exports={webpDimensions,validateManifest,validateStagedManifest,importPhotos};
 if(require.main===module){
- const args=process.argv.slice(2);if(args.length<1||args.length>2||(args.length===2&&!['--apply','--staged'].includes(args[1])))throw Error('Usage: node scripts/photo_import.cjs FILE.json [--apply|--staged]');
+ const args=process.argv.slice(2);
+ const valid=args.length===1||(args.length===2&&args[1]==='--apply')||(args.length===3&&args[1]==='--staged'&&args[2]&&!args[2].startsWith('--'));
+ if(!valid)throw Error('Usage: node scripts/photo_import.cjs FILE.json [--apply | --staged EDITORIAL.json]');
  if(args[1]==='--staged'){
-  const staged=JSON.parse(fs.readFileSync(path.join(__dirname,'..','editorial','next-oils-135.json'),'utf8'));
+  const staged=JSON.parse(fs.readFileSync(args[2],'utf8'));
   console.log(JSON.stringify({applied:false,staged:true,images:validateStagedManifest(JSON.parse(fs.readFileSync(args[0],'utf8')),staged)},null,2));
  }else console.log(JSON.stringify({applied:args[1]==='--apply',images:importPhotos(args[0],args[1]==='--apply')},null,2));
 }
