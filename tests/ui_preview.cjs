@@ -216,7 +216,7 @@ const dest = path.resolve('build/ui-previews');
    assert.match(await page.locator('h1').innerText(),/Identidad botánica/);
    await page.reload();
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/1 \/ 24 lecciones leídas/);
+   assert.match(await page.locator('.academy-hero').innerText(),/1 \/ 30 lecciones leídas/);
    await page.locator('[data-lesson="portadores"]').first().click();
    assert.equal(await page.locator('[data-carrier="carrier-jojoba"]').count(),1);
    await capture('18-leccion-portadores');
@@ -231,7 +231,7 @@ const dest = path.resolve('build/ui-previews');
      if(['cedro-virginia','eucalipto-dives','incienso-india'].includes(id))await capture('19-'+id);
    }
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 156/);
+   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 204/);
    await page.locator('[data-lesson="identidad"]').first().click();
    await page.locator('.lesson-actions [data-quiz-start="identidad"]').click();
    assert.match(await page.locator('h1').innerText(),/Identidad botánica/);
@@ -258,9 +258,27 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.reload();
    await page.locator('#nav [data-go="academy"]').click();
-   assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 156/);
-   assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 24 lecciones leídas/);
+   assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 204/);
+   assert.match(await page.locator('.academy-hero').innerText(),/4 \/ 30 lecciones leídas/);
    await capture('24-academia-ampliada');
+   for(const id of ["cromatogramas","oxidacion-terpenos","etiquetado-alergenos","exposiciones-accidentales","adaptacion-olfativa","oxidacion-portadores"]){
+     await page.locator('[data-lesson="'+id+'"]').first().click();
+     assert.equal(await page.locator('.lesson-section').count(),3);
+     assert.ok(await page.locator('.lesson-example').count()>=2);
+     await capture('25-'+id);
+     await page.locator('[data-lesson-read="'+id+'"]').click();
+     await page.locator('.lesson-actions [data-quiz-start="'+id+'"]').click();
+     assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 8/i);
+     await page.locator('[data-quiz-choice="0"]').click();
+     await page.locator('[data-quiz-submit]').click();
+     assert.match(await page.locator('.quiz-feedback').innerText(),/Respuesta correcta/);
+     await page.locator('#nav [data-go="academy"]').click();
+   }
+   await page.reload();
+   await page.locator('#nav [data-go="academy"]').click();
+   assert.match(await page.locator('.academy-hero').innerText(),/10 \/ 204/);
+   assert.match(await page.locator('.academy-hero').innerText(),/10 \/ 30 lecciones leídas/);
+   await capture('26-academia-30-lecciones');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}

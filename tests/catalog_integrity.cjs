@@ -71,7 +71,8 @@ assert.equal(Object.keys(d.academyLessons).length,d.academyModules.length,'Lesso
 for(const m of d.academyModules){const l=d.academyLessons[m.id];assert.ok(l&&l.title&&l.sections.length===3&&l.sections.every(x=>x[0]&&x[1]),'Incomplete lesson '+m.id);assert.ok(l.examples.length>=2&&l.examples.every(id=>ids.has(id)),'Lesson examples '+m.id);for(const k of l.sources)sourceExists(k);}
 assert.ok(d.markLesson('identidad'));assert.ok(d.markLesson('identidad'));assert.equal(d.load('academyRead',[]).length,1);assert.ok(!d.markLesson('unknown'));assert.ok(d.lessonExample('carrier-jojoba').includes('data-carrier="carrier-jojoba"'));
 assert.ok(d.academyModules.every(m=>m.questions.length>=6),'Minimum question coverage per module');
-assert.ok(d.academyModules.length>=24,'Minimum lesson count');
-assert.ok(d.academyModules.reduce((sum,m)=>sum+m.questions.length,0)>=156,'Minimum total question coverage');
+assert.ok(d.academyModules.length>=30,'Minimum lesson count');
+assert.ok(d.academyModules.reduce((sum,m)=>sum+m.questions.length,0)>=204,'Minimum total question coverage');
 for(const id of ["citricos-identidad","fototoxicidad","lectura-estudios"]){const m=d.academyModules.find(m=>m.id===id);assert.equal(m.questions.length,10);assert.equal(new Set(m.questions.map(q=>q[0])).size,10);assert.ok(m.questions.every(q=>q[1].length===3&&new Set(q[1]).size===3));assert.ok(new Set(m.questions.map(q=>q[2])).size===3);assert.ok(!pending.has(m.photo));}
+for(const id of ["cromatogramas","oxidacion-terpenos","etiquetado-alergenos","exposiciones-accidentales","adaptacion-olfativa","oxidacion-portadores"]){const m=d.academyModules.find(m=>m.id===id);assert.ok(m);assert.equal(m.questions.length,8);assert.equal(new Set(m.questions.map(q=>q[0])).size,8);assert.ok(m.questions.every(q=>q[1].length===3&&new Set(q[1]).size===3));assert.equal(new Set(m.questions.map(q=>q[2])).size,3);assert.ok(!pending.has(m.photo));}
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
