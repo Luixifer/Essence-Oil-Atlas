@@ -61,6 +61,13 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#stockFilter').selectOption('all');
    await page.locator('#stockSearch').fill('lote B');
    assert.equal(await page.locator('.stock-card').count(),1);
+   assert.match(await page.locator('.stock-card').innerText(),/Lote prueba B/);
+   await page.locator('#stockSearch').fill('lote A');
+   assert.equal(await page.locator('.stock-card').count(),1);
+   assert.match(await page.locator('.stock-card').innerText(),/Lote prueba A/);
+   await page.locator('#stockSearch').fill('lav');
+   assert.equal(await page.locator('.stock-card').count(),1);
+   assert.match(await page.locator('.stock-card').innerText(),/Lote prueba A/);
    await page.locator('#stockSearch').fill('');
    await capture('50-inventario-conectado');
    for(let i=0;i<2;i++){
