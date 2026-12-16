@@ -24,6 +24,8 @@ for(const id of ["naranja-amarga","pummelo","calamondin","mano-buda","lima-dedo"
 for(const [q,id] of [['pomelo chino','pummelo'],['finger lime','lima-dedo'],['calamansi','calamondin'],['buddha hand','mano-buda'],['bitter orange','naranja-amarga']])assert.ok(d.oils.some(o=>o.id===id&&d.catalogMatches(o,q)),q);
 for(const id of ["melisa","hierba-luisa","mirto","pachuli-heyneanus","tagetes-minuta"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin),'New documented profile '+id);assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));}
 assert.ok(d.oils.find(o=>o.id==='tagetes-minuta').sources.includes('tagetesSafety'));
+assert.ok(d.carriers.length>=30,'Carrier library regression');
+for(const id of ["carrier-linaza","carrier-canamo","carrier-comino-negro","carrier-albaricoque","carrier-melocoton","carrier-ciruela","carrier-rosa-mosqueta","carrier-nuez","carrier-macadamia","carrier-avellana"]){const c=d.carriers.find(c=>c.id===id);assert.ok(c&&d.carrierLipids[id].acids.length>=2);assert.equal(d.carrierSources[id],d.carrierLipids[id].source);}
 const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(ids.has(id),'Unknown pending image');
 for(const o of d.oils){
  assert.equal(d.catalogFilterMatches(o,'photo'),!pending.has(o.id));

@@ -296,6 +296,28 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#nav [data-go="academy"]').click();
    assert.match(await page.locator('.academy-hero').innerText(),/19 \/ 300/);
    await capture('29-academia-300-preguntas');
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('[data-go="carriers"]').click();
+   assert.equal(await page.locator('#carrierResults .carrier-entry').count(),30);
+   for(const id of ["carrier-linaza","carrier-canamo","carrier-comino-negro","carrier-albaricoque","carrier-melocoton","carrier-ciruela","carrier-rosa-mosqueta","carrier-nuez","carrier-macadamia","carrier-avellana"]){
+     await page.locator('#carrierSearch').fill('');
+     await page.locator('#carrierResults [data-carrier="'+id+'"]').click();
+     assert.equal(await page.locator('.detail-hero h1').count(),1);
+     assert.ok(await page.locator('#lipids .chem-row').count()>=2);
+     assert.equal(await page.locator('#physical').count(),1);
+     if(await page.evaluate(id=>noPhoto.has(id),id))assert.equal(await page.locator('.detail-hero .missing-photo').count(),1);
+     if(id==='carrier-rosa-mosqueta'||id==='carrier-macadamia')await capture('30-'+id);
+     await page.locator('[data-go="carriers"]').first().click();
+   }
+   await page.locator('#carrierSearch').fill('Rosa canina');
+   assert.equal(await page.locator('#carrierResults .carrier-entry').count(),1);
+   await page.locator('#carrierSearch').fill('');
+   await page.locator('[data-go="carrier-compare"]').click();
+   await page.locator('#cpa').selectOption('carrier-rosa-mosqueta');
+   await page.locator('#cpb').selectOption('carrier-macadamia');
+   assert.equal(await page.locator('.carrier-compare .panel').count(),2);
+   assert.match(await page.locator('.carrier-compare').innerText(),/Palmitoleico/);
+   await capture('31-comparador-portadores');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
