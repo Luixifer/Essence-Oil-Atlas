@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const staged=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/next-oils-135.json'),'utf8'));
@@ -17,12 +17,15 @@ assert.equal(staged.profiles.length,5);
 assert.equal(new Set(staged.profiles.map(o=>o.id)).size,5);
 for(const o of staged.profiles){assert.ok(!ids.has(o.id),'Staged profile already integrated: '+o.id);assert.ok(!d.oils.some(x=>x.latin===o.latin),'Staged duplicate species: '+o.latin);assert.ok(o.components.length&&o.reference&&o.url.startsWith('https://')&&o.image.filename===o.id+'.webp'&&o.image.status==='pending');}
 
+for(const o of staged.profiles){const s=o.quantitativeSample;assert.ok(s&&s.doi&&s.locator&&s.context&&s.unit==='%'&&s.interpretation&&s.values.length,'Missing sample provenance '+o.id);assert.ok(s.values.every(([n,v])=>o.components.includes(n)&&Number.isFinite(v)&&v>0&&v<=100),'Invalid sample component '+o.id);assert.equal(new Set(s.values.map(x=>x[0])).size,s.values.length);assert.ok(s.values.reduce((sum,x)=>sum+x[1],0)<=100.01);}
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
 unique(d.academyModules,'id');unique(d.blendProfiles,'id');
 const sourceExists=k=>assert.ok(d.sources[k]&&/^https:\/\//.test(d.sources[k][1]),'Missing or invalid source: '+k);
 for(const o of d.oils){assert.ok(d.labels[o.id]&&d.families[o.id],'Incomplete identity: '+o.id);for(const k of o.sources)sourceExists(k);if(d.labels[o.id][4])sourceExists(d.labels[o.id][4]);}
 for(const [id,q] of Object.entries(d.qualitativeChemistry)){assert.ok(oilIds.has(id));sourceExists(q.source);assert.ok(q.names.length);}
-for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
+assert.deepEqual(Object.keys(d.chemistrySources).sort(),Object.keys(d.chemistry).sort(),'Every quantitative profile must have an explicit source');
+for(const o of d.oils){const keys=d.profileReferenceKeys(o);assert.equal(new Set(keys).size,keys.length);for(const k of keys)sourceExists(k);if(d.chemistry[o.id])assert.ok(keys.includes(d.chemistrySources[o.id]));if(d.qualitativeChemistry[o.id])assert.ok(keys.includes(d.qualitativeChemistry[o.id].source));}
+for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));sourceExists(d.chemistrySources[id]);assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
 for(const c of d.carriers){assert.ok(c.name&&c.latin&&c.part&&c.kind&&c.check,'Incomplete carrier '+c.id);sourceExists(d.carrierSources[c.id]||'skinBarrier');}
 for(const c of d.carriers){const l=d.carrierLipids[c.id];assert.ok(l&&l.state&&l.summary&&l.process,'Missing lipid profile '+c.id);sourceExists(l.source);for(const [n,lo,hi] of l.acids)assert.ok(n&&Number.isFinite(lo)&&Number.isFinite(hi)&&lo>=0&&hi<=100&&lo<=hi,'Invalid lipid range '+c.id);}
 assert.ok(d.oils.length>=130,'Essential oil catalog regression');

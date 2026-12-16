@@ -4,7 +4,8 @@
   "requirements": [
     "Revisión profesional de seguridad y taxonomía",
     "Generar una recreación editorial individual WebP, no reutilizada, con frasco ámbar y tapón negro",
-    "Verificar imagen, SHA-256, dimensiones, referencias e integración antes de contabilizar"
+    "Verificar imagen, SHA-256, dimensiones, referencias e integración antes de contabilizar",
+    "Mostrar los porcentajes únicamente como resultados de muestras específicas, nunca como dosis ni valores universales."
   ],
   "profiles": [
     {
@@ -31,6 +32,19 @@
         "status": "pending",
         "filename": "menta-silvestre.webp",
         "brief": "Hojas estrechas, lanceoladas, serradas, gris verdosas, espigas florales lilas."
+      },
+      "quantitativeSample": {
+        "doi": "10.3389/fchem.2026.1848118",
+        "locator": "Tabla 2 y sección 3.2",
+        "context": "Aceite de hojas secas procedentes de Marruecos; selección del análisis de la muestra ML-EO.",
+        "values": [
+          [
+            "Óxido de piperitenona",
+            14.36
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
       }
     },
     {
@@ -59,6 +73,27 @@
         "status": "pending",
         "filename": "menta-acuatica.webp",
         "brief": "Hojas opuestas, ovaladas y serradas, cabezuelas florales rosadas o lilas, ambiente húmedo."
+      },
+      "quantitativeSample": {
+        "doi": "10.3389/fchem.2026.1848118",
+        "locator": "Tabla 2 y sección 3.2",
+        "context": "Aceite de hojas secas procedentes de Marruecos; selección del análisis de la muestra MA-EO.",
+        "values": [
+          [
+            "Elemol",
+            12.12
+          ],
+          [
+            "Linalool",
+            7.96
+          ],
+          [
+            "Acetato de linalilo",
+            4.78
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
       }
     },
     {
@@ -85,6 +120,19 @@
         "status": "pending",
         "filename": "mastranzo.webp",
         "brief": "Hojas redondeadas, rugosas, vellosas, verde claro y espigas blanquecinas o rosadas."
+      },
+      "quantitativeSample": {
+        "doi": "10.3389/fchem.2026.1848118",
+        "locator": "Tabla 2 y sección 3.2",
+        "context": "Aceite de hojas secas procedentes de Marruecos; selección del análisis de la muestra MS-EO.",
+        "values": [
+          [
+            "Óxido de piperitenona",
+            40.1
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
       }
     },
     {
@@ -112,6 +160,27 @@
         "status": "pending",
         "filename": "monarda-roja.webp",
         "brief": "Flores tubulares escarlata agrupadas en cabezuelas, hojas verdes opuestas, lanceoladas."
+      },
+      "quantitativeSample": {
+        "doi": "10.3390/molecules22020222",
+        "locator": "Resumen y resultados",
+        "context": "Aceite de partes aéreas floridas de plantas cultivadas en Italia central, analizado mediante GC-MS.",
+        "values": [
+          [
+            "Timol",
+            59.3
+          ],
+          [
+            "p-cimeno",
+            10.3
+          ],
+          [
+            "Terpinoleno",
+            9.2
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
       }
     },
     {
@@ -140,6 +209,31 @@
         "status": "pending",
         "filename": "lavanda-dentada.webp",
         "brief": "Hojas estrechas gris verdes con margen claramente dentado, flores violetas en espigas cortas."
+      },
+      "quantitativeSample": {
+        "doi": "10.3390/plants11030311",
+        "locator": "Tabla 2, área (%)",
+        "context": "Aceite esencial de Lavandula dentata de Marruecos, analizado mediante GC-FID y GC-MS.",
+        "values": [
+          [
+            "Linalool",
+            45.06
+          ],
+          [
+            "Alcanfor",
+            15.62
+          ],
+          [
+            "Borneol",
+            8.28
+          ],
+          [
+            "1,8-cineol",
+            7.24
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
       }
     }
   ]
