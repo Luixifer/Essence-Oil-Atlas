@@ -1,5 +1,5 @@
 {
-  "status": "editorial-draft-not-in-app",
+  "status": "integrated-editorial-draft",
   "goal": 145,
   "requirements": [
     "Verificar taxonomía, denominación comercial y parte de cada producto; revisión profesional de seguridad pendiente.",
@@ -24,35 +24,43 @@
       ],
       "compositionType": "qualitative-selected-from-study",
       "evidence": "Kumara et al. (2023) separaron la biomasa floral de tallos y hojas, y analizaron destilados de diferentes fases de floración. La cis-davanona fue el principal constituyente descrito y su proporción cambió según la fase. No trasladar porcentajes de otras muestras a esta ficha.",
-      "labelCheck": "Verificar especie, fracción vegetal y fase de recolección. No confundir con otras especies de Artemisia.",
+      "labelCheck": "Verificar especie, fracción vegetal y fase de recolección. No confundir con otras especies de Artemisia. Kew POWO acepta Artemisia pallens Wall. ex Besser.",
       "reference": "Kumara, Keerthi y Yogendra (2023), Journal of Spices and Aromatic Crops 32(1)",
       "url": "https://updatepublishing.com/journal/index.php/josac/article/view/8151",
       "doi": "10.25081/josac.2023.v32.i1.8151",
       "alias": "davana",
       "sourceKey": "davanaKumara2023",
-      "botanicalReference": "https://updatepublishing.com/journal/index.php/josac/article/view/8151",
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77300221-1",
       "supplementalReferences": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/34669255/",
           "doi": "10.1002/cbdv.202100531",
-          "note": "Otra muestra analítica describe cis-davanona, biciclogermacreno y cinamato de etilo trans; confirmar parte y método de esa muestra antes de incorporar sus valores."
+          "note": "Otra muestra analítica describe cis-davanona, biciclogermacreno y cinamato de etilo trans; no se incorporan sus porcentajes ni componentes adicionales sin confirmar parte y método de esa muestra."
         },
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/10563881/",
           "note": "Variabilidad de la composición con el desarrollo de la planta."
         }
       ],
-      "editorialBlocker": "Confirmar denominación taxonómica actual; no publicar los porcentajes de Singh et al. sin confirmar la procedencia y el método de su muestra.",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "davana.webp",
         "brief": "Hierba con follaje gris verdoso finamente dividido y diminutos capítulos redondeados amarillo verdosos, según las fotografías botánicas de Kumara; frasco ámbar con tapón negro, luz natural, fondo desenfocado.",
         "origin": "ai-editorial",
-        "review": "pending"
-      }
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 87652,
+        "sha256": "36342636d3414d37c277595cc3ec92530f08122e35e1eea31a06f84d58dca4e9",
+        "gitBlob": "9ad2ed121a72a7bf54d12de1c74e965b23455d73",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Artemisia pallens (davana), delicate grey-green aromatic herb with deeply dissected fine lacy leaves, soft silver-green foliage and extremely small clustered rounded greenish-yellow capitula on upright slender branches. Avoid big daisy flowers or lavender spikes. Show a natural specimen and small bottle, on weathered dark bark or stone with surrounding plants softly blurred.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      },
+      "editorialDecision": "Taxonomía contrastada con POWO. Perfil cualitativo conservador; datos adicionales de Singh no integrados."
     },
     {
-      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente. Contiene alcanfor en la muestra publicada; no deducir una concentración segura o una indicación de uso a partir del análisis.",
       "id": "tanaceto-azul",
       "name": "Tanaceto azul",
       "latin": "Tanacetum annuum",
@@ -71,7 +79,7 @@
       ],
       "compositionType": "quantitative-selected-from-study",
       "evidence": "Ettakifi et al. (2023) caracterizaron por GC-MS un destilado de partes aéreas de plantas de Marruecos. El aceite puede tener tonalidad azul, pero las flores son amarillas. Los resultados de la muestra no son un estándar de composición ni acreditan utilidad clínica.",
-      "labelCheck": "No confundir con Tanacetum vulgare. Kew POWO considera Tanacetum annuum un sinónimo de Vogtia annua; conservar ambos nombres en la búsqueda y verificar denominación del lote.",
+      "labelCheck": "No confundir con Tanacetum vulgare. Kew POWO acepta Vogtia annua (L.) Oberpr. & Sonboli y trata Tanacetum annuum L. como sinónimo; se conserva el nombre utilizado en el estudio y en el comercio.",
       "reference": "Ettakifi et al. (2023), Antibiotics 12(9), 1451",
       "url": "https://www.mdpi.com/2079-6382/12/9/1451",
       "alias": "blue tansy Vogtia annua",
@@ -109,7 +117,7 @@
         "unit": "%",
         "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
       },
-      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252226-1",
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117949-1",
       "supplementalReferences": [
         {
           "url": "https://www.floramaroccana.fr/vogtia-annua.html",
@@ -117,11 +125,19 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "tanaceto-azul.webp",
         "brief": "Tanaceto anual con cabezuelas amarillas pequeñas y follaje finamente dividido; NO flores azules. Frasco ámbar con tapón negro, sin etiqueta ni texto.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 89372,
+        "sha256": "cab1aa40bd51398adb6c925e20acb3bf7ba2ebf1afffa4f83c737396a53ad440",
+        "gitBlob": "12a2b4ce6fb57a5b57378e992f7eccb8db26f305",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Tanacetum annuum / Vogtia annua (blue tansy): true botanical plant with many tiny golden-yellow button-shaped flower heads without rays, slender finely divided fernlike grey-green leafy stems. Absolutely no blue flowers; name refers to the essential oil. A realistic fresh yellow-flowering sprig beside the bottle on natural woodland soil and rock.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     },
     {
@@ -142,7 +158,7 @@
       "compositionType": "quantitative-selected-from-study",
       "evidence": "Raha et al. describieron el análisis de un aceite de hojas de hinoki procedentes de Corea. El perfil de hojas no debe confundirse con el aceite de madera del mismo árbol ni con otras coníferas; no extrapolar ensayos preclínicos a personas.",
       "labelCheck": "Comprobar que corresponde a hojas, no a madera; verificar especie y procedencia.",
-      "reference": "Raha et al. (publicación en línea 2018), International Journal of Molecular Medicine, 393–403",
+      "reference": "Raha et al. (2019; publicación en línea 2018), International Journal of Molecular Medicine 43, 393–403",
       "url": "https://www.spandidos-publications.com/10.3892/ijmm.2018.3966",
       "alias": "hinoki cypress leaf",
       "sourceKey": "hinokiRaha2018",
@@ -175,15 +191,23 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "hinoki-hojas.webp",
         "brief": "Ramillas aplanadas en abanicos con diminutas hojas escuamiformes superpuestas, pequeños conos esféricos si están presentes; frasco ámbar con tapón negro junto a las ramas. No usar agujas de pino.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 98530,
+        "sha256": "6ad85f6bfe92d35ca5e17e2a0ab7f1219c4fc6ce2fc5f449593cc0ebe19cf782",
+        "gitBlob": "9a6124522f8c0c37cb14b5c2966b9fbc2ae661d9",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Chamaecyparis obtusa (Japanese hinoki cypress), close-up of overlapping scale-like dark emerald leaves forming noticeably flattened fan-shaped sprays with blunt tips resembling real hinoki; tiny rounded woody cones only if visible naturally; no needle leaves, no pinecones. The botanical sprays spread across the composition, amber vial resting on weathered bark.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     },
     {
-      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente. Exigir origen documentado; no recolectar árboles silvestres para obtener aceite.",
       "id": "sandalo-australiano",
       "name": "Sándalo australiano",
       "latin": "Santalum spicatum",
@@ -217,15 +241,23 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "sandalo-australiano.webp",
         "brief": "Pequeñas virutas de duramen junto a ramilla de sándalo australiano, hojas gruesas azul verdosas estrechadas en ambos extremos, frasco ámbar con tapón negro; sin flores grandes ni madera de otras especies.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 64772,
+        "sha256": "2bbface9b8f1f4930bdd12006e9aabfdbea12bce3bc51bd453f8d6469f5b4458",
+        "gitBlob": "061dfcd90dfa8a6d599cb77d6042e34d57b25f4c",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Santalum spicatum (Western Australian sandalwood), natural dryland native branch with thick narrowly elliptic glaucous blue-green adult leaves tapering toward both ends, smooth margins, opposite pairs, a few pale tan heartwood chips with authentic fine grain. No red Indian sandalwood, no exaggerated fruits, no flowers. Amber vial on rough wood in arid woodland light.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
       }
     },
     {
-      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente. Exigir origen documentado; no recolectar árboles silvestres para obtener aceite.",
       "id": "palo-santo",
       "name": "Palo santo",
       "latin": "Bursera graveolens",
@@ -274,11 +306,20 @@
         }
       ],
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "palo-santo.webp",
         "brief": "Rama con hojas pinnadas compuestas y pequeños trozos de madera gris clara a marrón, frasco ámbar con tapón negro; composición realista. Sin humo ni llama.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 72468,
+        "sha256": "4dc635ae40fe655970af1543b465df0f50c1bb9f727ce9d4b02d1736c8dda7ef",
+        "gitBlob": "289bd512d8136314e988c9001ea9dc9351dc6568",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Bursera graveolens (palo santo), branch showing odd-pinnately compound leaves with oval gently crenate leaflets arranged along a central rachis, greyish green leaves, several genuine-looking pale beige aromatic wood chips and a piece of smooth gray bark, not a pile of logs. Bottle on natural weathered timber in a dry tropical woodland environment. No smoke, incense flames, or hands.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada.",
+        "correctionPrompt": "Make a minimal botanical accuracy correction to this square, realistic product photograph of Bursera graveolens (palo santo). Keep the same amber bottle, black cap, dry forest background, pale beige wood slivers and the pinnately compound leaves with rounded serrations. Change only the prominently peeling bark: the living trunk at left should have smooth, matte ash-grey, non-exfoliating bark with subtle natural scars, no papery peeling flakes; remove the large detached flaky sheet on the foreground and substitute a restrained pale wood chip. Preserve framing, light, composition, plant leaves and photorealism. No text, no smoke, no watermark."
       }
     }
   ]
