@@ -85,3 +85,13 @@ Doce recreaciones fotorrealistas de portadores generadas por IA, extraídas de u
 - carrier-kukui.webp
 - carrier-sacha-inchi.webp
 - carrier-karite.webp
+
+## 0.1.70
+
+Cinco recreaciones editoriales de IA, recortadas o redimensionadas como WebP cuadrados de 508 × 508 px. Se verificaron los SHA de los archivos transferidos. No son fotografías botánicas verificadas; revisión especializada pendiente, en particular para distinguir especies próximas de Mentha y Lavandula.
+
+- menta-silvestre.webp · SHA-256 `6f54bdaa2de7fe76ec15bde67908de39f3941a65050821db4857f1c46b35a635`
+- menta-acuatica.webp · SHA-256 `e91f599d3b8365efdb01fc31748eda5c7fa1bcfca1b6d3ede02527bdd9f0766e`
+- mastranzo.webp · SHA-256 `539e3db9fb564dfe15465a6572f0af8af772e6ef04ffdcc74f2bcebed1742008`
+- monarda-roja.webp · SHA-256 `5237cb95445d0aafc03fe32c9100aca3c8a47c5b8d3767d9c304d955b91d9cf7`
+- lavanda-dentada.webp · SHA-256 `b37345a2756d3e833f7062fd29f7ad0eeecbf1cd9da1870df94f9542a4b754f7`
