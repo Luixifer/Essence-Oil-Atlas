@@ -77,6 +77,21 @@ for(const r of [{"id":"helicriso-madagascar","bytes":61766,"sha256":"eedc419293e
 const sample=fs.readFileSync(path.join(root,'photos','lavanda.webp'));const [w,h]=photoImport.webpDimensions(sample);assert.ok(w>0&&h>0);
 const fixture={schema:1,images:[{id:'sample-test',origin:'ai-editorial',width:w,height:h,sha256:crypto.createHash('sha256').update(sample).digest('hex'),data:sample.toString('base64')}]};
 if(w===h&&w>=480&&w<=2048){assert.equal(photoImport.validateManifest(fixture,new Set(['sample-test'])).length,1);assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],sha256:'bad'}]},new Set(['sample-test'])));}
+// Fixtures use existing image bytes solely to test validation, never as new botanical assets.
+const stagedFixture={schema:1,images:staged.profiles.map((p,i)=>{
+ const b=fs.readFileSync(path.join(root,'photos',['hierba-luisa','melisa','mirto','pachuli-heyneanus','tagetes-minuta'][i]+'.webp'));
+ const [width,height]=photoImport.webpDimensions(b);
+ return {id:p.id,origin:'ai-editorial',width,height,sha256:crypto.createHash('sha256').update(b).digest('hex'),data:b.toString('base64')};
+})};
+const tempStageRoot=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'atlas-stage-'));
+try{
+ fs.mkdirSync(path.join(tempStageRoot,'photos'));
+ assert.equal(photoImport.validateStagedManifest(stagedFixture,staged,tempStageRoot).length,5);
+ assert.throws(()=>photoImport.validateStagedManifest({...stagedFixture,images:stagedFixture.images.slice(0,4)},staged,tempStageRoot),/Incomplete/);
+ assert.throws(()=>photoImport.validateStagedManifest(stagedFixture,staged,root),/duplicates an existing asset/);
+ assert.throws(()=>photoImport.validateStagedManifest({...stagedFixture,images:stagedFixture.images.map((r,i)=>i===1?{...stagedFixture.images[0],id:r.id}:r)},staged,tempStageRoot),/Duplicate image bytes/);
+ assert.equal(fs.readdirSync(path.join(tempStageRoot,'photos')).length,0,'Staged validation must not write images');
+}finally{fs.rmSync(tempStageRoot,{recursive:true,force:true});}
 assert.throws(()=>photoImport.validateManifest(fixture,new Set()));assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],id:'../test'}]},new Set(['../test'])));
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
 for(const key of ['salida','corazon','fondo']){const group=d.perfumeNotes[key];assert.ok(group&&group.length&&new Set(group).size===group.length&&group.every(id=>oilIds.has(id)),'Invalid perfume notes '+key);}
