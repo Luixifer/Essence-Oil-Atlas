@@ -329,7 +329,7 @@ const dest = path.resolve('build/ui-previews');
    await capture('33-composiciones-200');
    await page.locator('#blendSearch').fill('Invernadero de flores');
    assert.equal(await page.locator('#blendIdeas .blend-card').count(),1);
-   assert.match(await page.locator('#blendIdeas .blend-card .eyebrow').innerText(),/4 aceites/);
+   assert.match(await page.locator('#blendIdeas .blend-card .eyebrow').innerText(),/4 aceites/i);
    assert.match(await page.locator('#blendIdeas').innerText(),/Geranio.*Palmarosa.*Petitgrain.*Bergamota/s);
    await capture('34-composicion-cuatro-aceites');
    await page.locator('#blendIdeas [data-idea="floral-luz-verde"]').click();
