@@ -18,10 +18,10 @@ assert.equal(d.noteWithUpdate('carrier-jojoba','Prueba')['carrier-jojoba'],'Prue
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const staged=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/next-oils-135.json'),'utf8'));
-assert.equal(staged.status,'editorial-draft-not-in-app');
+assert.equal(staged.status,'integrated-editorial-draft');
 assert.equal(staged.profiles.length,5);
 assert.equal(new Set(staged.profiles.map(o=>o.id)).size,5);
-for(const o of staged.profiles){assert.ok(!ids.has(o.id),'Staged profile already integrated: '+o.id);assert.ok(!d.oils.some(x=>x.latin===o.latin),'Staged duplicate species: '+o.latin);assert.ok(o.components.length&&o.reference&&o.url.startsWith('https://')&&o.image.filename===o.id+'.webp'&&o.image.status==='pending');}
+for(const o of staged.profiles){const live=d.oils.find(x=>x.id===o.id);assert.ok(live&&live.latin===o.latin&&d.oils.filter(x=>x.latin===o.latin).length===1);assert.ok(o.components.length&&o.reference&&o.url.startsWith('https://')&&o.image.filename===o.id+'.webp'&&o.image.status==='integrated-ai-editorial');assert.equal(d.chemistrySources[o.id],o.sourceKey);assert.equal(JSON.stringify(d.chemistry[o.id]),JSON.stringify(o.quantitativeSample.values));assert.equal(JSON.stringify(d.qualitativeChemistry[o.id].names),JSON.stringify(o.components));assert.ok(d.catalogMatches(live,o.alias));}
 
 for(const o of staged.profiles){const s=o.quantitativeSample;assert.ok(s&&s.doi&&s.locator&&s.context&&s.unit==='%'&&s.interpretation&&s.values.length,'Missing sample provenance '+o.id);assert.ok(s.values.every(([n,v])=>o.components.includes(n)&&Number.isFinite(v)&&v>0&&v<=100),'Invalid sample component '+o.id);assert.equal(new Set(s.values.map(x=>x[0])).size,s.values.length);assert.ok(s.values.reduce((sum,x)=>sum+x[1],0)<=100.01);}
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -34,7 +34,7 @@ for(const o of d.oils){const keys=d.profileReferenceKeys(o);assert.equal(new Set
 for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));sourceExists(d.chemistrySources[id]);assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
 for(const c of d.carriers){assert.ok(c.name&&c.latin&&c.part&&c.kind&&c.check,'Incomplete carrier '+c.id);sourceExists(d.carrierSources[c.id]||'skinBarrier');}
 for(const c of d.carriers){const l=d.carrierLipids[c.id];assert.ok(l&&l.state&&l.summary&&l.process,'Missing lipid profile '+c.id);sourceExists(l.source);for(const [n,lo,hi] of l.acids)assert.ok(n&&Number.isFinite(lo)&&Number.isFinite(hi)&&lo>=0&&hi<=100&&lo<=hi,'Invalid lipid range '+c.id);}
-assert.ok(d.oils.length>=130,'Essential oil catalog regression');
+assert.ok(d.oils.length>=135,'Essential oil catalog regression');
 for(const id of ["helicriso-madagascar","oregano-compacto","monarda-silvestre","hisopo-anisado","albahaca-africana"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin));assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));assert.ok(d.labels[id]&&d.families[id]);}
 for(const [q,id] of [['rambiazina','helicriso-madagascar'],['moroccan oregano','oregano-compacto'],['wild bergamot','monarda-silvestre'],['anise hyssop','hisopo-anisado'],['clove basil','albahaca-africana']])assert.ok(d.oils.some(o=>o.id===id&&d.catalogMatches(o,q)),q);
 for(const id of ["tomillo-blanco","serpol","tomillo-marroqui","salvia-espanola","salvia-griega"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&o.family==='Herbal'&&d.families[id]==='Lamiaceae'&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin));assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));}
@@ -78,6 +78,8 @@ const sample=fs.readFileSync(path.join(root,'photos','lavanda.webp'));const [w,h
 const fixture={schema:1,images:[{id:'sample-test',origin:'ai-editorial',width:w,height:h,sha256:crypto.createHash('sha256').update(sample).digest('hex'),data:sample.toString('base64')}]};
 if(w===h&&w>=480&&w<=2048){assert.equal(photoImport.validateManifest(fixture,new Set(['sample-test'])).length,1);assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],sha256:'bad'}]},new Set(['sample-test'])));}
 // Fixtures use existing image bytes solely to test validation, never as new botanical assets.
+const stagedValidationBatch={status:'editorial-draft-not-in-app',profiles:staged.profiles.map(p=>({...p,image:{...p.image,status:'pending'}}))};
+for(const p of staged.profiles){const bytes=fs.readFileSync(path.join(root,'photos',p.image.filename));assert.equal(bytes.length,p.image.bytes);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),p.image.sha256);assert.deepEqual(photoImport.webpDimensions(bytes),[508,508]);}
 const stagedFixture={schema:1,images:staged.profiles.map((p,i)=>{
  const b=fs.readFileSync(path.join(root,'photos',['hierba-luisa','melisa','mirto','pachuli-heyneanus','tagetes-minuta'][i]+'.webp'));
  const [width,height]=photoImport.webpDimensions(b);
@@ -86,10 +88,13 @@ const stagedFixture={schema:1,images:staged.profiles.map((p,i)=>{
 const tempStageRoot=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'atlas-stage-'));
 try{
  fs.mkdirSync(path.join(tempStageRoot,'photos'));
- assert.equal(photoImport.validateStagedManifest(stagedFixture,staged,tempStageRoot).length,5);
- assert.throws(()=>photoImport.validateStagedManifest({...stagedFixture,images:stagedFixture.images.slice(0,4)},staged,tempStageRoot),/Incomplete/);
- assert.throws(()=>photoImport.validateStagedManifest(stagedFixture,staged,root),/duplicates an existing asset/);
- assert.throws(()=>photoImport.validateStagedManifest({...stagedFixture,images:stagedFixture.images.map((r,i)=>i===1?{...stagedFixture.images[0],id:r.id}:r)},staged,tempStageRoot),/Duplicate image bytes/);
+ assert.equal(photoImport.validateStagedManifest(stagedFixture,stagedValidationBatch,tempStageRoot).length,5);
+ assert.throws(()=>photoImport.validateStagedManifest({...stagedFixture,images:stagedFixture.images.slice(0,4)},stagedValidationBatch,tempStageRoot),/Incomplete/);
+ assert.throws(()=>photoImport.validateStagedManifest(stagedFixture,stagedValidationBatch,root),/already exists/);
+ fs.copyFileSync(path.join(root,'photos','hierba-luisa.webp'),path.join(tempStageRoot,'photos','existing.webp'));
+ assert.throws(()=>photoImport.validateStagedManifest(stagedFixture,stagedValidationBatch,tempStageRoot),/duplicates an existing asset/);
+ fs.unlinkSync(path.join(tempStageRoot,'photos','existing.webp'));
+ assert.throws(()=>photoImport.validateStagedManifest({...stagedFixture,images:stagedFixture.images.map((r,i)=>i===1?{...stagedFixture.images[0],id:r.id}:r)},stagedValidationBatch,tempStageRoot),/Duplicate image bytes/);
  assert.equal(fs.readdirSync(path.join(tempStageRoot,'photos')).length,0,'Staged validation must not write images');
 }finally{fs.rmSync(tempStageRoot,{recursive:true,force:true});}
 assert.throws(()=>photoImport.validateManifest(fixture,new Set()));assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],id:'../test'}]},new Set(['../test'])));

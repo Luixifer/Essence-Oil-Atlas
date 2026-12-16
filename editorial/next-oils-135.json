@@ -1,5 +1,5 @@
 {
-  "status": "editorial-draft-not-in-app",
+  "status": "integrated-editorial-draft",
   "goal": 135,
   "requirements": [
     "Revisión profesional de seguridad y taxonomía",
@@ -29,9 +29,16 @@
       "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1848118/full",
       "alias": "horse mint",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "menta-silvestre.webp",
-        "brief": "Hojas estrechas, lanceoladas, serradas, gris verdosas, espigas florales lilas."
+        "brief": "Hojas estrechas, lanceoladas, serradas, gris verdosas, espigas florales lilas.",
+        "origin": "ai-editorial",
+        "width": 508,
+        "height": 508,
+        "bytes": 65266,
+        "sha256": "6f54bdaa2de7fe76ec15bde67908de39f3941a65050821db4857f1c46b35a635",
+        "gitBlob": "71a74faf608586a25bc857d3c20a1c2c656eb057",
+        "review": "pending"
       },
       "quantitativeSample": {
         "doi": "10.3389/fchem.2026.1848118",
@@ -45,7 +52,8 @@
         ],
         "unit": "%",
         "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
-      }
+      },
+      "sourceKey": "menthaTourabi2026"
     },
     {
       "id": "menta-acuatica",
@@ -70,9 +78,16 @@
       "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1848118/full",
       "alias": "water mint",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "menta-acuatica.webp",
-        "brief": "Hojas opuestas, ovaladas y serradas, cabezuelas florales rosadas o lilas, ambiente húmedo."
+        "brief": "Hojas opuestas, ovaladas y serradas, cabezuelas florales rosadas o lilas, ambiente húmedo.",
+        "origin": "ai-editorial",
+        "width": 508,
+        "height": 508,
+        "bytes": 59478,
+        "sha256": "e91f599d3b8365efdb01fc31748eda5c7fa1bcfca1b6d3ede02527bdd9f0766e",
+        "gitBlob": "b8c3be08ee925232280d6e41dfee2675251374e8",
+        "review": "pending"
       },
       "quantitativeSample": {
         "doi": "10.3389/fchem.2026.1848118",
@@ -94,7 +109,8 @@
         ],
         "unit": "%",
         "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
-      }
+      },
+      "sourceKey": "menthaTourabi2026"
     },
     {
       "id": "mastranzo",
@@ -117,9 +133,16 @@
       "url": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2026.1848118/full",
       "alias": "apple mint",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "mastranzo.webp",
-        "brief": "Hojas redondeadas, rugosas, vellosas, verde claro y espigas blanquecinas o rosadas."
+        "brief": "Hojas redondeadas, rugosas, vellosas, verde claro y espigas blanquecinas o rosadas.",
+        "origin": "ai-editorial",
+        "width": 508,
+        "height": 508,
+        "bytes": 43004,
+        "sha256": "539e3db9fb564dfe15465a6572f0af8af772e6ef04ffdcc74f2bcebed1742008",
+        "gitBlob": "04f22019a9297d5b7b9d37794451e831994c965d",
+        "review": "pending"
       },
       "quantitativeSample": {
         "doi": "10.3389/fchem.2026.1848118",
@@ -133,7 +156,8 @@
         ],
         "unit": "%",
         "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
-      }
+      },
+      "sourceKey": "menthaTourabi2026"
     },
     {
       "id": "monarda-roja",
@@ -157,9 +181,16 @@
       "url": "https://www.mdpi.com/1420-3049/22/2/222",
       "alias": "scarlet bee balm",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "monarda-roja.webp",
-        "brief": "Flores tubulares escarlata agrupadas en cabezuelas, hojas verdes opuestas, lanceoladas."
+        "brief": "Flores tubulares escarlata agrupadas en cabezuelas, hojas verdes opuestas, lanceoladas.",
+        "origin": "ai-editorial",
+        "width": 508,
+        "height": 508,
+        "bytes": 39074,
+        "sha256": "5237cb95445d0aafc03fe32c9100aca3c8a47c5b8d3767d9c304d955b91d9cf7",
+        "gitBlob": "ef5cdb41432c4467f61b87709b13f593297e0e18",
+        "review": "pending"
       },
       "quantitativeSample": {
         "doi": "10.3390/molecules22020222",
@@ -181,7 +212,8 @@
         ],
         "unit": "%",
         "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
-      }
+      },
+      "sourceKey": "monardaDidyma2017"
     },
     {
       "id": "lavanda-dentada",
@@ -206,9 +238,16 @@
       "url": "https://www.mdpi.com/2223-7747/11/3/311",
       "alias": "french lavender",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "lavanda-dentada.webp",
-        "brief": "Hojas estrechas gris verdes con margen claramente dentado, flores violetas en espigas cortas."
+        "brief": "Hojas estrechas gris verdes con margen claramente dentado, flores violetas en espigas cortas.",
+        "origin": "ai-editorial",
+        "width": 508,
+        "height": 508,
+        "bytes": 47476,
+        "sha256": "b37345a2756d3e833f7062fd29f7ad0eeecbf1cd9da1870df94f9542a4b754f7",
+        "gitBlob": "a18f7c1b6aabdf962f3548a71a527345d19f0e23",
+        "review": "pending"
       },
       "quantitativeSample": {
         "doi": "10.3390/plants11030311",
@@ -234,7 +273,8 @@
         ],
         "unit": "%",
         "interpretation": "Valores seleccionados publicados para una muestra concreta; no representan una composición completa, una especificación de calidad ni una dosis."
-      }
+      },
+      "sourceKey": "lavandaDentata2022"
     }
   ]
 }

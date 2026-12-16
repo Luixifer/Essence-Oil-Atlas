@@ -324,7 +324,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('[data-family-open]').count(),6);
    await capture('06-familias');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 130/);
+   assert.match(await page.locator('#count').innerText(),/9 de 135/);
    await capture('07-familia-floral');
    await page.locator('#results [data-oil="rosa-damasco"]').click();
    assert.match(await page.locator('h1').innerText(),/Rosa de Damasco/);
@@ -332,7 +332,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('.photo-open').count(),1);
    await capture('08-rosa-ficha');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 130/);
+   assert.match(await page.locator('#count').innerText(),/9 de 135/);
    for(const id of ["alerce-europeo","canela-corteza","canela-hoja","curcuma","douglas","eucalipto-limon","eucalipto-radiata","galanga","hisopo","laurel","litsea","picea-comun","picea-negra","rosa-damasco"]) {
      await page.evaluate(id=>detail(id),id);
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
@@ -700,6 +700,17 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('[data-catalog-reset]').click();
    await page.locator('#search').fill('wild bergamot');
    assert.equal(await page.locator('#results [data-oil="monarda-silvestre"]').count(),1);
+   for(const id of ["menta-silvestre","menta-acuatica","mastranzo","monarda-roja","lavanda-dentada"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('#chemistry .chem-row').count(),await page.evaluate(id=>chemistry[id].length,id));
+     assert.match(await page.locator('#chemistry').innerText(),/muestra descrita/);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
+     await page.locator('.detail-hero [data-photo="'+id+'"]').click();
+     await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
+     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     await capture('53-foto-'+id);
+     await page.locator('[data-close-photo]').click();
+   }
    const imageAudit=await page.evaluate(async()=>{const ids=[...oils,...carriers].map(o=>o.id).concat('portada'),bad=[];for(let i=0;i<ids.length;i+=12){await Promise.all(ids.slice(i,i+12).map(id=>new Promise(resolve=>{const img=new Image();img.onload=()=>{if(!img.naturalWidth||!img.naturalHeight)bad.push(id);resolve();};img.onerror=()=>{bad.push(id);resolve();};img.src='photos/'+id+'.webp';})));}return {total:ids.length,bad};});
    assert.equal(imageAudit.total,await page.evaluate(()=>oils.length+carriers.length+1));
    assert.deepEqual(imageAudit.bad,[]);
