@@ -29,6 +29,23 @@ const dest = path.resolve('build/ui-previews');
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
    await page.goto('http://127.0.0.1:'+server.address().port);
    await capture('01-inicio');
+   // Safety references must return to the exact originating profile or home.
+   for(const [id,origin] of [['lavanda','detail'],['carrier-jojoba','carrier-detail']]){
+     await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+     const title=await page.locator('.detail-hero h1').innerText();
+     await page.locator('#main [data-go="safety"]').click();
+     assert.equal(await page.locator('#main .back').getAttribute('data-go'),origin);
+     await page.locator('#main .back').click();
+     assert.equal(await page.locator('.detail-hero h1').innerText(),title);
+     await page.locator('#main [data-go="safety"]').click();
+     assert.equal(await page.evaluate(()=>window.atlasBack()),true);
+     assert.equal(await page.locator('.detail-hero h1').innerText(),title);
+   }
+   await page.locator('#nav [data-go="home"]').click();
+   await page.locator('#main [data-go="safety"]').click();
+   assert.equal(await page.locator('#main .back').getAttribute('data-go'),'home');
+   assert.equal(await page.evaluate(()=>window.atlasBack()),true);
+   assert.equal(await page.evaluate(()=>screen),'home');
    // Toggling favorites must not replace the note editor or silently discard its draft.
    for(const id of ['lavanda','carrier-jojoba']){
      await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
