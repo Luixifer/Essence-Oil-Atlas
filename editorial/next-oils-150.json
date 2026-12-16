@@ -1,0 +1,347 @@
+{
+  "status": "integrated-editorial-draft",
+  "goal": 150,
+  "requirements": [
+    "Confirmar identidad taxonómica y denominación comercial; cada entrada corresponde a una especie ausente del catálogo. Revisión profesional de seguridad pendiente.",
+    "Usar recreaciones editoriales únicas, realistas, cuadradas, con frasco ámbar y tapón negro; sin texto y sin confundirlas con fotografías de referencia botánica.",
+    "Validar dimensiones, hashes, nombre, imagen y fuentes antes de integrar; revisar la carga de las imágenes en Android y navegador.",
+    "Los porcentajes se limitan a muestras concretas. No usar rangos regulatorios como valores de muestras ni atribuir beneficios clínicos.",
+    "Mantener bloqueada la versión comercial hasta evaluación profesional."
+  ],
+  "profiles": [
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "mirto-limon",
+      "name": "Mirto limón",
+      "latin": "Backhousia citriodora",
+      "botanicalFamily": "Myrtaceae",
+      "family": "Cítrico",
+      "part": "Hojas",
+      "method": "Hidrodestilación",
+      "aroma": "Cítrico, intenso (orientativo)",
+      "components": [
+        "Geranial",
+        "Neral",
+        "Linalool"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Lim et al. caracterizaron por GC-FID y GC-MS una muestra procedente de hojas cultivadas en Malasia. Predominaron dos isómeros del citral, geranial y neral. El género incluye perfiles químicos diferentes; tampoco debe extrapolarse un ensayo de laboratorio a una recomendación sanitaria.",
+      "labelCheck": "No confundir con Myrtus communis, Corymbia citriodora, ni con un aceite obtenido de cítricos. Verificar especie, parte y perfil del lote.",
+      "reference": "Lim et al. (2022), Molecules 27(15), 4895",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9370046/",
+      "alias": "lemon myrtle backhousia lemon-scented myrtle",
+      "sourceKey": "backhousiaLim2022",
+      "quantitativeSample": {
+        "doi": "10.3390/molecules27154895",
+        "locator": "Tabla 1 y apartados 4.1–4.3",
+        "context": "Aceite de hojas secadas al aire, procedentes de una plantación de Kuala Linggi, Malaca, Malasia; ejemplar de herbario MFI 0145/19; hidrodestilación. Porcentaje de área cromatográfica.",
+        "values": [
+          [
+            "Geranial",
+            52.13
+          ],
+          [
+            "Neral",
+            37.65
+          ],
+          [
+            "Linalool",
+            0.53
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra o acceso descrito; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/591026-1",
+      "supplementalReferences": [
+        {
+          "url": "https://apps.lucidcentral.org/rainforest/text/entities/backhousia_citriodora.htm",
+          "note": "Morfología de hojas y flores, Australian Tropical Rainforest Plants."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103502/",
+          "note": "Revisión del género que recoge también el perfil rico en citronelal y la variabilidad entre quimiotipos."
+        }
+      ],
+      "image": {
+        "status": "integrated-ai-editorial",
+        "filename": "mirto-limon.webp",
+        "brief": "Rama fresca de Backhousia citriodora, hojas simples opuestas elípticas o estrechamente elípticas verde oscuro, nervadura clara; pequeños ramilletes terminales de flores blanco crema con numerosos estambres, sin limones. Frasco ámbar sin etiqueta y tapón negro, luz natural, cuadrada.",
+        "origin": "ai-editorial",
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 61330,
+        "sha256": "9bfa8798bd4dfa1d48bbdfa22169f6fab3ae3345de54c50e7358bebf115c3cb0",
+        "gitBlob": "16f2b3cf4878a7eedf8e2a5174c32a0aa2b59709",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Backhousia citriodora (Australian lemon myrtle), authentic living branch with simple, opposite paired smooth dark-green elliptical to narrow-elliptical leaves, pointed tip and clear pale central vein, small cream-white flowers in airy terminal clusters with numerous delicate ivory stamens. Emphasize leaves as the distilled plant part. No lemon fruit, no citrus leaves, no common myrtle berries. Small amber vial resting on weathered wood amid natural greenery.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "manuka",
+      "name": "Mānuka",
+      "latin": "Leptospermum scoparium",
+      "botanicalFamily": "Myrtaceae",
+      "family": "Amaderado",
+      "part": "Hojas y ramas terminales",
+      "method": "Destilación por vapor",
+      "aroma": "Herbal, amaderado (orientativo)",
+      "components": [
+        "Leptospermona",
+        "Flavesona",
+        "Isoleptospermona"
+      ],
+      "compositionType": "qualitative-from-compositional-guideline",
+      "evidence": "La guía australiana TGA de 2022 delimita un aceite obtenido por destilación de hojas y extremos de ramas y enumera tres β-tricetonas. Douglas et al. documentaron una marcada variación geográfica y múltiples quimiotipos de la especie. No se muestran los rangos de aceptación de la guía como porcentajes de muestras ni como dosis; esta ficha describe los componentes de un perfil rico en tricetonas, no todos los aceites de mānuka.",
+      "labelCheck": "No confundir con kānuka (Kunzea spp.), árbol del té (Melaleuca alternifolia) o miel de mānuka. Verificar especie, parte y perfil químico documentado.",
+      "reference": "Therapeutic Goods Administration de Australia (2022), Leptospermum scoparium oil, guía de composición",
+      "url": "https://www.tga.gov.au/resources/resources/compositional-guidelines/leptospermum-scoparium-oil",
+      "alias": "manuka mānuka new zealand tea tree",
+      "sourceKey": "manukaTga2022",
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:597505-1/general-information",
+      "supplementalReferences": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15184010/",
+          "doi": "10.1016/j.phytochem.2004.03.019",
+          "note": "Douglas et al. (2004), Phytochemistry 65(9), 1255–1264; variabilidad y quimiotipos."
+        },
+        {
+          "url": "https://www.nzplants.auckland.ac.nz/en/about/seed-plants-flowering/myrtaceae/leptospermum-scoparium.html",
+          "note": "Universidad de Auckland; morfología de la planta."
+        }
+      ],
+      "image": {
+        "status": "integrated-ai-editorial",
+        "filename": "manuka.webp",
+        "brief": "Ramas finas leñosas con hojas pequeñas, estrechas, rígidas y de ápice agudo; flores blancas individuales de cinco pétalos redondeados y centro de numerosos estambres, cápsulas leñosas discretas si aparecen. No miel, no abejas ni flores de Melaleuca. Frasco ámbar con tapón negro, imagen cuadrada.",
+        "origin": "ai-editorial",
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 56932,
+        "sha256": "46d2c381bd6bfcc71b20da2fb8b6b97c0cae703a793688099438e42f17bb14d9",
+        "gitBlob": "57a0d1ac47baafabc08cd24c9bc6daedd5e47281",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Leptospermum scoparium (New Zealand mānuka), thin woody twig bearing many very small stiff narrow pointed leaves (about 4–12 mm long), a few small single wild white flowers with exactly five rounded petals visibly separated around a dark green-pink central disc and many delicate stamens, a few persistent small round woody capsules; shrub background. No double-petaled cultivar, no honey, no bees, no Melaleuca bottlebrush flowers.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      },
+      "qualitativeContext": "Componentes enumerados por la guía de composición TGA para un perfil específico rico en β-tricetonas. Otros quimiotipos presentan composiciones distintas. No se muestran rangos de aceptación ni porcentajes de muestra."
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente. Contiene eugenol y metileugenol en la muestra publicada; no deducir una concentración segura ni una indicación de uso a partir del análisis.",
+      "id": "pimienta-jamaica",
+      "name": "Pimienta de Jamaica · fruto",
+      "latin": "Pimenta dioica",
+      "botanicalFamily": "Myrtaceae",
+      "family": "Especiado",
+      "part": "Frutos",
+      "method": "Hidrodestilación",
+      "aroma": "Especiado, cálido (orientativo)",
+      "components": [
+        "Eugenol",
+        "β-mirceno",
+        "β-cariofileno",
+        "Metileugenol"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Oliva-Hernández et al. distinguieron los perfiles de hojas y frutos de una recolección en Guatemala. Se reproducen datos seleccionados de los frutos secos, no de las hojas. Otro estudio de frutos de Jamaica encontró un perfil con diferente proporción de eugenol y metileugenol. El resultado químico no es evidencia de eficacia clínica.",
+      "labelCheck": "No confundir con Piper nigrum, Pimenta racemosa o aceite de hojas de Pimenta dioica. Comprobar explícitamente los componentes del lote, incluido metileugenol.",
+      "reference": "Oliva-Hernández et al. (2020), Medicines 7(10), 59",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7597960/",
+      "alias": "allspice pimento pimienta gorda pimienta de jamaica",
+      "sourceKey": "pimentaOliva2020",
+      "quantitativeSample": {
+        "doi": "10.3390/medicines7100059",
+        "locator": "Tabla 1, columna frutos; métodos y sección 3.1",
+        "context": "Frutos secos de P. dioica del departamento de Izabal, Guatemala, recolectados en abril de 2014; hidrodestilación y análisis GC/MS. Se normalizan β-myrcene y (E)-caryophyllene a sus nombres en el atlas; la tabla distingue hojas y frutos.",
+        "values": [
+          [
+            "Eugenol",
+            65.9
+          ],
+          [
+            "β-mirceno",
+            10.1
+          ],
+          [
+            "β-cariofileno",
+            9.1
+          ],
+          [
+            "Metileugenol",
+            1.9
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra o acceso descrito; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196799-2/general-information",
+      "supplementalReferences": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21246442/",
+          "doi": "10.1080/14786419.2010.526606",
+          "note": "Padmakumari et al. (2011), análisis de dos muestras de frutos de Jamaica, con variación en metileugenol."
+        }
+      ],
+      "image": {
+        "status": "integrated-ai-editorial",
+        "filename": "pimienta-jamaica.webp",
+        "brief": "Rama con hojas simples opuestas, oblongas elípticas, enteras y brillantes, racimos de frutitos esféricos con superficie glandular; unas pocas bayas secas color marrón con textura fina, sin granos negros de Piper ni clavos. Frasco ámbar con tapón negro.",
+        "origin": "ai-editorial",
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 58536,
+        "sha256": "98891cf8a43af237991f1cd28a8a14f197f17af0465a3ef09f9fef595c8566fb",
+        "gitBlob": "17e109c6d66cd7044c710e62dc48d5753808028f",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Pimenta dioica (allspice) fruit, living branch showing simple opposite smooth oblong-elliptic dark green leaves, small globose closely clustered green fruits about 5–10 mm across with tiny persistent calyx at tip; foreground a modest handful of dried reddish brown rough-textured allspice berries, clearly not black pepper, no cloves, beside amber bottle on weathered timber in humid tropical garden.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "lippia-alba",
+      "name": "Lippia alba · perfil limoneno-carvona",
+      "latin": "Lippia alba",
+      "botanicalFamily": "Verbenaceae",
+      "family": "Herbal",
+      "part": "Hojas",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, cítrico (orientativo)",
+      "components": [
+        "Limoneno",
+        "Carvona",
+        "Sabineno"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Blank et al. analizaron 48 accesos de Lippia alba y encontraron diversos grupos químicos. Se describe exclusivamente el acceso LA-13, del grupo limoneno-carvona-sabineno; los demás accesos mostraron perfiles diferentes. No generalizar a otros quimiotipos ni equiparar una concentración química a una dosis.",
+      "labelCheck": "No confundir con Aloysia citrodora ni con otras Lippia. Nombre común variable; exige nombre científico y perfil químico del lote. No inferir el quimiotipo a partir de una imagen o del aroma.",
+      "reference": "Blank et al. (2015), Chemical Diversity in Lippia alba, artículo 321924",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4446488/",
+      "alias": "lippia alba juanilama pronto alivio cidreira lemon bush",
+      "sourceKey": "lippiaBlank2015",
+      "quantitativeSample": {
+        "doi": "10.1155/2015/321924",
+        "locator": "Tabla 2, columna LA-13; sección 2; clúster 3",
+        "context": "Acceso LA-13 de Fortaleza, Ceará (código del herbario UFS 13488); cultivado en banco de germoplasma de la Universidad Federal de Sergipe, Brasil; aceite de hojas secas por hidrodestilación. Valores de la tabla (medias indicadas por los autores).",
+        "values": [
+          [
+            "Limoneno",
+            45.35
+          ],
+          [
+            "Carvona",
+            39.58
+          ],
+          [
+            "Sabineno",
+            4.39
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra o acceso descrito; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141020-2/general-information",
+      "supplementalReferences": [],
+      "image": {
+        "status": "integrated-ai-editorial",
+        "filename": "lippia-alba.webp",
+        "brief": "Arbusto realista con hojas simples opuestas de contorno ovalado-elíptico, margen serrulado y nervaduras marcadas, pelos finos; pequeñas cabezuelas florales globosas o cilíndricas cortas con diminutas flores pálidas rosa-lila, no espigas largas de lavanda. Frasco ámbar sin etiqueta y tapa negra.",
+        "origin": "ai-editorial",
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 60866,
+        "sha256": "717cab229188433c103a8167a5753b529745e72e4394142821d952b1a1b7106c",
+        "gitBlob": "c1d576ec576fae0b7367a8994076a5f7b125d8ec",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Lippia alba (juanilama), natural living shrub with oval to oblong-elliptic simple opposite leaves with fine serrated margins, rugose venation and subtle fine hairs; several diminutive rounded or short cylindrical flowerheads on short peduncles, each bearing many tiny pale pink-lavender tubular florets. No long lavender spikes, no lemon verbena leaves, no daisies. Emphasize authentic leaves and amber vial.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "jengibre-blanco-rizoma",
+      "name": "Jengibre blanco · rizoma",
+      "latin": "Hedychium coronarium",
+      "botanicalFamily": "Zingiberaceae",
+      "family": "Herbal",
+      "part": "Rizoma",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, especiado (orientativo)",
+      "components": [
+        "1,8-cineol",
+        "Coronarina E",
+        "α-terpineol",
+        "Acetato de α-terpinilo",
+        "α-pineno"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Arya et al. compararon destilados de rizomas de cuatro localidades de Uttarakhand. Se selecciona únicamente HCPNO, de Pantnagar, con los valores centrales de su tabla. La identificación cromatográfica de coronarina E se presenta tal como se describe en el artículo, sin afirmar pureza ni eficacia clínica.",
+      "labelCheck": "No confundir con aceite de flor de Hedychium coronarium ni con Zingiber officinale. Comprobar la parte usada y la procedencia. No recomendar recolección, cultivo ni introducción de la planta en entornos naturales.",
+      "reference": "Arya et al. (2023), Journal of Food Quality, 7335134",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1155/2023/7335134",
+      "alias": "white ginger lily butterfly ginger hedychium coronarium rizoma",
+      "sourceKey": "hedychiumArya2023",
+      "quantitativeSample": {
+        "doi": "10.1155/2023/7335134",
+        "locator": "Tabla 2, columna HCPNO; figura 2 y métodos",
+        "context": "Rizoma de H. coronarium de G.B.P.U.A. & T., Pantnagar, Uttarakhand, India; hidrodestilación y análisis GC-MS. Valores centrales de una sola muestra/localidad, no rango de la especie.",
+        "values": [
+          [
+            "1,8-cineol",
+            18.27
+          ],
+          [
+            "Coronarina E",
+            14
+          ],
+          [
+            "α-terpineol",
+            10.13
+          ],
+          [
+            "Acetato de α-terpinilo",
+            9.15
+          ],
+          [
+            "α-pineno",
+            6.88
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra o acceso descrito; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796836-1/general-information",
+      "supplementalReferences": [
+        {
+          "url": "https://naturalhistory2.si.edu/botany/hawaiianflora/speciesdescr.cfm?genus=Hedychium&species=coronarium",
+          "note": "Smithsonian Institution; descripción morfológica."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23738469/",
+          "note": "Suksathan et al. (2013), comparación independiente de aceites de rizoma de cinco especies de Hedychium."
+        }
+      ],
+      "image": {
+        "status": "integrated-ai-editorial",
+        "filename": "jengibre-blanco-rizoma.webp",
+        "brief": "Protagonista: rizomas nudosos de Hedychium coronarium con sección interna crema y fibras naturales, acompañados de una rama con hojas largas lanceoladas y una inflorescencia de flores blancas semejantes a mariposas, como contexto botánico, sin dar a entender que la flor es la parte destilada. Frasco ámbar y tapa negra.",
+        "origin": "ai-editorial",
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 58506,
+        "sha256": "dee7afb13f3c3a9c5c4ef5f200c01272b037d85baa74f7cd2b4cc1a9d4db180d",
+        "gitBlob": "6dce8100682340ecfa0457c96323163271f16949",
+        "generation": "Individual built-in AI editorial recreation, original square image resized to WebP; visual review only.",
+        "prompt": "Square 1:1, realistic high-end natural botanical product photograph for a Spanish essential-oil encyclopedia. One small unlabeled amber glass essential oil bottle with black finely ribbed screw cap, placed near the lower right, occupying about 30% of image height. Actual plant is visual protagonist. Earthy neutral daylight, authentic textures, shallow depth of field, natural outdoor botanical background, full-frame composition, clear foreground, no labels, no text, no watermark, no collage, no hands. Editorial recreation, not illustration. Hedychium coronarium (white butterfly ginger lily) RHIZOME essential oil profile. Foreground focal point: a few fresh knobby beige underground rhizome sections with natural branching, pale cream cut surfaces and subtle fibers; behind, a real white butterfly ginger plant with long broad lanceolate parallel-veined green leaves on upright pseudostems, one terminal cluster of pristine white butterfly-like blossoms with broad lobes and prominent stamens. Flowers are botanical context, rhizome is essential oil source. Amber vial placed beside rhizomes. No turmeric orange flesh, no vase or artificial arrangement.",
+        "editorialReview": "Composición, frasco, rasgos generales, formato y ausencia de texto revisados visualmente; no es una identificación botánica certificada."
+      }
+    }
+  ]
+}
