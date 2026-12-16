@@ -79,7 +79,7 @@ const fixture={schema:1,images:[{id:'sample-test',origin:'ai-editorial',width:w,
 if(w===h&&w>=480&&w<=2048){assert.equal(photoImport.validateManifest(fixture,new Set(['sample-test'])).length,1);assert.throws(()=>photoImport.validateManifest({...fixture,images:[{...fixture.images[0],sha256:'bad'}]},new Set(['sample-test'])));}
 // Fixtures use existing image bytes solely to test validation, never as new botanical assets.
 const stagedFixture={schema:1,images:staged.profiles.map((p,i)=>{
- const b=fs.readFileSync(path.join(root,'photos',['lavanda','menta','romero','limon','arbol-te'][i]+'.webp'));
+ const b=fs.readFileSync(path.join(root,'photos',['hierba-luisa','melisa','mirto','pachuli-heyneanus','tagetes-minuta'][i]+'.webp'));
  const [width,height]=photoImport.webpDimensions(b);
  return {id:p.id,origin:'ai-editorial',width,height,sha256:crypto.createHash('sha256').update(b).digest('hex'),data:b.toString('base64')};
 })};
