@@ -32,6 +32,18 @@ function validateManifest(manifest,pending){
   return {id:r.id,bytes,hash,width:w,height:h};
  });
 }
+// Staged profiles are not yet in the app. Validate their entire image batch only.
+function validateStagedManifest(manifest,staged,root=path.join(__dirname,'..','app','src','main','assets')){
+ assert.ok(staged?.status==='editorial-draft-not-in-app'&&Array.isArray(staged.profiles)&&staged.profiles.length>0,'Invalid staged editorial batch');
+ const ids=new Set(staged.profiles.map(p=>{assert.ok(p.image?.status==='pending'&&p.image.filename===p.id+'.webp','Invalid staged image record');return p.id}));
+ assert.equal(ids.size,staged.profiles.length,'Duplicate staged ID');
+ const records=validateManifest(manifest,ids);
+ assert.equal(records.length,ids.size,'Incomplete staged image batch');
+ const photos=path.join(root,'photos'),existing=new Set();
+ for(const name of fs.readdirSync(photos)){if(name.endsWith('.webp'))existing.add(crypto.createHash('sha256').update(fs.readFileSync(path.join(photos,name))).digest('hex'));}
+ for(const r of records){assert.ok(!fs.existsSync(path.join(photos,r.id+'.webp')),'Staged image already exists '+r.id);assert.ok(!existing.has(r.hash),'Image duplicates an existing asset '+r.id);}
+ return records.map(({id,width,height,hash})=>({id,width,height,hash}));
+}
 function importPhotos(file,apply=false,root=path.join(__dirname,'..','app','src','main','assets')){
  const html=path.join(root,'index.html'),original=fs.readFileSync(html,'utf8');
  const match=original.match(/^const noPhoto=new Set\((\[[^\n]*\])\);$/m);
@@ -50,8 +62,11 @@ function importPhotos(file,apply=false,root=path.join(__dirname,'..','app','src'
  }
  return records.map(({id,width,height,hash})=>({id,width,height,hash}));
 }
-module.exports={webpDimensions,validateManifest,importPhotos};
+module.exports={webpDimensions,validateManifest,validateStagedManifest,importPhotos};
 if(require.main===module){
- const args=process.argv.slice(2);if(args.length<1||args.length>2||(args.length===2&&args[1]!=='--apply'))throw Error('Usage: node scripts/photo_import.cjs FILE.json [--apply]');
- console.log(JSON.stringify({applied:args[1]==='--apply',images:importPhotos(args[0],args[1]==='--apply')},null,2));
+ const args=process.argv.slice(2);if(args.length<1||args.length>2||(args.length===2&&!['--apply','--staged'].includes(args[1])))throw Error('Usage: node scripts/photo_import.cjs FILE.json [--apply|--staged]');
+ if(args[1]==='--staged'){
+  const staged=JSON.parse(fs.readFileSync(path.join(__dirname,'..','editorial','next-oils-135.json'),'utf8'));
+  console.log(JSON.stringify({applied:false,staged:true,images:validateStagedManifest(JSON.parse(fs.readFileSync(args[0],'utf8')),staged)},null,2));
+ }else console.log(JSON.stringify({applied:args[1]==='--apply',images:importPhotos(args[0],args[1]==='--apply')},null,2));
 }
