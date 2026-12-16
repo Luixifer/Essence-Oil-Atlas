@@ -29,6 +29,27 @@ const dest = path.resolve('build/ui-previews');
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
    await page.goto('http://127.0.0.1:'+server.address().port);
    await capture('01-inicio');
+   // Toggling favorites must not replace the note editor or silently discard its draft.
+   for(const id of ['lavanda','carrier-jojoba']){
+     await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+     const favorite=page.locator('[data-save="'+id+'"]');
+     const note=page.locator('#note');
+     await note.fill('Borrador privado sin guardar');
+     await favorite.click();
+     assert.equal(await favorite.getAttribute('aria-pressed'),'true');
+     assert.equal(await note.inputValue(),'Borrador privado sin guardar');
+     assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('eoa.saved')).includes(document.querySelector('[data-save]').dataset.save)),true);
+     await favorite.click();
+     assert.equal(await favorite.getAttribute('aria-pressed'),'false');
+     assert.equal(await note.inputValue(),'Borrador privado sin guardar');
+     await favorite.click();
+     await page.reload();
+     await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+     assert.equal(await favorite.getAttribute('aria-pressed'),'true');
+     assert.equal(await note.inputValue(),'');
+     await favorite.click();
+     assert.equal(await favorite.getAttribute('aria-pressed'),'false');
+   }
    for(const id of ["naranja-amarga","pummelo","calamondin","mano-buda","lima-dedo"]){
      await page.evaluate(id=>detail(id),id);
      assert.equal(await page.locator('.detail-hero h1').count(),1);
