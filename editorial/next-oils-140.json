@@ -1,0 +1,255 @@
+{
+  "status": "editorial-draft-not-in-app",
+  "goal": 140,
+  "requirements": [
+    "Verificar taxonomía y denominación de cada producto; revisión profesional de seguridad pendiente.",
+    "Usar recreaciones editoriales únicas, realistas, cuadradas, con frasco ámbar y tapón negro. Sin texto y sin confundirlas con fotografías de referencia botánica.",
+    "Validar dimensiones, hashes, nombres, imagen y fuentes antes de integrar.",
+    "Porcentajes únicamente de muestras concretas; no atribuir beneficios clínicos ni sustituir datos ausentes."
+  ],
+  "profiles": [
+    {
+      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
+      "compositionType": "selected-from-study",
+      "id": "amyris",
+      "name": "Amyris",
+      "latin": "Amyris balsamifera",
+      "botanicalFamily": "Rutaceae",
+      "family": "Amaderado",
+      "part": "Madera",
+      "method": "Destilación por vapor",
+      "aroma": "Amaderado, balsámico (orientativo)",
+      "components": [
+        "Valerianol",
+        "Guaiol",
+        "10-epi-γ-eudesmol"
+      ],
+      "evidence": "El análisis de madera triturada destilada por vapor de 2020 encontró estos compuestos entre los más abundantes; otra publicación encontró un perfil diferente. Los ensayos de laboratorio no prueban eficacia clínica.",
+      "labelCheck": "No confundir con Santalum album aunque se comercialice con nombres alusivos al sándalo.",
+      "reference": "Kačániová et al. (2020), Antibiotics 9(11), 765",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7693587/",
+      "alias": "amyris exact botanical name",
+      "image": {
+        "status": "pending",
+        "filename": "amyris.webp",
+        "brief": "Madera y rama representativa de Amyris balsamifera junto al frasco; evitar reproducir hojas de sándalo. Confirmar rasgos diagnósticos mediante una referencia botánica antes de producir la imagen.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      },
+      "sourceKey": "amyrisElemi2020",
+      "quantitativeSample": {
+        "doi": "10.3390/antibiotics9110765",
+        "locator": "Tabla 1, sección 2",
+        "context": "Aceite de madera fresca triturada, destilación por vapor; porcentajes de la tabla (n=3).",
+        "values": [
+          [
+            "Valerianol",
+            23.2
+          ],
+          [
+            "Guaiol",
+            19.4
+          ],
+          [
+            "10-epi-γ-eudesmol",
+            14.8
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      }
+    },
+    {
+      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
+      "compositionType": "selected-from-study",
+      "id": "elemi",
+      "name": "Elemí de Manila",
+      "latin": "Canarium luzonicum",
+      "botanicalFamily": "Burseraceae",
+      "family": "Resinoso",
+      "part": "Resina",
+      "method": "Destilación por vapor",
+      "aroma": "Resinoso, cítrico (orientativo)",
+      "components": [
+        "Limoneno",
+        "Elemol",
+        "α-felandreno"
+      ],
+      "evidence": "El estudio de 2020 analizó un destilado de resina; la composición mostrada pertenece a la muestra analizada y no permite inferir la composición de otros lotes.",
+      "labelCheck": "Comprobar especie, parte utilizada y distinguir el aceite de la resina sin destilar.",
+      "reference": "Kačániová et al. (2020), Antibiotics 9(11), 765",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7693587/",
+      "alias": "manila elemi",
+      "image": {
+        "status": "pending",
+        "filename": "elemi.webp",
+        "brief": "Rama con hojas compuestas de 7–11 folíolos enteros y resina clara junto al frasco. Sin textos. Referencia morfológica PROSEA.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      },
+      "sourceKey": "amyrisElemi2020",
+      "quantitativeSample": {
+        "doi": "10.3390/antibiotics9110765",
+        "locator": "Tabla 1, resultados de C. luzonicum",
+        "context": "Aceite de resina destilada por vapor; porcentajes de la tabla (n=3).",
+        "values": [
+          [
+            "Limoneno",
+            36.4
+          ],
+          [
+            "Elemol",
+            16.7
+          ],
+          [
+            "α-felandreno",
+            12.2
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://prosea.prota4u.org/view.aspx?id=4023"
+    },
+    {
+      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
+      "compositionType": "qualitative-selected-from-study",
+      "id": "copaiba-langsdorffii",
+      "name": "Copaiba",
+      "latin": "Copaifera langsdorffii",
+      "botanicalFamily": "Fabaceae",
+      "family": "Resinoso",
+      "part": "Oleorresina",
+      "method": "Hidrodestilación",
+      "aroma": "Resinoso, amaderado (orientativo)",
+      "components": [
+        "β-cariofileno",
+        "Óxido de cariofileno",
+        "β-bisaboleno"
+      ],
+      "evidence": "Santos et al. describieron variación entre muestras de resina procedentes de tres formaciones vegetales de Brasil; β-cariofileno predominó en los grupos estudiados. No disponer de la tabla por muestra impide asignar porcentajes específicos.",
+      "labelCheck": "Distinguir la fracción esencial destilada de la oleorresina sin destilar y de productos de otras especies de Copaifera.",
+      "reference": "Santos et al. (2023), Natural Product Research 37(20), 3525–3530",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35634765/",
+      "alias": "copaiba balsam",
+      "image": {
+        "status": "pending",
+        "filename": "copaiba-langsdorffii.webp",
+        "brief": "Rama de árbol con hojas compuestas de 2–4 pares de folíolos ovalados y una pequeña muestra de oleorresina ámbar. Botella de vidrio ámbar con tapón negro, sin etiqueta.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      },
+      "sourceKey": "copaibaSantos2023",
+      "botanicalReference": "https://apps.worldagroforestry.org/treedb2/AFTPDFS/Copaifera_langsdorfii.PDF"
+    },
+    {
+      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
+      "compositionType": "selected-from-study",
+      "id": "abeto-balsamico-corteza",
+      "name": "Abeto balsámico (corteza)",
+      "latin": "Abies balsamea",
+      "botanicalFamily": "Pinaceae",
+      "family": "Amaderado",
+      "part": "Corteza",
+      "method": "Hidrodestilación",
+      "aroma": "Resinoso, conífera (orientativo)",
+      "components": [
+        "β-pineno",
+        "α-pineno",
+        "β-felandreno",
+        "Limoneno"
+      ],
+      "evidence": "Ross y colaboradores analizaron aceite obtenido por hidrodestilación de corteza específica de abeto balsámico. No extrapolar a preparados obtenidos de acículas o ramitas.",
+      "labelCheck": "Verificar expresamente corteza frente a acículas, ramas o resina. Perfil documental de corteza, no de aceite comercial de acículas.",
+      "reference": "Ross et al. (1996), Journal of Essential Oil Research 8(4), 343–346",
+      "url": "https://doi.org/10.1080/10412905.1996.9700636",
+      "alias": "balsam fir bark oil",
+      "image": {
+        "status": "pending",
+        "filename": "abeto-balsamico-corteza.webp",
+        "brief": "Primer plano de corteza de Abies balsamea, rama con acículas planas y envés blanquecino, frasco ámbar sin etiqueta. No confundir con pino.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      },
+      "sourceKey": "balsamRoss1996",
+      "quantitativeSample": {
+        "doi": "10.1080/10412905.1996.9700636",
+        "locator": "Resumen",
+        "context": "Aceite de corteza fresca obtenido por hidrodestilación y analizado por GC y GC/MS.",
+        "values": [
+          [
+            "β-pineno",
+            27.3
+          ],
+          [
+            "α-pineno",
+            25.8
+          ],
+          [
+            "β-felandreno",
+            23.1
+          ],
+          [
+            "Limoneno",
+            9.2
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://tidcf.nrcan.gc.ca/en/trees/factsheet/80"
+    },
+    {
+      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
+      "compositionType": "selected-from-study",
+      "id": "eucalipto-rojo",
+      "name": "Eucalipto rojo",
+      "latin": "Eucalyptus camaldulensis",
+      "botanicalFamily": "Myrtaceae",
+      "family": "Herbal",
+      "part": "Hojas",
+      "method": "Pendiente de verificar en el método del artículo",
+      "aroma": "Herbal, fresco (orientativo)",
+      "components": [
+        "p-cimeno",
+        "1,8-cineol",
+        "α-pineno"
+      ],
+      "evidence": "Dogan et al. distinguieron el perfil de hojas del de frutos en árboles de Mersin, Turquía. Las hojas de la muestra presentaron p-cimeno como principal componente; no generalizar a otros orígenes.",
+      "labelCheck": "Verificar nombre científico, parte vegetal y perfil del lote antes de interpretar el análisis.",
+      "reference": "Dogan et al. (2017), Z Naturforsch C 72(11–12), 483–489",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28640755/",
+      "alias": "river red gum",
+      "image": {
+        "status": "pending",
+        "filename": "eucalipto-rojo.webp",
+        "brief": "Hojas adultas alargadas y estrechas de Eucalyptus camaldulensis con corteza lisa y clara como fondo botánico. Verificar rasgos antes de generar la recreación.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      },
+      "sourceKey": "eucCamDogan2017",
+      "quantitativeSample": {
+        "doi": "10.1515/znc-2016-0033",
+        "locator": "Resumen, resultados del aceite de hojas",
+        "context": "Muestra de aceite de hojas de árboles cultivados en Mersin, Turquía, analizada por GC y GC-MS.",
+        "values": [
+          [
+            "p-cimeno",
+            42.1
+          ],
+          [
+            "1,8-cineol",
+            14.1
+          ],
+          [
+            "α-pineno",
+            12.7
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "editorialBlocker": "Confirmar extracción del estudio original antes de integrar."
+    }
+  ]
+}
