@@ -6,8 +6,8 @@ android {
         applicationId = "com.lusanstudios.essenceoilatlas"
         minSdk = 26
         targetSdk = 36
-        versionCode = 39
-        versionName = "0.1.39"
+        versionCode = 40
+        versionName = "0.1.40"
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
