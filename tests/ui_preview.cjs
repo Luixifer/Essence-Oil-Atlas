@@ -119,7 +119,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('[data-family-open]').count(),6);
    await capture('06-familias');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 125/);
+   assert.match(await page.locator('#count').innerText(),/9 de 130/);
    await capture('07-familia-floral');
    await page.locator('#results [data-oil="rosa-damasco"]').click();
    assert.match(await page.locator('h1').innerText(),/Rosa de Damasco/);
@@ -127,7 +127,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('.photo-open').count(),1);
    await capture('08-rosa-ficha');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 125/);
+   assert.match(await page.locator('#count').innerText(),/9 de 130/);
    for(const id of ["alerce-europeo","canela-corteza","canela-hoja","curcuma","douglas","eucalipto-limon","eucalipto-radiata","galanga","hisopo","laurel","litsea","picea-comun","picea-negra","rosa-damasco"]) {
      await page.evaluate(id=>detail(id),id);
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
@@ -479,6 +479,22 @@ const dest = path.resolve('build/ui-previews');
      await capture('46-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
+   for(const id of ["helicriso-madagascar","oregano-compacto","monarda-silvestre","hisopo-anisado","albahaca-africana"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('.detail-hero h1').count(),1);
+     assert.ok(await page.locator('#chemistry [data-component]').count()>0);
+     assert.equal(await page.locator('.detail-hero .missing-photo').count(),0);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
+     await page.locator('.detail-hero [data-photo="'+id+'"]').click();
+     await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
+     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     await capture('47-foto-'+id);
+     await page.locator('[data-close-photo]').click();
+   }
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('[data-catalog-reset]').click();
+   await page.locator('#search').fill('wild bergamot');
+   assert.equal(await page.locator('#results [data-oil="monarda-silvestre"]').count(),1);
    const imageAudit=await page.evaluate(async()=>{const ids=[...oils,...carriers].map(o=>o.id).concat('portada'),bad=[];for(let i=0;i<ids.length;i+=12){await Promise.all(ids.slice(i,i+12).map(id=>new Promise(resolve=>{const img=new Image();img.onload=()=>{if(!img.naturalWidth||!img.naturalHeight)bad.push(id);resolve();};img.onerror=()=>{bad.push(id);resolve();};img.src='photos/'+id+'.webp';})));}return {total:ids.length,bad};});
    assert.equal(imageAudit.total,await page.evaluate(()=>oils.length+carriers.length+1));
    assert.deepEqual(imageAudit.bad,[]);
