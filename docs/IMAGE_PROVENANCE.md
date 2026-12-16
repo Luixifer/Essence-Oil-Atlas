@@ -105,3 +105,13 @@ Cinco recreaciones editoriales IA generadas individualmente y redimensionadas a 
 - copaiba-langsdorffii.webp · SHA-256 `618efd3971304c364de845af4a0185e550eca994463ed8e5ea6015c6382c9031`
 - abeto-balsamico-corteza.webp · SHA-256 `e94231734da0a623899df20843c90a1bbb719f4ff20ac0c0c7cf17048ce6735a`
 - eucalipto-rojo.webp · SHA-256 `1825bd896ce8a85f75b08138794d226a3d61475f84a53da95252f88f7f4970b0`
+
+## 0.1.72
+
+Cinco recreaciones editoriales IA generadas individualmente y redimensionadas a WebP de 508 × 508 px. En la del palo santo se corrigió la corteza exfoliante inicial por corteza gris lisa. Se registran los prompts, referencias botánicas y huellas en `editorial/next-oils-145.json`. No son fotografías botánicas verificadas; requieren revisión especializada y no sirven para identificar especies.
+
+- davana.webp · SHA-256 `36342636d3414d37c277595cc3ec92530f08122e35e1eea31a06f84d58dca4e9`
+- tanaceto-azul.webp · SHA-256 `cab1aa40bd51398adb6c925e20acb3bf7ba2ebf1afffa4f83c737396a53ad440`
+- hinoki-hojas.webp · SHA-256 `6ad85f6bfe92d35ca5e17e2a0ab7f1219c4fc6ce2fc5f449593cc0ebe19cf782`
+- sandalo-australiano.webp · SHA-256 `2bbface9b8f1f4930bdd12006e9aabfdbea12bce3bc51bd453f8d6469f5b4458`
+- palo-santo.webp · SHA-256 `4dc635ae40fe655970af1543b465df0f50c1bb9f727ce9d4b02d1736c8dda7ef`
