@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -53,4 +53,7 @@ assert.equal(d.chemicalGlossary.length,d.componentEntries().length,'Incomplete m
 assert.ok(d.componentEntries().every(x=>x[1]!=='Componente indexado'),'Unclassified compound');
 for(const [name,record] of Object.entries(d.componentRecords)){assert.ok(d.chemicalGlossary.some(x=>x[0]===name));assert.match(record.formula,/^C\d+H\d+(O\d*)?$/);assert.ok(record.cid===null||/^\d+$/.test(record.cid));assert.ok(d.componentRecordPanel(name).includes(record.formula));}
 assert.ok(d.componentRecordPanel('Camazuleno').includes('10719'));
+assert.equal(Object.keys(d.academyLessons).length,d.academyModules.length,'Lesson coverage');
+for(const m of d.academyModules){const l=d.academyLessons[m.id];assert.ok(l&&l.title&&l.sections.length===3&&l.sections.every(x=>x[0]&&x[1]),'Incomplete lesson '+m.id);assert.ok(l.examples.length>=2&&l.examples.every(id=>ids.has(id)),'Lesson examples '+m.id);for(const k of l.sources)sourceExists(k);}
+assert.ok(d.markLesson('identidad'));assert.ok(d.markLesson('identidad'));assert.equal(d.load('academyRead',[]).length,1);assert.ok(!d.markLesson('unknown'));assert.ok(d.lessonExample('carrier-jojoba').includes('data-carrier="carrier-jojoba"'));
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
