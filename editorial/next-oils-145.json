@@ -1,0 +1,285 @@
+{
+  "status": "editorial-draft-not-in-app",
+  "goal": 145,
+  "requirements": [
+    "Verificar taxonomía, denominación comercial y parte de cada producto; revisión profesional de seguridad pendiente.",
+    "Usar recreaciones editoriales únicas, realistas, cuadradas, con frasco ámbar y tapón negro. Sin texto y sin confundirlas con fotografías de referencia botánica.",
+    "Validar dimensiones, hashes, nombres, imagen y fuentes antes de integrar.",
+    "Porcentajes únicamente de muestras concretas; no atribuir beneficios clínicos ni sustituir datos ausentes.",
+    "Comprobar denominaciones aceptadas y sinónimos contra el catálogo antes de crear IDs definitivos."
+  ],
+  "profiles": [
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "davana",
+      "name": "Davana",
+      "latin": "Artemisia pallens",
+      "botanicalFamily": "Asteraceae",
+      "family": "Herbal",
+      "part": "Inflorescencias y partes aéreas (estudiadas por separado)",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal, dulce y afrutado (orientativo)",
+      "components": [
+        "cis-davanona"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "Kumara et al. (2023) separaron la biomasa floral de tallos y hojas, y analizaron destilados de diferentes fases de floración. La cis-davanona fue el principal constituyente descrito y su proporción cambió según la fase. No trasladar porcentajes de otras muestras a esta ficha.",
+      "labelCheck": "Verificar especie, fracción vegetal y fase de recolección. No confundir con otras especies de Artemisia.",
+      "reference": "Kumara, Keerthi y Yogendra (2023), Journal of Spices and Aromatic Crops 32(1)",
+      "url": "https://updatepublishing.com/journal/index.php/josac/article/view/8151",
+      "doi": "10.25081/josac.2023.v32.i1.8151",
+      "alias": "davana",
+      "sourceKey": "davanaKumara2023",
+      "botanicalReference": "https://updatepublishing.com/journal/index.php/josac/article/view/8151",
+      "supplementalReferences": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34669255/",
+          "doi": "10.1002/cbdv.202100531",
+          "note": "Otra muestra analítica describe cis-davanona, biciclogermacreno y cinamato de etilo trans; confirmar parte y método de esa muestra antes de incorporar sus valores."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10563881/",
+          "note": "Variabilidad de la composición con el desarrollo de la planta."
+        }
+      ],
+      "editorialBlocker": "Confirmar denominación taxonómica actual; no publicar los porcentajes de Singh et al. sin confirmar la procedencia y el método de su muestra.",
+      "image": {
+        "status": "pending",
+        "filename": "davana.webp",
+        "brief": "Hierba con follaje gris verdoso finamente dividido y diminutos capítulos redondeados amarillo verdosos, según las fotografías botánicas de Kumara; frasco ámbar con tapón negro, luz natural, fondo desenfocado.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "tanaceto-azul",
+      "name": "Tanaceto azul",
+      "latin": "Tanacetum annuum",
+      "botanicalFamily": "Asteraceae",
+      "family": "Herbal",
+      "part": "Partes aéreas: tallos, hojas y flores",
+      "method": "Hidrodestilación",
+      "aroma": "Herbal (orientativo)",
+      "components": [
+        "Alcanfor",
+        "α-pineno",
+        "Acetato de bornilo",
+        "Limoneno",
+        "Borneol",
+        "Camazuleno"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Ettakifi et al. (2023) caracterizaron por GC-MS un destilado de partes aéreas de plantas de Marruecos. El aceite puede tener tonalidad azul, pero las flores son amarillas. Los resultados de la muestra no son un estándar de composición ni acreditan utilidad clínica.",
+      "labelCheck": "No confundir con Tanacetum vulgare. Kew POWO considera Tanacetum annuum un sinónimo de Vogtia annua; conservar ambos nombres en la búsqueda y verificar denominación del lote.",
+      "reference": "Ettakifi et al. (2023), Antibiotics 12(9), 1451",
+      "url": "https://www.mdpi.com/2079-6382/12/9/1451",
+      "alias": "blue tansy Vogtia annua",
+      "sourceKey": "tanacetumEttakifi2023",
+      "quantitativeSample": {
+        "doi": "10.3390/antibiotics12091451",
+        "locator": "Tabla 3, GC-MS",
+        "context": "Partes aéreas secas (tallos, hojas y flores), Ben Karrich, provincia de Tetuán, Marruecos, 2020; hidrodestilación.",
+        "values": [
+          [
+            "Alcanfor",
+            16.69
+          ],
+          [
+            "α-pineno",
+            12.37
+          ],
+          [
+            "Acetato de bornilo",
+            11.97
+          ],
+          [
+            "Limoneno",
+            11.1
+          ],
+          [
+            "Borneol",
+            6.33
+          ],
+          [
+            "Camazuleno",
+            3.49
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252226-1",
+      "supplementalReferences": [
+        {
+          "url": "https://www.floramaroccana.fr/vogtia-annua.html",
+          "note": "Vista botánica de Vogtia annua."
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "filename": "tanaceto-azul.webp",
+        "brief": "Tanaceto anual con cabezuelas amarillas pequeñas y follaje finamente dividido; NO flores azules. Frasco ámbar con tapón negro, sin etiqueta ni texto.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "hinoki-hojas",
+      "name": "Hinoki (hojas)",
+      "latin": "Chamaecyparis obtusa",
+      "botanicalFamily": "Cupressaceae",
+      "family": "Amaderado",
+      "part": "Hojas",
+      "method": "Destilación por vapor (según el artículo)",
+      "aroma": "Conífera, amaderado (orientativo)",
+      "components": [
+        "Acetato de α-terpinilo",
+        "Elemol",
+        "Sabineno"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Raha et al. describieron el análisis de un aceite de hojas de hinoki procedentes de Corea. El perfil de hojas no debe confundirse con el aceite de madera del mismo árbol ni con otras coníferas; no extrapolar ensayos preclínicos a personas.",
+      "labelCheck": "Comprobar que corresponde a hojas, no a madera; verificar especie y procedencia.",
+      "reference": "Raha et al. (publicación en línea 2018), International Journal of Molecular Medicine, 393–403",
+      "url": "https://www.spandidos-publications.com/10.3892/ijmm.2018.3966",
+      "alias": "hinoki cypress leaf",
+      "sourceKey": "hinokiRaha2018",
+      "quantitativeSample": {
+        "doi": "10.3892/ijmm.2018.3966",
+        "locator": "Tablas I y II; porcentaje de área",
+        "context": "Aceite de hojas de C. obtusa, obtenidas de Corea; método descrito como destilación por vapor por los autores.",
+        "values": [
+          [
+            "Acetato de α-terpinilo",
+            18.89
+          ],
+          [
+            "Elemol",
+            17.45
+          ],
+          [
+            "Sabineno",
+            10.42
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/261845-1",
+      "supplementalReferences": [
+        {
+          "url": "https://www.worldfloraonline.org/taxon/wfo-0000599468",
+          "note": "Referencia de hojas escuamiformes y conos."
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "filename": "hinoki-hojas.webp",
+        "brief": "Ramillas aplanadas en abanicos con diminutas hojas escuamiformes superpuestas, pequeños conos esféricos si están presentes; frasco ámbar con tapón negro junto a las ramas. No usar agujas de pino.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "sandalo-australiano",
+      "name": "Sándalo australiano",
+      "latin": "Santalum spicatum",
+      "botanicalFamily": "Santalaceae",
+      "family": "Amaderado",
+      "part": "Duramen",
+      "method": "Destilación por vapor (documentada en estudio independiente de 2021)",
+      "aroma": "Amaderado, cálido (orientativo)",
+      "components": [
+        "α-santalol",
+        "β-santalol",
+        "(E,E)-farnesol"
+      ],
+      "compositionType": "qualitative-selected-from-study",
+      "evidence": "Moniodis et al. describieron una mezcla variable de sesquiterpenos en el aceite de duramen del sándalo de Australia Occidental. Saxena et al. documentaron la destilación por vapor de una muestra de duramen en 2021; no se trasladan porcentajes por discrepancias de nomenclatura dentro del artículo y origen limitado de aquella muestra.",
+      "labelCheck": "No confundir con Santalum album u otras especies de sándalo. Exigir procedencia documentada y evitar recomendar la recolección de árboles silvestres.",
+      "reference": "Moniodis et al. (2015), Phytochemistry, estudio del duramen de Santalum spicatum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25624157/",
+      "alias": "western australian sandalwood",
+      "sourceKey": "sandalwoodMoniodis2015",
+      "botanicalReference": "https://powo.science.kew.org/taxon/780643-1/general-information",
+      "supplementalReferences": [
+        {
+          "url": "https://www.tropicalplantresearch.com/archives/2021/vol8issue3/22.pdf",
+          "doi": "10.22271/tpr.2021.v8.i3.022",
+          "note": "Saxena et al. (2021), Tropical Plant Research 8(3), 183–185; destilación de duramen. No publicar valores sin aclarar discrepancias de nomenclatura."
+        },
+        {
+          "url": "https://library.dbca.wa.gov.au/static/FullTextFiles/017815.pdf#page=70",
+          "note": "Referencia botánica del Departamento de Conservación de Australia Occidental."
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "filename": "sandalo-australiano.webp",
+        "brief": "Pequeñas virutas de duramen junto a ramilla de sándalo australiano, hojas gruesas azul verdosas estrechadas en ambos extremos, frasco ámbar con tapón negro; sin flores grandes ni madera de otras especies.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      }
+    },
+    {
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional de seguridad pendiente.",
+      "id": "palo-santo",
+      "name": "Palo santo",
+      "latin": "Bursera graveolens",
+      "botanicalFamily": "Burseraceae",
+      "family": "Amaderado",
+      "part": "Tallos",
+      "method": "Hidrodestilación (según revisión que cita el análisis primario)",
+      "aroma": "Amaderado, resinoso, cítrico (orientativo)",
+      "components": [
+        "Limoneno",
+        "α-terpineol"
+      ],
+      "compositionType": "quantitative-selected-from-study",
+      "evidence": "Fon-Fay et al. (2019) analizaron el aceite de tallos de Bursera graveolens procedentes de Manabí, Ecuador. Una revisión de 2021 especifica la hidrodestilación. El perfil de frutos descrito en otra publicación es diferente; no atribuir este resultado a toda madera comercializada como palo santo.",
+      "labelCheck": "Comprobar especie, parte y lote; no confundir con otras especies llamadas palo santo. Exigir origen documentado y no recomendar la recolección silvestre.",
+      "reference": "Fon-Fay et al. (2019), Journal of Essential Oil Research 31(3), 211–216",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10412905.2018.1564381",
+      "alias": "palo santo bursera",
+      "sourceKey": "paloSantoFonFay2019",
+      "quantitativeSample": {
+        "doi": "10.1080/10412905.2018.1564381",
+        "locator": "Resumen del artículo primario; revisión de 2021, tabla de composición",
+        "context": "Aceite de tallos de plantas de Manabí, Ecuador. El método de hidrodestilación figura en una revisión que cita el trabajo.",
+        "values": [
+          [
+            "Limoneno",
+            34.9
+          ],
+          [
+            "α-terpineol",
+            13.4
+          ]
+        ],
+        "unit": "%",
+        "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
+      },
+      "botanicalReference": "https://powo.science.kew.org/taxon/127138-1",
+      "supplementalReferences": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8624270/",
+          "note": "Revisión de 2021 que identifica la hidrodestilación de los tallos, separada del aceite de frutos."
+        },
+        {
+          "url": "https://www.worldfloraonline.org/taxon/wfo-0000576197",
+          "note": "Referencia botánica; hojas compuestas pinnadas y corteza."
+        }
+      ],
+      "image": {
+        "status": "pending",
+        "filename": "palo-santo.webp",
+        "brief": "Rama con hojas pinnadas compuestas y pequeños trozos de madera gris clara a marrón, frasco ámbar con tapón negro; composición realista. Sin humo ni llama.",
+        "origin": "ai-editorial",
+        "review": "pending"
+      }
+    }
+  ]
+}
