@@ -426,6 +426,29 @@ const dest = path.resolve('build/ui-previews');
      await capture('41-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('[data-go="carriers"]').click();
+   await page.locator('#carrierFilter').selectOption('all');
+   await page.locator('#carrierSearch').fill('');
+   const carrierIds=await page.evaluate(()=>carriers.map(c=>c.id));
+   assert.equal(carrierIds.length,30);
+   for(const id of carrierIds){
+     await page.locator('#carrierResults [data-carrier="'+id+'"]').click();
+     assert.equal(await page.locator('.detail-hero .missing-photo').count(),0);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth>0&&img.naturalHeight>0;});
+     await page.locator('.detail-hero [data-photo="'+id+'"]').click();
+     await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth>0;});
+     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     if(["carrier-ciruela","carrier-rosa-mosqueta","carrier-nuez","carrier-macadamia","carrier-avellana"].includes(id))await capture('42-foto-'+id);
+     await page.locator('[data-close-photo]').click();
+     await page.locator('[data-go="carriers"]').first().click();
+   }
+   await page.locator('#carrierFilter').selectOption('photo');
+   assert.equal(await page.locator('#carrierResults .carrier-entry').count(),30);
+   await page.locator('#carrierFilter').selectOption('missing-photo');
+   assert.equal(await page.locator('#carrierResults .carrier-entry').count(),0);
+   await page.locator('#carrierFilter').selectOption('all');
+   await capture('43-portadores-ilustrados');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
