@@ -142,6 +142,14 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('.molecular-formula').innerText(),'C14H16');
    assert.equal(await page.locator('a[href="https://pubchem.ncbi.nlm.nih.gov/compound/10719"]').count(),1);
    await capture('13-camazuleno');
+   for(const id of ["jara","angelica-raiz","nuez-moscada","macis","pimienta-rosa-molle","pimienta-rosa-brasil","cubeba","ajedrea-montana","ajedrea-jardin","tomillo-cabezudo"]) {
+     await page.evaluate(id=>detail(id),id);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
+     await page.locator('[data-photo="'+id+'"]').click();
+     await page.locator('#photoViewer[open]').waitFor();
+     await page.locator('[data-close-photo]').click();
+     if(['jara','macis','tomillo-cabezudo'].includes(id))await capture('14-'+id);
+   }
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
