@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
 const all=[...d.oils,...d.carriers],ids=new Set(all.map(o=>o.id)),oilIds=new Set(d.oils.map(o=>o.id));
 assert.equal(ids.size,all.length,'Duplicate profile ID');
 const unique=(items,key)=>assert.equal(new Set(items.map(x=>x[key])).size,items.length,'Duplicate '+key);
@@ -23,6 +23,15 @@ assert.ok(d.oils.length>=105,'Essential oil catalog regression');
 for(const id of ["melisa","hierba-luisa","mirto","pachuli-heyneanus","tagetes-minuta"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin),'New documented profile '+id);assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));}
 assert.ok(d.oils.find(o=>o.id==='tagetes-minuta').sources.includes('tagetesSafety'));
 const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(ids.has(id),'Unknown pending image');
+for(const o of d.oils){
+ assert.equal(d.catalogFilterMatches(o,'photo'),!pending.has(o.id));
+ assert.equal(d.catalogFilterMatches(o,'missing-photo'),pending.has(o.id));
+ assert.equal(d.catalogFilterMatches(o,'documented'),Boolean(d.chemistry[o.id]||d.qualitativeChemistry[o.id]));
+ assert.equal(d.catalogFilterMatches(o,'undocumented'),!d.catalogFilterMatches(o,'documented'));
+ assert.equal(d.catalogFilterMatches(o,'chem'),Boolean(d.chemistry[o.id]));
+ assert.ok(d.catalogFilterMatches(o,'all'));
+ assert.ok(!d.catalogFilterMatches(o,'unknown'));
+}
 function image(id){const b=fs.readFileSync(path.join(root,'photos',id+'.webp'));assert.equal(b.toString('ascii',0,4),'RIFF',id);assert.equal(b.toString('ascii',8,12),'WEBP',id);}
 for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
