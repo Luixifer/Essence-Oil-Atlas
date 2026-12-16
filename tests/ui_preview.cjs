@@ -133,6 +133,15 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('[data-oil="macis"]').count(),1);
    await page.locator('[data-component-back]').click();
    assert.match(await page.locator('h1').innerText(),/Nuez moscada/);
+   await page.locator('#nav [data-go="academy"]').click();
+   await page.locator('[data-go="chem-index"]').click();
+   await page.locator('#componentSearch').fill('camazuleno');
+   assert.match(await page.locator('#componentCount').innerText(),/1 de 52/);
+   await page.locator('#componentResults [data-component]').click();
+   assert.match(await page.locator('h1').innerText(),/Camazuleno/);
+   assert.equal(await page.locator('.molecular-formula').innerText(),'C14H16');
+   assert.equal(await page.locator('a[href="https://pubchem.ncbi.nlm.nih.gov/compound/10719"]').count(),1);
+   await capture('13-camazuleno');
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
