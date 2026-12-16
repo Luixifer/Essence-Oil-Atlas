@@ -152,7 +152,7 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.evaluate(()=>detail('cedro-virginia'));
    assert.match(await page.locator('h1').innerText(),/Cedro de Virginia/);
-   assert.equal(await page.locator('.photo-open').count(),0);
+   assert.equal(await page.locator('.photo-open').count(),1);
    await page.locator('#chemistry [data-component="Cedrol"]').click();
    assert.match(await page.locator('h1').innerText(),/Cedrol/);
    assert.equal(await page.locator('[data-oil="cedro-texas"]').count(),1);
@@ -179,6 +179,25 @@ const dest = path.resolve('build/ui-previews');
    await capture('18-leccion-portadores');
    await page.locator('[data-carrier="carrier-jojoba"]').click();
    assert.match(await page.locator('h1').innerText(),/Jojoba/);
+   for(const id of ["cedro-virginia","cedro-texas","cedro-china","cedro-himalaya","cedro-libano","cedro-africa","eucalipto-smithii","eucalipto-polybractea","eucalipto-dives","eucalipto-leucoxylon","eucalipto-maidenii","incienso-india","incienso-frereana","incienso-papyrifera","melaleuca-ericifolia"]) {
+     await page.evaluate(id=>detail(id),id);
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});
+     await page.locator('[data-photo="'+id+'"]').click();
+     await page.locator('#photoViewer[open]').waitFor();
+     await page.locator('[data-close-photo]').click();
+     if(['cedro-virginia','eucalipto-dives','incienso-india'].includes(id))await capture('19-'+id);
+   }
+   await page.locator('#nav [data-go="academy"]').click();
+   assert.match(await page.locator('.academy-hero').innerText(),/0 \/ 105/);
+   await page.locator('[data-lesson="identidad"]').first().click();
+   await page.locator('.lesson-actions [data-quiz-start="identidad"]').click();
+   assert.match(await page.locator('h1').innerText(),/Identidad botánica/);
+   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 1 de 5/);
+   await page.locator('[data-quiz-choice="1"]').click();
+   await page.locator('[data-quiz-submit]').click();
+   assert.match(await page.locator('.quiz-feedback').innerText(),/Respuesta correcta/);
+   await page.locator('[data-quiz-next]').click();
+   assert.match(await page.locator('.eyebrow').last().innerText(),/Pregunta 2 de 5/);
    assert.deepEqual(errors,[]);
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}

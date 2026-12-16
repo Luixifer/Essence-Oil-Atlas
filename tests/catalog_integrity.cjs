@@ -56,4 +56,5 @@ assert.ok(d.componentRecordPanel('Camazuleno').includes('10719'));
 assert.equal(Object.keys(d.academyLessons).length,d.academyModules.length,'Lesson coverage');
 for(const m of d.academyModules){const l=d.academyLessons[m.id];assert.ok(l&&l.title&&l.sections.length===3&&l.sections.every(x=>x[0]&&x[1]),'Incomplete lesson '+m.id);assert.ok(l.examples.length>=2&&l.examples.every(id=>ids.has(id)),'Lesson examples '+m.id);for(const k of l.sources)sourceExists(k);}
 assert.ok(d.markLesson('identidad'));assert.ok(d.markLesson('identidad'));assert.equal(d.load('academyRead',[]).length,1);assert.ok(!d.markLesson('unknown'));assert.ok(d.lessonExample('carrier-jojoba').includes('data-carrier="carrier-jojoba"'));
+assert.equal(d.academyModules.reduce((sum,m)=>sum+m.questions.length,0),105,'Question coverage');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
