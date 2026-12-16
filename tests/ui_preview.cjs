@@ -29,6 +29,18 @@ const dest = path.resolve('build/ui-previews');
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
    await page.goto('http://127.0.0.1:'+server.address().port);
    await capture('01-inicio');
+   for(const id of ["naranja-amarga","pummelo","calamondin","mano-buda","lima-dedo"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('.detail-hero h1').count(),1);
+     assert.ok(await page.locator('#chemistry [data-component]').count()>0);
+     assert.match(await page.locator('#precautions').innerText(),/fototoxicidad/i);
+     if(await page.evaluate(id=>noPhoto.has(id),id)){assert.equal(await page.locator('.detail-hero .missing-photo').count(),1);}else{await page.waitForFunction(()=>{const i=document.querySelector('.detail-photo');return i&&i.complete&&i.naturalWidth>0;});}
+     if(id==='mano-buda'||id==='lima-dedo')await capture('22-'+id);
+   }
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('#search').fill('finger lime');
+   assert.equal(await page.locator('#results [data-oil="lima-dedo"]').count(),1);
+   await page.locator('[data-catalog-reset]').click();
    await page.locator('#nav [data-go="library"]').click();
    const counts=await page.evaluate(()=>({documented:oils.filter(o=>chemistry[o.id]||qualitativeChemistry[o.id]).length,missing:oils.filter(o=>noPhoto.has(o.id)).length,total:oils.length}));
    await page.locator('#catalogFilter').selectOption('documented');
@@ -107,7 +119,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('[data-family-open]').count(),6);
    await capture('06-familias');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 105/);
+   assert.match(await page.locator('#count').innerText(),/9 de 110/);
    await capture('07-familia-floral');
    await page.locator('#results [data-oil="rosa-damasco"]').click();
    assert.match(await page.locator('h1').innerText(),/Rosa de Damasco/);
@@ -115,7 +127,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('.photo-open').count(),1);
    await capture('08-rosa-ficha');
    await page.locator('[data-family-open="Floral"]').click();
-   assert.match(await page.locator('#count').innerText(),/9 de 105/);
+   assert.match(await page.locator('#count').innerText(),/9 de 110/);
    for(const id of ["alerce-europeo","canela-corteza","canela-hoja","curcuma","douglas","eucalipto-limon","eucalipto-radiata","galanga","hisopo","laurel","litsea","picea-comun","picea-negra","rosa-damasco"]) {
      await page.evaluate(id=>detail(id),id);
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img && img.complete && img.naturalWidth>0;});

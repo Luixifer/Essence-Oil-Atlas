@@ -19,7 +19,9 @@ for(const [id,q] of Object.entries(d.qualitativeChemistry)){assert.ok(oilIds.has
 for(const [id,components] of Object.entries(d.chemistry)){assert.ok(oilIds.has(id));assert.ok(components.length);assert.ok(components.every(([n,v])=>n&&Number.isFinite(v)&&v>=0&&v<=100));assert.ok(components.reduce((s,[,v])=>s+v,0)<=100.01);}
 for(const c of d.carriers){assert.ok(c.name&&c.latin&&c.part&&c.kind&&c.check,'Incomplete carrier '+c.id);sourceExists(d.carrierSources[c.id]||'skinBarrier');}
 for(const c of d.carriers){const l=d.carrierLipids[c.id];assert.ok(l&&l.state&&l.summary&&l.process,'Missing lipid profile '+c.id);sourceExists(l.source);for(const [n,lo,hi] of l.acids)assert.ok(n&&Number.isFinite(lo)&&Number.isFinite(hi)&&lo>=0&&hi<=100&&lo<=hi,'Invalid lipid range '+c.id);}
-assert.ok(d.oils.length>=105,'Essential oil catalog regression');
+assert.ok(d.oils.length>=110,'Essential oil catalog regression');
+for(const id of ["naranja-amarga","pummelo","calamondin","mano-buda","lima-dedo"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&o.family==='Cítrico'&&o.part==='Cáscara'&&d.families[id]==='Rutaceae');assert.ok(d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin));assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));}
+for(const [q,id] of [['pomelo chino','pummelo'],['finger lime','lima-dedo'],['calamansi','calamondin'],['buddha hand','mano-buda'],['bitter orange','naranja-amarga']])assert.ok(d.oils.some(o=>o.id===id&&d.catalogMatches(o,q)),q);
 for(const id of ["melisa","hierba-luisa","mirto","pachuli-heyneanus","tagetes-minuta"]){const o=d.oils.find(x=>x.id===id);assert.ok(o&&d.qualitativeChemistry[id]&&d.catalogMatches(o,o.latin),'New documented profile '+id);assert.ok(o.sources.includes(d.qualitativeChemistry[id].source));}
 assert.ok(d.oils.find(o=>o.id==='tagetes-minuta').sources.includes('tagetesSafety'));
 const pending=new Set(d.noPhoto);for(const id of pending)assert.ok(ids.has(id),'Unknown pending image');
