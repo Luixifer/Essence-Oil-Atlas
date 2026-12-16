@@ -41,7 +41,7 @@ for(const o of all){if(!pending.has(o.id))image(o.id);}image('portada');
 for(const m of d.academyModules){assert.ok(ids.has(m.photo));assert.ok(m.questions.length);for(const q of m.questions){assert.ok(q[0]&&q[3]);assert.ok(Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length);}}
 for(const key of ['salida','corazon','fondo']){const group=d.perfumeNotes[key];assert.ok(group&&group.length&&new Set(group).size===group.length&&group.every(id=>oilIds.has(id)),'Invalid perfume notes '+key);}
 sourceExists('perfumeNotes');sourceExists('perfumeOils');
-assert.equal(d.blendProfiles.length,150,'Expected 150 aromatic ideas');
+assert.equal(d.blendProfiles.length,200,'Expected 200 aromatic ideas');
 for(const b of d.blendProfiles){assert.ok(b.name&&b.description&&b.ids.length>=2&&b.ids.length<=4&&new Set(b.ids).size===b.ids.length&&b.ids.every(id=>oilIds.has(id)));assert.ok(['Floral','Cítrico','Herbal','Amaderado','Especiado','Resinoso'].includes(b.family));}
 const earlierBlendKeys=new Set(d.blendProfiles.slice(0,100).map(b=>b.ids.slice().sort().join('|')));
 for(const b of d.blendProfiles.slice(100)){const key=b.ids.slice().sort().join('|');assert.ok(!earlierBlendKeys.has(key),'Duplicate ingredients '+b.id);earlierBlendKeys.add(key);assert.ok(b.ids.every(id=>!pending.has(id)),'Missing image '+b.id);}
@@ -81,4 +81,6 @@ assert.ok(d.academyModules.reduce((sum,m)=>sum+m.questions.length,0)===300,'Mini
 for(const id of ["citricos-identidad","fototoxicidad","lectura-estudios"]){const m=d.academyModules.find(m=>m.id===id);assert.equal(m.questions.length,10);assert.equal(new Set(m.questions.map(q=>q[0])).size,10);assert.ok(m.questions.every(q=>q[1].length===3&&new Set(q[1]).size===3));assert.ok(new Set(m.questions.map(q=>q[2])).size===3);assert.ok(!pending.has(m.photo));}
 for(const id of ["cromatogramas","oxidacion-terpenos","etiquetado-alergenos","exposiciones-accidentales","adaptacion-olfativa","oxidacion-portadores"]){const m=d.academyModules.find(m=>m.id===id);assert.ok(m);assert.equal(m.questions.length,10);assert.equal(new Set(m.questions.map(q=>q[0])).size,10);assert.ok(m.questions.every(q=>q[1].length===3&&new Set(q[1]).size===3));assert.equal(new Set(m.questions.map(q=>q[2])).size,3);assert.ok(!pending.has(m.photo));}
 for(const m of d.academyModules){assert.equal(m.questions.length,10);assert.ok(m.questions.every(q=>q[0].trim()&&q[3].trim()&&q[1].length===3&&new Set(q[1]).size===3&&Number.isInteger(q[2])&&q[2]>=0&&q[2]<3));assert.equal(new Set(m.questions.map(q=>q[2])).size,3);}
+for(const b of d.blendProfiles.slice(150))assert.ok(b.ids.length>=3&&b.ids.length<=4,'Advanced concept '+b.id);
+assert.equal(new Set(d.blendProfiles.map(b=>b.name)).size,200,'Distinct titles');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
