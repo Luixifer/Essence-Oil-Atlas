@@ -29,6 +29,70 @@ const dest = path.resolve('build/ui-previews');
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
    await page.goto('http://127.0.0.1:'+server.address().port);
    await capture('01-inicio');
+   // Editorial home, direct search, persistent catalog views and return position.
+   assert.equal(await page.locator('#homeSearchForm').count(),1);
+   assert.equal(await page.locator('.home-gallery .home-card').count(),2);
+   for(const width of [320,360,393,480,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Home overflow at '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('53-inicio-editorial');
+   await page.evaluate(()=>{query='obsoleta';family='Especiado';catalogFilter='missing-photo';sort='family';});
+   await page.locator('#homeSearch').fill('mānuka');
+   await page.locator('#homeSearchForm button[type=submit]').click();
+   assert.equal(await page.locator('#search').inputValue(),'mānuka');
+   assert.equal(await page.locator('#catalogFilter').inputValue(),'all');
+   assert.equal(await page.locator('#sort').inputValue(),'relevance');
+   assert.equal(await page.locator('[data-family="Todas"]').getAttribute('aria-pressed'),'true');
+   assert.equal(await page.locator('#results .catalog-card').count(),1);
+   assert.equal(await page.locator('#results [data-oil="manuka"]').count(),1);
+   assert.equal(await page.locator('#results').getAttribute('data-layout'),'list');
+   await page.locator('[data-catalog-layout="grid"]').click();
+   assert.equal(await page.locator('#results').getAttribute('data-layout'),'grid');
+   assert.equal(await page.locator('[data-catalog-layout="grid"]').getAttribute('aria-pressed'),'true');
+   assert.equal(await page.locator('#search').inputValue(),'mānuka');
+   await page.locator('#main [data-catalog-reset]').click();
+   assert.equal(await page.locator('#results .catalog-card').count(),150);
+   for(const width of [320,360,393,480,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Grid catalog overflow at '+width);
+     assert.equal(await page.locator('#results .catalog-card').count(),150);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('54-catalogo-cuadricula');
+   const origin=page.locator('#results .catalog-open').nth(38);
+   const originId=await origin.getAttribute('data-oil');
+   await origin.evaluate(el=>el.scrollIntoView({block:'center'}));
+   const previousY=await page.evaluate(()=>window.scrollY);
+   assert.ok(previousY>500,'Catalog return test must start below the fold');
+   await origin.locator('img').click();
+   assert.equal(await page.evaluate(()=>screen),'detail');
+   assert.equal(await page.evaluate(()=>window.atlasBack()),true);
+   assert.equal(await page.locator('#results').getAttribute('data-layout'),'grid');
+   assert.ok(Math.abs((await page.evaluate(()=>window.scrollY))-previousY)<=4,'Catalog scroll position not restored');
+   assert.equal(await page.evaluate(()=>document.activeElement.dataset.oil),originId);
+   await page.reload();
+   await page.locator('#main [data-go="library"]').click();
+   assert.equal(await page.locator('#results').getAttribute('data-layout'),'grid');
+   await page.locator('[data-catalog-layout="list"]').click();
+   assert.equal(await page.locator('#results').getAttribute('data-layout'),'list');
+   assert.equal(await page.locator('[data-catalog-layout="list"]').getAttribute('aria-pressed'),'true');
+   for(const width of [320,360,393,480,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'List catalog overflow at '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('55-catalogo-lista');
+   // Family chips retain focus on selection; search returns to full catalog.
+   await page.locator('[data-family="Resinoso"]').click();
+   assert.equal(await page.locator('[data-family="Resinoso"]').getAttribute('aria-pressed'),'true');
+   assert.equal(await page.evaluate(()=>document.activeElement.dataset.family),'Resinoso');
+   await page.locator('#main [data-catalog-reset]').click();
+   assert.equal(await page.locator('#results .catalog-card').count(),150);
+   await page.locator('#nav [data-go="home"]').click();
+   console.log('PASS: editorial home, direct search, responsive list/grid, persisted view and restored catalog position.');
+
    // Compare documented profiles without suggesting equivalence or compatibility.
    await page.locator('#main [data-go="compare"]').click();
    await page.locator('#ca').selectOption('lavanda');
