@@ -95,3 +95,13 @@ Cinco recreaciones editoriales de IA, recortadas o redimensionadas como WebP cua
 - mastranzo.webp · SHA-256 `539e3db9fb564dfe15465a6572f0af8af772e6ef04ffdcc74f2bcebed1742008`
 - monarda-roja.webp · SHA-256 `5237cb95445d0aafc03fe32c9100aca3c8a47c5b8d3767d9c304d955b91d9cf7`
 - lavanda-dentada.webp · SHA-256 `b37345a2756d3e833f7062fd29f7ad0eeecbf1cd9da1870df94f9542a4b754f7`
+
+## 0.1.71
+
+Cinco recreaciones editoriales IA generadas individualmente y redimensionadas a WebP de 508 × 508 px, con archivo y SHA-256 comprobables. Se corrigió la disposición de los folíolos de la imagen de Amyris. No son fotografías botánicas verificadas; requieren revisión especializada y no sirven para identificar especies.
+
+- amyris.webp · SHA-256 `9d895aec81f1c63a3a804a9cc0533048a187d7897d5766cb3bc3d9ffba895328`
+- elemi.webp · SHA-256 `a288b6290dffb604e115c9c04eee36fb634525e1a5cf9128f9f66ce2f56fc17d`
+- copaiba-langsdorffii.webp · SHA-256 `618efd3971304c364de845af4a0185e550eca994463ed8e5ea6015c6382c9031`
+- abeto-balsamico-corteza.webp · SHA-256 `e94231734da0a623899df20843c90a1bbb719f4ff20ac0c0c7cf17048ce6735a`
+- eucalipto-rojo.webp · SHA-256 `1825bd896ce8a85f75b08138794d226a3d61475f84a53da95252f88f7f4970b0`

@@ -325,7 +325,7 @@ const dest = path.resolve('build/ui-previews');
    await capture('06-familias');
    await page.locator('[data-family-open="Floral"]').click();
    const floralCounts=await page.evaluate(()=>({floral:oils.filter(o=>o.family==='Floral').length,total:oils.length}));
-   assert.ok(floralCounts.total>=135&&floralCounts.floral>=9,'Catalog must not lose documented profiles');
+   assert.ok(floralCounts.total>=140&&floralCounts.floral>=9,'Catalog must not lose documented profiles');
    assert.equal(await page.locator('#count').innerText(),floralCounts.floral+' de '+floralCounts.total+' fichas');
    assert.equal(await page.locator('#results .catalog-card').count(),floralCounts.floral);
    await capture('07-familia-floral');
@@ -371,7 +371,7 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#nav [data-go="academy"]').click();
    await page.locator('[data-go="chem-index"]').click();
    const glossaryTotal=await page.evaluate(()=>componentEntries().length);
-   assert.ok(glossaryTotal>=64,'Chemical glossary must not lose indexed entries');
+   assert.ok(glossaryTotal>=71,'Chemical glossary must not lose indexed entries');
    assert.equal(await page.locator('#componentCount').innerText(),glossaryTotal+' de '+glossaryTotal+' componentes');
    assert.equal(await page.locator('#componentResults [data-component]').count(),glossaryTotal);
    await capture('11-glosario-quimico');
@@ -720,6 +720,28 @@ const dest = path.resolve('build/ui-previews');
      await capture('53-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
+   for(const id of ["amyris","elemi","copaiba-langsdorffii","abeto-balsamico-corteza","eucalipto-rojo"]){
+     await page.evaluate(id=>detail(id),id);
+     assert.equal(await page.locator('.detail-hero h1').count(),1);
+     if(id==='copaiba-langsdorffii'){
+       assert.equal(await page.locator('#chemistry .chem-row').count(),0);
+       assert.match(await page.locator('#chemistry').innerText(),/Identificación cualitativa/);
+       assert.equal(await page.locator('#chemistry [data-component]').count(),3);
+     }else{
+       assert.equal(await page.locator('#chemistry .chem-row').count(),await page.evaluate(id=>chemistry[id].length,id));
+       assert.match(await page.locator('#chemistry').innerText(),/muestra descrita/);
+     }
+     await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
+     await page.locator('.detail-hero [data-photo="'+id+'"]').click();
+     await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
+     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     await capture('54-foto-'+id);
+     await page.locator('[data-close-photo]').click();
+   }
+   await page.locator('#nav [data-go="library"]').click();
+   await page.locator('[data-catalog-reset]').click();
+   await page.locator('#search').fill('river red gum');
+   assert.equal(await page.locator('#results [data-oil="eucalipto-rojo"]').count(),1);
    const imageAudit=await page.evaluate(async()=>{const ids=[...oils,...carriers].map(o=>o.id).concat('portada'),bad=[];for(let i=0;i<ids.length;i+=12){await Promise.all(ids.slice(i,i+12).map(id=>new Promise(resolve=>{const img=new Image();img.onload=()=>{if(!img.naturalWidth||!img.naturalHeight)bad.push(id);resolve();};img.onerror=()=>{bad.push(id);resolve();};img.src='photos/'+id+'.webp';})));}return {total:ids.length,bad};});
    assert.equal(imageAudit.total,await page.evaluate(()=>oils.length+carriers.length+1));
    assert.deepEqual(imageAudit.bad,[]);

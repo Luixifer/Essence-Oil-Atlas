@@ -1,5 +1,5 @@
 {
-  "status": "editorial-draft-not-in-app",
+  "status": "integrated-editorial-draft",
   "goal": 140,
   "requirements": [
     "Verificar taxonomía y denominación de cada producto; revisión profesional de seguridad pendiente.",
@@ -9,8 +9,8 @@
   ],
   "profiles": [
     {
-      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
-      "compositionType": "selected-from-study",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "compositionType": "quantitative-selected-from-study",
       "id": "amyris",
       "name": "Amyris",
       "latin": "Amyris balsamifera",
@@ -28,13 +28,19 @@
       "labelCheck": "No confundir con Santalum album aunque se comercialice con nombres alusivos al sándalo.",
       "reference": "Kačániová et al. (2020), Antibiotics 9(11), 765",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7693587/",
-      "alias": "amyris exact botanical name",
+      "alias": "amyris torchwood",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "amyris.webp",
-        "brief": "Madera y rama representativa de Amyris balsamifera junto al frasco; evitar reproducir hojas de sándalo. Confirmar rasgos diagnósticos mediante una referencia botánica antes de producir la imagen.",
+        "brief": "Madera y hoja pinnadamente compuesta de cinco folíolos, frasco ámbar con tapón negro; recreación independiente corregida para evitar disposición palmeada.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 71112,
+        "sha256": "9d895aec81f1c63a3a804a9cc0533048a187d7897d5766cb3bc3d9ffba895328",
+        "gitBlob": "f62e1c8dae6a4d9a3a184100960ada6471b1c89f",
+        "generation": "Individual AI editorial recreation, original square image resized to WebP."
       },
       "sourceKey": "amyrisElemi2020",
       "quantitativeSample": {
@@ -57,11 +63,12 @@
         ],
         "unit": "%",
         "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
-      }
+      },
+      "botanicalReference": "https://worldfloraonline.org/taxon/wfo-0000532598"
     },
     {
-      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
-      "compositionType": "selected-from-study",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "compositionType": "quantitative-selected-from-study",
       "id": "elemi",
       "name": "Elemí de Manila",
       "latin": "Canarium luzonicum",
@@ -81,11 +88,17 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7693587/",
       "alias": "manila elemi",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "elemi.webp",
         "brief": "Rama con hojas compuestas de 7–11 folíolos enteros y resina clara junto al frasco. Sin textos. Referencia morfológica PROSEA.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 74366,
+        "sha256": "a288b6290dffb604e115c9c04eee36fb634525e1a5cf9128f9f66ce2f56fc17d",
+        "gitBlob": "3b450d7b2bfef9566f3e92f7e61ae2acf6ac1ad4",
+        "generation": "Individual AI editorial recreation, original square image resized to WebP."
       },
       "sourceKey": "amyrisElemi2020",
       "quantitativeSample": {
@@ -112,7 +125,7 @@
       "botanicalReference": "https://prosea.prota4u.org/view.aspx?id=4023"
     },
     {
-      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
       "compositionType": "qualitative-selected-from-study",
       "id": "copaiba-langsdorffii",
       "name": "Copaiba",
@@ -127,24 +140,30 @@
         "Óxido de cariofileno",
         "β-bisaboleno"
       ],
-      "evidence": "Santos et al. describieron variación entre muestras de resina procedentes de tres formaciones vegetales de Brasil; β-cariofileno predominó en los grupos estudiados. No disponer de la tabla por muestra impide asignar porcentajes específicos.",
+      "evidence": "Santos et al. describieron variación entre muestras de resina procedentes de tres formaciones vegetales de Brasil; β-cariofileno predominó en los grupos estudiados. No disponer de la tabla por muestra impide asignar porcentajes específicos. La caracterización química no acredita eficacia clínica.",
       "labelCheck": "Distinguir la fracción esencial destilada de la oleorresina sin destilar y de productos de otras especies de Copaifera.",
       "reference": "Santos et al. (2023), Natural Product Research 37(20), 3525–3530",
       "url": "https://pubmed.ncbi.nlm.nih.gov/35634765/",
       "alias": "copaiba balsam",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "copaiba-langsdorffii.webp",
         "brief": "Rama de árbol con hojas compuestas de 2–4 pares de folíolos ovalados y una pequeña muestra de oleorresina ámbar. Botella de vidrio ámbar con tapón negro, sin etiqueta.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 71074,
+        "sha256": "618efd3971304c364de845af4a0185e550eca994463ed8e5ea6015c6382c9031",
+        "gitBlob": "2ad6624567af935d293f286c62b5e00600e19932",
+        "generation": "Individual AI editorial recreation, original square image resized to WebP."
       },
       "sourceKey": "copaibaSantos2023",
       "botanicalReference": "https://apps.worldagroforestry.org/treedb2/AFTPDFS/Copaifera_langsdorfii.PDF"
     },
     {
-      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
-      "compositionType": "selected-from-study",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "compositionType": "quantitative-selected-from-study",
       "id": "abeto-balsamico-corteza",
       "name": "Abeto balsámico (corteza)",
       "latin": "Abies balsamea",
@@ -162,14 +181,20 @@
       "evidence": "Ross y colaboradores analizaron aceite obtenido por hidrodestilación de corteza específica de abeto balsámico. No extrapolar a preparados obtenidos de acículas o ramitas.",
       "labelCheck": "Verificar expresamente corteza frente a acículas, ramas o resina. Perfil documental de corteza, no de aceite comercial de acículas.",
       "reference": "Ross et al. (1996), Journal of Essential Oil Research 8(4), 343–346",
-      "url": "https://doi.org/10.1080/10412905.1996.9700636",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10412905.1996.9700636",
       "alias": "balsam fir bark oil",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "abeto-balsamico-corteza.webp",
         "brief": "Primer plano de corteza de Abies balsamea, rama con acículas planas y envés blanquecino, frasco ámbar sin etiqueta. No confundir con pino.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 105930,
+        "sha256": "e94231734da0a623899df20843c90a1bbb719f4ff20ac0c0c7cf17048ce6735a",
+        "gitBlob": "6c87b2c7ca000736e1acacdff825426c77a9f62d",
+        "generation": "Individual AI editorial recreation, original square image resized to WebP."
       },
       "sourceKey": "balsamRoss1996",
       "quantitativeSample": {
@@ -200,15 +225,15 @@
       "botanicalReference": "https://tidcf.nrcan.gc.ca/en/trees/factsheet/80"
     },
     {
-      "caution": "Borrador editorial: sin recomendaciones de aplicación, ingestión o dosis. Pendiente de revisión profesional de seguridad.",
-      "compositionType": "selected-from-study",
+      "caution": "No ingerir ni aplicar directamente. Verificar identidad y composición del lote y consultar las restricciones específicas del producto; revisión profesional pendiente.",
+      "compositionType": "quantitative-selected-from-study",
       "id": "eucalipto-rojo",
       "name": "Eucalipto rojo",
       "latin": "Eucalyptus camaldulensis",
       "botanicalFamily": "Myrtaceae",
       "family": "Herbal",
       "part": "Hojas",
-      "method": "Pendiente de verificar en el método del artículo",
+      "method": "Hidrodestilación",
       "aroma": "Herbal, fresco (orientativo)",
       "components": [
         "p-cimeno",
@@ -218,20 +243,26 @@
       "evidence": "Dogan et al. distinguieron el perfil de hojas del de frutos en árboles de Mersin, Turquía. Las hojas de la muestra presentaron p-cimeno como principal componente; no generalizar a otros orígenes.",
       "labelCheck": "Verificar nombre científico, parte vegetal y perfil del lote antes de interpretar el análisis.",
       "reference": "Dogan et al. (2017), Z Naturforsch C 72(11–12), 483–489",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/28640755/",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/znc-2016-0033/html",
       "alias": "river red gum",
       "image": {
-        "status": "pending",
+        "status": "integrated-ai-editorial",
         "filename": "eucalipto-rojo.webp",
         "brief": "Hojas adultas alargadas y estrechas de Eucalyptus camaldulensis con corteza lisa y clara como fondo botánico. Verificar rasgos antes de generar la recreación.",
         "origin": "ai-editorial",
-        "review": "pending"
+        "review": "pending",
+        "width": 508,
+        "height": 508,
+        "bytes": 74112,
+        "sha256": "1825bd896ce8a85f75b08138794d226a3d61475f84a53da95252f88f7f4970b0",
+        "gitBlob": "11a8410ac3b8fe877523bf0c84e38639ab2fb659",
+        "generation": "Individual AI editorial recreation, original square image resized to WebP."
       },
       "sourceKey": "eucCamDogan2017",
       "quantitativeSample": {
         "doi": "10.1515/znc-2016-0033",
-        "locator": "Resumen, resultados del aceite de hojas",
-        "context": "Muestra de aceite de hojas de árboles cultivados en Mersin, Turquía, analizada por GC y GC-MS.",
+        "locator": "Secciones 2.3–2.4 y tabla 1, columna hojas",
+        "context": "Aceite de hojas de árboles de Mersin, Turquía; hidrodestilación mediante aparato Clevenger modificado y análisis cromatográfico. Porcentajes relativos de área GC-FID.",
         "values": [
           [
             "p-cimeno",
@@ -249,7 +280,7 @@
         "unit": "%",
         "interpretation": "Resultados seleccionados de la muestra descrita; no son una composición universal, especificación de calidad ni dosis."
       },
-      "editorialBlocker": "Confirmar extracción del estudio original antes de integrar."
+      "botanicalReference": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A592777-1"
     }
   ]
 }
