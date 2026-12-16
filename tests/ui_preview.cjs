@@ -50,6 +50,38 @@ const dest = path.resolve('build/ui-previews');
      await favorite.click();
      assert.equal(await favorite.getAttribute('aria-pressed'),'false');
    }
+   // Collection shortcuts show both types and reset previously active search/filter state.
+   for(const id of ['lavanda','carrier-jojoba']){
+     await page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
+     await page.locator('#note').fill('Anotación privada para comprobar accesos');
+     await page.locator('[data-note="'+id+'"]').click();
+     await page.locator('[data-save="'+id+'"]').click();
+   }
+   await page.locator('#nav [data-go="collection"]').click();
+   assert.match(await page.locator('#private-note-count').innerText(),/2 fichas/);
+   assert.doesNotMatch(await page.locator('#main').innerText(),/Anotación privada para comprobar accesos/);
+   await capture('49-coleccion-notas');
+   for(const [kind,id] of [['essential','lavanda'],['carrier','carrier-jojoba']]){
+     const carrier=kind==='carrier';
+     await page.evaluate(carrier=>{if(carrier){carrierQuery='inexistente';carrierFilter='missing-photo';}else{query='inexistente';family='Especiado';catalogFilter='missing-photo';}},carrier);
+     await page.locator('[data-collection-filter="'+kind+'-notes"]').click();
+     assert.equal(await page.locator(carrier?'#carrierFilter':'#catalogFilter').inputValue(),'notes');
+     assert.equal(await page.locator(carrier?'#carrierSearch':'#search').inputValue(),'');
+     assert.equal(await page.locator('[data-'+(carrier?'carrier':'oil')+'="'+id+'"]').count(),1);
+     await page.locator('#nav [data-go="collection"]').click();
+     await page.locator('[data-collection-filter="'+kind+'-saved"]').click();
+     assert.equal(await page.locator(carrier?'#carrierFilter':'#catalogFilter').inputValue(),'saved');
+     await page.locator('[data-'+(carrier?'carrier':'oil')+'="'+id+'"]').click();
+     assert.equal(await page.locator('#note').inputValue(),'Anotación privada para comprobar accesos');
+     await page.locator('#note').fill('   ');
+     await page.locator('[data-note="'+id+'"]').click();
+     assert.equal(await page.locator('#note').inputValue(),'');
+     assert.equal(await page.evaluate(id=>Object.hasOwn(JSON.parse(localStorage.getItem('eoa.notes')),id),id),false);
+     await page.locator('[data-save="'+id+'"]').click();
+     await page.locator('#nav [data-go="collection"]').click();
+   }
+   assert.match(await page.locator('#private-note-count').innerText(),/0 fichas/);
+   await page.evaluate(()=>{query='';family='Todas';sort='relevance';catalogFilter='all';carrierQuery='';carrierFilter='all';});
    // A saved note is discoverable in the respective library, without revealing its contents in cards.
    for(const id of ['lavanda','carrier-jojoba']){
      const carrier=id.startsWith('carrier-');
