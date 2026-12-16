@@ -29,6 +29,39 @@ const dest = path.resolve('build/ui-previews');
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
    await page.goto('http://127.0.0.1:'+server.address().port);
    await capture('01-inicio');
+   // Compare documented profiles without suggesting equivalence or compatibility.
+   await page.locator('#main [data-go="compare"]').click();
+   await page.locator('#ca').selectOption('lavanda');
+   await page.locator('#cb').selectOption('romero');
+   assert.equal(await page.locator('.comparison-cards .compare-photo').count(),2);
+   assert.equal(await page.locator('.compare-profile-chem').count(),2);
+   assert.match(await page.locator('#compareShared').innerText(),/Componentes coincidentes/);
+   await page.locator('[data-compare-swap="essential"]').click();
+   assert.equal(await page.locator('#ca').inputValue(),'romero');
+   assert.equal(await page.locator('#cb').inputValue(),'lavanda');
+   await page.locator('#cb').selectOption('romero');
+   assert.match(await page.locator('#compareShared').innerText(),/El mismo perfil/);
+   await page.locator('#cb').selectOption('lavanda');
+   for(const width of [320,360,393,480]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Compare overflow at '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('51-comparador-esenciales');
+   await page.locator('[data-go="carrier-compare"]').click();
+   await page.locator('#cpa').selectOption('carrier-jojoba');
+   await page.locator('#cpb').selectOption('carrier-almendra');
+   assert.match(await page.locator('#compareShared').innerText(),/Ácidos grasos coincidentes/);
+   await page.locator('[data-compare-swap="carrier"]').click();
+   assert.equal(await page.locator('#cpa').inputValue(),'carrier-almendra');
+   assert.equal(await page.locator('#cpb').inputValue(),'carrier-jojoba');
+   for(const width of [320,360,393,480]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Carrier compare overflow at '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('52-comparador-portadores');
+   await page.locator('#nav [data-go="home"]').click();
    // Inventory integrates with both profile types and isolates exact profile filters.
    const showStockProfile=async id=>page.evaluate(id=>{if(id.startsWith('carrier-')){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else{detail(id);}},id);
    for(const [id,brand] of [['lavanda','Lote prueba A'],['carrier-jojoba','Lote prueba B']]){
