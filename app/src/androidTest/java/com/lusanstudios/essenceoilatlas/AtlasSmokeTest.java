@@ -190,7 +190,7 @@ public class AtlasSmokeTest {
       capture(scenario,"01-inicio-offline");
       selectLavender(scenario);
       capture(scenario,"02-ficha");
-      assertJs(scenario,"Object.keys(expandedMonographs).length===72 && expandedMonographs['manzanilla-alemana'].sections.length===3 && expandedMonographs['carrier-borraja'].sections.length===3 && expandedMonographs['canela-hoja'].sections.length===3 && expandedMonographs['carrier-canamo'].sections.length===3 && expandedMonographs['yuzu'].sections.length===3 && expandedMonographs['carrier-albaricoque'].sections.length===3 && document.querySelectorAll('#monograph .editorial-copy').length===3");
+      assertJs(scenario,"Object.keys(expandedMonographs).length===84 && expandedMonographs['manzanilla-alemana'].sections.length===3 && expandedMonographs['carrier-borraja'].sections.length===3 && expandedMonographs['canela-hoja'].sections.length===3 && expandedMonographs['carrier-canamo'].sections.length===3 && expandedMonographs['yuzu'].sections.length===3 && expandedMonographs['carrier-albaricoque'].sections.length===3 && expandedMonographs['sandalo'].sections.length===3 && carriers.every(c=>expandedMonographs[c.id]?.sections.length===3) && carrierLipids['carrier-avellana'].acids[0][1]===83.76 && document.querySelectorAll('#monograph .editorial-copy').length===3");
       action(scenario,"document.querySelector('#readerSection').value='monograph';document.querySelector('#readerSection').dispatchEvent(new Event('change',{bubbles:true}))");
       assertJs(scenario,"document.activeElement.id==='monograph' && document.querySelector('#evidence .editorial-copy').textContent.length>130");
       action(scenario,"document.querySelector('#monograph summary').click()");
