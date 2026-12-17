@@ -850,6 +850,9 @@ const dest = path.resolve('build/ui-previews');
 
    assert.match(await page.locator('#blendIdeas').innerText(),/Geranio.*Palmarosa.*Petitgrain.*Bergamota/s);
    await capture('34-composicion-cuatro-aceites');
+   await page.locator('#blendIdeas .blend-card').evaluate(e=>e.scrollIntoView({block:'center'}));
+   await page.waitForFunction(()=>[...document.querySelectorAll('#blendIdeas .blend-pictures img')].every(i=>i.complete&&i.naturalWidth>0));
+   await page.screenshot({path:path.join(dest,'58-mezcla-cuatro-imagenes.png')});
    await page.locator('#blendIdeas [data-idea="floral-luz-verde"]').click();
    assert.equal(await page.locator('#blendName').inputValue(),'Invernadero de flores');
    assert.equal(await page.locator('#blendForm input[name="blendOil"]:checked').count(),4);
@@ -876,7 +879,8 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.setViewportSize({width:393,height:852});
    await capture('56-editor-mezcla-selector');
-   await page.locator('#blendPickerSearch').scrollIntoViewIfNeeded();
+   await page.locator('#blendPickList').evaluate(e=>e.scrollIntoView({block:'start'}));
+   await page.waitForFunction(()=>{const img=document.querySelector('#blendPickList .blend-pick:not([hidden]) img');return img&&img.complete&&img.naturalWidth>0;});
    await page.screenshot({path:path.join(dest,'57-editor-mezcla-busqueda.png')});
 
    await page.locator('#blendForm button[type="submit"]').click();
