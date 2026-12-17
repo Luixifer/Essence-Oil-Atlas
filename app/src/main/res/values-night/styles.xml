@@ -4,8 +4,6 @@
         <item name="android:navigationBarColor">#182B21</item>
         <item name="android:windowBackground">#151E19</item>
         <item name="android:windowLightStatusBar">false</item>
-        <item name="android:windowLightNavigationBar">false</item>
         <item name="android:windowActionModeOverlay">true</item>
-        <item name="android:forceDarkAllowed">false</item>
     </style>
 </resources>
