@@ -308,6 +308,20 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('#readerSearchResults img').count(),0);
    await page.evaluate(()=>window.atlasBack());
    await page.waitForFunction(()=>!document.querySelector('#readerSearchDialog').open&&document.activeElement.hasAttribute('data-reader-search-open'));
+   // Closing dispatches a queued close event. Rapid navigation afterwards must keep the new section focused.
+   for(let attempt=0;attempt<5;attempt++){
+     const settled=await page.evaluate(async()=>{
+       const origin=document.querySelector('[data-reader-search-open]'),dialog=document.querySelector('#readerSearchDialog');
+       origin.click();
+       const closed=new Promise(resolve=>dialog.addEventListener('close',resolve,{once:true}));
+       window.atlasBack();
+       const selector=document.querySelector('#readerSection');selector.value='monograph';
+       selector.dispatchEvent(new Event('change',{bubbles:true}));
+       await closed;
+       return {open:dialog.open,active:document.activeElement.id};
+     });
+     assert.deepEqual(settled,{open:false,active:'monograph'},'Deferred dialog close stole section focus');
+   }
    assert.equal(await page.locator('#note').inputValue(),'secretoatlas349');
    await page.locator('#note').fill('');
    await page.evaluate(()=>{carrierCurrent=carriers.find(c=>c.id==='carrier-argan');go('carrier-detail');changeAppearance('theme','dark');changeAppearance('text','large')});

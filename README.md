@@ -118,3 +118,7 @@ Total editorial: 180/180 fichas, 900 apartados y 45.674 palabras originales (+38
 ## 0.1.102 · Segunda revisión de precisión editorial
 
 Revisión documental de 22 apartados de 12 fichas adicionales (lavandín, espliego, tomillo, orégano, clavo, jengibre, incienso, esclarea, argán, oliva, girasol y aguacate). Se aclara la comparación intraindividual de oliva y girasol, el estudio de elasticidad del argán, los resultados de penetración de aceites y el contexto de la investigación comercial del aguacate. Se añade documentación pertinente sobre el lavandín, toxicidad de alcanfor y eugenol, variación compositiva de esclarea y límites de las evaluaciones regulatorias. Siete fuentes nuevas. Registro en `editorial/review-202.json`, manifiesto actualizado `editorial/monographs-187.json`. En conjunto: 24 fichas y 56 apartados revisados, 180/180 fichas ampliadas, 900 apartados y 45.818 palabras originales. Sin nuevos aceites, fotos, permisos, dependencias ni recomendaciones de dosificación. Revisión profesional independiente pendiente.
+
+### Corrección de foco del lector (0.1.102)
+
+La prueba nativa de Android evidenció que el evento diferido de cierre del diálogo podía restaurar el foco al buscador después de saltar a otra sección. Se centraliza el cierre de los tres diálogos del atlas y se restaura el foco de forma síncrona; la selección de una coincidencia conserva el foco del destino. Cierre por botón, Atrás y Escape. Nuevas regresiones web y Android esperan explícitamente al evento de cierre y comprueban que no sobrescribe la navegación posterior.
