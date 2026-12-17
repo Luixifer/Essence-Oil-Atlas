@@ -14,7 +14,7 @@ diagnostics(){
   adb logcat -d -t 2000 > "$out/logcat.txt" 2>&1 || true
   adb shell dumpsys package "$pkg" > "$out/package.txt" 2>&1 || true
   adb shell getprop ro.build.version.sdk > "$out/android-api.txt" 2>&1 || true
-  for image in 01-inicio-offline 02-ficha 03-coleccion-privada 04-recreacion 05-recuperacion-renderizador 06-registros-recuperados; do
+  for image in 01-inicio-offline 02-ficha 03-coleccion-privada 04-recreacion 05-recuperacion-renderizador 06-registros-recuperados 07-portadores; do
     if adb shell run-as "$pkg" test -f "files/android-smoke/$image.png"; then
       adb exec-out run-as "$pkg" cat "files/android-smoke/$image.png" > "$out/$image.png" || true
     fi
