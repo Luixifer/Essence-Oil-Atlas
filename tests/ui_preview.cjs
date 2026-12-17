@@ -105,6 +105,33 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: editorial home, direct search, responsive list/grid, collapsible filters, persisted view and restored catalog position.');
 
+
+   // Documentation of seven already-present profiles: source context and correct evidence type.
+   const quality175=JSON.parse(await fs.readFile(path.resolve('editorial/quality-chemistry-175.json'),'utf8'));
+   for(const p of quality175.profiles){
+     await page.evaluate(id=>detail(id),p.id);
+     const panel=page.locator('#chemistry');
+     assert.ok((await panel.locator('[data-component]').count())>=2,p.id);
+     assert.equal(await panel.locator('a[href="'+p.url+'"]').count(),1,p.id);
+     assert.ok((await page.locator('#references a[href="'+p.url+'"]').count())>=1,p.id);
+     if(p.type==='quantitative-sample'){
+       assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
+       assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
+       assert.match(await panel.innerText(),/No son valores universales/);
+     }else{
+       assert.equal(await panel.locator('.chem-row').count(),0,p.id);
+       assert.match(await panel.innerText(),/Identificación cualitativa/);
+       assert.ok((await panel.innerText()).includes(p.qualitativeContext),p.id);
+     }
+     if(['bergamota','petitgrain','eucalipto'].includes(p.id)){
+       await panel.scrollIntoViewIfNeeded();
+       await page.screenshot({path:path.join(dest,'56-calidad-'+p.id+'.png')});
+     }
+   }
+   await page.evaluate(()=>detail('bergamota'));
+   assert.match(await page.locator('#precautions').innerText(),/fototóxica.*furocumarinas/);
+   await page.locator('#nav [data-go="home"]').click();
+   console.log('PASS: seven existing profiles enriched, sample provenance and qualitative sources displayed without fabricated values.');
    // Compare documented profiles without suggesting equivalence or compatibility.
    await page.locator('#main [data-go="compare"]').click();
    await page.locator('#ca').selectOption('lavanda');
