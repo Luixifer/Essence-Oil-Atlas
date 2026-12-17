@@ -1,0 +1,616 @@
+{
+  "schema": 1,
+  "version": "0.1.78",
+  "status": "integrated-editorial-draft",
+  "scope": "existing profiles only; no new oils or imagery",
+  "verifiedOn": "2026-12-17",
+  "baseline": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 47,
+    "qualitativeOnly": 91,
+    "undocumented": 12
+  },
+  "target": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 55,
+    "qualitativeOnly": 95,
+    "undocumented": 0
+  },
+  "sources": {
+    "romanChamEma2012": [
+      "EMA/HMPC (2012) · Chamaemelum nobile, flos · constituyentes de la flor",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-chamaemelum-nobile-l-all-flos_en.pdf"
+    ],
+    "myrrhHplc2025": [
+      "Natural Products and Bioprospecting (2025) · sección 2.3, HPLC-DAD",
+      "https://link.springer.com/article/10.1007/s13659-024-00492-6"
+    ],
+    "limePermadi2024": [
+      "Permadi et al. (2024), Saudi Journal of Biological Sciences 31, 103987 · tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11007538/"
+    ],
+    "yuzuPapeda2021": [
+      "Chemical Variability of Peel and Leaf Essential Oils in the Citrus Subgenus Papeda (2021), Plants 10, 1117 · tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8227882/"
+    ],
+    "niaouliChemotypes2006": [
+      "Flavour and Fragrance Journal (2006), 21, 677–682 · 133 muestras",
+      "https://onlinelibrary.wiley.com/doi/10.1002/ffj.1649/abstract"
+    ],
+    "corianderReview": [
+      "Molecules (2023), 28, 696 · tabla 2, columna Leaf",
+      "https://www.mdpi.com/1420-3049/28/2/696"
+    ],
+    "corymbiaBehiry2020": [
+      "Behiry et al. (2020), Processes 8, 275 · tabla 1",
+      "https://www.mdpi.com/2227-9717/8/3/275"
+    ],
+    "angelicaAcimovic2017": [
+      "Aćimović et al. (2017), Natural Product Communications 12, 205–206 · resumen",
+      "https://journals.sagepub.com/doi/10.1177/1934578X1701200216"
+    ],
+    "boswelliaResin2021": [
+      "Molecules (2021), 26, 366 · tabla 4, destilados de oleogomorresina",
+      "https://www.mdpi.com/1420-3049/26/2/366"
+    ],
+    "ericifoliaStudy": [
+      "Molecules (2026), 31, 3486 · tabla 2, aceite de hojas",
+      "https://www.mdpi.com/1420-3049/31/19/3486"
+    ],
+    "ericifoliaFarag2004": [
+      "Farag et al. (2004), Phytotherapy Research 18, 30–35 · resumen",
+      "https://pubmed.ncbi.nlm.nih.gov/14750197/"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "manzanilla",
+      "latin": "Chamaemelum nobile",
+      "catalogPart": "Flores",
+      "sourceKey": "romanChamEma2012",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-chamaemelum-nobile-l-all-flos_en.pdf",
+      "type": "qualitative-report",
+      "components": [
+        "Angelato de isobutilo",
+        "Isobutirato de isoamilo",
+        "Angelato de 2-metilbutilo",
+        "Tiglato de isoamilo",
+        "Angelato de isoamilo"
+      ],
+      "qualitativeContext": "El informe de evaluación de EMA describe el aceite volátil de las flores de manzanilla romana. Recoge resultados de estudios distintos; se seleccionan ésteres sin combinar sus intervalos en porcentajes de una sola muestra.",
+      "locator": "p. 4, Constituents derived from the flower / Volatile oil",
+      "evidence": "La fuente caracteriza la fracción volátil de las flores y no establece que cualquier aceite comercial sea un medicamento. Se distingue de la manzanilla alemana.",
+      "labelCheck": "Comprueba Chamaemelum nobile, flores y destilación; no confundir con Matricaria chamomilla o preparados de flores para infusión.",
+      "additionalSources": []
+    },
+    {
+      "id": "mirra",
+      "latin": "Commiphora myrrha",
+      "catalogPart": "Oleogomorresina",
+      "sourceKey": "myrrhHplc2025",
+      "url": "https://link.springer.com/article/10.1007/s13659-024-00492-6",
+      "type": "quantitative-sample",
+      "components": [
+        "Furanoeudesma-1,3-dieno",
+        "Curzereno",
+        "Isofuranodieno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.1007/s13659-024-00492-6",
+        "locator": "Sección 2.3; métodos 4.1 y 4.4",
+        "context": "Aceite comercial de oleogomorresina adquirido por los investigadores (lote 60205991 v3). Cuantificación de tres compuestos mediante HPLC-DAD, expresada en g por 100 g de aceite (% en masa), no área GC. El origen vegetal y el método de destilación no se detallan en el método. El calentamiento durante el análisis GC puede transformar isofuranodieno en curzereno.",
+        "unit": "%",
+        "values": [
+          [
+            "Furanoeudesma-1,3-dieno",
+            68.42
+          ],
+          [
+            "Curzereno",
+            18.03
+          ],
+          [
+            "Isofuranodieno",
+            7.4
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio diferencia la composición del aceite íntegro de sus fracciones y señala la transformación térmica durante GC-MS. No se trasladan los ensayos experimentales a usos domésticos ni clínicos.",
+      "labelCheck": "Comprueba Commiphora myrrha, oleogomorresina y el análisis del lote; no equipares el aceite con tintura, extracto o resina sin destilar.",
+      "additionalSources": []
+    },
+    {
+      "id": "lima",
+      "latin": "Citrus × aurantiifolia",
+      "catalogPart": "Cáscara",
+      "sourceKey": "limePermadi2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11007538/",
+      "type": "quantitative-sample",
+      "components": [
+        "Limoneno",
+        "β-pineno",
+        "β-bisaboleno",
+        "α-pineno",
+        "Terpinen-4-ol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.1016/j.sjbs.2024.103987",
+        "locator": "Tabla 1, Area (%); sección 2.2",
+        "context": "Cáscara de lima identificada como C. aurantifolia en el estudio de 2024, hidrodestilada y analizada mediante GC-MS/MS. Selección de áreas de picos: la tabla denomina al limoneno δ-limonene y asigna varios picos con nomenclatura solapada para citral; no se agrupan ni se desglosan estos últimos. No corresponde a aceite expresado.",
+        "unit": "%",
+        "values": [
+          [
+            "Limoneno",
+            29.69
+          ],
+          [
+            "β-pineno",
+            26.31
+          ],
+          [
+            "β-bisaboleno",
+            3.72
+          ],
+          [
+            "α-pineno",
+            2.91
+          ],
+          [
+            "Terpinen-4-ol",
+            1.11
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La publicación separa el aceite destilado del extracto de cáscara. No se puede extrapolar el resultado a un aceite obtenido por expresión ni evaluar fototoxicidad solo con estos componentes.",
+      "labelCheck": "Verifica Citrus × aurantiifolia y si es destilado o expresado. En especial, revisa la información de fototoxicidad del producto; no confundas con lima persa.",
+      "additionalSources": [
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "yuzu",
+      "latin": "Citrus junos",
+      "catalogPart": "Cáscara",
+      "sourceKey": "yuzuPapeda2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8227882/",
+      "type": "quantitative-sample",
+      "components": [
+        "Limoneno",
+        "γ-terpineno",
+        "β-felandreno",
+        "β-mirceno",
+        "p-cimeno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/plants10061117",
+        "locator": "Tabla 1, columna jun; métodos y nota de la tabla",
+        "context": "Cáscaras frescas de la accesión jun, ICVN 0100988, de la colección de cítricos INRAE-CIRAD en Córcega (Francia), hidrodestiladas. Porcentajes relativos publicados: limoneno y β-felandreno en columna polar, otros picos en columna apolar; no corresponden a expresión en frío.",
+        "unit": "%",
+        "values": [
+          [
+            "Limoneno",
+            79.9
+          ],
+          [
+            "γ-terpineno",
+            8.8
+          ],
+          [
+            "β-felandreno",
+            2.6
+          ],
+          [
+            "β-mirceno",
+            1.9
+          ],
+          [
+            "p-cimeno",
+            1.3
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La comparación de cáscaras y hojas muestra perfiles distintos incluso de la misma planta. La selección no demuestra efectos terapéuticos ni permite asumir equivalencia de métodos de extracción.",
+      "labelCheck": "Comprueba Citrus junos y cáscara; distingue destilación, expresión y aceite de hojas. Consulta restricciones específicas del lote.",
+      "additionalSources": [
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "niaouli",
+      "latin": "Melaleuca quinquenervia",
+      "catalogPart": "Hojas",
+      "sourceKey": "niaouliChemotypes2006",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ffj.1649/abstract",
+      "type": "qualitative-report",
+      "components": [
+        "1,8-cineol",
+        "Viridiflorol",
+        "p-cimeno",
+        "γ-terpineno",
+        "α-pineno",
+        "α-terpineol",
+        "Terpinoleno",
+        "Limoneno"
+      ],
+      "qualitativeContext": "Estudio por GC-MS de 133 muestras de aceite esencial de hojas de siete zonas de Nueva Caledonia. Identifica grupos ricos en derivados del terpineno, en 1,8-cineol o en α-pineno y viridiflorol. No se transforman intervalos de múltiples muestras en un único perfil.",
+      "locator": "Resumen, DOI 10.1002/ffj.1649",
+      "evidence": "La composición cambia con el quimiotipo. El nombre niaouli por sí solo no permite deducir el contenido de cineol ni la seguridad de uso.",
+      "labelCheck": "Comprueba Melaleuca quinquenervia, hojas y perfil del lote; no confundir con árbol del té ni cajeput.",
+      "additionalSources": []
+    },
+    {
+      "id": "cilantro-hoja",
+      "latin": "Coriandrum sativum",
+      "catalogPart": "Hojas",
+      "sourceKey": "corianderReview",
+      "url": "https://www.mdpi.com/1420-3049/28/2/696",
+      "type": "qualitative-report",
+      "components": [
+        "Decanal",
+        "(E)-2-dodecenal",
+        "1-decanol",
+        "(E)-2-tetradecenal",
+        "(E)-2-decenal",
+        "Tridecanal"
+      ],
+      "qualitativeContext": "Revisión de la química del cilantro; se extraen componentes de la columna de hoja, no de semilla. Los intervalos proceden de informes diversos y no se representan como una muestra porcentual.",
+      "locator": "Tabla 2, columna Leaf",
+      "evidence": "La revisión distingue el perfil de las hojas, con aldehídos y alcoholes alifáticos, del aceite de los frutos denominado habitualmente de semilla. No se extrapolan resultados de laboratorio a personas.",
+      "labelCheck": "Verifica Coriandrum sativum, hojas destiladas; la descripción del aceite de frutos o semilla no sirve para identificar el aceite de hoja.",
+      "additionalSources": []
+    },
+    {
+      "id": "eucalipto-limon",
+      "latin": "Corymbia citriodora",
+      "catalogPart": "Hojas",
+      "sourceKey": "corymbiaBehiry2020",
+      "url": "https://www.mdpi.com/2227-9717/8/3/275",
+      "type": "quantitative-sample",
+      "components": [
+        "Citronelal",
+        "Citronelol",
+        "Isopulegol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/pr8030275",
+        "locator": "Tabla 1; sección 2.1 y resultados 3.1.1",
+        "context": "Hojas jóvenes de Corymbia citriodora hidrodestiladas y caracterizadas por GC-MS. Se seleccionan valores del aceite esencial de hojas (tabla 1), no del fruto inmaduro ni del aceite recuperado del agua por disolvente.",
+        "unit": "%",
+        "values": [
+          [
+            "Citronelal",
+            55.31
+          ],
+          [
+            "Citronelol",
+            21.03
+          ],
+          [
+            "Isopulegol",
+            10.79
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "Se distinguen preparaciones de hojas y frutos y la recuperación posterior del agua de destilación. El aceite esencial no es un producto repelente formulado con PMD ni equivale a eucalipto globulus.",
+      "labelCheck": "Verifica Corymbia citriodora (también Eucalyptus citriodora), hojas y destilación; no confundir con un repelente formulado o con aceite de otras especies.",
+      "additionalSources": [
+        "lemonEuc"
+      ]
+    },
+    {
+      "id": "angelica-raiz",
+      "latin": "Angelica archangelica",
+      "catalogPart": "Raíz",
+      "sourceKey": "angelicaAcimovic2017",
+      "url": "https://journals.sagepub.com/doi/10.1177/1934578X1701200216",
+      "type": "qualitative-report",
+      "components": [
+        "α-pineno",
+        "δ-3-careno",
+        "β-felandreno",
+        "Limoneno"
+      ],
+      "qualitativeContext": "Raíces silvestres de Angelica archangelica del monte Ozren, Serbia, hidrodestiladas y analizadas por GC-MS. El resumen comunica juntos β-felandreno y limoneno, por lo que se listan identidades sin asignar a cada uno el porcentaje combinado.",
+      "locator": "Resumen, DOI 10.1177/1934578X1701200216",
+      "evidence": "La fuente caracteriza el aceite de raíz, no hojas o frutos. Los resultados de laboratorio no justifican tratar infecciones ni aplicar el aceite doméstico.",
+      "labelCheck": "Verifica Angelica archangelica y raíz; consulta la documentación específica de fototoxicidad del lote y no extrapoles desde otros órganos.",
+      "additionalSources": []
+    },
+    {
+      "id": "incienso-india",
+      "latin": "Boswellia serrata",
+      "catalogPart": "Oleogomorresina",
+      "sourceKey": "boswelliaResin2021",
+      "url": "https://www.mdpi.com/1420-3049/26/2/366",
+      "type": "quantitative-sample",
+      "components": [
+        "β-mirceno",
+        "α-pineno",
+        "α-tuyeno",
+        "Estragol",
+        "Limoneno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules26020366",
+        "locator": "Tabla 4, B. serrata; muestra 18, tabla 3 y método",
+        "context": "Oleogomorresina de India, muestra 18, hidrodestilada. GC-FID con normalización interna (área sin corregir). El estudio advierte que este perfil rico en mirceno es inusual frente a otros ricos en α-tuyeno.",
+        "unit": "%",
+        "values": [
+          [
+            "β-mirceno",
+            41.36
+          ],
+          [
+            "α-pineno",
+            14.71
+          ],
+          [
+            "α-tuyeno",
+            14.46
+          ],
+          [
+            "Estragol",
+            5.96
+          ],
+          [
+            "Limoneno",
+            4.63
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio diferencia el destilado de la oleogomorresina y sus ácidos boswélicos, que no se deben trasladar al perfil del aceite. El estragol figura en la muestra; la identidad no sustituye la evaluación de seguridad.",
+      "labelCheck": "Comprueba Boswellia serrata, oleogomorresina destilada y lote; no equipares con extractos de resina u otros inciensos.",
+      "additionalSources": [
+        "boswelliaCompare"
+      ]
+    },
+    {
+      "id": "incienso-frereana",
+      "latin": "Boswellia frereana",
+      "catalogPart": "Oleogomorresina",
+      "sourceKey": "boswelliaResin2021",
+      "url": "https://www.mdpi.com/1420-3049/26/2/366",
+      "type": "quantitative-sample",
+      "components": [
+        "α-tuyeno",
+        "α-pineno",
+        "p-cimeno",
+        "Sabineno",
+        "Terpinen-4-ol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules26020366",
+        "locator": "Tabla 4, B. frereana; muestra 38, tabla 3 y método",
+        "context": "Oleogomorresina de Somalia, muestra 38, hidrodestilada. Selección de áreas GC-FID sin corregir, normalizadas internamente, de una sola preparación.",
+        "unit": "%",
+        "values": [
+          [
+            "α-tuyeno",
+            37.07
+          ],
+          [
+            "α-pineno",
+            24.41
+          ],
+          [
+            "p-cimeno",
+            8.2
+          ],
+          [
+            "Sabineno",
+            4.87
+          ],
+          [
+            "Terpinen-4-ol",
+            1.73
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La publicación compara distintas especies de Boswellia. Esta preparación no representa todos los inciensos ni demuestra eficacia clínica.",
+      "labelCheck": "Comprueba Boswellia frereana y oleogomorresina; el nombre incienso no garantiza especie ni composición.",
+      "additionalSources": [
+        "boswelliaCompare"
+      ]
+    },
+    {
+      "id": "incienso-papyrifera",
+      "latin": "Boswellia papyrifera",
+      "catalogPart": "Oleogomorresina",
+      "sourceKey": "boswelliaResin2021",
+      "url": "https://www.mdpi.com/1420-3049/26/2/366",
+      "type": "quantitative-sample",
+      "components": [
+        "Acetato de octilo",
+        "1-octanol",
+        "Limoneno",
+        "α-pineno",
+        "Linalool"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules26020366",
+        "locator": "Tabla 4, B. papyrifera; muestra 15, tabla 3 y método",
+        "context": "Oleogomorresina de Etiopía, muestra 15, hidrodestilada. Selección de áreas GC-FID sin corregir. En esta muestra predomina el acetato de octilo, a diferencia de varios otros destilados del género.",
+        "unit": "%",
+        "values": [
+          [
+            "Acetato de octilo",
+            77.67
+          ],
+          [
+            "1-octanol",
+            6.96
+          ],
+          [
+            "Limoneno",
+            2.03
+          ],
+          [
+            "α-pineno",
+            1.58
+          ],
+          [
+            "Linalool",
+            1.0
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio separa aceite esencial, resina y ácidos boswélicos. No demuestra que un aceite sea intercambiable con otros inciensos ni con un extracto.",
+      "labelCheck": "Comprueba Boswellia papyrifera, oleogomorresina y destilación; verifica la procedencia y el perfil del lote.",
+      "additionalSources": [
+        "boswelliaCompare"
+      ]
+    },
+    {
+      "id": "melaleuca-ericifolia",
+      "latin": "Melaleuca ericifolia",
+      "catalogPart": "Hojas",
+      "sourceKey": "ericifoliaStudy",
+      "url": "https://www.mdpi.com/1420-3049/31/19/3486",
+      "type": "quantitative-sample",
+      "components": [
+        "1,8-cineol",
+        "Limoneno",
+        "α-terpineol",
+        "α-pineno",
+        "β-pineno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules31193486",
+        "locator": "Tabla 2, RA (%); métodos 4.2 y 4.4–4.6",
+        "context": "Hojas frescas cultivadas cerca de Guayllabamba, Quito, Ecuador, destiladas por vapor. Selección de abundancias relativas centrales (la tabla publica también desviaciones estándar). No se asigna la configuración absoluta del limoneno.",
+        "unit": "%",
+        "values": [
+          [
+            "1,8-cineol",
+            61.85
+          ],
+          [
+            "Limoneno",
+            11.23
+          ],
+          [
+            "α-terpineol",
+            7.99
+          ],
+          [
+            "α-pineno",
+            4.97
+          ],
+          [
+            "β-pineno",
+            3.71
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El artículo recoge variabilidad con muestras ricas en cineol, linalool o metileugenol. Un estudio de 2004 detectó un perfil muy distinto, rico en metileugenol. No se generaliza la composición ni la seguridad.",
+      "labelCheck": "Comprueba Melaleuca ericifolia, hojas y análisis del lote. No confundir con Melaleuca alternifolia ni inferir el quimiotipo por el nombre.",
+      "additionalSources": [
+        "ericifoliaFarag2004"
+      ]
+    }
+  ],
+  "glossaryAdditions": [
+    [
+      "Angelato de isobutilo",
+      "Éster alifático",
+      "Éster del ácido angélico y el alcohol isobutílico, descrito en flores de manzanilla romana."
+    ],
+    [
+      "Isobutirato de isoamilo",
+      "Éster alifático",
+      "Éster de ácido isobutírico y alcohol isoamílico."
+    ],
+    [
+      "Angelato de 2-metilbutilo",
+      "Éster alifático",
+      "Éster de ácido angélico y 2-metilbutanol, distinto del angelato de isoamilo."
+    ],
+    [
+      "Tiglato de isoamilo",
+      "Éster alifático",
+      "Éster del ácido tíglico; distinto del angelato correspondiente."
+    ],
+    [
+      "Angelato de isoamilo",
+      "Éster alifático",
+      "Éster del ácido angélico y alcohol isoamílico."
+    ],
+    [
+      "Furanoeudesma-1,3-dieno",
+      "Furanosesquiterpeno",
+      "Componente identificado en el aceite de mirra."
+    ],
+    [
+      "Curzereno",
+      "Furanosesquiterpeno",
+      "Componente de la mirra que también puede formarse por transformación térmica del isofuranodieno."
+    ],
+    [
+      "Isofuranodieno",
+      "Furanosesquiterpeno",
+      "Compuesto sensible al calor cuya cuantificación por análisis térmico puede resultar alterada."
+    ],
+    [
+      "Decanal",
+      "Aldehído alifático",
+      "Aldehído saturado de diez carbonos."
+    ],
+    [
+      "(E)-2-dodecenal",
+      "Aldehído alifático",
+      "Aldehído insaturado de doce carbonos, configuración E."
+    ],
+    [
+      "1-decanol",
+      "Alcohol alifático",
+      "Alcohol primario de diez carbonos."
+    ],
+    [
+      "(E)-2-tetradecenal",
+      "Aldehído alifático",
+      "Aldehído insaturado de catorce carbonos, configuración E."
+    ],
+    [
+      "(E)-2-decenal",
+      "Aldehído alifático",
+      "Aldehído insaturado de diez carbonos, configuración E."
+    ],
+    [
+      "Tridecanal",
+      "Aldehído alifático",
+      "Aldehído saturado de trece carbonos."
+    ],
+    [
+      "Isopulegol",
+      "Alcohol monoterpénico",
+      "Alcohol cíclico identificado en aceite de hojas de Corymbia citriodora."
+    ],
+    [
+      "α-tuyeno",
+      "Hidrocarburo monoterpénico",
+      "Monoterpeno bicíclico, distinto del α-pineno."
+    ],
+    [
+      "Acetato de octilo",
+      "Éster alifático",
+      "Éster del ácido acético y el 1-octanol."
+    ],
+    [
+      "1-octanol",
+      "Alcohol alifático",
+      "Alcohol primario de ocho carbonos."
+    ]
+  ],
+  "molecularIdentities": {},
+  "limitations": "Selecciones de datos publicados; no especificaciones universales. Revisión profesional botánica y seguridad pendiente. Se distinguen métodos, muestras, variación y limitaciones analíticas. No contiene recomendaciones de aplicación, ingestión o dosis."
+}

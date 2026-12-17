@@ -182,6 +182,31 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: ten conifer profiles with exact source links and correctly distinguished quantitative and qualitative presentations.');
+   const quality178=JSON.parse(await fs.readFile(path.resolve('editorial/quality-chemistry-178.json'),'utf8'));
+   assert.equal(quality178.version,'0.1.78');
+   assert.equal(quality178.profiles.length,12);
+   for(const p of quality178.profiles){
+     await page.evaluate(id=>detail(id),p.id);
+     const panel=page.locator('#chemistry');
+     assert.ok((await panel.locator('[data-component]').count())>=2,p.id);
+     assert.equal(await panel.locator('a[href="'+p.url+'"]').count(),1,p.id);
+     assert.ok((await page.locator('#references a[href="'+p.url+'"]').count())>=1,p.id);
+     if(p.type==='quantitative-sample'){
+       assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
+       assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
+       assert.match(await panel.innerText(),/No son valores universales/);
+     }else{
+       assert.equal(await panel.locator('.chem-row').count(),0,p.id);
+       assert.match(await panel.innerText(),/Identificación cualitativa/);
+       assert.ok((await panel.innerText()).includes(p.qualitativeContext),p.id);
+     }
+     if(['manzanilla','mirra','incienso-papyrifera'].includes(p.id)){
+       await panel.scrollIntoViewIfNeeded();
+       await page.screenshot({path:path.join(dest,'59-calidad-'+p.id+'.png')});
+     }
+   }
+   await page.locator('#nav [data-go="home"]').click();
+   console.log('PASS: remaining twelve chemical profiles with source-specific quantitative or qualitative presentation.');
    // Compare documented profiles without suggesting equivalence or compatibility.
    await page.locator('#main [data-go="compare"]').click();
    await page.locator('#ca').selectOption('lavanda');
