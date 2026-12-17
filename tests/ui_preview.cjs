@@ -207,6 +207,70 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: remaining twelve chemical profiles with source-specific quantitative or qualitative presentation.');
+
+   // Shared botanical reader: useful summary, accessible navigation, and exact return.
+   for(const [id,carrier] of [['rosa-damasco',false],['mirra',false],['manzanilla',false],['abeto-balsamico-corteza',false],['carrier-jojoba',true]]){
+     await page.evaluate(([id,carrier])=>{if(carrier){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else detail(id);},[id,carrier]);
+     await page.waitForFunction(()=>document.querySelector('.detail-photo')?.naturalWidth>0);
+     assert.equal(await page.locator('.reader-hero h1').count(),1);
+     assert.equal(await page.locator('.reader-action').count(),3);
+     assert.equal(await page.locator('.reader-facts dt').count(),2);
+     assert.match(await page.locator('.reader-hero .status').innerText(),/revisión profesional pendiente/);
+     assert.match(await page.locator('.reader-hero .photo-credit').innerText(),/No utilizar para identificar especies/);
+     for(const width of [320,360,393,480,768]){
+       await page.setViewportSize({width,height:852});
+       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Reader overflow '+id+' at '+width);
+       const actions=await page.locator('.reader-action').evaluateAll(nodes=>nodes.map(x=>[x.getBoundingClientRect().width,x.getBoundingClientRect().height]));
+       assert.ok(actions.every(([w,h])=>w>=44&&h>=44),id+' inadequate touch target');
+     }
+     await page.setViewportSize({width:393,height:852});
+     await capture('60-ficha-'+id);
+     const sections=await page.locator('#readerSection option').evaluateAll(nodes=>nodes.map(n=>n.value).filter(Boolean));
+     assert.equal(sections.length,carrier?7:8);
+     for(const section of sections){
+       await page.locator('#readerSection').selectOption(section);
+       assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
+       assert.equal(await page.locator('#readerSection').inputValue(),'');
+       const geometry=await page.evaluate(section=>{
+         const b=document.getElementById(section).getBoundingClientRect(),nav=document.querySelector('.reader-sticky').getBoundingClientRect(),header=document.querySelector('header').getBoundingClientRect(),bottom=document.querySelector('#nav').getBoundingClientRect();
+         return {sectionTop:b.top,sectionBottom:b.bottom,indexTop:nav.top,indexBottom:nav.bottom,headerBottom:header.bottom,bottom:bottom.top};
+       },section);
+       assert.ok(geometry.indexTop>=geometry.headerBottom-2,JSON.stringify(geometry));
+       assert.ok(geometry.sectionTop>=geometry.indexBottom-2&&geometry.sectionTop<geometry.bottom,section+' obscured '+JSON.stringify(geometry));
+     }
+     await page.locator('#readerSection').selectOption(carrier?'lipids':'chemistry');
+     if(!carrier){
+       const type=await page.locator('#chemistry .chem-profile-type').innerText();
+       assert.equal(type,await page.evaluate(id=>chemistry[id]?'Muestra cuantitativa':'Identificación cualitativa',id));
+       const hasContext=await page.evaluate(id=>Boolean(chemistrySampleContext[id]||qualitativeChemistry[id]?.context),id);
+       assert.equal(await page.locator('#chemistry .chem-provenance').count(),Number(hasContext));
+       if(hasContext)assert.ok(await page.locator('#chemistry .chem-provenance').evaluate(el=>el.getBoundingClientRect().top>el.parentElement.querySelector('[data-component]').getBoundingClientRect().top));
+     }
+     await page.screenshot({path:path.join(dest,'61-composicion-'+id+'.png')});
+     await page.locator('[data-reader-top]').click();
+     assert.equal(await page.evaluate(()=>window.scrollY),0);
+     if(carrier){
+       await page.locator('[data-compare-carrier="'+id+'"]').click();
+       assert.equal(await page.locator('#cpa').inputValue(),id);
+       await page.evaluate(id=>{carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail')},id);
+       await page.locator('.reader-action[data-jump="my-note"]').click();
+       assert.equal(await page.evaluate(()=>document.activeElement.id),'my-note');
+     }else{
+       await page.locator('#readerSection').selectOption('chemistry');
+       const component=page.locator('#chemistry [data-component]').first();
+       await component.scrollIntoViewIfNeeded();
+       const position=await page.evaluate(()=>window.scrollY);
+       const name=await component.getAttribute('data-component');
+       await component.click();
+       assert.equal(await page.evaluate(()=>screen),'chem-detail');
+       await page.locator('[data-component-back]').click();
+       assert.equal(await page.evaluate(()=>screen),'detail');
+       assert.ok(Math.abs((await page.evaluate(()=>window.scrollY))-position)<=4,'Reader position not restored '+id);
+       assert.equal(await page.evaluate(()=>document.activeElement.dataset.component),name);
+     }
+   }
+   await page.locator('#nav [data-go="home"]').click();
+   console.log('PASS: shared botanical reader, three 44px+ touch actions, section focus and sticky navigation at five widths, component return and carrier comparison.');
    // Compare documented profiles without suggesting equivalence or compatibility.
    await page.locator('#main [data-go="compare"]').click();
    await page.locator('#ca').selectOption('lavanda');
