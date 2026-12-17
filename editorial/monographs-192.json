@@ -1,0 +1,610 @@
+{
+  "edition": "0.1.92",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Séptima ampliación: seis aceites de madera y los seis portadores restantes. Bibliografía y precauciones por apartado; validación profesional pendiente. Corrección del intervalo de oleico de avellana a partir de la tabla 2.",
+  "sources": {
+    "kewAtlasCedar": [
+      "Kew POWO · identidad, distribución y conservación del cedro del Atlas",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A50881822-1/general-information"
+    ],
+    "kewLebanonCedar": [
+      "Kew POWO · identidad y conservación del cedro del Líbano",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A676705-1/general-information"
+    ],
+    "kewSandalAlbum": [
+      "Kew POWO · Santalum album, identidad y usos del duramen",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A780592-1/general-information"
+    ],
+    "sandalDerm2017": [
+      "Journal of Clinical and Aesthetic Dermatology (2017) · revisión de investigación dermatológica con Santalum album",
+      "https://pubmed.ncbi.nlm.nih.gov/29344319/"
+    ],
+    "essentialOilAllergy2022": [
+      "Contact Dermatitis (2022) · sensibilización a aceites esenciales en pacientes de dermatología",
+      "https://pubmed.ncbi.nlm.nih.gov/35417610/"
+    ],
+    "waSandalwood": [
+      "Forest Products Commission · sándalo de Australia Occidental, aprovechamiento y regeneración",
+      "https://www.wa.gov.au/organisation/forest-products-commission/sandalwood"
+    ],
+    "marulaClinical2015": [
+      "Journal of Ethnopharmacology (2015) · composición y evaluación cutánea de aceite de marula",
+      "https://pubmed.ncbi.nlm.nih.gov/26528587/"
+    ],
+    "marulaOrigin2023": [
+      "Phytochemical Analysis (2023) · caracterización por RMN y procedencia del aceite de marula",
+      "https://pubmed.ncbi.nlm.nih.gov/37515510/"
+    ],
+    "kukuiPoisons": [
+      "Queensland Poisons Information Centre · toxicidad de las semillas crudas de kukui",
+      "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/candle-nut-aleurites-moluccanus"
+    ],
+    "kukuiTrial2005": [
+      "International Journal of Dermatology (2005) · ensayo piloto de kukui frente a aceite mineral en psoriasis",
+      "https://pubmed.ncbi.nlm.nih.gov/16101874/"
+    ],
+    "sachaOxidation2014": [
+      "Grasas y Aceites (2014) · composición y evolución oxidativa del aceite de sacha inchi",
+      "https://grasasyaceites.revistas.csic.es/index.php/grasasyaceites/article/download/1477/1517?inline=1"
+    ],
+    "sachaRoasting2014": [
+      "Food Chemistry (2014) · composición y estabilidad del aceite de semillas tostadas de sacha inchi",
+      "https://pubmed.ncbi.nlm.nih.gov/24823227/"
+    ],
+    "nigellaVariability24": [
+      "Molecules (2024) · variabilidad y calidad de los aceites de semilla de Nigella sativa",
+      "https://pubmed.ncbi.nlm.nih.gov/38542995/"
+    ],
+    "nigellaDermatitis18": [
+      "JAMA Dermatology (2018) · serie de casos de dermatitis aguda grave por aceite de Nigella sativa",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6143038/"
+    ],
+    "nigellaSafetyReview": [
+      "Revisión · seguridad de Nigella sativa y distinción de componentes de la semilla",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373399/"
+    ]
+  },
+  "profiles": {
+    "cedro": {
+      "sections": [
+        {
+          "title": "Una conífera de las montañas del Atlas",
+          "body": "Cedrus atlantica pertenece a las pináceas y su distribución natural comprende zonas montañosas de Marruecos y Argelia. La ficha describe la fracción aromática que se obtiene mediante destilación de madera, no de las acículas ni de los conos. El cedro de Virginia, pese a su nombre, procede de otro género botánico.",
+          "sources": [
+            "kewAtlasCedar",
+            "cedarReview2026"
+          ]
+        },
+        {
+          "title": "Los himachalenos en una muestra de madera",
+          "body": "El análisis de madera de Enjil, en Marruecos, documenta una muestra hidrodestilada con 40,19 % de beta-himachaleno, 15,74 % de alfa-himachaleno y 10,49 % de gamma-himachaleno. La revisión de otros trabajos revela perfiles variables. Los valores visibles en el atlas pertenecen exclusivamente a esa preparación, sin incorporar datos de los aceites de hojas.",
+          "sources": [
+            "atlasWoodAilli2023",
+            "cedarReview2026"
+          ]
+        },
+        {
+          "title": "El carácter seco y amaderado",
+          "body": "Los sesquiterpenos del destilado de madera contribuyen a una faceta amaderada y persistente, diferente de los perfiles de acículas de muchas coníferas, donde pueden destacar moléculas más ligeras. En perfumería es útil comparar esta familia olfativa con otros materiales de madera, sin asumir que todos los denominados cedro tengan la misma composición.",
+          "sources": [
+            "cedarReview2026",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Estudios de composición y actividad experimental",
+        "body": "El artículo de referencia caracteriza el aceite de madera y estudia actividades biológicas bajo condiciones de laboratorio. No demuestra una acción clínica contra infecciones, caída del cabello o molestias respiratorias en personas. Para interpretar cualquier resultado debe identificarse el órgano, la especie, la preparación y la exposición que emplearon los investigadores.",
+        "sources": [
+          "atlasWoodAilli2023"
+        ]
+      },
+      "caution": {
+        "title": "Origen documentado y tolerancia",
+        "body": "Kew recoge el estado de conservación amenazado del cedro del Atlas: es una razón para exigir trazabilidad del aprovechamiento de su madera y no recolectar material silvestre. Un origen responsable tampoco valida automáticamente la seguridad de uso. Evita aplicar el destilado puro y consulta la documentación de la formulación final.",
+        "sources": [
+          "kewAtlasCedar",
+          "general",
+          "fragranceAllergy"
+        ]
+      }
+    },
+    "cedro-himalaya": {
+      "sections": [
+        {
+          "title": "Un cedro verdadero del Himalaya",
+          "body": "Cedrus deodara es un miembro de las pináceas y comparte género con los cedros del Atlas y del Líbano. El material documentado es madera, no acículas. La procedencia de la muestra de referencia es Mandi, en Himachal Pradesh, India, donde los autores recogieron astillas para caracterizar diferentes preparaciones obtenidas de ellas.",
+          "sources": [
+            "deodaraChaudhary2009",
+            "cedarReview2026"
+          ]
+        },
+        {
+          "title": "La tabla cromatográfica y su discrepancia",
+          "body": "En el destilado de madera de 2007, la tabla del estudio publicado en 2009 indica 38,8 % de beta-himachaleno y 17,1 % de alfa-himachaleno. El resumen da 38,3 % para el primero. El atlas prioriza la tabla analítica y conserva esta diferencia documentada; no mezcla los valores de un extracto por percolación.",
+          "sources": [
+            "deodaraChaudhary2009"
+          ]
+        },
+        {
+          "title": "El parentesco químico entre cedros",
+          "body": "La presencia de himachalenos en los aceites de C. deodara y C. atlantica permite reconocer similitudes químicas entre dos cedros verdaderos. En el destilado de madera del Himalaya estudiado aparecen además alfa-atlantona e himachalol. No basta con encontrar un compuesto en común para autenticar la especie o sustituir un producto por otro.",
+          "sources": [
+            "deodaraChaudhary2009",
+            "cedarReview2026"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Destilado frente a extracto de madera",
+        "body": "La investigación de 2009 compara materiales obtenidos mediante técnicas distintas a partir de madera. Esa separación es esencial para interpretar las sustancias detectadas. Un extracto con disolvente puede contener fracciones que no se recuperan por destilación; ninguna de las dos preparaciones queda clínicamente validada por el mero hecho de identificar su composición.",
+        "sources": [
+          "deodaraChaudhary2009"
+        ]
+      },
+      "caution": {
+        "title": "La documentación del lote importa",
+        "body": "Exige una identificación precisa de la madera, el proceso de extracción y la procedencia comercial. El parecido de olor con el cedro del Atlas o Virginia no permite atribuirle el mismo perfil de tolerancia. No se debe ingerir el aceite esencial ni aplicarlo sin una evaluación específica del producto final.",
+        "sources": [
+          "cedarReview2026",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "cedro-libano": {
+      "sections": [
+        {
+          "title": "Del árbol mediterráneo a la madera aromática",
+          "body": "Cedrus libani pertenece a las pináceas y es una especie diferenciada en la flora del Mediterráneo oriental. La ficha corresponde al aceite de madera, un material distinto de las hojas y los conos. Los extractos de esos órganos pueden recuperar otras sustancias y no deben presentarse como si fueran el mismo aceite.",
+          "sources": [
+            "kewLebanonCedar",
+            "libaniWood2007"
+          ]
+        },
+        {
+          "title": "La variabilidad dentro de Cedrus",
+          "body": "La revisión de aceites de madera recoge muestras de cedro del Líbano procedentes de Turquía y Líbano con distintos equilibrios de himachalenos y otras moléculas como himachalol y alfa-atlantona. El atlas identifica estos compuestos cualitativamente. No combina los porcentajes de diferentes muestras, porque el resultado no correspondería a un material real.",
+          "sources": [
+            "cedarReview2026"
+          ]
+        },
+        {
+          "title": "Una familia aromática con identidad propia",
+          "body": "En la comparación de maderas aromáticas, este cedro comparte algunos sesquiterpenos con C. atlantica y C. deodara, pero su equilibrio depende de la muestra. Las notas amaderadas y balsámicas ayudan a describir la percepción del destilado; su olor no constituye una identificación botánica ni acredita de qué región se ha obtenido.",
+          "sources": [
+            "cedarReview2026",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué estudia el artículo de 2007",
+        "body": "El trabajo fitoquímico de referencia estudia el aceite de madera y también extractos etanólicos de hojas y conos. Los ensayos de actividad realizados con productos concretos bajo condiciones controladas no demuestran eficacia clínica del aceite de madera. Su lectura exige distinguir órgano y método, especialmente antes de interpretar una actividad experimental.",
+        "sources": [
+          "libaniWood2007"
+        ]
+      },
+      "caution": {
+        "title": "Un árbol cuya conservación debe respetarse",
+        "body": "La base botánica de Kew recoge la clasificación vulnerable de Cedrus libani. El valor cultural y aromático de su madera no justifica la recolección de poblaciones silvestres; conviene exigir procedencia documentada y autorizada. Mantén asimismo las precauciones de cualquier mezcla concentrada de fragancias, independientemente de su origen natural o cultivado.",
+        "sources": [
+          "kewLebanonCedar",
+          "general",
+          "fragranceAllergy"
+        ]
+      }
+    },
+    "cedro-virginia": {
+      "sections": [
+        {
+          "title": "Un enebro que se llama cedro",
+          "body": "El llamado cedro rojo oriental, Juniperus virginiana, pertenece a las cupresáceas, no a las pináceas del género Cedrus. Su área natural comprende amplias regiones del este de Estados Unidos. El aceite aromático de esta ficha procede de la madera; no es el aceite de baya del enebro común ni un destilado de hojas.",
+          "sources": [
+            "cedarReview2026"
+          ]
+        },
+        {
+          "title": "Cedrenos, tujopseno y cedrol",
+          "body": "Una revisión de 2026 incluye los análisis de 56 aceites comerciales de madera de J. virginiana y otros trabajos sobre muestras individuales. Destacan alfa-cedreno, beta-cedreno, cis-tujopseno y cedrol, con variación en otros componentes como widdrol. El atlas conserva su identificación cualitativa y no convierte una media de muestras comerciales en especificación universal.",
+          "sources": [
+            "cedarReview2026"
+          ]
+        },
+        {
+          "title": "Por qué se diferencia del cedro del Atlas",
+          "body": "El cedro de Virginia comparte una impresión amaderada seca con algunos destilados de Cedrus, pero su composición característica se organiza alrededor de otros sesquiterpenos. La comparación separa familias botánicas y perfiles químicos; un material de esta especie no debe identificarse por el nombre genérico cedro ni por su semejanza de perfume.",
+          "sources": [
+            "cedarReview2026",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Datos analíticos, no efectos terapéuticos",
+        "body": "La revisión citada reúne información de aceites de madera de numerosas especies denominadas cedro y permite comprender sus diferencias. No es una evaluación clínica de un tratamiento con aceite de Virginia. Las propiedades estudiadas para un cedro de Texas, del Atlas o incluso para un extracto de madera no se trasladan automáticamente.",
+        "sources": [
+          "cedarReview2026"
+        ]
+      },
+      "caution": {
+        "title": "Evitar confusiones comerciales",
+        "body": "La presencia de cedrol y cedrenos en distintas especies de enebro no basta para comprobar la identidad de un aceite sin información adicional. Verifica el nombre botánico, el órgano y el análisis del lote. Un destilado de madera no es un remedio doméstico ni debe utilizarse puro sobre la piel.",
+        "sources": [
+          "cedarReview2026",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "sandalo": {
+      "sections": [
+        {
+          "title": "La madera aromática interior",
+          "body": "Santalum album pertenece a las santaláceas y proporciona el aceite de sándalo de la India a partir del duramen, la región interior de la madera. El nombre comercial no significa que el árbol se haya cultivado necesariamente en India. Se trata de una especie distinta del sándalo australiano Santalum spicatum.",
+          "sources": [
+            "kewSandalAlbum",
+            "sandalwoodMoniodis2015Botany"
+          ]
+        },
+        {
+          "title": "Los santaloles como rasgo químico",
+          "body": "La literatura sobre el aceite de duramen de S. album identifica alfa-santalol y beta-santalol entre los componentes de interés. Son alcoholes sesquiterpénicos, importantes en la descripción de este material aromático. El atlas mantiene la identificación cualitativa; no establece una proporción universal ni utiliza la presencia de santaloles como única prueba de autenticidad.",
+          "sources": [
+            "fragrance2021",
+            "sandalDerm2017"
+          ]
+        },
+        {
+          "title": "Un fondo amaderado de larga presencia",
+          "body": "El sándalo se caracteriza sensorialmente por facetas amaderadas, suaves y dulces. Sus componentes de menor volatilidad que muchos monoterpenos explican su interés como material de fondo en perfumería. Una nota persistente no acredita que el aceite sea puro o que un producto perfumado contenga exclusivamente destilado natural de Santalum album.",
+          "sources": [
+            "fragrance2021",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Investigación dermatológica y conflictos de interés",
+        "body": "Una revisión de 2017 describe investigaciones dermatológicas de preparados de aceite de S. album, incluidas formulaciones específicas en desarrollo. Uno de sus autores declara vinculación empresarial con productos de sándalo. Estos datos requieren evaluación crítica y no establecen que aplicar aceite esencial sin formular trate eccema, acné u otras alteraciones de la piel.",
+        "sources": [
+          "sandalDerm2017"
+        ]
+      },
+      "caution": {
+        "title": "La suavidad del aroma no evita alergias",
+        "body": "Un estudio retrospectivo de pacientes de dermatología recoge pruebas epicutáneas positivas a aceite de sándalo entre otras fragancias; esa población no representa a todos los consumidores. No utilices el aroma agradable como prueba de tolerancia. Comprueba el origen de la madera, los ingredientes y la formulación; no recolectes árboles silvestres.",
+        "sources": [
+          "essentialOilAllergy2022",
+          "kewSandalAlbum",
+          "general"
+        ]
+      }
+    },
+    "sandalo-australiano": {
+      "sections": [
+        {
+          "title": "Un árbol hemiparásito de crecimiento lento",
+          "body": "Santalum spicatum es un sándalo de Australia Occidental; obtiene parte de sus recursos de otras plantas a través de sus raíces. La ficha se refiere al duramen, cuya fracción aromática puede recuperarse mediante destilación por vapor. Distinguir su especie es importante frente a S. album y otros materiales vendidos con nombres semejantes.",
+          "sources": [
+            "waSandalwood",
+            "sandalwoodSaxena2021",
+            "sandalwoodMoniodis2015Botany"
+          ]
+        },
+        {
+          "title": "Santaloles y farnesol",
+          "body": "Las investigaciones de biosíntesis de sesquiterpenos de S. spicatum identifican alfa-santalol, beta-santalol y (E,E)-farnesol como componentes relevantes en el duramen. Los perfiles naturales son variables. La ficha no traslada cifras de un estudio de destilación de 2021 donde la nomenclatura requiere aclaración, ni adopta los porcentajes típicos del sándalo de la India.",
+          "sources": [
+            "sandalwoodMoniodis2015",
+            "sandalwoodSaxena2021"
+          ]
+        },
+        {
+          "title": "Una madera con otro equilibrio olfativo",
+          "body": "El sándalo australiano puede compartir facetas cálidas y amaderadas con S. album mientras difieren sus proporciones de alcoholes terpénicos. Comparar ambos materiales por sus nombres científicos y análisis permite comprender esas similitudes y diferencias. Una sustitución en perfumería debe considerar el conjunto de la formulación y no solo la familia aromática.",
+          "sources": [
+            "sandalwoodMoniodis2015",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "De la biosíntesis a la identificación",
+        "body": "El estudio de 2015 investiga genes y enzimas implicados en la producción de terpenoides del duramen. Es información sobre los mecanismos biológicos de la planta, no un ensayo clínico del aceite en personas. Las conclusiones de investigaciones dermatológicas con S. album tampoco autorizan trasladar sus aplicaciones o su seguridad a S. spicatum.",
+        "sources": [
+          "sandalwoodMoniodis2015",
+          "sandalDerm2017"
+        ]
+      },
+      "caution": {
+        "title": "Conservación y aprovechamiento trazable",
+        "body": "Australia Occidental dispone de sistemas de gestión del aprovechamiento y regeneración del sándalo, y Kew recoge su situación vulnerable. Exige origen documentado; no recolectes árboles silvestres. El farnesol y otros componentes de fragancia también merecen evaluación de sensibilización. Respeta las restricciones del producto y evita el uso de aceite esencial puro.",
+        "sources": [
+          "waSandalwood",
+          "sandalwoodMoniodis2015Botany",
+          "sccsFragrance2012",
+          "general"
+        ]
+      }
+    },
+    "carrier-marula": {
+      "sections": [
+        {
+          "title": "Una grasa de origen africano",
+          "body": "Sclerocarya birrea es el árbol de marula, de cuya semilla se obtiene una grasa vegetal. La ficha corresponde a ese aceite y no a la pulpa de su fruto. Una investigación de aceites de distinta procedencia utiliza técnicas de resonancia magnética nuclear para caracterizar diferencias y estudiar su origen geográfico.",
+          "sources": [
+            "marulaOrigin2023",
+            "skinOils"
+          ]
+        },
+        {
+          "title": "Oleico predominante en la fracción grasa",
+          "body": "La revisión de referencia recoge intervalos orientativos de 65–78 % de ácido oleico y 4–9 % de linoleico. En un estudio cutáneo se analizó otra muestra con 69 % de oleico y cantidades relevantes de palmítico. Las diferencias recuerdan que cada cifra debe interpretarse según su fuente y no como requisito de todos los lotes.",
+          "sources": [
+            "skinOils",
+            "marulaClinical2015"
+          ]
+        },
+        {
+          "title": "Interés cosmético y composición",
+          "body": "El predominio de oleico distingue este material de otros portadores más ricos en linoleico o alfa-linolénico. Los estudios geográficos examinan variaciones usando perfiles químicos detallados. Para evaluar el comportamiento de un cosmético, no basta con el reparto de dos ácidos grasos: la extracción, el refinado y el estado del aceite también influyen.",
+          "sources": [
+            "marulaOrigin2023",
+            "lipidOxidation",
+            "skinOils"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un estudio cutáneo con alcance limitado",
+        "body": "Un estudio de marula evaluó tolerancia y parámetros instrumentales de hidratación y función de barrera en pequeñas muestras de voluntarias adultas. Los resultados favorables corresponden al aceite probado y a sus condiciones experimentales. No acreditan una eficacia terapéutica frente a dermatitis ni garantizan tolerancia en niños, personas alérgicas o piel lesionada.",
+        "sources": [
+          "marulaClinical2015"
+        ]
+      },
+      "caution": {
+        "title": "La tolerancia debe evaluarse por producto",
+        "body": "La ausencia de irritación observada en ese estudio no excluye reacciones en otras poblaciones ni con otras formulaciones. Comprueba el destino cosmético del aceite y la documentación sobre ingredientes. Si tienes alergias conocidas, consulta al profesional sanitario antes de probar una grasa de semilla relacionada; respeta las indicaciones de conservación del fabricante.",
+        "sources": [
+          "marulaClinical2015",
+          "plantOilAllergyUK",
+          "lipidOxidation"
+        ]
+      }
+    },
+    "carrier-kukui": {
+      "sections": [
+        {
+          "title": "La semilla del árbol de las candelas",
+          "body": "Aleurites moluccanus proporciona el aceite fijo de semilla conocido como kukui. Es un material diferente de las semillas crudas, que no deben consumirse, y de un extracto de la planta completa. El nombre común de la semilla también aparece en productos comerciales de naturaleza diversa, por lo que la identificación precisa es relevante.",
+          "sources": [
+            "kukuiPoisons",
+            "skinOils"
+          ]
+        },
+        {
+          "title": "Una grasa de composición variable",
+          "body": "La revisión que emplea el atlas recoge 40–51 % de linoleico y un intervalo amplio de 15–48 % de oleico en el aceite de kukui. Estos datos sintetizan perfiles de la literatura y no forman una muestra única sumando extremos. Otros ácidos grasos también contribuyen a las propiedades y estabilidad del material.",
+          "sources": [
+            "skinOils"
+          ]
+        },
+        {
+          "title": "Poliinsaturación y conservación",
+          "body": "Los ácidos grasos poliinsaturados presentan susceptibilidad al deterioro oxidativo. La calidad del aceite de kukui depende del producto, su envase, las condiciones de almacenamiento y el procesamiento. La denominación natural o tradicional no certifica el estado de un lote. Para contrastar portadores conviene separar composición, frescura y seguridad de la formulación.",
+          "sources": [
+            "skinOils",
+            "lipidOxidation"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué encontró el ensayo de psoriasis",
+        "body": "Un ensayo piloto aleatorizado de 2005 comparó kukui con aceite mineral en adultos con psoriasis leve estable. Entre los 24 participantes que completaron el estudio no encontró diferencias significativas entre grupos. La muestra era pequeña, pero sus resultados no justifican presentar el kukui como un tratamiento demostrado ni sustituir la atención médica.",
+        "sources": [
+          "kukuiTrial2005"
+        ]
+      },
+      "caution": {
+        "title": "Precaución especial con semillas crudas",
+        "body": "El centro toxicológico de Queensland advierte de que ingerir semillas crudas de Aleurites moluccanus puede provocar síntomas digestivos intensos. No utilices semillas o preparados caseros como sustitutos de un ingrediente cosmético. Tampoco ingieras el portador de destino cutáneo; consulta la identificación, restricciones y calidad del producto comercial antes de su empleo.",
+        "sources": [
+          "kukuiPoisons",
+          "plantOilAllergyUK"
+        ]
+      }
+    },
+    "carrier-sacha-inchi": {
+      "sections": [
+        {
+          "title": "La semilla de una planta oleaginosa",
+          "body": "Plukenetia volubilis pertenece a las euforbiáceas y se cultiva por sus semillas ricas en grasas. El aceite de sacha inchi de esta ficha se extrae de ellas y no equivale a la semilla entera o a sus extractos proteicos. Los análisis de diferentes cultivos permiten estudiar la variabilidad entre productos.",
+          "sources": [
+            "sachaOxidation2014",
+            "skinOils"
+          ]
+        },
+        {
+          "title": "Alfa-linolénico y linoleico",
+          "body": "La revisión del atlas describe 42,3 % de alfa-linolénico y 39,5 % de linoleico como valores orientativos publicados. Un trabajo independiente sobre una muestra de Xishuangbanna, China, encontró 43,5 % y 39,6 %, respectivamente. No se mezclan las dos fuentes. Ambos poliinsaturados se distinguen por pertenecer a familias de ácidos grasos diferentes.",
+          "sources": [
+            "skinOils",
+            "sachaOxidation2014"
+          ]
+        },
+        {
+          "title": "El efecto del procesado",
+          "body": "Los trabajos de composición y oxidación de sacha inchi incluyen estudios con semillas tostadas y muestras de diferente procedencia. Los antioxidantes naturales y las condiciones de extracción influyen en la estabilidad de la grasa. El elevado contenido de poliinsaturados requiere considerar el almacenamiento; no garantiza una fecha de conservación determinada para todos los aceites.",
+          "sources": [
+            "sachaRoasting2014",
+            "sachaOxidation2014",
+            "lipidOxidation"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "No extrapolar estudios alimentarios a la piel",
+        "body": "La caracterización de ácidos grasos y las investigaciones de estabilidad aportan información sobre la calidad de la grasa. Los estudios nutricionales de sacha inchi o mezclas de aceites no acreditan por sí mismos que la aplicación cutánea trate una enfermedad. El uso cosmético requiere evaluar la formulación y sus condiciones particulares.",
+        "sources": [
+          "sachaOxidation2014",
+          "sachaRoasting2014",
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Producto declarado y protección del aceite",
+        "body": "Revisa fecha, envase y conservación según el fabricante, especialmente en un aceite rico en ácidos grasos insaturados. No confíes exclusivamente en el color o el olor para determinar su estado. Si existe alergia alimentaria, la composición grasa no permite excluir proteínas residuales; evita experimentar y consulta a un especialista antes de usarlo.",
+        "sources": [
+          "lipidOxidation",
+          "plantOilAllergyUK"
+        ]
+      }
+    },
+    "carrier-comino-negro": {
+      "sections": [
+        {
+          "title": "Nigella no es comino común",
+          "body": "Nigella sativa pertenece a las ranunculáceas y es distinta de Cuminum cyminum, el comino de las apiáceas. La ficha representa el aceite fijo extraído de sus semillas, compuesto principalmente por grasas. La semilla también contiene sustancias volátiles que pueden obtenerse en otras preparaciones; no deben confundirse aceite vegetal y aceite esencial.",
+          "sources": [
+            "nigellaVariability24",
+            "nigellaSafetyReview"
+          ]
+        },
+        {
+          "title": "Una muestra rica en linoleico",
+          "body": "La tabla de aceites de semillas publicada en 2025 identifica en su muestra de comino negro 59,28 % de ácido linoleico y 0,26 % de alfa-linolénico. El atlas conserva esos valores de la fracción grasa. No describen la proporción de timoquinona, que requiere otros datos analíticos y puede variar entre productos.",
+          "sources": [
+            "seedOils2025",
+            "nigellaVariability24"
+          ]
+        },
+        {
+          "title": "La timoquinona no es un ácido graso",
+          "body": "La literatura de Nigella estudia timoquinona y otros componentes junto con las grasas de la semilla. Una revisión de muestras comerciales destaca diferencias en composición y calidad. Eso impide deducir la concentración de componentes a partir del nombre del aceite o de su porcentaje de linoleico; interesa una documentación analítica más completa.",
+          "sources": [
+            "nigellaVariability24",
+            "nigellaSafetyReview"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Investigación de sustancias y productos distintos",
+        "body": "Los resultados de estudios de timoquinona aislada, semillas, extractos y aceites deben mantenerse separados. La variabilidad de la composición limita la extrapolación entre preparaciones. Una actividad experimental no demuestra que aplicar aceite de semilla trate dermatitis, infecciones u otras enfermedades; cada producto requiere una evaluación apropiada a su vía de uso.",
+        "sources": [
+          "nigellaVariability24",
+          "nigellaSafetyReview"
+        ]
+      },
+      "caution": {
+        "title": "Dermatitis de contacto descrita en personas",
+        "body": "Una publicación clínica de 2018 recoge tres casos de dermatitis aguda grave tras exposición cutánea a aceite de Nigella sativa. Una serie de casos no establece su frecuencia poblacional, pero evidencia un riesgo que no debe ignorarse. No experimentes con aplicaciones caseras; si aparece una reacción intensa, busca atención sanitaria.",
+        "sources": [
+          "nigellaDermatitis18",
+          "nigellaSafetyReview"
+        ]
+      }
+    },
+    "carrier-macadamia": {
+      "sections": [
+        {
+          "title": "Una grasa de las semillas de macadamia",
+          "body": "Macadamia integrifolia pertenece a las proteáceas. El aceite procede de la semilla y su composición depende del cultivar y del procesamiento. En el comercio también pueden existir variedades híbridas y aceites de otras especies; el nombre genérico macadamia no garantiza exactamente el mismo perfil que las muestras analizadas en una investigación.",
+          "sources": [
+            "macadamia2021"
+          ]
+        },
+        {
+          "title": "Oleico y palmitoleico en quince cultivares",
+          "body": "El estudio de quince cultivares de China documenta intervalos de 61,74–66,47 % de oleico y 13,22–17,63 % de palmitoleico. Este último es un ácido graso monoinsaturado distinto del palmítico, que es saturado. Los intervalos del atlas reflejan los cultivares examinados, no toda la producción de aceite de macadamia.",
+          "sources": [
+            "macadamia2021"
+          ]
+        },
+        {
+          "title": "El papel de la fracción minoritaria",
+          "body": "El trabajo analizó también formas de triglicéridos y componentes minoritarios, incluidos escualeno y tocotrienoles relacionados con el perfil oxidativo. Los cultivares presentaron diferencias. Por eso el alto porcentaje de monoinsaturados no basta para comprender las propiedades del ingrediente o predecir su estabilidad cosmética, que también depende del proceso y la conservación.",
+          "sources": [
+            "macadamia2021",
+            "lipidOxidation"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Comparar composición no equivale a regenerar piel",
+        "body": "Los análisis de grasas y las pruebas de capacidad antioxidante de cultivares aportan criterios de caracterización del material. La presencia de palmitoleico no demuestra por sí misma que la aplicación de aceite de macadamia regenere tejido, trate heridas o combata una enfermedad cutánea. Estas aplicaciones precisan evidencia del preparado final.",
+        "sources": [
+          "macadamia2021",
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Alergia y proteínas residuales",
+        "body": "Los procesos de obtención y refinado de aceites de frutos secos pueden modificar la fracción proteica; su tolerancia no se deduce de los ácidos grasos. Si existe alergia a macadamia o a otros frutos secos, verifica los ingredientes con un especialista antes de usarlo. Los aceites cosméticos no se destinan al consumo.",
+        "sources": [
+          "plantOilAllergyUK",
+          "nutOilAllergy"
+        ]
+      }
+    },
+    "carrier-avellana": {
+      "sections": [
+        {
+          "title": "La semilla del avellano",
+          "body": "El aceite de avellana procede de las semillas de Corylus avellana, no de una fragancia que reproduce su olor ni de un extracto de las hojas. El prensado y las etapas posteriores de refinado dan lugar a productos de distintas características. Por ello conviene identificar el proceso de la grasa que se compara.",
+          "sources": [
+            "hazelnut2020",
+            "plantLipids"
+          ]
+        },
+        {
+          "title": "La composición según la tabla de refinado",
+          "body": "La tabla 2 del estudio de 2020 presenta 83,76–84,68 % de oleico y 6,79–8,56 % de linoleico en las muestras de diferentes etapas. El texto describe un mínimo de oleico de 84,08 %, pero la columna de blanqueado indica 83,76 %. El atlas prioriza la tabla y documenta la discrepancia.",
+          "sources": [
+            "hazelnut2020"
+          ]
+        },
+        {
+          "title": "Qué modifica el refinado industrial",
+          "body": "El estudio compara aceite crudo con muestras de neutralización, blanqueado, winterización y desodorización. La fracción grasa mantiene predominio de oleico, mientras que otros parámetros fisicoquímicos y esteroles pueden variar a lo largo del proceso. Una medida de composición aislada no demuestra que un aceite sea refinado o que carezca de impurezas.",
+          "sources": [
+            "hazelnut2020"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "La calidad analítica no es una indicación médica",
+        "body": "La investigación de etapas industriales ayuda a interpretar cambios en la grasa destinada a diferentes productos. No constituye un ensayo de eficacia de su aplicación cutánea. La proporción de oleico y la caracterización de esteroles no prueban una acción terapéutica del aceite de avellana ni garantizan un efecto cosmético concreto.",
+        "sources": [
+          "hazelnut2020",
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Especial precaución ante alergia a avellanas",
+        "body": "Un aceite no refinado puede conservar proteínas responsables de reacciones alérgicas. Incluso con refinado, no se puede certificar la ausencia de alérgenos leyendo una tabla de ácidos grasos. Si tienes alergia conocida, consulta a un especialista y verifica los ingredientes del producto específico; no hagas una prueba doméstica de tolerancia.",
+        "sources": [
+          "plantOilAllergyUK",
+          "nutOilAllergy"
+        ]
+      }
+    }
+  },
+  "corrections": [
+    {
+      "id": "carrier-avellana",
+      "field": "carrierLipids.acids[Oleico]",
+      "previous": [
+        84.08,
+        84.68
+      ],
+      "corrected": [
+        83.76,
+        84.68
+      ],
+      "source": "hazelnut2020",
+      "reason": "Tabla 2, columna Bleached: 83,76 %. El texto omite este valor en su intervalo. Se priorizan las medias tabuladas."
+    }
+  ]
+}
