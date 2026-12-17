@@ -1409,7 +1409,7 @@ const dest = path.resolve('build/ui-previews');
    await editorialPage.locator('#nav [data-go="library"]').click();
    await editorialPage.locator('#catalogFiltersToggle').click();
    await editorialPage.locator('#catalogFilter').selectOption('monograph');
-   assert.equal(await editorialPage.locator('#results .catalog-card').count(),78);
+   assert.equal(await editorialPage.locator('#results .catalog-card').count(),90);
    await editorialPage.locator('[data-go="carriers"]').click();
    await editorialPage.locator('#carrierFiltersToggle').click();
    await editorialPage.locator('#carrierFilter').selectOption('monograph');
@@ -1439,7 +1439,7 @@ const dest = path.resolve('build/ui-previews');
        for(const url of hrefs)assert.ok(await editorialPage.locator('#references a[href="'+url+'"]').count());
        await item.locator('summary').click();
      }
-     if(['lavanda','carrier-jojoba','lavandin','carrier-argan','neroli','carrier-karite','manzanilla-alemana','carrier-borraja','canela-hoja','carrier-canamo','yuzu','carrier-albaricoque','sandalo','carrier-avellana','mirra','incienso-papyrifera','hinojo','angelica-raiz','macis'].includes(id)){
+     if(['lavanda','carrier-jojoba','lavandin','carrier-argan','neroli','carrier-karite','manzanilla-alemana','carrier-borraja','canela-hoja','carrier-canamo','yuzu','carrier-albaricoque','sandalo','carrier-avellana','mirra','incienso-papyrifera','hinojo','angelica-raiz','macis','cipres','picea-negra','pino-mugo'].includes(id)){
        for(const width of [320,360,393,480,768]){
          await editorialPage.setViewportSize({width,height:852});
          assert.ok(await editorialPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Monograph overflow '+id+' '+width);
@@ -1458,12 +1458,12 @@ const dest = path.resolve('build/ui-previews');
        }
      }
    }
-   await editorialPage.evaluate(()=>detail('enebro'));
+   await editorialPage.evaluate(()=>detail('ravintsara'));
    assert.equal(await editorialPage.locator('#monograph').count(),0);
    assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),0);
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
-   console.log('PASS: 108 extended monographs, 540 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
+   console.log('PASS: 120 extended monographs, 600 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

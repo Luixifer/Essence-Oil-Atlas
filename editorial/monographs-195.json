@@ -1,0 +1,516 @@
+{
+  "edition": "0.1.95",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Décima ampliación de doce esenciales existentes de las familias Pinaceae y Cupressaceae. Bibliografía y precauciones por apartado; validación profesional pendiente. Sin modificaciones de mediciones ni imágenes.",
+  "sources": {
+    "spruceNeedlePreparation1989": [
+      "Hachey, Collin y Simard (1989) · preparación de acículas y ramillas de Picea mariana",
+      "https://doi.org/10.1080/02773818908050285"
+    ],
+    "mugoComparative2017": [
+      "Estudio de tres especies de Pinus (2017) · composición de acículas, ramillas y conos",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6130611/"
+    ]
+  },
+  "profiles": {
+    "cipres": {
+      "sections": [
+        {
+          "title": "Las hojas del ciprés mediterráneo",
+          "body": "Cupressus sempervirens pertenece a las cupresáceas, no a las pináceas. Su silueta estrecha, frecuente en los paisajes mediterráneos, no identifica por sí sola el material empleado en una destilación. Esta ficha corresponde al aceite de hojas y ramillas; una muestra obtenida de conos o de madera no debe presentarse bajo la misma caracterización química.",
+          "sources": [
+            "cypress2023"
+          ]
+        },
+        {
+          "title": "Una muestra comercial bien identificada",
+          "body": "Galovičová y colaboradores describieron en 2023 un destilado de hojas comercializado en Eslovaquia. En esa muestra, el alfa-pineno representó el 40,5 % y el delta-3-careno el 24,4 %. Estos resultados caracterizan el aceite analizado, no certifican el origen geográfico de todos los cipreses ni definen un intervalo comercial obligatorio.",
+          "sources": [
+            "cypress2023"
+          ]
+        },
+        {
+          "title": "Leer el perfil aromático",
+          "body": "La abundancia de hidrocarburos monoterpénicos ayuda a interpretar su impresión olfativa verde, seca y resinosa. También se identifican constituyentes minoritarios, como cedrol. Un perfil dominado por pinenos no es exclusivo de este ciprés: varios géneros de coníferas presentan moléculas compartidas, por lo que un único pico no demuestra identidad.",
+          "sources": [
+            "cypress2023",
+            "conifers2022"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Actividad experimental, no indicación clínica",
+        "body": "El trabajo de 2023 contiene ensayos en cultivos celulares, microorganismos y modelos químicos. Cada sistema responde a condiciones particulares. La investigación no demuestra que este aceite mejore la circulación, trate varices o prevenga infecciones en personas. Una descripción botánica o aromática no autoriza convertir esos ensayos en recomendaciones sanitarias.",
+        "sources": [
+          "cypress2023"
+        ]
+      },
+      "caution": {
+        "title": "Identidad y exposición prudente",
+        "body": "Comprueba el nombre científico y el órgano en la etiqueta antes de compararlo con otros cipreses. Evita la aplicación sin formular, la ingestión y el contacto con ojos y mucosas. El deterioro de los terpenos por exposición al aire puede alterar el riesgo de sensibilización; conserva el envase bien cerrado y fuera del alcance infantil.",
+        "sources": [
+          "general",
+          "sccsFragrance2012"
+        ]
+      }
+    },
+    "enebro": {
+      "sections": [
+        {
+          "title": "Gálbulos, no bayas botánicas",
+          "body": "Juniperus communis tiene pequeñas estructuras reproductoras carnosas de aspecto similar a una baya. Son conos modificados llamados gálbulos. En el informe europeo que sirve de referencia, el aceite corresponde a gálbulos maduros no fermentados tratados mediante destilación con vapor. Es importante diferenciarlo de las materias aromáticas obtenidas de ramas o madera.",
+          "sources": [
+            "emaJuniperReport2010"
+          ]
+        },
+        {
+          "title": "Variabilidad reconocida en el informe europeo",
+          "body": "La evaluación de la EMA describe varios hidrocarburos monoterpénicos, entre ellos alfa-pineno, mirceno y sabineno, con intervalos amplios en las fuentes que examina. Esos intervalos no deben combinarse como si pertenecieran a una muestra única. Tampoco una concentración elevada de un componente basta para asegurar la autenticidad del aceite.",
+          "sources": [
+            "emaJuniperReport2010"
+          ]
+        },
+        {
+          "title": "Comparar alimento y destilado",
+          "body": "El carácter seco, conífero y especiado del enebro explica su interés olfativo, pero el destilado no equivale a los gálbulos utilizados en gastronomía. La concentración de volátiles y el modo de exposición son diferentes. Incluso dentro del género Juniperus, la identidad de la especie y la parte recolectada pueden cambiar el producto final.",
+          "sources": [
+            "emaJuniperReport2010",
+            "general"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué significa uso tradicional",
+        "body": "La documentación de la EMA examina preparaciones medicinales y antecedentes de uso tradicional. Una monografía de esta clase no equivale a un ensayo clínico que demuestre la eficacia del aceite comercial para cualquier finalidad. Las condiciones de empleo que figuran en preparados medicinales evaluados no son recetas de aromaterapia doméstica.",
+        "sources": [
+          "emaJuniperReport2010",
+          "emaJuniper"
+        ]
+      },
+      "caution": {
+        "title": "No confundir especies de enebro",
+        "body": "La miera de enebro y el aceite de gálbulos de Juniperus communis tienen identidades diferentes. No sustituyas uno por otro ni uses el destilado como bebida o como supuesto tratamiento renal. Evita las exposiciones concentradas y consulta a un profesional si existe una condición de salud que pueda modificar el riesgo.",
+        "sources": [
+          "emaJuniperReport2010",
+          "general"
+        ]
+      }
+    },
+    "pino-silvestre": {
+      "sections": [
+        {
+          "title": "Una conífera de acículas",
+          "body": "Pinus sylvestris es una pinácea y proporciona materias aromáticas a partir de sus tejidos verdes. El nombre pino por sí solo resulta insuficiente porque el género incluye muchas especies. Nuestro perfil se refiere a ramillas con acículas; los datos obtenidos exclusivamente de las acículas se identifican como tales para evitar atribuirlos al árbol entero.",
+          "sources": [
+            "pineNeedles2026",
+            "conifers2022"
+          ]
+        },
+        {
+          "title": "De los Cárpatos al cromatograma",
+          "body": "La referencia analítica de 2026 estudió acículas recolectadas en Rumanía en 2025 y sometidas a hidrodestilación. Entre las señales principales figuran alfa-pineno (35,27 %), beta-pineno (20,58 %) y delta-3-careno (15,60 %). Son proporciones obtenidas por cromatografía para ese material, no la constitución media de todos los aceites de pino.",
+          "sources": [
+            "pineNeedles2026"
+          ]
+        },
+        {
+          "title": "El problema de un nombre comercial",
+          "body": "El olor verde y resinoso puede recordar a otras pináceas y a la trementina. Sin embargo, una preparación de resina y otra de acículas no son productos equivalentes. En la investigación siberiana se analizan específicamente ramillas frescas y se documenta la procedencia; ese detalle permite comparar estudios sin confundir órganos ni métodos.",
+          "sources": [
+            "conifers2022",
+            "pineNeedles2026"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Los estudios celulares no son tratamientos",
+        "body": "La publicación de 2026 evalúa respuestas de células cultivadas y realiza análisis computacionales. Son herramientas para formular hipótesis, no pruebas de eficacia terapéutica. El aceite no debe emplearse para tratar el cáncer ni como alternativa a tratamientos prescritos. Tampoco la intensidad del aroma predice efectos clínicos sobre las vías respiratorias.",
+        "sources": [
+          "pineNeedles2026"
+        ]
+      },
+      "caution": {
+        "title": "Conservación de un aceite terpénico",
+        "body": "Solicita identificación del lote, origen y parte destilada, especialmente cuando el envase solo anuncia pino. Limita la exposición al aire durante el almacenamiento. No ingieras el concentrado, no lo utilices en nebulizadores médicos y evita el contacto directo con la piel y los ojos. Interrumpe el uso ante irritación.",
+        "sources": [
+          "sccsFragrance2012",
+          "general"
+        ]
+      }
+    },
+    "abeto-siberiano": {
+      "sections": [
+        {
+          "title": "Un abeto del género Abies",
+          "body": "Abies sibirica pertenece a las pináceas. Las acículas y los extremos de las ramas son materia prima de sus aceites aromáticos. La denominación abeto siberiano debe acompañarse del nombre científico, porque los destilados de Abies alba, otras especies de Abies y las píceas pueden tener composiciones diferentes aun cuando compartan un olor balsámico.",
+          "sources": [
+            "firAyupova2026",
+            "conifers2022"
+          ]
+        },
+        {
+          "title": "El método modifica la composición",
+          "body": "Ayupova y colaboradores estudiaron material de Kazajistán oriental recolectado en junio de 2024. En la columna de destilación con agua y vapor de su tabla 1 destacan acetato de bornilo (30,63 %), camfeno (15,83 %) y alfa-pineno (15,81 %). El procedimiento con CO₂ supercrítico produjo una selección relativa diferente y debe interpretarse por separado.",
+          "sources": [
+            "firAyupova2026"
+          ]
+        },
+        {
+          "title": "Una referencia para leer el lote",
+          "body": "El acetato de bornilo es un éster monoterpénico, distinto de los hidrocarburos como el camfeno. Su presencia ayuda a describir el perfil, pero no prueba pureza ni procedencia aislada de los demás datos cromatográficos. En la comparación de aceites siberianos se documentan especies, lugares de recolección y perfiles químicos completos para evaluar esa variación.",
+          "sources": [
+            "firAyupova2026",
+            "conifers2022"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Una investigación comparativa",
+        "body": "El estudio incluye pruebas antifúngicas y ensayos químicos que valoran la respuesta de las muestras bajo protocolos experimentales. Que un extracto se comporte de un modo determinado en esos experimentos no convierte a cualquier destilado de abeto en medicamento. No se recomienda usarlo para sustituir un tratamiento frente a hongos.",
+        "sources": [
+          "firAyupova2026"
+        ]
+      },
+      "caution": {
+        "title": "Revisa qué proceso se declara",
+        "body": "Si se anuncia como extracto de CO₂, no interpretes su composición según la columna de destilación del estudio. Evita usar un concentrado desconocido sobre la piel o introducirlo en sistemas destinados a inhalación terapéutica. Como con otras fragancias, comprueba las condiciones de uso del producto y suspéndelo si aparecen molestias.",
+        "sources": [
+          "firAyupova2026",
+          "general"
+        ]
+      }
+    },
+    "alerce-siberiano": {
+      "sections": [
+        {
+          "title": "No toda conífera conserva sus acículas",
+          "body": "Larix sibirica pertenece a las pináceas y se diferencia de muchos árboles de esta familia por perder sus acículas estacionalmente. Su madera, corteza, oleorresina y tejidos verdes contienen conjuntos distintos de compuestos. El perfil del atlas se centra en el material de ramillas; no representa un extracto obtenido de la madera.",
+          "sources": [
+            "larixReview2026",
+            "conifers2022"
+          ]
+        },
+        {
+          "title": "Una composición por familias químicas",
+          "body": "La revisión de 2026 destaca delta-3-careno, alfa-pineno, beta-pineno, limoneno y beta-felandreno entre los volátiles descritos para material verde leñoso. No se presenta aquí una tabla numérica que combine porcentajes de muestras independientes. Los resultados de oleorresina o del material obtenido mediante disolventes quedan fuera de ese perfil.",
+          "sources": [
+            "larixReview2026"
+          ]
+        },
+        {
+          "title": "Por qué importa separar fracciones",
+          "body": "Una revisión botánica puede incluir polisacáridos como arabinogalactano y compuestos fenólicos, además de terpenos. La destilación captura solo una parte de esa diversidad: hablar de la composición del alerce no significa describir necesariamente un aceite esencial. Para evaluar una ficha comercial es imprescindible conocer cuál de estas preparaciones se ha obtenido.",
+          "sources": [
+            "larixReview2026"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Límites de la literatura farmacológica",
+        "body": "La revisión reúne observaciones químicas y estudios preclínicos de materiales diferentes. Sus autores identifican carencias en la comparabilidad y en los datos toxicológicos. No es adecuado extrapolar al destilado de ramillas los resultados observados con polisacáridos, ligninas o extractos; requieren una evaluación específica del material y la exposición.",
+        "sources": [
+          "larixReview2026"
+        ]
+      },
+      "caution": {
+        "title": "Evitar sustituciones por resina",
+        "body": "Un envase que contenga oleorresina no debe utilizarse como equivalente del aceite destilado de ramillas. Comprueba el órgano y el procedimiento antes de cualquier comparación. Evita la ingestión, el uso puro o la manipulación por niños. Guarda el producto cerrado y respeta las restricciones de la formulación concreta.",
+        "sources": [
+          "larixReview2026",
+          "general"
+        ]
+      }
+    },
+    "picea-negra": {
+      "sections": [
+        {
+          "title": "Picea mariana y su materia verde",
+          "body": "La pícea negra es una conífera del género Picea, no del género Abies. El destilado conocido en perfumería como pícea negra corresponde habitualmente a tejidos verdes, pero también existen investigaciones sobre aceites obtenidos de corteza residual. La parte de la planta es decisiva y debe figurar expresamente en la documentación.",
+          "sources": [
+            "spruceStudy"
+          ]
+        },
+        {
+          "title": "El procesamiento cambia el perfil",
+          "body": "En un estudio de 1989 de acículas y ramillas hidrodestiladas, dos formas de preparar las muestras dieron proporciones diferentes de acetato de bornilo: 41,8 % y 29,6 %. Francezon y Stevanovic encontraron en 2017 predominio de pinenos en destilados de restos de corteza. Estos últimos no representan el aceite de tejidos verdes.",
+          "sources": [
+            "spruceNeedlePreparation1989",
+            "spruceStudy"
+          ]
+        },
+        {
+          "title": "La fase acuosa también es distinta",
+          "body": "El artículo compara aceites de corteza con sus hidrolatos. Mientras la fracción oleosa de esas muestras se caracteriza por hidrocarburos volátiles, la fracción aromática acuosa contiene proporcionalmente otros componentes oxigenados. El hidrolato no es un aceite esencial simplemente diluido en agua, y esta distinción impide comparar ambos perfiles como si fueran idénticos.",
+          "sources": [
+            "spruceStudy"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un estudio de aprovechamiento vegetal",
+        "body": "El objetivo del trabajo citado es caracterizar productos obtenidos de un residuo forestal y comparar técnicas de destilación. Sus resultados son útiles para valorar identidad y aprovechamiento de materias primas, pero no demuestran que los aceites de acículas o corteza traten fatiga, dolores ni afecciones respiratorias humanas.",
+        "sources": [
+          "spruceStudy"
+        ]
+      },
+      "caution": {
+        "title": "Verifica la parte antes de usarlo",
+        "body": "La similitud del nombre comercial puede hacer pasar inadvertida una diferencia importante entre un destilado de corteza y uno de ramillas. Para una valoración de seguridad solicita la ficha técnica del material concreto. Evita exponer a niños o mascotas a concentrados accesibles y no apliques el aceite sin formular.",
+        "sources": [
+          "spruceStudy",
+          "general"
+        ]
+      }
+    },
+    "picea-comun": {
+      "sections": [
+        {
+          "title": "Una pícea europea, no un abeto",
+          "body": "Picea abies pertenece a las pináceas. Aunque a veces se comercializa como abeto rojo, su género es Picea. La ficha recoge las materias aromáticas de acículas y ramillas; el destilado de acículas de brotes jóvenes se describe distinguiéndolo de cualquier producto de corteza, resina o de la madera del árbol.",
+          "sources": [
+            "coniferVisan2021",
+            "pineNeedles2026"
+          ]
+        },
+        {
+          "title": "Dos muestras, dos proporciones",
+          "body": "Visan y colaboradores publicaron en 2021 una columna de datos para acículas de brotes jóvenes procedentes de Rumanía: limoneno (21,14 %), alfa-pineno (11,64 %) y acetato de bornilo (11,08 %), entre otros. Otra investigación de 2026 halló un aceite encabezado por beta-pineno. No combinamos ambos análisis ni los tratamos como valores equivalentes.",
+          "sources": [
+            "coniferVisan2021",
+            "pineNeedles2026"
+          ]
+        },
+        {
+          "title": "Leer la fracción que se está midiendo",
+          "body": "El olor resinoso puede variar aunque el nombre botánico sea correcto. En el trabajo que compara aceites de cuatro coníferas en 2023 se estudian de manera diferenciada la fracción líquida y los volátiles de su fase de vapor. La distribución de sus moléculas no es idéntica en ambas fases.",
+          "sources": [
+            "coniferVapors"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Microorganismos y células en condiciones controladas",
+        "body": "Las investigaciones citadas han utilizado sistemas de laboratorio tanto para describir la química como para explorar actividad biológica. No proporcionan una demostración clínica de que un aceite esencial de pícea sea un tratamiento para enfermedades infecciosas o tumorales. No deben transformarse las concentraciones experimentales en pautas de utilización doméstica.",
+        "sources": [
+          "coniferVisan2021",
+          "pineNeedles2026"
+        ]
+      },
+      "caution": {
+        "title": "Conservación y documentación",
+        "body": "Dado que las proporciones de hidrocarburos varían entre muestras, no deduzcas la seguridad a partir de un solo porcentaje. El aire puede modificar sustancias aromáticas susceptibles de oxidación. Conserva el concentrado fuera del alcance infantil, evita el contacto ocular y sigue las instrucciones de una formulación adecuada.",
+        "sources": [
+          "general",
+          "sccsFragrance2012"
+        ]
+      }
+    },
+    "alerce-europeo": {
+      "sections": [
+        {
+          "title": "El alerce de las montañas europeas",
+          "body": "Larix decidua es una pinácea caducifolia. Su destilado de acículas y ramillas no equivale al bálsamo de alerce ni a extractos obtenidos de otras partes. Incluso dentro de las denominaciones europeas y siberianas conviene verificar el nombre científico y el órgano, porque no todos los aceites comercializados como alerce tienen la misma procedencia.",
+          "sources": [
+            "coniferVisan2021",
+            "larixReview2026"
+          ]
+        },
+        {
+          "title": "La muestra de los Cárpatos",
+          "body": "En el trabajo de 2021, las acículas de brotes de una plantación rumana se identifican como Larix decidua ssp. Carpathica, con la nomenclatura empleada por sus autores. Para el destilado informan de valores centrales de área cromatográfica de 26,99 % para alfa-pineno y 19,80 % para germacreno D, además de otros compuestos.",
+          "sources": [
+            "coniferVisan2021"
+          ]
+        },
+        {
+          "title": "Dos tamaños moleculares",
+          "body": "El pineno pertenece a los monoterpenos y el germacreno D a los sesquiterpenos. La presencia de ambos en la muestra ilustra cómo los aceites de coníferas pueden incluir grupos químicos distintos. La impresión aromática no permite cuantificar su proporción; hacen falta mediciones analíticas y una identificación adecuada de la materia prima.",
+          "sources": [
+            "coniferVisan2021"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "No confundir modelos de laboratorio y uso humano",
+        "body": "El estudio de Visan evalúa aceites mediante procedimientos experimentales relacionados con microorganismos y su virulencia. Estos resultados no constituyen una prueba de tratamiento de infecciones en personas. Tampoco aportan una pauta de dilución clínicamente validada para el destilado de alerce europeo de cualquier origen.",
+        "sources": [
+          "coniferVisan2021"
+        ]
+      },
+      "caution": {
+        "title": "El bálsamo no es un sustituto",
+        "body": "La denominación alerce en una etiqueta puede corresponder a distintas preparaciones. Comprueba el órgano y método; si se trata de una oleorresina, no utilices esta monografía como instrucción de empleo. Evita aplicar el concentrado directamente sobre lesiones, inhalarlo de forma intensiva o ingerirlo; la valoración debe hacerse sobre el producto real.",
+        "sources": [
+          "general",
+          "larixReview2026"
+        ]
+      }
+    },
+    "douglas": {
+      "sections": [
+        {
+          "title": "Una identidad botánica propia",
+          "body": "Pseudotsuga menziesii recibe el nombre común de abeto de Douglas, pero no es un miembro del género Abies. Pertenece a la familia Pinaceae. Su perfil aromático procede de material de acículas y ramillas, cuya identificación científica es más útil para comparar destilados que el nombre genérico abeto.",
+          "sources": [
+            "coniferVisan2021"
+          ]
+        },
+        {
+          "title": "Un aceite con predominio de beta-pineno",
+          "body": "Las acículas de brotes jóvenes recogidos en Voluntari (Rumanía) fueron analizadas en una investigación de 2021. En la columna correspondiente a Pseudotsuga, beta-pineno alcanzó el 49,84 % y alfa-pineno el 18,42 % como valores centrales. El estudio muestra también la dispersión de sus mediciones. No es una especificación de toda la especie.",
+          "sources": [
+            "coniferVisan2021"
+          ]
+        },
+        {
+          "title": "Una comparación útil en la biblioteca",
+          "body": "En las mismas condiciones del trabajo de 2021 se analizaron pícea común, alerce europeo y pino negro. Sus perfiles no son iguales: el Douglas presenta un mayor peso relativo de beta-pineno que los otros aceites de esa tabla. Esa observación pertenece a las muestras estudiadas, no a todas las poblaciones silvestres.",
+          "sources": [
+            "coniferVisan2021"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Los ensayos no prueban una desinfección doméstica",
+        "body": "El artículo evalúa, entre otras cuestiones, el comportamiento de aceites y microorganismos bajo condiciones experimentales. El hallazgo de actividad en un medio de laboratorio no determina la eficacia como desinfectante de superficies ni como tratamiento de una infección. Para esas finalidades se necesitan productos y protocolos específicamente validados.",
+        "sources": [
+          "coniferVisan2021"
+        ]
+      },
+      "caution": {
+        "title": "No tratar todos los abetos como equivalentes",
+        "body": "Si un proveedor describe el aceite solo como abeto, solicita que aclare el género y la especie. No utilices valores de Abies sibirica para estimar la composición o la tolerancia de Pseudotsuga. Los destilados ricos en terpenos pueden provocar irritación o sensibilización; evita la exposición concentrada y el acceso infantil.",
+        "sources": [
+          "general",
+          "sccsFragrance2012",
+          "coniferVisan2021"
+        ]
+      }
+    },
+    "pino-mugo": {
+      "sections": [
+        {
+          "title": "Las distintas partes del pino de montaña",
+          "body": "Pinus mugo es una pinácea de porte frecuentemente bajo y ramificado. Sus acículas se emplean como materia prima aromática. En su estudio de 2019, Lis y colaboradores distinguieron acículas, ramillas, corteza, madera, conos y brotes. El resultado depende del órgano que se introduzca en el sistema de extracción.",
+          "sources": [
+            "mugoOrgans"
+          ]
+        },
+        {
+          "title": "Las acículas de una muestra polaca",
+          "body": "El trabajo de 2019 comunica alfa-pineno (18,6 %), delta-3-careno (11,3 %) y acetato de bornilo (8,3 %) entre los principales constituyentes de las acículas analizadas. Los conos de ese estudio destacan en cambio por otro compuesto, beta-cariofileno. No deben mezclarse sus porcentajes para definir un perfil de la planta completa.",
+          "sources": [
+            "mugoOrgans"
+          ]
+        },
+        {
+          "title": "Otras procedencias ilustran la diversidad",
+          "body": "Otro estudio comparativo de tres especies de Pinus encontró en las acículas de P. mugo 21,3 % de alfa-pineno y 19,3 % de delta-3-careno. Los valores no invalidan los del trabajo polaco: la comparación exige documentar órgano, origen, preparación y método analítico, además de la especie, sin fusionar muestras independientes.",
+          "sources": [
+            "mugoComparative2017",
+            "mugoOrgans"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "La fitotoxicidad no es evidencia terapéutica",
+        "body": "El estudio de 2023 examinó efectos sobre germinación y crecimiento de plantas, un objetivo agronómico. La respuesta de semillas expuestas a sustancias volátiles no informa directamente sobre la eficacia ni la seguridad de usarlas para aliviar síntomas humanos. No se debe convertir esa investigación en una recomendación sanitaria.",
+        "sources": [
+          "coniferVapors"
+        ]
+      },
+      "caution": {
+        "title": "Solicita una identificación completa",
+        "body": "La etiqueta debe permitir distinguir el aceite de acículas de materiales de madera o ramillas. No uses la concentración del cromatograma como dosis para preparar mezclas: son mediciones de composición. Respeta las restricciones de la formulación, mantén los concentrados lejos de niños y evita el contacto con ojos y mucosas.",
+        "sources": [
+          "mugoOrgans",
+          "general"
+        ]
+      }
+    },
+    "abeto-blanco": {
+      "sections": [
+        {
+          "title": "Un abeto europeo de nombre preciso",
+          "body": "Abies alba es una pinácea. La materia de referencia corresponde a las acículas, pero los árboles también producen resina y otros tejidos ricos en compuestos que pueden originar materias primas diferentes. Es importante distinguir el aceite de acículas del abeto blanco de otras especies como Abies sibirica y de la pícea común.",
+          "sources": [
+            "coniferVapors",
+            "firAyupova2026"
+          ]
+        },
+        {
+          "title": "La composición líquida y la fase de vapor",
+          "body": "Garzoli y colaboradores publicaron en 2023 un análisis de un aceite de hojas de Abies alba. En el perfil líquido se identificaron limoneno (30,4 %) y acetato de bornilo (7,3 %); en la fase de vapor el alfa-pineno era el constituyente más abundante. Las dos mediciones responden a técnicas diferentes.",
+          "sources": [
+            "coniferVapors"
+          ]
+        },
+        {
+          "title": "El olor no es el cromatograma del frasco",
+          "body": "La percepción aromática depende de moléculas que alcanzan el aire y de cómo se detectan. Una técnica de muestreo de la fase de vapor recoge los volátiles en condiciones definidas y no describe necesariamente sus proporciones en el líquido original. Los resultados de la publicación sirven para ilustrar esa diferencia.",
+          "sources": [
+            "coniferVapors"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Lo que estudia la bibliografía",
+        "body": "El trabajo de 2023 analiza el potencial fitotóxico de muestras de pináceas sobre plantas receptoras. La publicación de 2026 compara especies de Abies, procedimientos y resultados de pruebas de laboratorio. Ninguna permite deducir una pauta probada de empleo doméstico para tos, congestión u otras afecciones.",
+        "sources": [
+          "coniferVapors",
+          "firAyupova2026"
+        ]
+      },
+      "caution": {
+        "title": "Una comparación sin sustitución automática",
+        "body": "Identifica el aceite por su nombre completo y no por la palabra abeto. No añadas un destilado a dispositivos médicos ni lo uses como reemplazo de un tratamiento respiratorio. Las exposiciones a fragancias pueden resultar irritantes; detén su empleo si produce molestias y sigue las restricciones del fabricante.",
+        "sources": [
+          "general",
+          "coniferVapors"
+        ]
+      }
+    },
+    "pino-cembro": {
+      "sections": [
+        {
+          "title": "De la montaña al aceite de acículas",
+          "body": "Pinus cembra es una especie de pino de zonas montañosas de Europa. Aunque sus semillas son otra materia vegetal de interés, la ficha del atlas describe el aceite esencial de acículas. El producto obtenido por extracción de grasas de semillas y el destilado de tejidos verdes no tienen la misma naturaleza química.",
+          "sources": [
+            "coniferVapors"
+          ]
+        },
+        {
+          "title": "Alfa-pineno en dos mediciones",
+          "body": "En el estudio de 2023 el perfil líquido de una muestra de Pinus cembra presenta un 36,2 % de alfa-pineno. La investigación también describe un predominio de alfa-pineno en la fase de vapor, sin que deban interpretarse esos resultados como mediciones idénticas. Los valores publicados corresponden a la muestra ensayada.",
+          "sources": [
+            "coniferVapors"
+          ]
+        },
+        {
+          "title": "Acículas frente a madera",
+          "body": "El carácter aromático de un pino puede asociarse tanto al bosque como a objetos de madera, pero esa semejanza sensorial no identifica el material destilado. Una ficha técnica debe distinguir qué parte se procesó. El análisis del estudio de hojas no permite atribuir su perfil a la madera ni a otras especies de Pinus.",
+          "sources": [
+            "coniferVapors",
+            "conifers2022"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un objetivo de investigación agrícola",
+        "body": "La investigación de 2023 compara la influencia de aceites de cuatro especies en el desarrollo de plantas. Estos resultados describen una interacción experimental de interés agronómico, no un estudio clínico sobre relajación o sueño. No se puede establecer una eficacia terapéutica ni una exposición segura basándose en esa observación.",
+        "sources": [
+          "coniferVapors"
+        ]
+      },
+      "caution": {
+        "title": "Concentrado volátil, no aceite comestible",
+        "body": "No confundas el destilado de acículas con un aceite fijo destinado a otra finalidad. La condición de producto vegetal no garantiza que ingerirlo sea apropiado. Para comparar aceites aromáticos, verifica el órgano, el proceso y el análisis del lote; evita la aplicación pura y el acceso a los frascos por niños.",
+        "sources": [
+          "general",
+          "coniferVapors"
+        ]
+      }
+    }
+  }
+}
