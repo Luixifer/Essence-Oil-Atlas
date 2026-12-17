@@ -22,3 +22,6 @@ Precio propuesto: 4,95 € pago único, aplicación de pago en Play Console; no 
 
 ## Próximos hitos
 1. Fotografías originales/licenciadas y trazabilidad por especie. 2. Catálogo revisado y monografías con fuente por campo, método y quimiotipo. 3. Aceites portadores, diario aromático, comparación y academia con contenido revisado. 4. Pruebas de accesibilidad, modo oscuro, pantallas y persistencia en Android real. 5. Política de privacidad, ficha Play, derechos y revisión comercial.
+
+## 0.1.78 · Cierre de cobertura química
+Se documentan las doce fichas existentes restantes (ocho con valores cuantitativos publicados y cuatro con identificación cualitativa). Cobertura documental: 150/150 (55 cuantitativos, 95 exclusivamente cualitativos, 0 pendientes). Se añaden 18 términos al glosario (109 en total). La mirra utiliza cuantificación HPLC-DAD en masa; los tres inciensos distinguen muestras individuales de un mismo estudio; los perfiles de niaouli y M. ericifolia advierten de la variabilidad. Se mantiene la distinción entre cáscara expresada y destilada, y hoja frente a fruto. Manifiesto `editorial/quality-chemistry-178.json`. No se amplía el catálogo ni se modifica la fotografía. Cobertura documental no equivale a validación profesional de identidad, seguridad o eficacia.
