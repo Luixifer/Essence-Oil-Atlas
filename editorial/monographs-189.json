@@ -71,6 +71,22 @@
     "riceOilReview24": [
       "Foods (2024) · extracción y composición del aceite de salvado de arroz",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11507353/"
+    ],
+    "emaRomanFinal12": [
+      "EMA (2012) · monografía final de la flor de manzanilla romana",
+      "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-chamaemelum-nobile-l-all-flos_en.pdf"
+    ],
+    "chamomileMatricin12": [
+      "Estudio (2012) · variabilidad genética y química de Matricaria chamomilla",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3423072/"
+    ],
+    "helichrysumHuman21": [
+      "Pharmaceuticals (2021) · revisión de la administración interna de Helichrysum italicum en humanos",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8399527/"
+    ],
+    "aempsRepellent": [
+      "AEMPS · recomendaciones y relación de repelentes de uso humano autorizados en España",
+      "https://www.aemps.gob.es/informa/campanas-institucionales/recomendaciones-de-la-aemps-sobre-repelentes-de-uso-humano/"
     ]
   },
   "profiles": {
@@ -101,17 +117,18 @@
         }
       ],
       "evidence": {
-        "title": "Una evaluación de flores, no cualquier aceite",
-        "body": "La documentación de la EMA sobre manzanilla romana se refiere a la materia vegetal floral y a preparados específicos. Su evaluación se apoya en el uso tradicional documentado y no convierte un destilado aromático cualquiera en un medicamento. Los resultados de la flor o de un extracto no se transfieren automáticamente al aceite esencial.",
+        "title": "La tradición medicinal de la flor tiene un alcance concreto",
+        "body": "La monografía europea final admite el uso tradicional de la flor fragmentada y de un extracto líquido específico para molestias digestivas leves de tipo espasmódico. No clasifica ese uso como eficacia clínica bien establecida. Tampoco incluye el aceite esencial como preparación medicinal equivalente. En consecuencia, que un producto de flor pueda registrarse para esa finalidad no aporta una indicación digestiva ni sedante al destilado de la ficha.",
         "sources": [
-          "emaRomanFlower",
+          "emaRomanFinal12",
           "romanChamEma2012"
         ]
       },
       "caution": {
-        "title": "Atención a la familia botánica",
-        "body": "El informe europeo documenta reacciones alérgicas y posibles sensibilidades cruzadas con otras asteráceas. Si existe alergia conocida a estas plantas, no utilices el aceite para experimentar con la tolerancia. La familiaridad con una infusión de manzanilla no demuestra seguridad del concentrado, que debe mantenerse fuera del alcance de niños.",
+        "title": "La alergia botánica es una limitación real",
+        "body": "La documentación europea contraindica los preparados medicinales evaluados en caso de hipersensibilidad a la manzanilla romana o a otras asteráceas. El informe también reconoce limitaciones de los datos toxicológicos disponibles. Una infusión tolerada no permite dar por seguro su aceite esencial; la exposición y concentración son diferentes. Evita experimentar con el concentrado ante antecedentes de alergia y no interpretes la tradición de uso como garantía individual.",
         "sources": [
+          "emaRomanFinal12",
           "romanChamEma2012",
           "general"
         ]
@@ -120,16 +137,16 @@
     "manzanilla-alemana": {
       "sections": [
         {
-          "title": "El destilado azul de los capítulos florales",
-          "body": "La manzanilla alemana se identifica como Matricaria chamomilla, citada también como M. recutita en documentos farmacéuticos. Durante la destilación puede formarse camazuleno a partir de precursores de la planta, entre ellos la matricina. El tono azulado del aceite refleja esa transformación y no significa que la flor fresca contenga un pigmento idéntico.",
+          "title": "Por qué aparece el azul durante la destilación",
+          "body": "Matricaria chamomilla, también identificada como M. recutita, produce un destilado cuyo color puede ser azul intenso. Durante el proceso térmico, la matricina presente en la planta puede transformarse en camazuleno. La sustancia que da color al aceite no reproduce, por tanto, el aspecto químico de la flor intacta. Esta transformación explica también por qué un extracto obtenido mediante otra técnica no es necesariamente equivalente al aceite.",
           "sources": [
             "germanChamReview22",
-            "emaMatricariaOil"
+            "chamomileMatricin12"
           ]
         },
         {
-          "title": "Muestras ricas en distintos bisabololes",
-          "body": "Un análisis de trece muestras de manzanilla procedentes de diversos países encontró variaciones relevantes. En varias predominaba el óxido de bisabolol A; en otras, alfa-bisabolol. El atlas identifica estos componentes y el camazuleno cualitativamente. Las diferencias de procedencia, genética y preparación impiden fijar una única proporción universal.",
+          "title": "Tres patrones químicos en un mismo estudio",
+          "body": "En el análisis de trece muestras de distinto origen, ocho presentaron predominio de óxido de bisabolol A. Otras, procedentes de Moldavia, Rusia y la República Checa, destacaron por alfa-bisabolol; la muestra armenia presentó un perfil con óxido de bisabolol B y camazuleno relevantes. Se trata de resultados de muestras analizadas, no de reglas por país. El color no identifica por sí solo cuál de estos patrones tiene un aceite comercial.",
           "sources": [
             "chamomileReview",
             "germanChamReview22"
@@ -145,15 +162,15 @@
         }
       ],
       "evidence": {
-        "title": "Un uso medicinal de alcance limitado",
-        "body": "La EMA reconoce el uso tradicional de preparados medicinales específicos de este aceite para determinados casos de irritación cutánea y de mucosas, con condiciones de empleo. El fundamento es histórico y no una demostración clínica concluyente de eficacia. Esa evaluación no autoriza aplicar aceite puro ni sustituye un diagnóstico dermatológico.",
+        "title": "Una monografía del aceite, no de la flor entera",
+        "body": "En este caso la EMA sí evalúa preparados medicinales del aceite de manzanilla alemana. Su uso tradicional como complemento se circunscribe a determinadas irritaciones cutáneas y de zonas genital o perianal, después de que un médico haya descartado afecciones graves. Se refiere a una preparación para baño medicinal. La evaluación por tradición no prueba eficacia clínica concluyente ni avala poner el destilado puro sobre la piel o las mucosas.",
         "sources": [
           "emaMatricariaOil"
         ]
       },
       "caution": {
-        "title": "Posible alergia incluso con uso tradicional",
-        "body": "La evaluación europea recoge reacciones de hipersensibilidad a preparados de manzanilla y advierte sobre alergias a las asteráceas. Algunas reacciones se han observado tras contacto con mucosas. No confundas el destilado con un medicamento formulado; evita la aplicación concentrada, el contacto ocular y su uso ante alergia conocida a la familia.",
+        "title": "Restricciones de la preparación medicinal evaluada",
+        "body": "La EMA recoge casos de reacciones alérgicas graves tras contacto de preparados líquidos de manzanilla con mucosas, sin frecuencia conocida. Además, la monografía excluye los baños medicinales en situaciones como heridas abiertas, lesiones cutáneas extensas, enfermedad cutánea aguda, fiebre alta o infección grave. Estas restricciones no son instrucciones para preparar un baño casero. El destilado concentrado no debe utilizarse sobre mucosas; una alergia conocida a las asteráceas obliga a evitar la exposición.",
         "sources": [
           "emaMatricariaOil",
           "general"
@@ -187,19 +204,20 @@
         }
       ],
       "evidence": {
-        "title": "Estudios experimentales y extractos diferenciados",
-        "body": "La literatura sobre helicriso incluye trabajos con extractos, aceites y formulaciones de investigación. Se describen actividades biológicas experimentales, pero estas pruebas no demuestran que un aceite esencial aplicado en casa resuelva hematomas, cicatrices o alteraciones circulatorias. Debe comprobarse qué producto se estudió y si existen resultados clínicos pertinentes.",
+        "title": "Qué permiten concluir los estudios en personas",
+        "body": "Una revisión de 2021 sobre administración interna de Helichrysum italicum en humanos seleccionó seis ensayos; varios investigaban productos con más ingredientes. La heterogeneidad de las formulaciones y los resultados impide atribuir sus efectos a este aceite esencial aislado. La revisión de la especie recoge también trabajos preclínicos, útiles para investigar hipótesis. Ninguna de estas líneas valida automáticamente el destilado aplicado a un hematoma, una cicatriz o una lesión de la piel.",
         "sources": [
+          "helichrysumHuman21",
           "immortelleReview"
         ]
       },
       "caution": {
-        "title": "Sensibilidad y cautela con la piel",
-        "body": "A pesar de su reputación cosmética, el helicriso contiene una mezcla compleja de volátiles y pertenece a una familia de plantas asociada a posibles alergias. La piel dañada requiere especial valoración. No pruebes el destilado concentrado sobre una herida o hematoma; una fragancia agradable no sustituye una evaluación de seguridad.",
+        "title": "Una reputación cosmética no sustituye la tolerancia",
+        "body": "La composición volátil del helicriso cambia entre poblaciones y su pertenencia a las asteráceas es relevante si existe alergia botánica. Los resultados de preparados de varias plantas no demuestran tolerancia al aceite esencial aislado. Evita aplicarlo puro sobre heridas, hematomas o piel lesionada. Ante una alteración cutánea que persiste o evoluciona, la prioridad es identificar su causa, no intentar corregirla aumentando la exposición aromática.",
         "sources": [
           "immortelleReview",
+          "helichrysumHuman21",
           "romanChamEma2012",
-          "fragranceAllergy",
           "general"
         ]
       }
@@ -215,8 +233,8 @@
           ]
         },
         {
-          "title": "Una muestra de hojas argelinas",
-          "body": "La ficha utiliza como referencia un estudio de aceite de hojas procedentes de Argelia, que identifica geranial, neral y citronelal. La bibliografía describe numerosas composiciones en función de origen y material vegetal. La selección de nombres es cualitativa y no permite concluir que todos los lotes tengan las mismas proporciones.",
+          "title": "La muestra argelina y lo que realmente se analizó",
+          "body": "El estudio de aceite de hojas de melisa procedentes de Argelia identificó 63 compuestos, con geranial y neral entre los principales. Los investigadores evaluaron además actividad frente a microorganismos en condiciones de laboratorio. Esos datos describen el material extraído y ensayado por ese equipo. La revisión de la especie muestra variabilidad entre procedencias, de modo que no se asigna a todos los aceites de melisa una proporción fija ni un efecto equivalente.",
           "sources": [
             "melissaStudy",
             "melissaReview21"
@@ -233,18 +251,18 @@
         }
       ],
       "evidence": {
-        "title": "Qué estudia la monografía de hoja",
-        "body": "La EMA describe el uso tradicional de determinados preparados de hoja de melisa para molestias leves de estrés, sueño y digestión, con evidencia clínica insuficiente. Se refiere a hoja fragmentada, polvo y ciertos extractos o tinturas, no al aceite destilado de esta ficha. No cabe trasladar esas indicaciones al aroma inhalado.",
+        "title": "El pequeño estudio de hoja no prueba el efecto del destilado",
+        "body": "La EMA contempla el uso tradicional de preparados concretos de hoja para síntomas leves de estrés, ayuda al sueño y molestias digestivas leves como gases e hinchazón. Consideró también un pequeño estudio con deficiencias de diseño que impedían conclusiones firmes. Es importante distinguir esa valoración de las pruebas antimicrobianas de laboratorio con el aceite esencial: son productos, objetivos y vías de exposición distintos. Ninguno establece que el aroma ambiental trate un trastorno de ansiedad o de sueño.",
         "sources": [
-          "emaMelissaLeaf"
+          "emaMelissaLeaf",
+          "melissaStudy"
         ]
       },
       "caution": {
-        "title": "Citral y reacciones a fragancias",
-        "body": "El Comité Científico de Seguridad de los Consumidores europeo ha evaluado específicamente la sensibilización del citral en productos cosméticos. La concentración y la formulación final son importantes; la etiqueta natural no garantiza una reacción cutánea favorable. No ingieras este concentrado ni lo uses como sustituto de los preparados de hoja evaluados.",
+        "title": "Qué significa la evaluación europea del citral",
+        "body": "En 2024 el comité científico europeo examinó el riesgo de inducir sensibilización al citral en categorías de cosméticos. El modelo cuantitativo evaluado sugería seguridad en las condiciones propuestas, pero el comité pidió perfeccionar la metodología antes de una conclusión firme. Tampoco demuestra tolerancia en quien ya está sensibilizado. Una evaluación del ingrediente en cosméticos no es una recomendación para emplear aceite de melisa puro ni para ingerirlo.",
         "sources": [
           "citralSCCS24",
-          "emaMelissaLeaf",
           "general"
         ]
       }
@@ -260,8 +278,8 @@
           ]
         },
         {
-          "title": "La influencia del método de extracción",
-          "body": "Un estudio de 2023 comparó la hidrodestilación convencional y la asistida por microondas de hierba luisa. Se observaron diferencias en las proporciones de varios compuestos, incluidos geranial y neral. La ficha conserva esos nombres y el limoneno como identificación cualitativa; no fusiona los datos de ambos procesos en una composición universal.",
+          "title": "La técnica de destilación modifica la muestra",
+          "body": "Un trabajo de 2023 comparó la hidrodestilación convencional con la asistida por microondas. Además de diferencias en la composición, algunos ensayos químicos de capacidad antioxidante favorecieron el segundo método; en el ensayo celular no se observó esa misma diferencia. Este contraste importa: dos métodos experimentales pueden medir aspectos diferentes de una misma muestra. No puede deducirse que obtener un aceite mediante microondas le otorgue un beneficio cosmético superior.",
           "sources": [
             "verbenaStudy"
           ]
@@ -277,16 +295,16 @@
         }
       ],
       "evidence": {
-        "title": "Los preparados de hoja no son destilados",
-        "body": "La evaluación europea de la hoja de hierba luisa contempla determinados preparados tradicionales. El estudio de destilación, por su parte, analiza composición y actividades biológicas en laboratorio. Ninguno proporciona por sí solo evidencia de que inhalar el aceite esencial trate problemas de sueño, ansiedad o trastornos digestivos en personas.",
+        "title": "Tradición de la hoja y experimentación del aceite",
+        "body": "La monografía europea se refiere a preparados específicos de la hoja, incluidos preparados acuosos de uso tradicional para estrés leve, ayuda al sueño y ciertas molestias digestivas leves. El trabajo comparativo de destilación encontró actividad frente a parte de las cepas bacterianas ensayadas en laboratorio, una cuestión diferente. Ni esa actividad ni la tradición de la infusión permite atribuir al aceite inhalado eficacia frente a insomnio, ansiedad o problemas digestivos.",
         "sources": [
           "emaVerbenaLeaf",
           "verbenaStudy"
         ]
       },
       "caution": {
-        "title": "La concentración importa más que el nombre",
-        "body": "La presencia de citral y limoneno es relevante para valorar posibles reacciones de contacto. Algunos terpenos pueden oxidarse durante el almacenamiento. No extrapoles la tolerancia a una infusión de hierba luisa al concentrado aromático; conserva el envase cerrado, identificado y respeta las restricciones de la formulación final.",
+        "title": "Un resultado de sensibilización no es una fórmula de mezcla",
+        "body": "Geranial y neral forman el citral y el limoneno también puede ser relevante para alergia de contacto, especialmente tras oxidación. La opinión europea de 2024 sobre citral no estableció una conclusión definitiva de seguridad mediante el modelo evaluado; pidió refinamientos adicionales. No conviertas una proporción cromatográfica ni una valoración de una categoría cosmética en una dilución de aplicación general. Conserva el producto identificado y no uses la tolerancia a la hoja como garantía.",
         "sources": [
           "citralSCCS24",
           "fragranceAllergy",
@@ -321,18 +339,19 @@
         }
       ],
       "evidence": {
-        "title": "Resultados de investigación sin pauta médica",
-        "body": "Los investigadores de Cymbopogon estudiaron la composición de varios aceites y la actividad de sustancias seleccionadas en ensayos antimicrobianos. Un resultado bajo las condiciones de laboratorio no demuestra que usar hierba limón como fragancia trate infecciones. Tampoco establece una eficacia clínica para los compuestos aislados dentro de cualquier formulación.",
+        "title": "El artículo analiza tres especies, pero no ensaya los tres aceites",
+        "body": "El estudio de Nepal caracterizó tres especies de Cymbopogon. Sin embargo, la tabla de actividad antimicrobiana compara los aceites de hojas y raíces de C. winterianus, la citronela, junto a compuestos individuales seleccionados. No constituye un ensayo de eficacia del aceite de C. citratus. Una concentración inhibitoria obtenida en un cultivo microbiano tampoco establece tratamiento en personas. Conviene distinguir las tablas de composición de las pruebas biológicas del artículo.",
         "sources": [
           "cymboDangol2023"
         ]
       },
       "caution": {
-        "title": "Un aceite rico en aldehídos requiere cautela",
-        "body": "En esta muestra la fracción de citral es especialmente relevante al interpretar la sensibilización cutánea. El comité científico europeo analiza los riesgos de este ingrediente según concentración y categoría cosmética. No utilices el aceite puro en la piel, ni deduzcas un límite de uso doméstico de un porcentaje cromatográfico.",
+        "title": "Sensibilización por contacto: una diferencia entre laboratorio y vida real",
+        "body": "La muestra descrita en la ficha contiene una proporción elevada de citral. Un estudio de pruebas epicutáneas en pacientes seleccionados por problemas dermatológicos documentó sensibilización a aceites esenciales, incluido el de hierba limón; esa población no representa al público general. La opinión del SCCS de 2024 sobre citral también señala incertidumbres metodológicas. No deduzcas un límite doméstico de uso de estos datos, ni apliques el aceite sin formular sobre la piel.",
         "sources": [
           "citralSCCS24",
           "cymboDangol2023",
+          "ivdkOil2022",
           "general"
         ]
       }
@@ -363,18 +382,20 @@
         }
       ],
       "evidence": {
-        "title": "Repelencia en productos formulados",
-        "body": "La agencia estadounidense EPA incluye aceite de citronela entre ingredientes activos de determinados repelentes cutáneos registrados. La evaluación corresponde a productos concretos, no a cualquier frasco de aceite esencial ni a la duración de una vela aromática. Para protegerse de picaduras, importa el producto repelente autorizado y su etiqueta, no únicamente su olor.",
+        "title": "La repelencia pertenece al producto autorizado",
+        "body": "La EPA de Estados Unidos incluye el aceite de citronela entre ingredientes de determinados repelentes cutáneos registrados. Eso no acredita cualquier aceite ni una vela con su aroma, y tampoco supone autorización en Europa. En España, la AEMPS publica recomendaciones y una relación de repelentes de uso humano autorizados. Para valorar una opción concreta hay que comprobar su autorización aplicable, finalidad y etiqueta; el perfume por sí solo no mide la protección.",
         "sources": [
-          "citronellaEPA"
+          "citronellaEPA",
+          "aempsRepellent"
         ]
       },
       "caution": {
-        "title": "Fragancia no equivale a protección ni seguridad",
-        "body": "El geraniol y otros componentes de citronela pueden ser relevantes en la evaluación de alergia de contacto. No apliques el aceite esencial puro como repelente improvisado, ni consideres su olor prueba de que una zona está protegida frente a mosquitos. Respeta las instrucciones de productos debidamente formulados y evita el contacto ocular.",
+        "title": "Diferenciar una fragancia, un repelente y su tiempo de protección",
+        "body": "Que un aceite contenga geraniol y citronelal no permite calcular cuánto protegerá frente a picaduras. Los datos sobre repelentes formulados corresponden a sus condiciones de empleo; una vela o un destilado sin formular no se considera equivalente. Utiliza únicamente productos adecuados para esa finalidad conforme a su etiqueta. En personas sensibilizadas, la tolerancia cutánea también importa: un olor fresco no descarta una reacción de contacto.",
         "sources": [
           "fragranceAllergy",
           "citronellaEPA",
+          "aempsRepellent",
           "general"
         ]
       }
@@ -389,8 +410,8 @@
           ]
         },
         {
-          "title": "La lámina foliar y su edad",
-          "body": "La investigación de diferentes órganos de C. flexuosus encontró neral y geranial en el aceite de la lámina foliar. Un segundo estudio describe cambios en el equilibrio de volátiles según la edad de las hojas. Por eso el atlas identifica esas moléculas de modo cualitativo, sin asignar a toda la especie una proporción única.",
+          "title": "El órgano vegetal cambia el aceite obtenido",
+          "body": "En el estudio que examinó distintas partes de C. flexuosus, variedad Krishna, la lámina de la hoja destacó por compuestos del citral, mientras que los órganos subterráneos presentaron perfiles diferentes, con otros volátiles como elemol. La investigación sobre edad foliar aporta otra fuente de variación. Antes de comparar una cifra con C. citratus conviene verificar si proviene de la misma parte de la planta y de una etapa de recolección comparable.",
           "sources": [
             "flexuosusParts",
             "cymboLeafAge15"
@@ -415,8 +436,8 @@
         ]
       },
       "caution": {
-        "title": "La misma nota no implica el mismo riesgo",
-        "body": "El geranial y neral identificados forman parte del citral, ingrediente cuyo potencial de sensibilización se ha evaluado específicamente. Cuando faltan porcentajes de un producto concreto, dos aceites de igual olor no pueden evaluarse como si fueran el mismo. Evita la aplicación directa y consulta documentación del fabricante sobre el producto completo.",
+        "title": "El citral no define por sí solo las condiciones de uso",
+        "body": "Aunque tanto C. flexuosus como C. citratus pueden aportar citral, conocer ese ingrediente no basta para valorar el aceite completo. El SCCS examinó la inducción de sensibilización en categorías cosméticas específicas y dejó pendiente una conclusión firme mediante el modelo analizado. Tampoco sirve ese análisis para asegurar tolerancia en alguien previamente sensibilizado. Un perfil cualitativo de hojas debe acompañarse de información del lote y del producto terminado, no de una dilución supuestamente universal.",
         "sources": [
           "citralSCCS24",
           "flexuosusParts",
@@ -452,15 +473,15 @@
         }
       ],
       "evidence": {
-        "title": "Los ensayos de eccema por vía oral",
-        "body": "Una revisión Cochrane examinó 27 ensayos de borraja y onagra administradas por vía oral, incluidos ocho sobre borraja. No encontró una ventaja clínica respecto a placebo en la mejoría del eccema. La riqueza en gamma-linolénico no establece por tanto un tratamiento, y estos ensayos no evalúan todos los posibles preparados tópicos.",
+        "title": "Ocho ensayos de borraja dentro de una revisión más amplia",
+        "body": "La revisión Cochrane reunió 27 estudios con 1.596 participantes en 12 países: ocho evaluaron borraja oral y diecinueve onagra. No encontró una ventaja clínica frente al placebo en eccema; los datos de borraja no permitieron una combinación estadística común por las diferencias en cómo se presentaron los resultados. La conclusión no respalda su consumo para tratar eccema y no permite dictaminar la eficacia de todas las cremas que lo contienen.",
         "sources": [
           "cochraneEczema13"
         ]
       },
       "caution": {
-        "title": "Pureza y uso declarado",
-        "body": "El centro Memorial Sloan Kettering advierte sobre la necesidad de comprobar el control de alcaloides pirrolizidínicos insaturados en productos de borraja. Un proceso de prensado por sí solo no certifica su ausencia. No ingieras un aceite de destino cosmético; ante piel alterada, consulta el producto con un profesional sanitario.",
+        "title": "El control de alcaloides debe documentarse",
+        "body": "Memorial Sloan Kettering señala que los productos de borraja deben contar con certificación de ausencia de alcaloides pirrolizidínicos insaturados, sustancias que pueden dañar el hígado. La denominación prensado en frío no demuestra ese control. Los suplementos merecen especial cautela ante enfermedad hepática, embarazo, lactancia o medicamentos concomitantes. La ficha describe un portador cosmético; no recomienda ingerir el aceite ni utilizarlo para sustituir un tratamiento dermatológico.",
         "sources": [
           "borageSafetyMSK",
           "skinOils"
@@ -495,18 +516,19 @@
         }
       ],
       "evidence": {
-        "title": "Qué concluyen las revisiones en personas",
-        "body": "El NCCIH considera insuficiente la evidencia que respalda el empleo del aceite de onagra para problemas de salud. La revisión Cochrane tampoco observó una mejoría del eccema con onagra oral superior al placebo. No corresponde convertir estas investigaciones en una pauta, y sus resultados no se extrapolan a una formulación cosmética concreta.",
+        "title": "Los ensayos no confirman las indicaciones más divulgadas",
+        "body": "El NCCIH considera que no existe evidencia suficiente para respaldar el aceite de onagra como tratamiento de problemas de salud. La revisión Cochrane de 2013 incluyó diecinueve ensayos de onagra oral y no encontró mejoría del eccema superior a placebo. También advierte de que los estudios no evaluaban seguridad prolongada. El resultado oral no establece una indicación para la piel ni permite atribuir a cualquier cosmético beneficio clínico.",
         "sources": [
           "nccihEveningPrimrose",
           "cochraneEczema13"
         ]
       },
       "caution": {
-        "title": "No confundir cosmético con suplemento",
-        "body": "Los suplementos de onagra pueden tener efectos adversos e interacciones; el NCCIH recomienda consultar con profesionales cuando se utilizan otros medicamentos. Un aceite etiquetado para cosmética no es apto para ingesta por el mero hecho de proceder de una semilla. Respeta el destino declarado y las condiciones de almacenamiento.",
+        "title": "La tolerancia oral no se deduce de sus ácidos grasos",
+        "body": "El NCCIH recoge posibles molestias digestivas y aconseja consultar sobre interacciones con medicamentos. En los ensayos de eccema, las revisiones describieron principalmente efectos adversos digestivos y no aportaron una valoración de seguridad prolongada. Por tanto, el contenido de gamma-linolénico no justifica una pauta de suplemento. Un portador destinado a la piel debe conservarse y utilizarse según su destino cosmético; no se presume apto para ingesta.",
         "sources": [
           "nccihEveningPrimrose",
+          "cochraneEczema13",
           "lipidOxidation"
         ]
       }
@@ -529,18 +551,20 @@
           ]
         },
         {
-          "title": "Qué cambia al tostar las semillas",
-          "body": "Un estudio comparativo sobre aceite de semillas tostadas describe diferencias en la fracción de fitoesteroles y tocoferoles y en estabilidad oxidativa. En aquel estudio no se detectó una modificación del perfil de ácidos grasos por tostado. El olor característico y el aspecto del aceite no deben usarse solos para evaluar calidad.",
+          "title": "Tostado y estabilidad: dos muestras, no una regla universal",
+          "body": "En el estudio comparativo de 2017, el tostado no modificó de forma apreciable el perfil de ácidos grasos, pero sí se observaron cambios en componentes minoritarios y en color. Durante el seguimiento de tres meses el aceite de semillas tostadas presentó mayor estabilidad oxidativa en las condiciones del trabajo. Esto no demuestra que cualquier tostado prolongue la conservación: temperatura, material de partida, extracción y envase pueden alterar el resultado.",
           "sources": [
-            "pumpkinRoast17"
+            "pumpkinRoast17",
+            "pumpkinOilReview24"
           ]
         }
       ],
       "evidence": {
-        "title": "Separar nutrición de cosmética",
-        "body": "La bibliografía sobre aceite de calabaza abarca métodos de extracción, composición y actividades biológicas, con estudios de productos de diferentes variedades y vías de empleo. Los resultados de estudios alimentarios o de suplementos no demuestran que un aceite cosmético trate alteraciones del cuero cabelludo, piel o problemas urinarios.",
+        "title": "Un aceite alimentario, un suplemento y un cosmético son productos distintos",
+        "body": "La revisión de 2024 reúne estudios sobre obtención, composición y efectos biológicos del aceite de semillas de calabaza. La interpretación requiere identificar la especie, el tipo de preparación, la vía utilizada y el resultado medido. Un cambio observado tras consumo o con un extracto concentrado no valida la aplicación del portador sobre cuero cabelludo o piel. La ficha describe sus características compositivas, sin atribuirle una indicación médica ni prometer crecimiento del cabello.",
         "sources": [
-          "pumpkinOilReview24"
+          "pumpkinOilReview24",
+          "pumpkinReview"
         ]
       },
       "caution": {
@@ -555,11 +579,12 @@
     "carrier-arroz": {
       "sections": [
         {
-          "title": "La fracción externa del grano",
-          "body": "El aceite de salvado de arroz se obtiene de las capas externas recuperadas durante el procesamiento de Oryza sativa. No corresponde al agua de arroz ni a un extracto acuoso del grano. Tras la molienda, enzimas del salvado pueden favorecer la liberación de ácidos grasos, por lo que su estabilización es relevante en la industria.",
+          "title": "La estabilización empieza antes de obtener el aceite",
+          "body": "Durante la molienda se separa el salvado, que aporta una fracción lipídica aprovechable. Las lipasas del salvado favorecen la hidrólisis de los lípidos y la liberación de ácidos grasos; de ahí la importancia de estabilizar la materia prima antes de extraer el aceite. No es el mismo fenómeno que la oxidación de la grasa durante la conservación del producto acabado. El método industrial resulta importante para entender su calidad.",
           "sources": [
             "riceStabilize23",
-            "riceOilReview24"
+            "riceOilReview24",
+            "lipidOxidation"
           ]
         },
         {
@@ -571,10 +596,11 @@
           ]
         },
         {
-          "title": "Refinado y documentación del origen",
-          "body": "El refinado del aceite puede modificar las proporciones de gamma-orizanol y fitoesteroles. Un estudio de refinado físico describe su reducción y recuperación parcial en otras fracciones industriales. Para comparar portadores, conserva la identidad del producto entero, sin atribuirle las concentraciones de un extracto aislado o una fracción industrial enriquecida.",
+          "title": "Qué significa realmente el gamma-orizanol",
+          "body": "El gamma-orizanol designa una mezcla de ésteres del ácido ferúlico, no una única molécula. Un estudio de refinado físico encontró disminuciones de gamma-orizanol y fitoesteroles en el aceite, con recuperación de parte de estos componentes en el destilado de desodorización. La composición de esa fracción industrial no equivale a la del aceite refinado comprado. Para comparar portadores, importa identificar la fracción y el proceso al que fue sometida.",
           "sources": [
-            "riceRefine14"
+            "riceRefine14",
+            "riceOilReview24"
           ]
         }
       ],
@@ -597,5 +623,6 @@
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-18"
 }

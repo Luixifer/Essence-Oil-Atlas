@@ -1,0 +1,346 @@
+{
+  "edition": "0.1.104",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Cuarta revisión de precisión: manzanillas, helicriso, plantas alimonadas y cuatro portadores. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "manzanilla",
+    "manzanilla-alemana",
+    "helicriso",
+    "melisa",
+    "hierba-luisa",
+    "hierba-limon",
+    "citronela",
+    "hierba-limon-india",
+    "carrier-borraja",
+    "carrier-onagra",
+    "carrier-calabaza",
+    "carrier-arroz"
+  ],
+  "modifiedBlocks": 28,
+  "newReferences": [
+    "emaRomanFinal12",
+    "chamomileMatricin12",
+    "helichrysumHuman21",
+    "aempsRepellent"
+  ],
+  "wordCountBefore": 45959,
+  "wordCountAfter": 46486,
+  "changes": [
+    {
+      "id": "manzanilla",
+      "part": "evidence",
+      "reason": "Consultar la monografía final y delimitar la indicación, las preparaciones y el nivel de evidencia.",
+      "referenceKeys": [
+        "emaRomanFinal12",
+        "romanChamEma2012"
+      ],
+      "oldWords": 54,
+      "newWords": 67
+    },
+    {
+      "id": "manzanilla",
+      "part": "caution",
+      "reason": "Precisar la contraindicación de los preparados regulados sin trasladar automáticamente su seguridad al aceite.",
+      "referenceKeys": [
+        "emaRomanFinal12",
+        "romanChamEma2012",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 66
+    },
+    {
+      "id": "manzanilla-alemana",
+      "part": "section-0",
+      "reason": "Distinguir la química de la planta de la transformación durante la extracción.",
+      "referenceKeys": [
+        "germanChamReview22",
+        "chamomileMatricin12"
+      ],
+      "oldWords": 52,
+      "newWords": 66
+    },
+    {
+      "id": "manzanilla-alemana",
+      "part": "section-1",
+      "reason": "Sustituir una referencia genérica por resultados comparativos acotados del análisis publicado.",
+      "referenceKeys": [
+        "chamomileReview",
+        "germanChamReview22"
+      ],
+      "oldWords": 47,
+      "newWords": 70
+    },
+    {
+      "id": "manzanilla-alemana",
+      "part": "evidence",
+      "reason": "Precisar vía, formulación, alcance y condición previa de valoración médica de la monografía específica.",
+      "referenceKeys": [
+        "emaMatricariaOil"
+      ],
+      "oldWords": 50,
+      "newWords": 69
+    },
+    {
+      "id": "manzanilla-alemana",
+      "part": "caution",
+      "reason": "Incluir las restricciones explícitas y evitar presentar el uso tradicional como receta doméstica.",
+      "referenceKeys": [
+        "emaMatricariaOil",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "helicriso",
+      "part": "evidence",
+      "reason": "Introducir evidencia humana concreta y los límites de atribución por formulaciones combinadas.",
+      "referenceKeys": [
+        "helichrysumHuman21",
+        "immortelleReview"
+      ],
+      "oldWords": 48,
+      "newWords": 71
+    },
+    {
+      "id": "helicriso",
+      "part": "caution",
+      "reason": "Vincular las precauciones al producto real y evitar atribuir resultados de mezclas al destilado.",
+      "referenceKeys": [
+        "immortelleReview",
+        "helichrysumHuman21",
+        "romanChamEma2012",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 64
+    },
+    {
+      "id": "melisa",
+      "part": "section-1",
+      "reason": "Identificar el alcance analítico y experimental de la muestra primaria sin generalizar.",
+      "referenceKeys": [
+        "melissaStudy",
+        "melissaReview21"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "melisa",
+      "part": "evidence",
+      "reason": "Precisar qué datos humanos se consideraron y separar el aceite del preparado medicinal de hoja.",
+      "referenceKeys": [
+        "emaMelissaLeaf",
+        "melissaStudy"
+      ],
+      "oldWords": 51,
+      "newWords": 77
+    },
+    {
+      "id": "melisa",
+      "part": "caution",
+      "reason": "Corregir la interpretación de la conclusión del SCCS y diferenciar inducción de alergia y tolerancia individual.",
+      "referenceKeys": [
+        "citralSCCS24",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 67
+    },
+    {
+      "id": "hierba-luisa",
+      "part": "section-1",
+      "reason": "Diferenciar resultados de ensayos químicos y celulares, sin inferir superioridad clínica.",
+      "referenceKeys": [
+        "verbenaStudy"
+      ],
+      "oldWords": 51,
+      "newWords": 68
+    },
+    {
+      "id": "hierba-luisa",
+      "part": "evidence",
+      "reason": "Separar el uso tradicional definido por la EMA del diseño experimental de la investigación del aceite.",
+      "referenceKeys": [
+        "emaVerbenaLeaf",
+        "verbenaStudy"
+      ],
+      "oldWords": 49,
+      "newWords": 70
+    },
+    {
+      "id": "hierba-luisa",
+      "part": "caution",
+      "reason": "Incorporar las reservas metodológicas del SCCS y distinguir composición de seguridad de uso.",
+      "referenceKeys": [
+        "citralSCCS24",
+        "fragranceAllergy",
+        "general"
+      ],
+      "oldWords": 47,
+      "newWords": 73
+    },
+    {
+      "id": "hierba-limon",
+      "part": "evidence",
+      "reason": "Corregir el alcance experimental distinguiendo las especies caracterizadas de las efectivamente ensayadas.",
+      "referenceKeys": [
+        "cymboDangol2023"
+      ],
+      "oldWords": 49,
+      "newWords": 69
+    },
+    {
+      "id": "hierba-limon",
+      "part": "caution",
+      "reason": "Incorporar datos de sensibilización humana sin extrapolar prevalencia de una población clínica.",
+      "referenceKeys": [
+        "citralSCCS24",
+        "cymboDangol2023",
+        "ivdkOil2022",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 71
+    },
+    {
+      "id": "citronela",
+      "part": "evidence",
+      "reason": "Añadir el contexto español sin extrapolar una autorización estadounidense a otro producto o jurisdicción.",
+      "referenceKeys": [
+        "citronellaEPA",
+        "aempsRepellent"
+      ],
+      "oldWords": 53,
+      "newWords": 72
+    },
+    {
+      "id": "citronela",
+      "part": "caution",
+      "reason": "Distinguir seguridad y eficacia del producto final frente a inferencias basadas en ingredientes.",
+      "referenceKeys": [
+        "fragranceAllergy",
+        "citronellaEPA",
+        "aempsRepellent",
+        "general"
+      ],
+      "oldWords": 52,
+      "newWords": 65
+    },
+    {
+      "id": "hierba-limon-india",
+      "part": "section-1",
+      "reason": "Concretar el material vegetal analizado y la diferencia entre parte aérea y órganos subterráneos.",
+      "referenceKeys": [
+        "flexuosusParts",
+        "cymboLeafAge15"
+      ],
+      "oldWords": 54,
+      "newWords": 71
+    },
+    {
+      "id": "hierba-limon-india",
+      "part": "caution",
+      "reason": "Delimitar el modelo regulatorio y la información necesaria para valorar la exposición a un lote real.",
+      "referenceKeys": [
+        "citralSCCS24",
+        "flexuosusParts",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 73
+    },
+    {
+      "id": "carrier-borraja",
+      "part": "evidence",
+      "reason": "Cuantificar el alcance de la revisión y explicar por qué la evidencia de borraja no se agrupó.",
+      "referenceKeys": [
+        "cochraneEczema13"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "carrier-borraja",
+      "part": "caution",
+      "reason": "Precisar qué contaminantes requieren control y no convertir una ficha cosmética en recomendación oral.",
+      "referenceKeys": [
+        "borageSafetyMSK",
+        "skinOils"
+      ],
+      "oldWords": 49,
+      "newWords": 65
+    },
+    {
+      "id": "carrier-onagra",
+      "part": "evidence",
+      "reason": "Añadir el número de ensayos de onagra y separar ausencia de beneficio documentado de seguridad a largo plazo.",
+      "referenceKeys": [
+        "nccihEveningPrimrose",
+        "cochraneEczema13"
+      ],
+      "oldWords": 52,
+      "newWords": 68
+    },
+    {
+      "id": "carrier-onagra",
+      "part": "caution",
+      "reason": "Precisar la naturaleza de los efectos adversos y el límite temporal de los datos de seguridad.",
+      "referenceKeys": [
+        "nccihEveningPrimrose",
+        "cochraneEczema13",
+        "lipidOxidation"
+      ],
+      "oldWords": 49,
+      "newWords": 65
+    },
+    {
+      "id": "carrier-calabaza",
+      "part": "section-2",
+      "reason": "Incluir el periodo del estudio y el resultado de estabilidad sin extrapolarlo a todos los productos.",
+      "referenceKeys": [
+        "pumpkinRoast17",
+        "pumpkinOilReview24"
+      ],
+      "oldWords": 51,
+      "newWords": 69
+    },
+    {
+      "id": "carrier-calabaza",
+      "part": "evidence",
+      "reason": "Establecer criterios específicos para interpretar estudios de calabaza y evitar inferencias de eficacia cosmética.",
+      "referenceKeys": [
+        "pumpkinOilReview24",
+        "pumpkinReview"
+      ],
+      "oldWords": 48,
+      "newWords": 72
+    },
+    {
+      "id": "carrier-arroz",
+      "part": "section-0",
+      "reason": "Distinguir hidrólisis enzimática antes de la extracción de oxidación posterior del aceite.",
+      "referenceKeys": [
+        "riceStabilize23",
+        "riceOilReview24",
+        "lipidOxidation"
+      ],
+      "oldWords": 55,
+      "newWords": 69
+    },
+    {
+      "id": "carrier-arroz",
+      "part": "section-2",
+      "reason": "Definir el componente de forma química y explicar la redistribución durante el refinado.",
+      "referenceKeys": [
+        "riceRefine14",
+        "riceOilReview24"
+      ],
+      "oldWords": 49,
+      "newWords": 68
+    }
+  ]
+}

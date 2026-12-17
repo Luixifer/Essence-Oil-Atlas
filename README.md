@@ -126,3 +126,10 @@ La prueba nativa de Android evidenció que el evento diferido de cierre del diá
 ## 0.1.103 · Tercera revisión de precisión editorial
 
 Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmarosa, neroli, petitgrain, rosa de Damasco, ylang-ylang, pachulí, vetiver, pepita de uva, sésamo, cártamo y karité. La revisión aclara la discrepancia entre el resumen y las tablas del estudio de Cymbopogon, los abandonos y resultados no significativos del ensayo de neroli, los límites del metaanálisis de rosa, las reacciones epicutáneas documentadas, el estudio de formulación mixta de cártamo y las fracciones de karité. Se añaden cinco referencias y se corrigen dos metadatos bibliográficos de citas existentes, sin cambiar los valores químicos de la aplicación. Registro en `editorial/review-203.json`; manifiesto `editorial/monographs-188.json`. En conjunto: 36 fichas y 83 apartados revisados, 180/180 fichas ampliadas, 900 apartados y 45.959 palabras originales. Sin nuevos aceites, fotos, permisos, dependencias ni recomendaciones de dosificación. Evaluación profesional independiente pendiente.
+
+### 0.1.104 · Cuarta revisión de precisión editorial
+
+- 12 fichas adicionales revisadas documentalmente (48 de 180 acumuladas), 28 bloques reajustados (111 acumulados).
+- 46.486 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
+- 4 nuevas referencias; alcance de monografías EMA, reservas del SCCS sobre citral, comparación de especies y vías de empleo, recomendaciones AEMPS, evidencia oral y controles de portadores.
+- Auditoría reproducible: `editorial/review-204.json`. No equivale a validación sanitaria profesional.
