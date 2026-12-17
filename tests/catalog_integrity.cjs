@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion})',ctx);
 assert.equal(d.privateNoteCounts().total,0);
 assert.equal(d.favoriteCounts().total,0);
 assert.equal(d.noteWithUpdate('unknown','text'),null);
@@ -384,4 +384,37 @@ for(const id of ["cromatogramas","oxidacion-terpenos","etiquetado-alergenos","ex
 for(const m of d.academyModules){assert.equal(m.questions.length,10);assert.ok(m.questions.every(q=>q[0].trim()&&q[3].trim()&&q[1].length===3&&new Set(q[1]).size===3&&Number.isInteger(q[2])&&q[2]>=0&&q[2]<3));assert.equal(new Set(m.questions.map(q=>q[2])).size,3);}
 for(const b of d.blendProfiles.slice(150))assert.ok(b.ids.length>=3&&b.ids.length<=4,'Advanced concept '+b.id);
 assert.equal(new Set(d.blendProfiles.map(b=>b.name)).size,200,'Distinct titles');
+// Editorial monographs: exact audited copy, field-specific citations and no new catalog entries.
+const editorial186=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/monographs-186.json'),'utf8'));
+assert.equal(editorial186.status,'integrated-editorial-draft');
+assert.equal(JSON.stringify(d.expandedMonographs),JSON.stringify(editorial186.profiles));
+assert.equal(d.oils.length,150);assert.equal(d.carriers.length,30);
+assert.equal(Object.keys(d.expandedMonographs).length,12);
+assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,8);
+assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,4);
+for(const [k,v] of Object.entries(editorial186.sources))assert.equal(JSON.stringify(d.sources[k]),JSON.stringify(v),k);
+const editorialBodies=new Set();
+for(const o of all){
+ const carrier=o.id.startsWith('carrier-'),m=d.monographFor(o);
+ const nav=d.readerSectionsFor(o,carrier).map(([id])=>id);
+ assert.equal(new Set(nav).size,nav.length,o.id);
+ if(!m){assert.ok(!nav.includes('monograph'));assert.equal(d.monographPanel(o),'');if(carrier)assert.equal(d.evidencePanel(o,true),'');continue;}
+ assert.equal(m.sections.length,3,o.id);assert.ok(nav.includes('monograph')&&nav.includes('evidence')&&nav.includes('precautions'));
+ const blocks=[...m.sections,m.evidence,m.caution];
+ const wordCount=blocks.reduce((n,b)=>n+b.body.trim().split(/\s+/).length,0);
+ assert.ok(wordCount>=180,o.id+' content too short');
+ for(const b of blocks){
+   assert.ok(b.title.length>5&&b.body.length>130&&b.sources.length>0,o.id);
+   assert.ok(!editorialBodies.has(b.body),'duplicate editorial paragraph '+o.id);editorialBodies.add(b.body);
+   for(const k of b.sources){
+     assert.ok(d.sources[k]?.[1].startsWith('https://'),o.id+' '+k);
+     assert.ok(d.editorialReferenceKeys(o,carrier).includes(k),o.id+' missing citation '+k);
+   }
+ }
+ assert.equal((d.monographPanel(o).match(/data-editorial-part=/g)||[]).length,3);
+ assert.ok(d.evidencePanel(o,carrier).includes('data-editorial-part="evidence"'));
+ assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
+}
+assert.equal(editorialBodies.size,60);
+console.log('PASS: 12 expanded monographs, 60 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
