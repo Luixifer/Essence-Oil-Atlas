@@ -1,0 +1,386 @@
+{
+  "edition": "0.1.101",
+  "date": "2026-12-17",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Primer conjunto de fichas de 0.1.86. Revisión de claridad y precisión de los apartados modificados; no representa validación científica, sanitaria o comercial independiente.",
+  "profileIds": [
+    "lavanda",
+    "menta",
+    "eucalipto",
+    "arbol-te",
+    "limon",
+    "naranja",
+    "bergamota",
+    "romero",
+    "carrier-jojoba",
+    "carrier-almendra",
+    "carrier-coco",
+    "carrier-rosa-mosqueta"
+  ],
+  "modifiedBlocks": 34,
+  "newReferences": [
+    "mintMeta2022",
+    "eucalyptusOverdoseMedline"
+  ],
+  "wordCountBefore": 45636,
+  "wordCountAfter": 45674,
+  "changes": [
+    {
+      "id": "lavanda",
+      "part": "section-1",
+      "reason": "Se identifica el material realmente analizado (flores) y se evita extrapolar a todos los destilados.",
+      "referenceKeys": [
+        "lavandinGenome23"
+      ],
+      "oldWords": 53,
+      "newWords": 54
+    },
+    {
+      "id": "lavanda",
+      "part": "evidence",
+      "reason": "Se explicita el resultado estadístico no significativo del estudio de referencia y la diferencia entre vía, preparación y resultado.",
+      "referenceKeys": [
+        "lav",
+        "chem2026a"
+      ],
+      "oldWords": 54,
+      "newWords": 57
+    },
+    {
+      "id": "lavanda",
+      "part": "caution",
+      "reason": "Se corrige una frase confusa y se identifica el mecanismo químico sin afirmar que todo lote oxidado provoque alergia.",
+      "referenceKeys": [
+        "fragranceAllergy",
+        "lav"
+      ],
+      "oldWords": 48,
+      "newWords": 52
+    },
+    {
+      "id": "menta",
+      "part": "section-1",
+      "reason": "Se identifica el tejido y locator exacto de la muestra; se elimina la cita clínica que no acredita la química.",
+      "referenceKeys": [
+        "chem2026a"
+      ],
+      "oldWords": 45,
+      "newWords": 55
+    },
+    {
+      "id": "menta",
+      "part": "evidence",
+      "reason": "Se contrasta la revisión con el artículo primario, especificando magnitud, certeza y efectos adversos sin sugerir uso.",
+      "referenceKeys": [
+        "mintMeta2022",
+        "mint"
+      ],
+      "oldWords": 67,
+      "newWords": 53
+    },
+    {
+      "id": "menta",
+      "part": "caution",
+      "reason": "Se precisa el riesgo respiratorio y se añade una referencia institucional toxicológica.",
+      "referenceKeys": [
+        "mint",
+        "bfrSafety2026"
+      ],
+      "oldWords": 44,
+      "newWords": 50
+    },
+    {
+      "id": "eucalipto",
+      "part": "section-2",
+      "reason": "Se distingue el extracto de agua residual del aceite esencial y se mantiene la distinción con el ingrediente medicinal.",
+      "referenceKeys": [
+        "eucGlobMoreira2022",
+        "emaEucalyptus2024"
+      ],
+      "oldWords": 53,
+      "newWords": 56
+    },
+    {
+      "id": "eucalipto",
+      "part": "evidence",
+      "reason": "Se especifica la sustancia ensayada y la categoría regulatoria, evitando extrapolación.",
+      "referenceKeys": [
+        "emaEucalyptus2024"
+      ],
+      "oldWords": 64,
+      "newWords": 54
+    },
+    {
+      "id": "eucalipto",
+      "part": "caution",
+      "reason": "Se añade prevención pediátrica y actuación conservadora ante ingestión accidental.",
+      "referenceKeys": [
+        "euc",
+        "bfrSafety2026",
+        "eucalyptusOverdoseMedline"
+      ],
+      "oldWords": 37,
+      "newWords": 55
+    },
+    {
+      "id": "arbol-te",
+      "part": "evidence",
+      "reason": "Se distinguen indicaciones, comparador y limitación en vez de generalizar la actividad antimicrobiana.",
+      "referenceKeys": [
+        "nccihTeaTree",
+        "teaTreeReview06"
+      ],
+      "oldWords": 58,
+      "newWords": 56
+    },
+    {
+      "id": "arbol-te",
+      "part": "caution",
+      "reason": "Se aclara la consecuencia práctica de oxidación y toxicidad sin generar recomendaciones de aplicación.",
+      "referenceKeys": [
+        "teaTreeToxicity06",
+        "nccihTeaTree"
+      ],
+      "oldWords": 42,
+      "newWords": 49
+    },
+    {
+      "id": "limon",
+      "part": "section-2",
+      "reason": "Se especifica el método de la muestra y por qué cambia el riesgo entre aceites.",
+      "referenceKeys": [
+        "chem2026a",
+        "citrusSafetyReview"
+      ],
+      "oldWords": 53,
+      "newWords": 55
+    },
+    {
+      "id": "limon",
+      "part": "evidence",
+      "reason": "Se describe resultado nulo tras corrección estadística en el trabajo exacto que sustenta el perfil.",
+      "referenceKeys": [
+        "chem2026a"
+      ],
+      "oldWords": 51,
+      "newWords": 56
+    },
+    {
+      "id": "limon",
+      "part": "caution",
+      "reason": "Se identifica la combinación de exposición y fototoxicidad sin trasladar el riesgo entre métodos.",
+      "referenceKeys": [
+        "citrusSafetyReview"
+      ],
+      "oldWords": 44,
+      "newWords": 50
+    },
+    {
+      "id": "naranja",
+      "part": "section-1",
+      "reason": "Se hace tangible la diferencia analítica entre preparados sin alterar las mediciones del gráfico.",
+      "referenceKeys": [
+        "orangeGuo2018"
+      ],
+      "oldWords": 53,
+      "newWords": 52
+    },
+    {
+      "id": "naranja",
+      "part": "evidence",
+      "reason": "Se define el modelo y finalidad real del estudio en lugar de una atribución genérica.",
+      "referenceKeys": [
+        "orangeGuo2018"
+      ],
+      "oldWords": 48,
+      "newWords": 51
+    },
+    {
+      "id": "naranja",
+      "part": "caution",
+      "reason": "Se separa alergia por oxidación de fototoxicidad sin inferir seguridad universal.",
+      "referenceKeys": [
+        "fragranceAllergy",
+        "citrusSafetyReview"
+      ],
+      "oldWords": 49,
+      "newWords": 52
+    },
+    {
+      "id": "bergamota",
+      "part": "section-2",
+      "reason": "Se distingue la declaración amplia FCF del término específico de bergapteno y se exige resultado documentado.",
+      "referenceKeys": [
+        "emaBergamot2011",
+        "citrusSafetyReview"
+      ],
+      "oldWords": 59,
+      "newWords": 55
+    },
+    {
+      "id": "bergamota",
+      "part": "evidence",
+      "reason": "Se incorpora la conclusión regulatoria negativa explícita, sección 6 del informe.",
+      "referenceKeys": [
+        "emaBergamot2011"
+      ],
+      "oldWords": 48,
+      "newWords": 50
+    },
+    {
+      "id": "bergamota",
+      "part": "caution",
+      "reason": "Se ancla la precaución en la evaluación EMA y se evita confundir la denominación con seguridad.",
+      "referenceKeys": [
+        "emaBergamot2011",
+        "citrusSafetyReview"
+      ],
+      "oldWords": 57,
+      "newWords": 48
+    },
+    {
+      "id": "romero",
+      "part": "section-1",
+      "reason": "Se añade el cuarto perfil descrito por el estudio sin usar umbrales universales.",
+      "referenceKeys": [
+        "rosemaryChemotypes",
+        "chem2026a"
+      ],
+      "oldWords": 53,
+      "newWords": 50
+    },
+    {
+      "id": "romero",
+      "part": "evidence",
+      "reason": "Se aclara el tipo de preparación medicinal y resultado exploratorio, evitando promesas cognitivas.",
+      "referenceKeys": [
+        "emaRosemary",
+        "chem2026a"
+      ],
+      "oldWords": 54,
+      "newWords": 53
+    },
+    {
+      "id": "romero",
+      "part": "caution",
+      "reason": "Se describe el alcance exacto de las restricciones oficiales y se evita trasladarlas indiscriminadamente.",
+      "referenceKeys": [
+        "emaRosemary"
+      ],
+      "oldWords": 42,
+      "newWords": 52
+    },
+    {
+      "id": "carrier-jojoba",
+      "part": "section-1",
+      "reason": "Se explica por qué la estabilidad no se puede atribuir a todos los grados y se corrige la comparación química.",
+      "referenceKeys": [
+        "jojobaReview"
+      ],
+      "oldWords": 53,
+      "newWords": 59
+    },
+    {
+      "id": "carrier-jojoba",
+      "part": "evidence",
+      "reason": "Se aclara que la fuente no es un ensayo clínico de una formulación determinada.",
+      "referenceKeys": [
+        "jojobaReview"
+      ],
+      "oldWords": 51,
+      "newWords": 52
+    },
+    {
+      "id": "carrier-jojoba",
+      "part": "caution",
+      "reason": "Se evita lenguaje circular y se especifica el límite práctico del conocimiento.",
+      "referenceKeys": [
+        "jojobaReview",
+        "general"
+      ],
+      "oldWords": 42,
+      "newWords": 50
+    },
+    {
+      "id": "carrier-almendra",
+      "part": "evidence",
+      "reason": "Se concreta alcance y número de estudios, sin extrapolar resultados colectivos a una sola especie.",
+      "referenceKeys": [
+        "skinOils"
+      ],
+      "oldWords": 61,
+      "newWords": 51
+    },
+    {
+      "id": "carrier-almendra",
+      "part": "caution",
+      "reason": "Se precisa la diferencia entre refinado y no refinado y se refuerza el criterio de evitar exposición al alérgeno.",
+      "referenceKeys": [
+        "nutOilAllergy"
+      ],
+      "oldWords": 44,
+      "newWords": 50
+    },
+    {
+      "id": "carrier-coco",
+      "part": "section-1",
+      "reason": "Se corrige la descripción de la muestra: era aceite de coco tostado, no una categoría convencional indiscriminada.",
+      "referenceKeys": [
+        "coconutFractions24"
+      ],
+      "oldWords": 73,
+      "newWords": 54
+    },
+    {
+      "id": "carrier-coco",
+      "part": "evidence",
+      "reason": "Se mantiene el alcance de la revisión sin extrapolar entre productos.",
+      "referenceKeys": [
+        "skinOils"
+      ],
+      "oldWords": 51,
+      "newWords": 48
+    },
+    {
+      "id": "carrier-coco",
+      "part": "caution",
+      "reason": "Se evita equiparar usos alimentarios y cosméticos.",
+      "referenceKeys": [
+        "skinOils",
+        "general"
+      ],
+      "oldWords": 41,
+      "newWords": 52
+    },
+    {
+      "id": "carrier-rosa-mosqueta",
+      "part": "section-1",
+      "reason": "Se identifica la referencia primaria y se acota la composición al perfil de ácidos grasos de la muestra.",
+      "referenceKeys": [
+        "rosehip2018"
+      ],
+      "oldWords": 51,
+      "newWords": 51
+    },
+    {
+      "id": "carrier-rosa-mosqueta",
+      "part": "evidence",
+      "reason": "Se delimita el tipo de investigación y sus desenlaces medidos.",
+      "referenceKeys": [
+        "rosehip2018"
+      ],
+      "oldWords": 52,
+      "newWords": 46
+    },
+    {
+      "id": "carrier-rosa-mosqueta",
+      "part": "caution",
+      "reason": "Se evita traducir un ensayo acelerado a vida útil doméstica y se refuerza la trazabilidad.",
+      "referenceKeys": [
+        "rosehip2018"
+      ],
+      "oldWords": 47,
+      "newWords": 52
+    }
+  ]
+}

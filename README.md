@@ -108,3 +108,9 @@ Cobertura editorial acumulada: 180/180 monografías ampliadas (150 esenciales y 
 
 Búsqueda local dentro de las fichas de esenciales y portadores: encuentra títulos y fragmentos del texto, incluso si se escribe sin tildes; muestra coincidencias resaltadas y lleva al apartado exacto con foco accesible. Excluye notas privadas e inventario. Se integra con navegación Android, modo oscuro y texto ampliado. Se refuerza la jerarquía tipográfica de las monografías y se corrige una aserción antigua del índice que aún distinguía fichas sin ampliación. Sin dependencias ni permisos nuevos.
 La caja de búsqueda conserva visibles los controles mientras se recorren los resultados; Escape cierra de forma explícita el cuadro y devuelve el foco al acceso de búsqueda.
+
+## 0.1.101 · Primera revisión de precisión editorial
+
+Revisión documental de 34 apartados de las primeras 12 monografías ampliadas: lavanda, menta piperita, eucalipto, árbol del té, limón, naranja dulce, bergamota, romero, jojoba, almendra, coco y rosa mosqueta. Se aclaran materiales estudiados, resultados no significativos, incertidumbre clínica, alcance regulatorio, intoxicación y alérgenos, así como procesos y perfiles concretos de los aceites vegetales. Dos referencias nuevas; se integra el registro de los motivos de revisión en `editorial/review-201.json` y se actualiza el manifiesto original `editorial/monographs-186.json`. Sin ampliación del catálogo ni cambios en fotografías, medidas químicas, permisos o dependencias.
+
+Total editorial: 180/180 fichas, 900 apartados y 45.674 palabras originales (+38 tras la revisión). La revisión documental de los apartados modificados no sustituye una evaluación profesional, clínica, legal o comercial independiente. Se mantiene el bloqueo comercial pendiente.
