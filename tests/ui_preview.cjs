@@ -132,7 +132,9 @@ const dest = path.resolve('build/ui-previews');
    assert.match(await page.locator('#precautions').innerText(),/fototóxica.*furocumarinas/);
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: seven existing profiles enriched, sample provenance and qualitative sources displayed without fabricated values.');
-   const quality176=JSON.parse(await fs.readFile(path.resolve('editorial/quality-chemistry-175.json'),'utf8'));
+   const quality176=JSON.parse(await fs.readFile(path.resolve('editorial/quality-chemistry-176.json'),'utf8'));
+   assert.equal(quality176.version,'0.1.76');
+   assert.equal(quality176.profiles.length,8);
    for(const p of quality176.profiles){
      await page.evaluate(id=>detail(id),p.id);
      const panel=page.locator('#chemistry');
@@ -155,6 +157,31 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: eight existing chemical profiles with source-specific sample data and contextual limitations.');
+   const quality177=JSON.parse(await fs.readFile(path.resolve('editorial/quality-chemistry-177.json'),'utf8'));
+   assert.equal(quality177.version,'0.1.77');
+   assert.equal(quality177.profiles.length,10);
+   for(const p of quality177.profiles){
+     await page.evaluate(id=>detail(id),p.id);
+     const panel=page.locator('#chemistry');
+     assert.ok((await panel.locator('[data-component]').count())>=2,p.id);
+     assert.equal(await panel.locator('a[href="'+p.url+'"]').count(),1,p.id);
+     assert.ok((await page.locator('#references a[href="'+p.url+'"]').count())>=1,p.id);
+     if(p.type==='quantitative-sample'){
+       assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
+       assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
+       assert.match(await panel.innerText(),/No son valores universales/);
+     }else{
+       assert.equal(await panel.locator('.chem-row').count(),0,p.id);
+       assert.match(await panel.innerText(),/Identificación cualitativa/);
+       assert.ok((await panel.innerText()).includes(p.qualitativeContext),p.id);
+     }
+     if(['cedro','cedro-africa','picea-comun'].includes(p.id)){
+       await panel.scrollIntoViewIfNeeded();
+       await page.screenshot({path:path.join(dest,'58-calidad-'+p.id+'.png')});
+     }
+   }
+   await page.locator('#nav [data-go="home"]').click();
+   console.log('PASS: ten conifer profiles with exact source links and correctly distinguished quantitative and qualitative presentations.');
    // Compare documented profiles without suggesting equivalence or compatibility.
    await page.locator('#main [data-go="compare"]').click();
    await page.locator('#ca').selectOption('lavanda');

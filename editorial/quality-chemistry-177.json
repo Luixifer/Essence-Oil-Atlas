@@ -1,0 +1,544 @@
+{
+  "schema": 1,
+  "version": "0.1.77",
+  "status": "integrated-editorial-draft",
+  "scope": "existing profiles only; no new oils or imagery",
+  "verifiedOn": "2026-12-17",
+  "baseline": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 40,
+    "qualitativeOnly": 88,
+    "undocumented": 22
+  },
+  "target": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 47,
+    "qualitativeOnly": 91,
+    "undocumented": 12
+  },
+  "sources": {
+    "atlasWoodAilli2023": [
+      "Ailli et al. (2023), Antibiotics 12(4), 721 · tabla 9",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135202/"
+    ],
+    "deodaraChaudhary2009": [
+      "Chaudhary et al. (2009), Natural Product Communications 4(9), 1257–1260 · tabla 1",
+      "https://journals.sagepub.com/doi/pdf/10.1177/1934578X0900400920"
+    ],
+    "cedarReview2026": [
+      "Cedarwood Oils (2026), Plants 15(4), 659 · tabla 6",
+      "https://www.mdpi.com/2223-7747/15/4/659"
+    ],
+    "libaniWood2007": [
+      "Phytochemical analysis of Cedrus libani (2007) · resumen del análisis de madera",
+      "https://pubmed.ncbi.nlm.nih.gov/17482448/"
+    ],
+    "proceraAkenga1997": [
+      "Akeng’a y Chhabra (1997), Afr J Med Med Sci 26, 79–81 · resumen",
+      "https://pubmed.ncbi.nlm.nih.gov/10895238/"
+    ],
+    "coniferVisan2021": [
+      "Visan et al. (2021), Pharmaceuticals 14(11), 1159 · tabla 1",
+      "https://www.mdpi.com/1424-8247/14/11/1159"
+    ],
+    "pineNeedles2026": [
+      "In Vitro and In Silico Assessment of Pinus sylvestris and Picea abies Needle Essential Oils (2026), Applied Sciences 16(17), 8839 · tabla 2",
+      "https://www.mdpi.com/2076-3417/16/17/8839"
+    ],
+    "firAyupova2026": [
+      "Ayupova et al. (2026), Pharmaceutics 18(1), 26 · tabla 1",
+      "https://www.mdpi.com/1999-4923/18/1/26"
+    ],
+    "larixReview2026": [
+      "Kurmangaliyeva et al. (2026), Molecules 31(20), 3690 · monoterpenos de material verde leñoso",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707649/"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "cedro",
+      "latin": "Cedrus atlantica",
+      "catalogPart": "Madera",
+      "sourceKey": "atlasWoodAilli2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10135202/",
+      "type": "quantitative-sample",
+      "components": [
+        "β-himachaleno",
+        "α-himachaleno",
+        "γ-himachaleno",
+        "cis-tujopsenal",
+        "α-bisabolol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/antibiotics12040721",
+        "locator": "Tabla 9; tabla 16 y secciones 3.5.1–3.5.2",
+        "context": "Madera de Enjil, región de Boulmane (Marruecos, 2021), hidrodestilada y analizada mediante cromatografía de gases y espectrometría de masas. Selección de la tabla 9, abundancia relativa; no corresponde a acículas.",
+        "unit": "%",
+        "values": [
+          [
+            "β-himachaleno",
+            40.19
+          ],
+          [
+            "α-himachaleno",
+            15.74
+          ],
+          [
+            "γ-himachaleno",
+            10.49
+          ],
+          [
+            "cis-tujopsenal",
+            4.57
+          ],
+          [
+            "α-bisabolol",
+            1.89
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El artículo identifica compuestos del destilado de madera y compara estudios de distintas procedencias. No equipara especies de cedro ni valida eficacia clínica.",
+      "labelCheck": "Comprueba Cedrus atlantica, madera y destilación; el nombre «cedro» también se aplica a Juniperus y otros géneros.",
+      "additionalSources": [
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "cedro-himalaya",
+      "latin": "Cedrus deodara",
+      "catalogPart": "Madera",
+      "sourceKey": "deodaraChaudhary2009",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/1934578X0900400920",
+      "type": "quantitative-sample",
+      "components": [
+        "β-himachaleno",
+        "α-himachaleno",
+        "γ-himachaleno",
+        "(E)-α-atlantona",
+        "Himachalol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.1177/1934578X0900400920",
+        "locator": "Tabla 1, columna Oil %; sección Plant material",
+        "context": "Astillas de madera de Mandi (Himachal Pradesh, India, junio de 2007), hidrodestiladas y analizadas por GC-FID/GC-MS. Selección de Oil %; el β-himachaleno figura como 38,8 % en la tabla y 38,3 % en el resumen. Se prioriza la tabla original, no el extracto.",
+        "unit": "%",
+        "values": [
+          [
+            "β-himachaleno",
+            38.8
+          ],
+          [
+            "α-himachaleno",
+            17.1
+          ],
+          [
+            "γ-himachaleno",
+            12.6
+          ],
+          [
+            "(E)-α-atlantona",
+            8.6
+          ],
+          [
+            "Himachalol",
+            1.0
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El artículo distingue destilado de madera y extracto por percolación. Incluso dentro de Cedrus, la parte y el método cambian el perfil; no se infieren aplicaciones clínicas.",
+      "labelCheck": "Verifica Cedrus deodara y madera destilada, no Cedrus atlantica ni un extracto por solventes.",
+      "additionalSources": [
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "cedro-libano",
+      "latin": "Cedrus libani",
+      "catalogPart": "Madera",
+      "sourceKey": "cedarReview2026",
+      "url": "https://www.mdpi.com/2223-7747/15/4/659",
+      "type": "qualitative-report",
+      "components": [
+        "α-himachaleno",
+        "β-himachaleno",
+        "γ-himachaleno",
+        "Himachalol",
+        "(E)-α-atlantona"
+      ],
+      "qualitativeContext": "La revisión compara destilados de madera de C. libani de Turquía y Líbano, con perfiles variables. Se indican compuestos seleccionados y no se convierten las diferentes muestras ni sus rangos en un único perfil porcentual.",
+      "locator": "Tabla 6 y sección Cedrus libani",
+      "evidence": "El estudio primario enlazado diferencia el aceite de madera de extractos etanólicos de hojas y conos. Los resultados de laboratorio no justifican tratar infecciones ni aplicar el aceite doméstico.",
+      "labelCheck": "Comprueba Cedrus libani y madera; no confundir con aceites de conos, hojas, o con otras especies llamadas cedro.",
+      "additionalSources": [
+        "libaniWood2007"
+      ]
+    },
+    {
+      "id": "cedro-africa",
+      "latin": "Juniperus procera",
+      "catalogPart": "Madera",
+      "sourceKey": "proceraAkenga1997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10895238/",
+      "type": "qualitative-report",
+      "components": [
+        "Cedrol",
+        "α-cedreno",
+        "Alcanfor",
+        "Geraniol",
+        "Eugenol",
+        "α-terpineol"
+      ],
+      "qualitativeContext": "Estudio de madera de J. procera de las montañas Aberdares, Kenia, destilada por vapor y estudiada por GC/GC-MS. Se indican compuestos seleccionados; el resumen solo ofrece una cifra para cedrol y no permite reconstruir un perfil cuantitativo completo.",
+      "locator": "Resumen; composición de madera destilada",
+      "evidence": "Este aceite pertenece a Cupressaceae y no a Cedrus (Pinaceae). La investigación de madera y tiempos de extracción no autoriza extrapolar composición o seguridad a los cedros de otros géneros.",
+      "labelCheck": "Exige Juniperus procera en la etiqueta y madera destilada: no es el cedro del Atlas, ni el de Virginia, ni aceite de bayas.",
+      "additionalSources": []
+    },
+    {
+      "id": "pino-silvestre",
+      "latin": "Pinus sylvestris",
+      "catalogPart": "Ramillas con acículas",
+      "sourceKey": "pineNeedles2026",
+      "url": "https://www.mdpi.com/2076-3417/16/17/8839",
+      "type": "quantitative-sample",
+      "components": [
+        "α-pineno",
+        "β-pineno",
+        "δ-3-careno",
+        "Limoneno",
+        "β-cariofileno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/app16178839",
+        "locator": "Tabla 2, Pinus EO; sección de material y extracción",
+        "context": "Acículas de un año procedentes de Vrancea, Cárpatos orientales (Rumanía, mayo–junio de 2025), secas e hidrodestiladas. GC-MS, área calculada; aquí se analizaron únicamente acículas, no ramillas completas.",
+        "unit": "%",
+        "values": [
+          [
+            "α-pineno",
+            35.27
+          ],
+          [
+            "β-pineno",
+            20.58
+          ],
+          [
+            "δ-3-careno",
+            15.6
+          ],
+          [
+            "Limoneno",
+            10.2
+          ],
+          [
+            "β-cariofileno",
+            8.18
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El perfil corresponde a un aceite de acículas y no a la resina, madera o un destilado mixto. La investigación celular no demuestra efectos en personas.",
+      "labelCheck": "Verifica Pinus sylvestris, parte vegetal y lote; no equivale a trementina ni aceite de Pinus nigra.",
+      "additionalSources": [
+        "conifers2022"
+      ]
+    },
+    {
+      "id": "abeto-siberiano",
+      "latin": "Abies sibirica",
+      "catalogPart": "Ramillas con acículas",
+      "sourceKey": "firAyupova2026",
+      "url": "https://www.mdpi.com/1999-4923/18/1/26",
+      "type": "quantitative-sample",
+      "components": [
+        "Acetato de bornilo",
+        "Camfeno",
+        "α-pineno",
+        "δ-3-careno",
+        "Limoneno",
+        "β-pineno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/pharmaceutics18010026",
+        "locator": "Tabla 1, WSD; secciones 2.1–2.3",
+        "context": "Puntas de ramas obtenidas en Kazajistán oriental (junio de 2024); el método describe acículas secadas al aire. Selección WSD (destilación agua-vapor, tabla 1, n=3), GC-MS; se excluyen extracción con CO₂ y destilación asistida por microondas.",
+        "unit": "%",
+        "values": [
+          [
+            "Acetato de bornilo",
+            30.63
+          ],
+          [
+            "Camfeno",
+            15.83
+          ],
+          [
+            "α-pineno",
+            15.81
+          ],
+          [
+            "δ-3-careno",
+            15.04
+          ],
+          [
+            "Limoneno",
+            4.15
+          ],
+          [
+            "β-pineno",
+            2.35
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El trabajo compara métodos de extracción y distingue sus resultados. No acredita efectos clínicos ni seguridad de cualquier aceite de abeto.",
+      "labelCheck": "Comprueba Abies sibirica y método de extracción; un extracto CO₂ no equivale al destilado.",
+      "additionalSources": [
+        "conifers2022"
+      ]
+    },
+    {
+      "id": "alerce-siberiano",
+      "latin": "Larix sibirica",
+      "catalogPart": "Ramillas",
+      "sourceKey": "larixReview2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707649/",
+      "type": "qualitative-report",
+      "components": [
+        "δ-3-careno",
+        "α-pineno",
+        "β-pineno",
+        "Limoneno",
+        "β-felandreno",
+        "β-mirceno",
+        "Terpinoleno"
+      ],
+      "qualitativeContext": "La revisión recoge componentes de aceite de material verde leñoso, incluidas partes con ramillas y acículas. Se seleccionan compuestos descritos para esas preparaciones, sin porcentajes, porque las fuentes y bases de medición son heterogéneas.",
+      "locator": "Sección de monoterpenos; material verde leñoso (woody verdure/greens)",
+      "evidence": "La revisión separa oleorresina, corteza, madera y material verde. El estudio complementario de 2022 analiza ramillas destiladas por vapor de especies identificadas, pero no se mezclan sus muestras con las otras preparaciones.",
+      "labelCheck": "Verifica Larix sibirica y si se destilaron ramillas con acículas; no usar datos de oleorresina o corteza como equivalentes.",
+      "additionalSources": [
+        "conifers2022"
+      ]
+    },
+    {
+      "id": "picea-comun",
+      "latin": "Picea abies",
+      "catalogPart": "Acículas y ramillas",
+      "sourceKey": "coniferVisan2021",
+      "url": "https://www.mdpi.com/1424-8247/14/11/1159",
+      "type": "quantitative-sample",
+      "components": [
+        "Limoneno",
+        "α-pineno",
+        "Acetato de bornilo",
+        "Camfeno",
+        "Manool",
+        "β-pineno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/ph14111159",
+        "locator": "Tabla 1, columna Pa; secciones 3.2–3.4",
+        "context": "Brotes jóvenes con acículas recolectados en Voluntari (Rumanía); el método especifica hidrodestilación de las acículas. Selección de valores centrales de área GC de la columna Pa, sin corrección de respuesta; la dispersión ± figura en la tabla original.",
+        "unit": "%",
+        "values": [
+          [
+            "Limoneno",
+            21.14
+          ],
+          [
+            "α-pineno",
+            11.64
+          ],
+          [
+            "Acetato de bornilo",
+            11.08
+          ],
+          [
+            "Camfeno",
+            10.7
+          ],
+          [
+            "Manool",
+            9.4
+          ],
+          [
+            "β-pineno",
+            4.62
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La investigación compara especies y estudia actividad en laboratorio. El perfil de acículas de brotes jóvenes no representa universalmente la pícea ni otras coníferas.",
+      "labelCheck": "Comprueba Picea abies y parte vegetal; no confundir con Picea obovata, abetos ni resina.",
+      "additionalSources": []
+    },
+    {
+      "id": "alerce-europeo",
+      "latin": "Larix decidua",
+      "catalogPart": "Acículas y ramillas",
+      "sourceKey": "coniferVisan2021",
+      "url": "https://www.mdpi.com/1424-8247/14/11/1159",
+      "type": "quantitative-sample",
+      "components": [
+        "α-pineno",
+        "Germacreno D",
+        "β-pineno",
+        "Limoneno",
+        "δ-3-careno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/ph14111159",
+        "locator": "Tabla 1, columna Ld; secciones 3.2–3.4",
+        "context": "Brotes jóvenes con acículas de L. decidua ssp. Carpathica (denominación del estudio), recolectados en Voluntari, Rumanía; hidrodestilación de acículas según método. Selección de valores centrales del área GC de Ld; la dispersión ± consta en la tabla.",
+        "unit": "%",
+        "values": [
+          [
+            "α-pineno",
+            26.99
+          ],
+          [
+            "Germacreno D",
+            19.8
+          ],
+          [
+            "β-pineno",
+            8.2
+          ],
+          [
+            "Limoneno",
+            6.69
+          ],
+          [
+            "δ-3-careno",
+            5.97
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio caracteriza una procedencia concreta. No identifica la composición de una oleorresina de alerce ni demuestra un uso clínico.",
+      "labelCheck": "Verifica Larix decidua y parte destilada; distingue aceite de acículas de extractos de corteza, madera y oleorresina.",
+      "additionalSources": []
+    },
+    {
+      "id": "douglas",
+      "latin": "Pseudotsuga menziesii",
+      "catalogPart": "Acículas y ramillas",
+      "sourceKey": "coniferVisan2021",
+      "url": "https://www.mdpi.com/1424-8247/14/11/1159",
+      "type": "quantitative-sample",
+      "components": [
+        "β-pineno",
+        "α-pineno",
+        "Germacreno D",
+        "Limoneno",
+        "Terpinen-4-ol",
+        "Sabineno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/ph14111159",
+        "locator": "Tabla 1, columna Pm; secciones 3.2–3.4",
+        "context": "Brotes jóvenes con acículas de P. menziesii recolectados en Voluntari, Rumanía; el método describe acículas hidrodestiladas. Selección de valores centrales de área GC de Pm sin corrección de respuesta; la dispersión ± consta en la fuente.",
+        "unit": "%",
+        "values": [
+          [
+            "β-pineno",
+            49.84
+          ],
+          [
+            "α-pineno",
+            18.42
+          ],
+          [
+            "Germacreno D",
+            5.47
+          ],
+          [
+            "Limoneno",
+            3.58
+          ],
+          [
+            "Terpinen-4-ol",
+            2.24
+          ],
+          [
+            "Sabineno",
+            1.67
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "Los datos de esta procedencia no son intercambiables con otros perfiles de Douglas ni con aceite de Abies; los ensayos de laboratorio no prueban eficacia clínica.",
+      "labelCheck": "Comprueba Pseudotsuga menziesii, acículas o ramillas y lote: el nombre abeto de Douglas no implica pertenencia a Abies.",
+      "additionalSources": []
+    }
+  ],
+  "glossaryAdditions": [
+    [
+      "α-himachaleno",
+      "Hidrocarburo sesquiterpénico",
+      "Uno de los isómeros de himachaleno identificados en aceites de madera de Cedrus."
+    ],
+    [
+      "β-himachaleno",
+      "Hidrocarburo sesquiterpénico",
+      "Isómero distinto de α- y γ-himachaleno, descrito en aceites de madera de cedros."
+    ],
+    [
+      "γ-himachaleno",
+      "Hidrocarburo sesquiterpénico",
+      "Isómero de himachaleno documentado en destilados de madera."
+    ],
+    [
+      "Himachalol",
+      "Alcohol sesquiterpénico",
+      "Componente oxigenado identificado en aceites de madera de Cedrus."
+    ],
+    [
+      "cis-tujopsenal",
+      "Aldehído sesquiterpénico",
+      "Componente identificado en el aceite de madera de cedro del Atlas; distinto de tujopseno."
+    ],
+    [
+      "(E)-α-atlantona",
+      "Cetona sesquiterpénica",
+      "Isómero E de la α-atlantona; no se equipara a otros isómeros de atlantona."
+    ],
+    [
+      "Manool",
+      "Alcohol diterpénico",
+      "Diterpenoide de esqueleto labdano identificado en algunas coníferas."
+    ]
+  ],
+  "molecularIdentities": {
+    "α-himachaleno": {
+      "cid": "520909",
+      "formula": "C15H24"
+    },
+    "β-himachaleno": {
+      "cid": null,
+      "formula": "C15H24"
+    },
+    "γ-himachaleno": {
+      "cid": "577062",
+      "formula": "C15H24"
+    },
+    "Himachalol": {
+      "cid": null,
+      "formula": "C15H26O"
+    },
+    "cis-tujopsenal": {
+      "cid": null,
+      "formula": "C15H22O"
+    },
+    "Manool": {
+      "cid": "3034394",
+      "formula": "C20H34O"
+    }
+  },
+  "limitations": "Selecciones de datos publicados; no especificaciones universales. Revisión profesional botánica y seguridad pendiente. Se explicita discrepancia tabla/resumen y limitación parte vegetal. No contiene recomendaciones de aplicación, ingestión o dosis."
+}
