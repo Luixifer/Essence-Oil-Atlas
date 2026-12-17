@@ -1409,12 +1409,12 @@ const dest = path.resolve('build/ui-previews');
    await editorialPage.locator('#nav [data-go="library"]').click();
    await editorialPage.locator('#catalogFiltersToggle').click();
    await editorialPage.locator('#catalogFilter').selectOption('monograph');
-   assert.equal(await editorialPage.locator('#results .catalog-card').count(),8);
+   assert.equal(await editorialPage.locator('#results .catalog-card').count(),16);
    await editorialPage.locator('[data-go="carriers"]').click();
    await editorialPage.locator('#carrierFiltersToggle').click();
    await editorialPage.locator('#carrierFilter').selectOption('monograph');
-   assert.equal(await editorialPage.locator('#carrierResults .carrier-entry').count(),4);
-   const expanded=JSON.parse(await fs.readFile('editorial/monographs-186.json','utf8')).profiles;
+   assert.equal(await editorialPage.locator('#carrierResults .carrier-entry').count(),8);
+   const expanded=Object.assign({},...await Promise.all((await fs.readdir('editorial')).filter(n=>/^monographs-\d+\.json$/.test(n)).sort().map(async n=>JSON.parse(await fs.readFile('editorial/'+n,'utf8')).profiles)));
    for(const [id,m] of Object.entries(expanded)){
      const carrier=id.startsWith('carrier-');
      await editorialPage.evaluate(([id,carrier])=>{if(carrier){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else detail(id);},[id,carrier]);
@@ -1439,7 +1439,7 @@ const dest = path.resolve('build/ui-previews');
        for(const url of hrefs)assert.ok(await editorialPage.locator('#references a[href="'+url+'"]').count());
        await item.locator('summary').click();
      }
-     if(['lavanda','carrier-jojoba'].includes(id)){
+     if(['lavanda','carrier-jojoba','lavandin','carrier-argan'].includes(id)){
        for(const width of [320,360,393,480,768]){
          await editorialPage.setViewportSize({width,height:852});
          assert.ok(await editorialPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Monograph overflow '+id+' '+width);
@@ -1463,7 +1463,7 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),0);
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
-   console.log('PASS: 12 extended monographs, 60 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
+   console.log('PASS: 24 extended monographs, 120 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
