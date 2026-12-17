@@ -1221,6 +1221,84 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(recoveryErrors,[]);
    await recoveryPage.close();
    console.log('PASS: malformed local records isolated across five collections without startup writes.');
+   // Language and keyboard/screen-reader focus contract; entirely isolated private QA data.
+   const a11yPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const a11yErrors=[];
+   a11yPage.on('pageerror',e=>a11yErrors.push(String(e)));
+   await a11yPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await a11yPage.goto('http://127.0.0.1:'+server.address().port);
+   for(const n of [0,1,2]){
+     await a11yPage.evaluate(n=>{
+       const ids=['lavanda','romero'].slice(0,n);
+       saved=ids.slice();
+       notes=Object.fromEntries(ids.map(id=>[id,'Nota QA']));
+       inventory=ids.map((oil,i)=>({id:'qa-stock-'+i,oil,amount:10,brand:'QA',opened:'',limit:''}));
+       journal=ids.map((id,i)=>({id:'qa-journal-'+i,title:'QA',date:'2026-01-01',ids:[id],rating:3,note:''}));
+       go('collection');
+     },n);
+     assert.equal(await a11yPage.locator('#private-note-count').innerText(),n+' '+(n===1?'ficha con anotaciones':'fichas con anotaciones'));
+     assert.equal(await a11yPage.locator('.collection-actions [data-go=inventory] small').innerText(),n+' '+(n===1?'frasco registrado':'frascos registrados'));
+     assert.deepEqual(await a11yPage.locator('.collection-overview span').allTextContents(),n===1?['Favorito','Frasco','Observación']:['Favoritos','Frascos','Observaciones']);
+     await a11yPage.evaluate(()=>go('home'));
+     assert.match(await a11yPage.locator('.home-tools [data-go=collection]').innerText(),new RegExp(n+' '+(n===1?'perfil guardado':'perfiles guardados')));
+     assert.match(await a11yPage.locator('.home-tools [data-go=inventory]').innerText(),new RegExp(n+' '+(n===1?'frasco registrado':'frascos registrados')));
+     if(n===1){await a11yPage.evaluate(()=>go('collection'));await a11yPage.screenshot({path:path.join(dest,'73-coleccion-singular.png')});}
+   }
+   await a11yPage.locator('#nav [data-go=library]').click();
+   assert.equal(await a11yPage.evaluate(()=>document.activeElement?.textContent),'Aceites esenciales');
+   assert.equal(await a11yPage.locator('#count').getAttribute('aria-atomic'),'true');
+   await a11yPage.evaluate(()=>detail('lavanda'));
+   assert.equal(await a11yPage.evaluate(()=>document.activeElement?.textContent),'Lavanda verdadera');
+   await a11yPage.locator('[data-photo=lavanda]').click();
+   assert.equal(await a11yPage.locator('#photoViewer').getAttribute('aria-labelledby'),'photoViewerTitle');
+   assert.equal(await a11yPage.locator('#photoViewer').getAttribute('aria-describedby'),'photoViewerCaption');
+   await a11yPage.waitForFunction(()=>document.activeElement?.hasAttribute('data-close-photo'));
+   await a11yPage.keyboard.press('Escape');
+   await a11yPage.waitForFunction(()=>!document.querySelector('#photoViewer').open&&document.activeElement?.dataset.photo==='lavanda');
+   await a11yPage.locator('[data-appearance-open]').click();
+   await a11yPage.waitForFunction(()=>document.activeElement?.name==='atlasTheme'&&document.activeElement.checked);
+   await a11yPage.keyboard.press('Escape');
+   await a11yPage.waitForFunction(()=>!document.querySelector('#appearanceDialog').open&&document.activeElement?.hasAttribute('data-appearance-open'));
+   for(const [screenId,first,second] of [['compare','ca','cb'],['carrier-compare','cpa','cpb']]){
+     await a11yPage.evaluate(screenId=>go(screenId),screenId);
+     for(const id of [first,second]){
+       const select=a11yPage.locator('#'+id);
+       const value=await select.evaluate(el=>[...el.options].find(o=>o.value!==el.value).value);
+       await select.focus();
+       await select.selectOption(value);
+       assert.equal(await a11yPage.evaluate(()=>document.activeElement?.id),id);
+     }
+     await a11yPage.locator('[data-compare-swap]').click();
+     assert.equal(await a11yPage.evaluate(()=>document.activeElement?.hasAttribute('data-compare-swap')),true);
+   }
+   await a11yPage.evaluate(()=>startQuiz('identidad'));
+   await a11yPage.locator('[data-quiz-choice="0"]').focus();
+   await a11yPage.keyboard.press('Space');
+   assert.equal(await a11yPage.evaluate(()=>document.activeElement?.dataset.quizChoice),'0');
+   assert.equal(await a11yPage.locator('[data-quiz-choice="0"]').getAttribute('aria-pressed'),'true');
+   await a11yPage.locator('[data-quiz-submit]').focus();
+   await a11yPage.keyboard.press('Enter');
+   assert.equal(await a11yPage.evaluate(()=>document.activeElement?.id),'quizFeedback');
+   await a11yPage.screenshot({path:path.join(dest,'74-cuestionario-retroalimentacion.png')});
+   await a11yPage.locator('[data-quiz-next]').focus();
+   await a11yPage.keyboard.press('Enter');
+   assert.equal(await a11yPage.evaluate(()=>document.activeElement?.id),'quizQuestion');
+   await a11yPage.evaluate(()=>go('blends'));
+   await a11yPage.locator('[data-blend-filter="Floral"]').click();
+   assert.equal(await a11yPage.evaluate(()=>document.activeElement?.dataset.blendFilter),'Floral');
+   await a11yPage.locator('[data-new-blend]').click();
+   assert.equal(await a11yPage.locator('#blendCount').innerText(),'0 seleccionados');
+   await a11yPage.locator('#blendPickList input[value="lavanda"]').check();
+   assert.equal(await a11yPage.locator('#blendCount').innerText(),'1 seleccionado');
+   await a11yPage.locator('#blendPickList input[value="romero"]').check();
+   assert.equal(await a11yPage.locator('#blendCount').innerText(),'2 seleccionados');
+   await a11yPage.evaluate(()=>notify('Mensaje QA'));
+   assert.equal(await a11yPage.locator('#messageStatus').textContent(),'Mensaje QA');
+   assert.equal(await a11yPage.locator('#messageStatus').getAttribute('role'),'status');
+   assert.equal(await a11yPage.locator('#toast').getAttribute('aria-hidden'),'true');
+   assert.deepEqual(a11yErrors,[]);
+   await a11yPage.close();
+   console.log('PASS: singular/plural at 0/1/2, heading and dialog focus, both comparators, quiz keyboard, blend selection and live status.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
