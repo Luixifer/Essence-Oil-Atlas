@@ -91,3 +91,9 @@ Cobertura acumulada: 144/180 monografías ampliadas (114 esenciales y 30 portado
 Salvia griega, orégano compacto, monarda silvestre, hisopo anisado, albahaca africana, menta silvestre, menta acuática, mastranzo, monarda roja, lavanda dentada, pachulí heyneanus y Lippia alba (perfil limoneno-carvona): 2970 palabras originales nuevas, 60 apartados, 9 referencias nuevas. Se distinguen diferentes composiciones, órganos vegetales, modelos de experimentación y precauciones específicas incluyendo compuestos relevantes para seguridad. Sin indicaciones clínicas inferidas de ensayos preclínicos.
 
 Cobertura acumulada: 156/180 monografías ampliadas (126 esenciales y 30 portadores), 780 apartados y 39.570 palabras originales. Manifiesto `editorial/monographs-198.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
+
+## 0.1.99 · Monografías editoriales ampliadas · decimocuarta tanda
+
+Litsea, cúrcuma, galanga menor, pimientas rosas molle y brasileña, cubeba, Tagetes minuta, lima dedo australiana, citronela de Ceilán, helicriso de Madagascar, tanaceto azul y pimienta de Jamaica: 3002 palabras originales nuevas, 60 apartados, 14 referencias nuevas. Se distinguen órganos, procedencias y métodos de extracción, además de incorporar precauciones específicas sobre fototoxicidad y constituyentes de interés toxicológico. Se corrige el nombre de la revista de un estudio de 2021 de zingiberáceas (Plants).
+
+Cobertura acumulada: 168/180 monografías ampliadas (138 esenciales y 30 portadores), 840 apartados y 42.572 palabras originales. Manifiesto `editorial/monographs-199.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
