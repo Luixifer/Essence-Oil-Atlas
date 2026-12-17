@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "version": "0.1.75",
+  "status": "integrated-editorial-draft",
+  "scope": "existing profiles only; no new oils or imagery",
+  "verifiedOn": "2026-12-17",
+  "baseline": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 28,
+    "qualitativeOnly": 85,
+    "undocumented": 37
+  },
+  "target": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 32,
+    "qualitativeOnly": 88,
+    "undocumented": 30
+  },
+  "sources": {
+    "eucGlobMoreira2022": [
+      "Moreira et al. (2022), Pharmaceutics 14(3), 561 · tabla 1",
+      "https://www.mdpi.com/1999-4923/14/3/561"
+    ],
+    "emaEucalyptus2024": [
+      "EMA/HMPC/320282/2023 · evaluación de aceite de eucalipto, revisión 1 (2024)",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-eucalyptus-globulus-labill-eucalyptus-polybractea-rt-baker-eucalyptus-smithii-rt-baker-aetheroleum-revision-1_en.pdf"
+    ],
+    "orangeGuo2018": [
+      "Guo et al. (2018), Food Science & Nutrition 6(6), 1431–1437 · tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145225/"
+    ],
+    "emaBergamot2011": [
+      "EMA/HMPC/56155/2011 · informe de evaluación de aceite de bergamota, p. 6",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-citrus-bergamia-risso-et-poiteau-aetheroleum_en.pdf"
+    ],
+    "sourOrangeSarrou2013": [
+      "Sarrou et al. (2013), Molecules 18(9), 10639–10647 · tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6270488/"
+    ],
+    "emaCarawayReport2015": [
+      "EMA/HMPC/715093/2013 · informe de evaluación de alcaravea (2015), pp. 4 y 19–21",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-carum-carvi-l-fructus-and-carum-carvi-l-aetheroleum_en.pdf"
+    ],
+    "emaJuniperReport2010": [
+      "EMA/HMPC/12401/2010 · informe de evaluación de aceite de enebro, pp. 3–4",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-juniperus-communis-l-aetheroleum_en.pdf"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "eucalipto",
+      "latin": "Eucalyptus globulus",
+      "catalogPart": "Hojas",
+      "sourceKey": "eucGlobMoreira2022",
+      "url": "https://www.mdpi.com/1999-4923/14/3/561",
+      "type": "quantitative-sample",
+      "components": [
+        "1,8-cineol",
+        "α-pineno",
+        "Limoneno",
+        "Acetato de α-terpinilo",
+        "α-terpineol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/pharmaceutics14030561",
+        "locator": "Tabla 1; secciones 2.1–2.2",
+        "context": "Hojas frescas de árboles de Braçal, Portugal (octubre de 2018), hidrodestiladas. Selección de la tabla 1; porcentajes relativos de área GC-FID, sin corrección de respuesta. No corresponden al extracto acuoso residual.",
+        "unit": "%",
+        "values": [
+          [
+            "1,8-cineol",
+            72.3
+          ],
+          [
+            "α-pineno",
+            9.4
+          ],
+          [
+            "Limoneno",
+            2.3
+          ],
+          [
+            "Acetato de α-terpinilo",
+            1.2
+          ],
+          [
+            "α-terpineol",
+            0.9
+          ]
+        ],
+        "interpretation": "Selección de valores de la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El artículo caracteriza un destilado de hojas y estudia preparados en modelos de laboratorio. No demuestra que un aceite comercial trate infecciones respiratorias ni que sea seguro para aplicar.",
+      "labelCheck": "Comprueba la especie; nombre comercial «eucalipto» o contenido de cineol no identifican por sí solos el destilado de Eucalyptus globulus.",
+      "additionalSources": [
+        "emaEucalyptus2024"
+      ]
+    },
+    {
+      "id": "naranja",
+      "latin": "Citrus sinensis",
+      "catalogPart": "Cáscara",
+      "sourceKey": "orangeGuo2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145225/",
+      "type": "quantitative-sample",
+      "components": [
+        "Limoneno",
+        "β-mirceno",
+        "α-pineno",
+        "Linalool",
+        "Sabineno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.1002/fsn3.688",
+        "locator": "Tabla 1; columna Cold pressed EO; sección 2.1",
+        "context": "Cáscara de naranja Newhall de Gannan, China, extraída por expresión. Tabla 1, columna Cold pressed EO (GC-MS); no se incluyen los valores de la fracción obtenida por destilación molecular.",
+        "unit": "%",
+        "values": [
+          [
+            "Limoneno",
+            85.32
+          ],
+          [
+            "β-mirceno",
+            5.11
+          ],
+          [
+            "α-pineno",
+            1.95
+          ],
+          [
+            "Linalool",
+            1.29
+          ],
+          [
+            "Sabineno",
+            1.12
+          ]
+        ],
+        "interpretation": "Selección de valores de la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La publicación compara una muestra expresada con una fracción obtenida por destilación molecular y analiza actividad en laboratorio. Ningún resultado acredita un efecto terapéutico de cualquier aceite de naranja.",
+      "labelCheck": "Verifica cáscara, especie y expresión; un destilado o una fracción de aceite no equivale automáticamente al aceite expresado.",
+      "additionalSources": []
+    },
+    {
+      "id": "bergamota",
+      "latin": "Citrus bergamia",
+      "catalogPart": "Cáscara",
+      "sourceKey": "emaBergamot2011",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-citrus-bergamia-risso-et-poiteau-aetheroleum_en.pdf",
+      "type": "qualitative-report",
+      "components": [
+        "Limoneno",
+        "Acetato de linalilo",
+        "Linalool",
+        "γ-terpineno",
+        "β-pineno",
+        "α-pineno",
+        "Sabineno"
+      ],
+      "qualitativeContext": "El informe EMA describe aceite obtenido por expresión en frío de la cáscara y recoge intervalos farmacopeicos y bibliográficos. Se identifican componentes seleccionados de la fracción volátil; no se muestran rangos como si fueran una muestra medida.",
+      "locator": "Página 6; tabla 1 y descripción de fracción no volátil",
+      "evidence": "El informe caracteriza fracciones volátiles y no volátiles del aceite. Un perfil de componentes volátiles no informa por sí solo del contenido de furocumarinas ni acredita eficacia clínica.",
+      "labelCheck": "Comprueba método de extracción y documentación sobre furocumarinas; una etiqueta FCF no basta por sí sola para establecer seguridad.",
+      "additionalSources": [],
+      "caution": "La bergamota expresada puede ser fototóxica por furocumarinas de la fracción no volátil. No asumir que es apta para la piel o exposición solar por su perfil de volátiles; comprueba el producto concreto y consulta a un profesional."
+    },
+    {
+      "id": "neroli",
+      "latin": "Citrus × aurantium",
+      "catalogPart": "Flores",
+      "sourceKey": "sourOrangeSarrou2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6270488/",
+      "type": "quantitative-sample",
+      "components": [
+        "Linalool",
+        "β-pineno",
+        "Limoneno",
+        "α-terpineol",
+        "Geraniol",
+        "Acetato de linalilo"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules180910639",
+        "locator": "Tabla 1; columna Flowers; secciones 3.2–3.4",
+        "context": "Flores frescas de naranjo amargo, recogidas en Tesalónica (Grecia, 2011) e hidrodestiladas. Tabla 1, columna Flowers. Porcentajes de área cromatográfica; medias de tres análisis.",
+        "unit": "%",
+        "values": [
+          [
+            "Linalool",
+            29.14
+          ],
+          [
+            "β-pineno",
+            19.08
+          ],
+          [
+            "Limoneno",
+            12.04
+          ],
+          [
+            "α-terpineol",
+            4.56
+          ],
+          [
+            "Geraniol",
+            4.31
+          ],
+          [
+            "Acetato de linalilo",
+            3.88
+          ]
+        ],
+        "interpretation": "Selección de valores de la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio compara aceites de flores, hojas y cáscara del mismo naranjal. La composición floral aquí descrita no corresponde a petitgrain, aceite de cáscara ni absoluto.",
+      "labelCheck": "Distingue destilado de flores, aceite de hojas, aceite expresado de cáscara y absoluto; son preparaciones distintas.",
+      "additionalSources": []
+    },
+    {
+      "id": "petitgrain",
+      "latin": "Citrus × aurantium",
+      "catalogPart": "Hojas y ramillas",
+      "sourceKey": "sourOrangeSarrou2013",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6270488/",
+      "type": "quantitative-sample",
+      "components": [
+        "Linalool",
+        "Acetato de linalilo",
+        "α-terpineol",
+        "Acetato de geranilo",
+        "Acetato de nerilo",
+        "β-mirceno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules180910639",
+        "locator": "Tabla 1; columna Old Leaves; secciones 3.2–3.4",
+        "context": "Hojas maduras frescas de naranjo amargo, Tesalónica (Grecia, 2011), hidrodestiladas. Tabla 1, columna Old Leaves; porcentajes de área cromatográfica, medias de tres análisis. La muestra no incluye ramillas ni representa todos los petitgrains.",
+        "unit": "%",
+        "values": [
+          [
+            "Linalool",
+            36.03
+          ],
+          [
+            "Acetato de linalilo",
+            23.0
+          ],
+          [
+            "α-terpineol",
+            12.89
+          ],
+          [
+            "Acetato de geranilo",
+            8.7
+          ],
+          [
+            "Acetato de nerilo",
+            4.46
+          ],
+          [
+            "β-mirceno",
+            2.74
+          ]
+        ],
+        "interpretation": "Selección de valores de la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio separa hojas jóvenes y maduras y observa perfiles distintos. El análisis de hoja madura no debe extrapolarse a mezclas de hojas y ramillas ni a otro lote.",
+      "labelCheck": "Comprueba si se destilaron hojas, ramillas o ambas, su especie y lote; no equivale al neroli.",
+      "additionalSources": []
+    },
+    {
+      "id": "alcaravea",
+      "latin": "Carum carvi",
+      "catalogPart": "Frutos",
+      "sourceKey": "emaCarawayReport2015",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-carum-carvi-l-fructus-and-carum-carvi-l-aetheroleum_en.pdf",
+      "type": "qualitative-report",
+      "components": [
+        "Carvona",
+        "Limoneno"
+      ],
+      "qualitativeContext": "La evaluación EMA identifica carvona y limoneno en el destilado obtenido de los frutos secos. Las cifras del informe son descripciones o especificaciones, no una medición de un lote individual; sin porcentajes.",
+      "locator": "Página 4, sección 1.1; secciones 5.5–5.6",
+      "evidence": "El informe distingue el fruto del aceite destilado y revisa preparados medicinales concretos. Sus resultados y condiciones de uso no se trasladan a un aceite doméstico.",
+      "labelCheck": "Comprueba Carum carvi y frutos secos destilados; no confundir con comino, extractos o aceite fijo.",
+      "additionalSources": [],
+      "caution": "No ingerir ni aplicar directamente. El informe EMA señala precauciones por sensibilidad a Apiaceae y trastornos biliares en el contexto de preparados medicinales. Consulta las restricciones específicas del producto y a un profesional."
+    },
+    {
+      "id": "enebro",
+      "latin": "Juniperus communis",
+      "catalogPart": "Gálbulos maduros",
+      "sourceKey": "emaJuniperReport2010",
+      "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-juniperus-communis-l-aetheroleum_en.pdf",
+      "type": "qualitative-report",
+      "components": [
+        "α-pineno",
+        "β-pineno",
+        "β-mirceno",
+        "Sabineno",
+        "Limoneno",
+        "Terpinen-4-ol",
+        "α-terpineol"
+      ],
+      "qualitativeContext": "Informe EMA sobre el aceite destilado de gálbulos maduros no fermentados. Selección de componentes descritos; el documento presenta intervalos variables según origen y especificaciones. No se muestran porcentajes de una muestra.",
+      "locator": "Páginas 3–4; sección 1.1",
+      "evidence": "La evaluación describe el aceite de gálbulos maduros, no el de madera ni el de otras especies. Los datos no avalan usos de productos cuya identidad o composición no se conoce.",
+      "labelCheck": "Distingue destilado de gálbulos maduros no fermentados del de madera, ramillas y otras especies de Juniperus.",
+      "additionalSources": []
+    }
+  ],
+  "limitations": "Revisión editorial documental; requiere revisión botánica y de seguridad profesional antes de comercialización. No contiene recomendaciones de aplicación, ingestión o dosis."
+}

@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample})',ctx);
 assert.equal(d.privateNoteCounts().total,0);
 assert.equal(d.favoriteCounts().total,0);
 assert.equal(d.noteWithUpdate('unknown','text'),null);
@@ -95,6 +95,45 @@ for(const p of batch150.profiles){
 assert.ok(!batch150.profiles.some(p=>p.editorialBlocker));
 
 assert.equal(d.oils.length,150,'Initial essential-oil catalog milestone');
+// Editorial quality coverage is a separate milestone from catalog size.
+const quality175=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/quality-chemistry-175.json'),'utf8'));
+assert.equal(quality175.status,'integrated-editorial-draft');
+assert.equal(quality175.profiles.length,7);
+assert.equal(new Set(quality175.profiles.map(p=>p.id)).size,7);
+const qCount=d.oils.filter(o=>d.chemistry[o.id]).length;
+const qualitativeOnly=d.oils.filter(o=>!d.chemistry[o.id]&&d.qualitativeChemistry[o.id]).length;
+assert.deepEqual({oils:d.oils.length,carriers:d.carriers.length,quantitative:qCount,qualitativeOnly,undocumented:d.oils.length-qCount-qualitativeOnly},quality175.target);
+for(const p of quality175.profiles){
+ const live=d.oils.find(o=>o.id===p.id);
+ assert.ok(live&&live.latin===p.latin&&live.part===p.catalogPart,p.id);
+ assert.equal(d.sources[p.sourceKey][1],p.url,p.id);
+ assert.ok(live.sources.includes(p.sourceKey)&&d.profileReferenceKeys(live).includes(p.sourceKey),p.id);
+ assert.equal(live.evidence,p.evidence,p.id);
+ assert.equal(d.labels[p.id][2],p.labelCheck,p.id);
+ if(p.caution)assert.equal(live.caution,p.caution,p.id);
+ assert.equal(d.qualitativeChemistry[p.id].source,p.sourceKey,p.id);
+ assert.equal(JSON.stringify(d.qualitativeChemistry[p.id].names),JSON.stringify(p.components),p.id);
+ assert.ok(p.components.every(n=>d.catalogMatches(live,n)),p.id);
+ if(p.type==='quantitative-sample'){
+  const s=p.quantitativeSample;
+  assert.ok(s.doi&&s.locator&&s.context&&s.unit==='%'&&s.values.length,p.id);
+  assert.equal(d.chemistrySources[p.id],p.sourceKey,p.id);
+  assert.equal(d.chemistrySampleContext[p.id],s.context,p.id);
+  assert.equal(JSON.stringify(d.chemistry[p.id]),JSON.stringify(s.values),p.id);
+  assert.ok(s.values.every(([n,v])=>p.components.includes(n)&&Number.isFinite(v)&&v>0&&v<=100),p.id);
+  assert.ok(s.values.reduce((total,x)=>total+x[1],0)<=100.01,p.id);
+ }else{
+  assert.equal(p.type,'qualitative-report');
+  assert.equal(d.chemistry[p.id],undefined,'No ranges converted into samples: '+p.id);
+  assert.equal(d.chemistrySources[p.id],undefined,p.id);
+  assert.equal(d.qualitativeChemistry[p.id].context,p.qualitativeContext,p.id);
+  assert.ok(p.locator&&p.qualitativeContext,p.id);
+ }
+}
+assert.match(d.chemistrySampleContext.petitgrain,/Old Leaves.*no incluye ramillas/);
+assert.match(d.chemistrySampleContext.naranja,/Cold pressed EO.*no se incluyen/);
+assert.match(d.oils.find(o=>o.id==='bergamota').caution,/fototóxica/);
+
 assert.ok(d.oils.some(o=>o.id==='manuka'&&d.catalogMatches(o,'mānuka')));
 assert.ok(d.oils.some(o=>o.id==='pimienta-jamaica'&&d.catalogMatches(o,'allspice')));
 assert.ok(d.qualitativeChemistry.manuka.context.includes('No se muestran rangos'));
