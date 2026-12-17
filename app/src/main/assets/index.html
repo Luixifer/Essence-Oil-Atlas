@@ -230,6 +230,34 @@ main:focus{outline:none}
 .academy-screen .quiz-answer{line-height:1.45}
 @media(min-width:620px){.academy-dashboard{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.academy-dashboard>div+div{border-top:0;border-left:1px solid #ffffff33;padding:0 0 0 20px}.academy-module-top{grid-template-columns:108px minmax(0,1fr)}.academy-module-top img{width:108px;height:108px}.compare-grid .compare-photo img{aspect-ratio:16/10}}
 @media(max-width:360px){.compare-grid .panel{padding:8px}.compare-grid h2{font-size:17px}.compare-grid .btn{font-size:12px}.compare-section{padding:12px}.academy-module-top{grid-template-columns:72px minmax(0,1fr);gap:10px}.academy-module-top img{width:72px;height:72px}.academy-module-top h2{font-size:18px}}
+
+/* Keep practical controls and learning material visible sooner. */
+.compare-screen h1{font-size:30px;line-height:1.16;margin:3px 0 6px}
+.compare-screen>.muted{margin:0 0 8px;line-height:1.4;font-size:13px}
+.compare-switch{margin:10px 0 6px}
+.compare-toolbar{margin:6px 0 8px}
+.compare-controls{gap:8px}
+.compare-controls label{margin:0 0 3px}
+.compare-grid{margin:9px 0;gap:8px}
+.compare-grid .panel{gap:5px}
+.compare-grid .compare-photo img{aspect-ratio:16/10}
+.compare-grid .compare-latin{line-height:1.25}
+.compare-section{margin:10px 0}
+.academy-hero{padding:15px;margin-top:8px}
+.academy-hero h1{font-size:27px;margin:5px 0 12px}
+.academy-dashboard{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.academy-dashboard>div+div{border-top:0;border-left:1px solid #ffffff33;padding:0 0 0 10px}
+.academy-dashboard .academy-stat,.academy-dashboard p strong{font-size:23px}
+.academy-dashboard p{font-size:12px;line-height:1.35;margin:3px 0 7px}
+.academy-dashboard p strong{display:inline;white-space:nowrap}
+.academy-next{padding:13px;margin:8px 0}
+.academy-next p{margin:6px 0 8px;font-size:14px}
+.academy-next h2{font-size:21px}
+.academy-glossary{padding:10px 12px;margin:8px 0}
+.academy-glossary h2{font-size:17px}
+.academy-glossary p{font-size:12px}
+.academy-screen .lesson-hero>img{height:170px}
+@media(min-width:620px){.academy-hero h1{font-size:32px}.academy-dashboard{gap:20px}.academy-dashboard>div+div{padding-left:20px}.academy-screen .lesson-hero>img{height:260px}}
 </style></head><body><header><div><small>LUSAN STUDIOS</small><strong>Essence Oil Atlas</strong></div><button data-go="safety" aria-label="Seguridad y fuentes">Seguridad</button></header><main id="main" tabindex="-1"></main><nav class="nav" aria-label="Navegación principal" id="nav"></nav><dialog id="photoViewer" class="photo-viewer" aria-label="Visor de imagen"></dialog><div id="toast" class="toast hide" role="status"></div><script>
 'use strict';
 
@@ -693,7 +721,7 @@ let lessonCurrent='';
 function markLesson(id){if(!Object.hasOwn(academyLessons,id))return false;const next=[...new Set([...academyRead,id])];if(!store('academyRead',next))return false;academyRead=next;return true}
 function openLesson(id){if(!Object.hasOwn(academyLessons,id))return;lessonCurrent=id;go('lesson')}
 function lessonExample(id){const o=[...oils,...carriers].find(x=>x.id===id);if(!o)return '';return `<button class="lesson-example" ${id.startsWith('carrier-')?'data-carrier':'data-oil'}="${esc(id)}">${oilImage(id)}<span><strong>${esc(o.name)}</strong><small>${esc(o.latin)}</small></span><span aria-hidden="true">›</span></button>`}
-function lessonScreen(){const l=academyLessons[lessonCurrent],m=academyModules.find(x=>x.id===lessonCurrent);if(!l||!m)return '';const read=academyRead.includes(m.id);return `<button class="back" data-go="academy">← Academia</button><article class="lesson-hero">${oilImage(m.photo)}<div><span class="eyebrow">Lección · ${academyModules.indexOf(m)+1} / ${academyModules.length}</span><h1>${esc(m.title)}</h1><p>${esc(l.title)}</p><span class="tag">${read?'Leída':'Pendiente de lectura'}</span></div></article><div class="lesson-flow">${l.sections.map(([title,copy])=>`<section class="panel lesson-section"><h2>${esc(title)}</h2><p>${esc(copy)}</p></section>`).join('')}</div><div class="panel section"><span class="eyebrow">Conecta con el atlas</span><h2>Ejemplos botánicos</h2>${l.examples.map(lessonExample).join('')}</div><div class="panel section"><h2>Lecturas de referencia</h2>${refs(l.sources)}<p class="muted">Material educativo de desarrollo; revisión profesional pendiente.</p></div><div class="panel section lesson-actions"><h2>Comprueba lo aprendido</h2><p>Marca la lectura y practica las preguntas del módulo.</p>${btn(read?'Lectura completada':'Marcar como leída',`data-lesson-read="${esc(m.id)}"`)}${btn('Iniciar cuestionario',`data-quiz-start="${esc(m.id)}"`,'gold')}</div>`}
+function lessonScreen(){const l=academyLessons[lessonCurrent],m=academyModules.find(x=>x.id===lessonCurrent);if(!l||!m)return '';const read=academyRead.includes(m.id);return `<button class="back" data-go="academy">← Academia</button><article class="lesson-hero">${oilImage(m.photo).replace('loading="lazy"','loading="eager"')}<div><span class="eyebrow">Lección · ${academyModules.indexOf(m)+1} / ${academyModules.length}</span><h1>${esc(m.title)}</h1><p>${esc(l.title)}</p><span class="tag">${read?'Leída':'Pendiente de lectura'}</span></div></article><div class="lesson-flow">${l.sections.map(([title,copy])=>`<section class="panel lesson-section"><h2>${esc(title)}</h2><p>${esc(copy)}</p></section>`).join('')}</div><div class="panel section"><span class="eyebrow">Conecta con el atlas</span><h2>Ejemplos botánicos</h2>${l.examples.map(lessonExample).join('')}</div><div class="panel section"><h2>Lecturas de referencia</h2>${refs(l.sources)}<p class="muted">Material educativo de desarrollo; revisión profesional pendiente.</p></div><div class="panel section lesson-actions"><h2>Comprueba lo aprendido</h2><p>Marca la lectura y practica las preguntas del módulo.</p>${btn(read?'Lectura completada':'Marcar como leída',`data-lesson-read="${esc(m.id)}"`)}${btn('Iniciar cuestionario',`data-quiz-start="${esc(m.id)}"`,'gold')}</div>`}
 
 let academyQuery='',academyFilter='all';
 function academyMatches(m){const q=norm(academyQuery).trim().split(/\s+/).filter(Boolean),hay=norm(m.title+' '+m.summary);if(!q.every(t=>hay.includes(t)))return false;const read=academyRead.includes(m.id),count=academyCount(m);return academyFilter==='unread'?!read:academyFilter==='practice'?count<m.questions.length:academyFilter==='complete'?read&&count===m.questions.length:true;}
