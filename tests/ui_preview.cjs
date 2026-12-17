@@ -290,6 +290,19 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.setViewportSize({width:393,height:852});
    await capture('51-comparador-esenciales');
+   for(const width of [320,393,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>[...document.querySelectorAll('.compare-values')].every(row=>{const [a,b]=row.children;return Math.abs(a.getBoundingClientRect().top-b.getBoundingClientRect().top)<1&&a.getBoundingClientRect().right<=b.getBoundingClientRect().left;})),'Compare properties align at '+width);
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Compare responsive width '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   const qualitativeId=await page.evaluate(()=>oils.find(o=>!chemistry[o.id]&&qualitativeChemistry[o.id]?.context).id);
+   await page.locator('#cb').selectOption(qualitativeId);
+   assert.match(await page.locator('.compare-profile-chem').nth(1).innerText(),/Identificación cualitativa.*Contexto documental/s);
+   assert.ok(await page.locator('.compare-profile-chem').nth(1).locator('a[href]').count()>0);
+   await page.locator('#cb').selectOption('lavanda');
+   await page.locator('.compare-profile-chem').first().scrollIntoViewIfNeeded();
+   await page.screenshot({path:path.join(dest,'53-comparador-quimica-documentada.png')});
    await page.locator('[data-go="carrier-compare"]').click();
    await page.locator('#cpa').selectOption('carrier-jojoba');
    await page.locator('#cpb').selectOption('carrier-almendra');
@@ -665,9 +678,33 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('#blendIdeas .blend-card').count(),1);
    await capture('16-cedros-idea');
    await page.locator('#nav [data-go="academy"]').click();
+   assert.equal(await page.locator('#academyResults .academy-module').count(),30);
+   await page.locator('#academySearch').fill('identidad botanica');
+   assert.ok(await page.locator('#academyResults [data-lesson="identidad"]').count()>0);
+   await page.locator('#academyResults [data-lesson="identidad"]').click();
+   await page.locator('.back[data-go="academy"]').click();
+   assert.equal(await page.locator('#academySearch').inputValue(),'identidad botanica');
+   await page.locator('#academySearch').fill('zzzz módulo inexistente');
+   assert.match(await page.locator('#academyResults').innerText(),/No hay módulos/);
+   await page.locator('#academySearch').fill('');
+   await page.locator('#academyFilter').selectOption('complete');
+   assert.equal(await page.locator('#academyResults .academy-module').count(),0);
+   await page.locator('#academyFilter').selectOption('all');
+   assert.equal(await page.locator('#academyResults .academy-module').count(),30);
+   for(const width of [320,393,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Academy overflow at '+width);
+     assert.ok(await page.evaluate(()=>[...document.querySelectorAll('.academy-module-actions button')].every(b=>b.getBoundingClientRect().height>=44)),'Academy actions are touch-friendly at '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('54-academia-buscador-y-modulos');
+   await page.locator('#academyResults .academy-module').first().scrollIntoViewIfNeeded();
+   await page.waitForFunction(()=>{const img=document.querySelector('#academyResults .academy-module img');return img&&img.complete&&img.naturalWidth>0;});
+   await page.screenshot({path:path.join(dest,'55-academia-tarjetas.png')});
    await page.locator('[data-lesson="identidad"]').first().click();
    assert.match(await page.locator('h1').innerText(),/Identidad botánica/);
    assert.equal(await page.locator('.lesson-section').count(),3);
+   await page.waitForFunction(()=>{const img=document.querySelector('.lesson-hero img');return img&&img.complete&&img.naturalWidth>0;});
    await capture('17-leccion-identidad');
    await page.locator('[data-lesson-read="identidad"]').click();
    assert.match(await page.locator('.lesson-hero .tag').innerText(),/Leída/);
