@@ -394,9 +394,9 @@ for(const batch of editorialBatches){
 }
 assert.equal(JSON.stringify(d.expandedMonographs),JSON.stringify(expectedEditorial));
 assert.equal(d.oils.length,150);assert.equal(d.carriers.length,30);
-assert.equal(Object.keys(d.expandedMonographs).length,24);
-assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,16);
-assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,8);
+assert.equal(Object.keys(d.expandedMonographs).length,36);
+assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,24);
+assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,12);
 const editorialBodies=new Set();
 for(const o of all){
  const carrier=o.id.startsWith('carrier-'),m=d.monographFor(o);
@@ -419,6 +419,6 @@ for(const o of all){
  assert.ok(d.evidencePanel(o,carrier).includes('data-editorial-part="evidence"'));
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
-assert.equal(editorialBodies.size,120);
-console.log('PASS: 24 expanded monographs, 120 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
+assert.equal(editorialBodies.size,180);
+console.log('PASS: 36 expanded monographs, 180 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
