@@ -1121,6 +1121,75 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await page.locator('#results [data-oil="manuka"]').count(),1);
    await page.locator('#search').fill("allspice");
    assert.equal(await page.locator('#results [data-oil="pimienta-jamaica"]').count(),1);
+   // Appearance choices are local, system-aware, accessible and do not replace the current page.
+   await page.emulateMedia({colorScheme:'light'});
+   await page.waitForFunction(()=>document.documentElement.dataset.theme==='light');
+   const appearanceOpen=async()=>page.locator('[data-appearance-open]').click();
+   const appearanceClose=async()=>page.locator('#appearanceDialog [data-appearance-close]').last().click();
+   await appearanceOpen();
+   assert.equal(await page.locator('#appearanceDialog').evaluate(d=>d.open),true);
+   assert.equal(await page.locator('[name=atlasTheme][value=system]').isChecked(),true);
+   await page.emulateMedia({colorScheme:'dark'});
+   await page.waitForFunction(()=>document.documentElement.dataset.theme==='dark');
+   await page.locator('[name=atlasTheme][value=light]').check();
+   assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+   await page.emulateMedia({colorScheme:'light'});
+   await page.emulateMedia({colorScheme:'dark'});
+   assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+   await page.locator('[name=atlasTheme][value=dark]').check();
+   await page.locator('[name=atlasText][value=large]').check();
+   assert.equal(await page.locator('html').getAttribute('data-text-size'),'large');
+   await page.screenshot({path:path.join(dest,'70-apariencia-oscura.png')});
+   assert.equal(await page.evaluate(()=>window.atlasBack()),true);
+   assert.equal(await page.locator('#appearanceDialog').evaluate(d=>d.open),false);
+   assert.equal(await page.locator('#search').inputValue(),'allspice','Appearance preserves the current filter');
+   await page.reload();
+   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+   assert.equal(await page.locator('html').getAttribute('data-text-size'),'large');
+   const contrast=async(fg,bg)=>page.evaluate(([f,b])=>{const rgb=v=>v.match(/[\d.]+/g).slice(0,3).map(Number);const lum=v=>rgb(v).map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4}).reduce((n,c,i)=>n+c*[.2126,.7152,.0722][i],0);const a=lum(getComputedStyle(document.querySelector(f)).color),z=lum(getComputedStyle(document.querySelector(b)).backgroundColor);return (Math.max(a,z)+.05)/(Math.min(a,z)+.05);},[fg,bg]);
+   const darkViews=[
+     ['inicio',()=>page.evaluate(()=>go('home'))],
+     ['biblioteca',()=>page.evaluate(()=>{query='';family='Todas';catalogFilter='all';go('library')})],
+     ['ficha',()=>page.evaluate(()=>detail('lavanda'))],
+     ['portador',()=>page.evaluate(()=>{carrierCurrent=carriers.find(c=>c.id==='carrier-jojoba');go('carrier-detail')})],
+     ['comparador',()=>page.evaluate(()=>go('compare'))],
+     ['academia',()=>page.evaluate(()=>go('academy'))],
+     ['mezclas',()=>page.evaluate(()=>{blendQuery='';go('blends')})],
+     ['coleccion',()=>page.evaluate(()=>go('collection'))],
+     ['seguridad',()=>page.evaluate(()=>go('safety'))]
+   ];
+   for(const [name,open] of darkViews){
+     await open();
+     for(const width of [320,393,768]){
+       await page.setViewportSize({width,height:852});
+       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Dark large overflow '+name+' '+width);
+       assert.ok(await page.evaluate(()=>[...document.querySelectorAll('.header-actions button')].every(b=>b.getBoundingClientRect().height>=44)));
+     }
+     await page.setViewportSize({width:393,height:852});
+     if(name==='biblioteca'){
+       assert.ok(await contrast('.catalog-name','.catalog-card')>=4.5);
+       assert.ok(await contrast('.catalog-latin','.catalog-card')>=4.5);
+       assert.ok(await contrast('.catalog-family','.catalog-family')>=4.5);
+       assert.ok(await contrast('.catalog-evidence','.catalog-evidence')>=4.5);
+       assert.ok(await contrast('#search','#search')>=4.5);
+     }
+     if(name==='ficha'){
+       assert.ok(await contrast('#aroma p','#aroma')>=4.5);
+       assert.ok(await contrast('.reader-action','.reader-action')>=4.5);
+       assert.ok(await page.locator('#aroma p').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18));
+       await page.waitForFunction(()=>document.querySelector('.detail-photo').complete&&document.querySelector('.detail-photo').naturalWidth>0);
+     }
+     if(name==='seguridad')assert.ok(await contrast('.warn p','.warn')>=4.5);
+     await capture('71-oscuro-grande-'+name);
+   }
+   await appearanceOpen();
+   await page.locator('[name=atlasText][value=normal]').check();
+   await page.locator('[name=atlasTheme][value=system]').check();
+   await appearanceClose();
+   await page.emulateMedia({colorScheme:'light'});
+   await page.waitForFunction(()=>document.documentElement.dataset.theme==='light');
+   assert.equal(await page.locator('html').getAttribute('data-text-size'),'normal');
+   console.log('PASS: theme persistence, live system switching, modal return, large typography, dark contrast and widths 320/393/768 across nine views.');
    const imageAudit=await page.evaluate(async()=>{const ids=[...oils,...carriers].map(o=>o.id).concat('portada'),bad=[];for(let i=0;i<ids.length;i+=12){await Promise.all(ids.slice(i,i+12).map(id=>new Promise(resolve=>{const img=new Image();img.onload=()=>{if(!img.naturalWidth||!img.naturalHeight)bad.push(id);resolve();};img.onerror=()=>{bad.push(id);resolve();};img.src='photos/'+id+'.webp';})));}return {total:ids.length,bad};});
    assert.equal(imageAudit.total,await page.evaluate(()=>oils.length+carriers.length+1));
    assert.deepEqual(imageAudit.bad,[]);

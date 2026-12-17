@@ -15,6 +15,8 @@ public class MainActivity extends ComponentActivity {
     super.onCreate(state);
     FrameLayout root=new FrameLayout(this);
     web=new WebView(this);
+    web.setBackgroundColor(0xff203b30);
+    if(android.os.Build.VERSION.SDK_INT>=29){root.setForceDarkAllowed(false);web.setForceDarkAllowed(false);}
     root.addView(web,new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,ViewGroup.LayoutParams.MATCH_PARENT));
     setContentView(root);
     root.setOnApplyWindowInsetsListener((v,insets)->{
@@ -23,6 +25,7 @@ public class MainActivity extends ComponentActivity {
     });
     root.requestApplyInsets();
     WebSettings settings=web.getSettings();
+    if(android.os.Build.VERSION.SDK_INT>=33)settings.setAlgorithmicDarkeningAllowed(false);
     settings.setJavaScriptEnabled(true); settings.setDomStorageEnabled(true);
     settings.setAllowFileAccess(false); settings.setAllowContentAccess(false);
     settings.setAllowFileAccessFromFileURLs(false); settings.setAllowUniversalAccessFromFileURLs(false);
