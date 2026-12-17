@@ -1,0 +1,548 @@
+{
+  "edition": "0.1.96",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Undécima ampliación de doce esenciales existentes: ocho eucaliptos y cuatro melaleucas. Bibliografía y precauciones por apartado; validación profesional pendiente. Sin modificaciones de mediciones ni imágenes.",
+  "sources": {
+    "eucalyptusJuan2011": [
+      "Juan et al. (2011) · composición de aceites de dieciséis taxones de Eucalyptus, tabla 2",
+      "https://doi.org/10.1603/EC09431"
+    ],
+    "eucalyptusSebei2015": [
+      "Sebei et al. (2015) · aceites foliares de siete eucaliptos de Túnez, tabla 2",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4417289/"
+    ],
+    "eucalyptusDemeter2021": [
+      "Demeter et al. (2021), Foods 10, 200 · comparación de aceites y ensayos entomológicos",
+      "https://www.mdpi.com/2304-8158/10/2/200"
+    ],
+    "eucVariability2016": [
+      "Molecules (2016) · revisión de variabilidad química y actividad biológica de Eucalyptus",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273930/"
+    ],
+    "eucLimam2020": [
+      "Limam et al. (2020) · variabilidad química de trece aceites foliares de eucalipto",
+      "https://doi.org/10.1016/j.indcrop.2020.112964"
+    ],
+    "cdcRepellent": [
+      "CDC Yellow Book · distinción entre repelentes OLE/PMD y destilado puro de eucalipto limón",
+      "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/mosquitoes-ticks-and-other-arthropods.html"
+    ],
+    "emaEucalyptusInfo": [
+      "EMA · aceite de eucalipto medicinal, evaluación y precauciones",
+      "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-aetheroleum"
+    ],
+    "eucPoisonRCH": [
+      "Royal Children's Hospital Melbourne · guía clínica de intoxicación por aceite de eucalipto",
+      "https://www.rch.org.au/clinicalguide/guideline_index/Eucalyptus_Oil_Poisoning/"
+    ]
+  },
+  "profiles": {
+    "niaouli": {
+      "sections": [
+        {
+          "title": "Una melaleuca de identidad precisa",
+          "body": "El niaouli corresponde a Melaleuca quinquenervia, de la familia de las mirtáceas. Su nombre comercial puede evocar otros aceites de olor fresco, aunque no identifica el árbol del té ni el cajeput. Esta ficha se refiere a las hojas destiladas; la especie y la parte vegetal son los primeros datos que deben verificarse.",
+          "sources": [
+            "niaouliChemotypes2006",
+            "melaleuca2024"
+          ]
+        },
+        {
+          "title": "Tres grupos químicos en Nueva Caledonia",
+          "body": "Una investigación publicada en 2006 estudió 133 muestras procedentes de siete zonas de recolección. Diferenció grupos dominados por derivados del terpineno, por 1,8-cineol o por alfa-pineno y viridiflorol. Los grupos coexistían en distintas zonas. El nombre niaouli no identifica por sí mismo el grupo químico ni permite asignarle una proporción fija de cineol.",
+          "sources": [
+            "niaouliChemotypes2006"
+          ]
+        },
+        {
+          "title": "El perfil de una muestra vietnamita",
+          "body": "La tabla de Tran y colaboradores de 2024 describe un aceite de hojas de M. quinquenervia que contiene 42,51 % de 1,8-cineol y 12,00 % de alfa-terpineol. Es una composición particular obtenida de material destilado por vapor, no un promedio de los aceites de Nueva Caledonia ni un criterio de pureza universal.",
+          "sources": [
+            "melaleuca2024"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Actividad biológica y evidencia clínica",
+        "body": "El estudio comparativo de 2024 explora propiedades frente a microorganismos y enzimas en condiciones experimentales. Esos sistemas no reproducen la complejidad de una persona expuesta por la piel o por inhalación. No establecen que el niaouli trate infecciones respiratorias ni validan su incorporación a tratamientos de uso doméstico.",
+        "sources": [
+          "melaleuca2024"
+        ]
+      },
+      "caution": {
+        "title": "No inferir tolerancia por el aroma",
+        "body": "El cineol y otros terpenos pueden encontrarse en proporciones muy distintas según el lote. Por precaución, no administres concentrados a niños, no los coloques cerca de su nariz o boca y no los introduzcas en dispositivos médicos de inhalación. La documentación toxicológica del producto y la valoración profesional son más útiles que el nombre comercial.",
+        "sources": [
+          "niaouliChemotypes2006",
+          "general",
+          "euc"
+        ]
+      }
+    },
+    "cajeput": {
+      "sections": [
+        {
+          "title": "El destilado de Melaleuca cajuputi",
+          "body": "El aceite de cajeput se obtiene de material foliar de una especie de mirtáceas. Comparte género con niaouli y árbol del té, pero cada especie debe identificarse separadamente. La semejanza de sus olores, especialmente cuando contienen cineol, no implica que se trate de aceites intercambiables o de una misma materia prima botánica.",
+          "sources": [
+            "melaleuca2024"
+          ]
+        },
+        {
+          "title": "Un aceite que también contiene sesquiterpenos",
+          "body": "En el trabajo vietnamita de 2024, el cajeput analizado contenía 30,87 % de 1,8-cineol y 8,31 % de alfa-terpineol. La misma muestra incluía guaiol, eudesmoles y alfa-cadinol. Estos constituyentes muestran que una descripción basada solo en eucaliptol omite una parte considerable de la composición del destilado examinado.",
+          "sources": [
+            "melaleuca2024"
+          ]
+        },
+        {
+          "title": "Comparar etiquetas con un análisis",
+          "body": "El contenido de cineol puede cambiar entre aceites atribuidos a esta especie. Una etiqueta que identifica la planta pero no el lote deja sin resolver qué perfil se está adquiriendo. Un cromatograma documentado ayuda a distinguir muestras y a identificar compuestos minoritarios que pueden ser relevantes para evaluar una formulación aromática.",
+          "sources": [
+            "melaleuca2024"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Los ensayos microbiológicos no son recetas",
+        "body": "La investigación de Tran y colaboradores evalúa distintas actividades experimentales de tres melaleucas. Las respuestas medidas dependen de la muestra y del método empleado. Estos datos no demuestran que un aceite esencial aplicado directamente cure problemas de piel, ni que pueda utilizarse en sustitución de un tratamiento antifúngico o antibacteriano indicado.",
+        "sources": [
+          "melaleuca2024"
+        ]
+      },
+      "caution": {
+        "title": "Precauciones con preparados concentrados",
+        "body": "No confundas el aceite esencial con una preparación cosmética o medicinal ya formulada. Evita la ingestión y el contacto directo con ojos y mucosas. El hecho de reconocer un olor parecido al eucalipto no informa sobre la concentración segura ni justifica aplicar cajeput cerca de la cara de niños pequeños.",
+        "sources": [
+          "general",
+          "euc",
+          "melaleuca2024"
+        ]
+      }
+    },
+    "eucalipto-radiata": {
+      "sections": [
+        {
+          "title": "Una especie de eucalipto diferente",
+          "body": "Eucalyptus radiata pertenece a las mirtáceas. La denominación radiata distingue el material de otros miembros del género, aunque puedan compartir el olor fresco del cineol. En los datos publicados conviene verificar también la subespecie o el perfil químico declarado, pues no todos los aceites comercializados con un nombre de especie son composicionalmente iguales.",
+          "sources": [
+            "eucalyptusReview",
+            "eucVariability2016"
+          ]
+        },
+        {
+          "title": "Una muestra comparada en 2011",
+          "body": "Juan y colaboradores estudiaron aceites de dieciséis taxones de eucalipto mediante cromatografía. Para la muestra de E. radiata subsp. radiata se comunicó un 68,36 % de 1,8-cineol. La revisión de 2024 recoge además alfa-terpineol entre sus constituyentes. No debe interpretarse esa cifra como un requisito para cualquier frasco de radiata.",
+          "sources": [
+            "eucalyptusJuan2011",
+            "eucalyptusReview"
+          ]
+        },
+        {
+          "title": "El cineol no define por sí solo un aceite",
+          "body": "La molécula conocida como eucaliptol es un éter monoterpénico; puede predominar en varios aceites botánicamente distintos. Para comparar radiata con smithii, globulus o niaouli, resulta más útil observar el conjunto de componentes. La semejanza sensorial no sustituye la trazabilidad de la especie, de la destilación y de la muestra analizada.",
+          "sources": [
+            "eucVariability2016",
+            "eucalyptusJuan2011"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Distinguir insectos, células y pacientes",
+        "body": "El estudio de 2011 explora la actividad sobre insectos y no evalúa la administración del aceite a personas con resfriado. Tampoco los resultados obtenidos con cineol aislado demuestran que todos los destilados que lo contienen tengan los mismos efectos clínicos. El atlas mantiene estas evidencias separadas.",
+        "sources": [
+          "eucalyptusJuan2011",
+          "emaEucalyptus2024"
+        ]
+      },
+      "caution": {
+        "title": "Un olor suave no garantiza seguridad",
+        "body": "El aroma fresco del radiata no permite clasificarlo como inocuo para bebés ni autoriza su aplicación directa sobre la cara. Evita ingerir el aceite, utilizarlo puro o verterlo en aparatos de nebulización médica. Guarda los frascos cerrados y fuera de la vista y del alcance infantil.",
+        "sources": [
+          "euc",
+          "general"
+        ]
+      }
+    },
+    "eucalipto-limon": {
+      "sections": [
+        {
+          "title": "El árbol que recuerda al limón",
+          "body": "Corymbia citriodora, denominado anteriormente Eucalyptus citriodora, pertenece a las mirtáceas; no es una especie de cítrico. La ficha describe el destilado aromático de sus hojas. Su olor recuerda al limón, pero la composición no debe confundirse con un aceite obtenido por expresión de la cáscara de Citrus limon.",
+          "sources": [
+            "corymbiaBehiry2020",
+            "eucVariability2016"
+          ]
+        },
+        {
+          "title": "Aldehídos y alcoholes de una muestra",
+          "body": "Behiry y colaboradores publicaron en 2020 un análisis de aceite de hojas con 55,31 % de citronelal, 21,03 % de citronelol y 10,79 % de isopulegol. El estudio distinguió aceites de frutos y volátiles recuperados del agua de destilación. Los porcentajes anteriores corresponden exclusivamente a la muestra foliar descrita.",
+          "sources": [
+            "corymbiaBehiry2020"
+          ]
+        },
+        {
+          "title": "No equivale a un repelente formulado",
+          "body": "Los productos repelentes que contienen OLE o PMD se distinguen del destilado esencial comercializado por su aroma. Los CDC señalan que el aceite esencial puro de eucalipto limón no cuenta con la validación exigida a los repelentes registrados en Estados Unidos. Para prevenir picaduras, hay que elegir productos autorizados y seguir su etiquetado.",
+          "sources": [
+            "cdcRepellent"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un estudio de hongos no demuestra utilidad sanitaria",
+        "body": "El trabajo de 2020 examinó la respuesta de varios mohos ante las fracciones estudiadas. Su objetivo difiere de una prueba clínica de eficacia o de un ensayo de protección frente a mosquitos. No justifica aplicar un destilado casero para tratar infecciones ni prometer una duración determinada de protección repelente.",
+        "sources": [
+          "corymbiaBehiry2020",
+          "cdcRepellent"
+        ]
+      },
+      "caution": {
+        "title": "Identifica qué preparación estás comprando",
+        "body": "El término eucalipto limón puede aparecer tanto en fragancias como en productos destinados a repeler insectos. Verifica la composición y el tipo de producto, sin sustituir unos por otros. Evita aplicar el aceite esencial concentrado directamente sobre la piel y mantenlo alejado de ojos, mucosas y niños.",
+        "sources": [
+          "general",
+          "cdcRepellent"
+        ]
+      }
+    },
+    "eucalipto-smithii": {
+      "sections": [
+        {
+          "title": "Una de las especies evaluadas por la EMA",
+          "body": "Eucalyptus smithii pertenece a las mirtáceas. Figura junto a E. globulus y E. polybractea en la evaluación europea relativa al aceite de eucalipto medicinal. Esta inclusión se refiere a preparaciones caracterizadas bajo condiciones precisas: una etiqueta botánica correcta no implica que un destilado de venta general tenga condición de medicamento.",
+          "sources": [
+            "emaEucalyptus2024"
+          ]
+        },
+        {
+          "title": "Un porcentaje con su procedencia bibliográfica",
+          "body": "En el estudio comparativo publicado por Juan en 2011, la muestra de E. smithii presentó 78,49 % de 1,8-cineol. La revisión de 2024 también informa de limoneno y beta-eudesmol para esa muestra. La proporción de cineol no es una dosis ni garantiza que diferentes lotes tengan composición equivalente.",
+          "sources": [
+            "eucalyptusJuan2011",
+            "eucalyptusReview"
+          ]
+        },
+        {
+          "title": "De la materia prima al preparado",
+          "body": "El destilado foliar puede someterse a etapas de tratamiento para cumplir especificaciones de un preparado determinado. La evaluación farmacéutica no es sinónimo de una certificación de cualquier aceite del atlas. Comprueba qué método declara el proveedor, qué perfil analítico documenta y si el producto está efectivamente destinado a un uso concreto.",
+          "sources": [
+            "emaEucalyptus2024"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "El alcance de una monografía regulatoria",
+        "body": "La documentación europea distingue el uso tradicional de los resultados de investigaciones de cineol y de preparados medicinales. No establece que una persona pueda obtener los mismos beneficios añadiendo un aceite esencial por su cuenta a una crema, bebida o inhalador. Esas exposiciones requieren una evaluación propia.",
+        "sources": [
+          "emaEucalyptus2024"
+        ]
+      },
+      "caution": {
+        "title": "Prevenir intoxicaciones",
+        "body": "El aceite esencial de eucalipto concentrado puede ocasionar intoxicaciones graves si se ingiere. El material debe guardarse de modo que no sea confundido con gotas orales. Si hay ingestión accidental, solicita atención toxicológica urgente sin provocar el vómito. No uses un cromatograma para calcular una cantidad ingerible.",
+        "sources": [
+          "euc",
+          "eucPoisonRCH"
+        ]
+      }
+    },
+    "eucalipto-polybractea": {
+      "sections": [
+        {
+          "title": "Una materia prima rica en cineol",
+          "body": "Eucalyptus polybractea es una mirtácea australiana conocida por aceites de hojas con abundancia de cineol. La especie figura entre los orígenes botánicos considerados en la evaluación medicinal europea del aceite de eucalipto. Sin embargo, identificarla no demuestra que el contenido de un frasco comercial cumpla las especificaciones de un medicamento.",
+          "sources": [
+            "emaEucalyptus2024",
+            "eucVariability2016"
+          ]
+        },
+        {
+          "title": "La muestra de Juan y colaboradores",
+          "body": "En la tabla del estudio de 2011, el aceite de polybractea presentaba 85,01 % de 1,8-cineol y 4,12 % de p-cimeno. Comparado con las otras muestras del mismo trabajo, destaca por su proporción de cineol. Estos valores pertenecen a ese análisis, no a todas las poblaciones ni a todo aceite rectificado.",
+          "sources": [
+            "eucalyptusJuan2011"
+          ]
+        },
+        {
+          "title": "Concentración analítica y potencia no son lo mismo",
+          "body": "Un valor elevado de cineol expresa la proporción de una molécula dentro de una muestra. No mide directamente el efecto percibido por una persona, la eficacia contra una enfermedad ni la tolerancia de la piel. Para determinar esas propiedades se requiere estudiar la formulación, la exposición y sus condiciones de empleo.",
+          "sources": [
+            "emaEucalyptus2024",
+            "eucalyptusJuan2011"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "No extrapolar un ensayo entomológico",
+        "body": "El artículo de 2011 compara aceites frente a una especie de mosca de interés veterinario. Una respuesta de los insectos en ese ensayo no establece que el destilado sea un repelente humano registrado ni un tratamiento de afecciones respiratorias. El trabajo sí permite examinar diferencias químicas entre los aceites estudiados.",
+        "sources": [
+          "eucalyptusJuan2011"
+        ]
+      },
+      "caution": {
+        "title": "Especial cuidado con los niños",
+        "body": "La EMA establece restricciones de edad para medicamentos de aceite de eucalipto y contraindicaciones en niños con antecedentes de convulsiones, según el preparado. No interpretes esos límites como permiso para administrar aceite puro a mayores de una determinada edad. No ingieras ni apliques el concentrado directamente y evita cualquier exposición improvisada infantil.",
+        "sources": [
+          "emaEucalyptus2024",
+          "emaEucalyptusInfo",
+          "euc"
+        ]
+      }
+    },
+    "eucalipto-dives": {
+      "sections": [
+        {
+          "title": "Un eucalipto con un perfil diferente",
+          "body": "Eucalyptus dives es una mirtácea cuyo destilado foliar puede presentar una composición muy distinta de la que se asocia habitualmente al eucalipto rico en cineol. La etiqueta de la especie no basta para decidir qué preparación se tiene entre manos. El perfil del lote es especialmente importante en agrupaciones químicamente diversas.",
+          "sources": [
+            "eucVariability2016",
+            "eucalyptusDemeter2021"
+          ]
+        },
+        {
+          "title": "Una muestra dominada por piperitona",
+          "body": "En una investigación de 2021 sobre aceites esenciales, el de E. dives contenía 47,87 % de piperitona y 23,33 % de alfa-felandreno. El de E. globulus utilizado en el mismo estudio, en cambio, destacaba por el cineol. Son perfiles de dos muestras comparadas en un trabajo, no especificaciones de sus especies.",
+          "sources": [
+            "eucalyptusDemeter2021"
+          ]
+        },
+        {
+          "title": "El olor mentolado no significa mentol",
+          "body": "La piperitona es una cetona monoterpénica; el mentol es un alcohol y el cineol es un éter. Que un aceite recuerde a la menta por su olor no permite asignar sus componentes ni sus proporciones a partir del olfato. La documentación analítica evita confundir sustancias químicas distintas con una impresión sensorial.",
+          "sources": [
+            "eucalyptusReview",
+            "eucalyptusDemeter2021"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un experimento sobre plagas de almacén",
+        "body": "Demeter y colaboradores estudiaron el comportamiento de varios aceites frente al gorgojo del trigo. Sus resultados no son ensayos médicos sobre personas y no demuestran una indicación respiratoria para E. dives. Tampoco autorizan a usar el aceite cerca de alimentos como plaguicida sin una formulación aprobada para ese fin.",
+        "sources": [
+          "eucalyptusDemeter2021"
+        ]
+      },
+      "caution": {
+        "title": "No intercambiarlo con un aceite cineólico",
+        "body": "Un perfil rico en piperitona requiere su propia evaluación de seguridad; no debe recibir automáticamente las pautas aplicables a otros materiales medicinales con cineol. Evita la ingestión, las aplicaciones puras y la difusión concentrada en espacios ocupados por niños. Consulta el análisis concreto antes de elegir una formulación.",
+        "sources": [
+          "general",
+          "eucalyptusDemeter2021"
+        ]
+      }
+    },
+    "eucalipto-leucoxylon": {
+      "sections": [
+        {
+          "title": "Hojas de una especie identificada",
+          "body": "Eucalyptus leucoxylon pertenece a las mirtáceas. Su destilado se describe habitualmente entre los aceites de eucalipto frescos, aunque la caracterización del producto depende de la materia vegetal. Conviene conservar el nombre científico completo al comparar publicaciones, en lugar de agrupar todos los aceites aromáticamente parecidos bajo el mismo nombre comercial.",
+          "sources": [
+            "eucVariability2016",
+            "eucalyptusSebei2015"
+          ]
+        },
+        {
+          "title": "Una muestra del norte de Túnez",
+          "body": "Sebei y colaboradores compararon aceites de hojas de siete especies de eucalipto cultivadas en Túnez. Las hojas de leucoxylon procedían del arboreto de Mrifeg. En su tabla de composición se informa de 77,76 % de 1,8-cineol y 5,85 % de alfa-pineno. Estos valores caracterizan el material investigado en 2015.",
+          "sources": [
+            "eucalyptusSebei2015"
+          ]
+        },
+        {
+          "title": "Comparar dentro de una misma investigación",
+          "body": "Una ventaja de analizar varios aceites con procedimientos semejantes es que se reducen algunas diferencias metodológicas al compararlos. Aun así, los árboles pueden proceder de lugares distintos y sus perfiles no son intercambiables. Un porcentaje de cineol elevado no permite saber si dos aceites tienen exactamente los mismos compuestos minoritarios.",
+          "sources": [
+            "eucalyptusSebei2015"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Actividad medida contra bacterias",
+        "body": "El trabajo de 2015 investigó tanto la composición como la actividad antibacteriana de aceites de siete especies. La respuesta que muestra una muestra en un medio de laboratorio no predice su eficacia al aplicarla sobre la piel o inhalarla. No hay base en ese estudio para indicar leucoxylon como antibiótico doméstico.",
+        "sources": [
+          "eucalyptusSebei2015"
+        ]
+      },
+      "caution": {
+        "title": "Verifica la composición de tu lote",
+        "body": "El valor analítico tunecino no debe convertirse en una pauta de uso, ni permite extender automáticamente las autorizaciones de preparados medicinales de otras especies. Evita exponer a los niños a concentrados de eucalipto, mantén los recipientes fuera de su alcance y suspende la exposición si causa irritación o malestar.",
+        "sources": [
+          "euc",
+          "general",
+          "emaEucalyptus2024"
+        ]
+      }
+    },
+    "eucalipto-maidenii": {
+      "sections": [
+        {
+          "title": "La nomenclatura en la literatura",
+          "body": "El eucalipto maidenii pertenece a las mirtáceas. Algunas publicaciones utilizan la grafía E. maideni al identificar las muestras. El atlas mantiene la denominación de su catálogo para facilitar la búsqueda, pero conviene contrastar la identificación de cada estudio y del proveedor; el nombre genérico eucalipto no permite saber qué material se analizó.",
+          "sources": [
+            "eucalyptusSebei2015",
+            "eucVariability2016"
+          ]
+        },
+        {
+          "title": "El aceite de hojas de Choucha",
+          "body": "En la investigación de Sebei publicada en 2015, el material identificado como E. maideni procedía del arboreto de Choucha, Túnez. La muestra presentaba 83,59 % de cineol. Los autores compararon siete especies y encontraron porcentajes muy distintos. Se conserva el dato de ese estudio como observación particular, no como estándar de maidenii.",
+          "sources": [
+            "eucalyptusSebei2015"
+          ]
+        },
+        {
+          "title": "Una revisión muestra otra referencia",
+          "body": "La revisión de 2024 recoge para E. maidenii una composición distinta, con 66,71 % de cineol, 10,34 % de alfa-pineno y 7,38 % de alfa-terpineol, atribuidos allí a otro estudio. La comparación documenta variación entre referencias, no necesariamente entre lotes del mismo origen o preparación. No se calcula un promedio combinado.",
+          "sources": [
+            "eucalyptusReview"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Identidad química no es indicación clínica",
+        "body": "Los estudios de composición proporcionan información sobre moléculas y preparaciones. Los que evalúan respuestas microbiológicas ofrecen evidencia experimental, no resultados médicos de administración a pacientes. El hecho de contener cineol no permite trasladar directamente a este aceite las conclusiones de estudios sobre la molécula aislada o preparados medicinales distintos.",
+        "sources": [
+          "eucalyptusSebei2015",
+          "emaEucalyptus2024"
+        ]
+      },
+      "caution": {
+        "title": "Evitar usos por analogía",
+        "body": "No se deben adoptar las precauciones o instrucciones de un aceite comercial distinto solamente por compartir cineol. La seguridad depende del producto, la vía de exposición y las características de cada persona. Como con otros concentrados de eucalipto, evita ingerirlo, el contacto directo con mucosas y la exposición infantil accidental.",
+        "sources": [
+          "euc",
+          "general"
+        ]
+      }
+    },
+    "melaleuca-ericifolia": {
+      "sections": [
+        {
+          "title": "Una melaleuca distinta del árbol del té",
+          "body": "Melaleuca ericifolia es una mirtácea distinta de M. alternifolia. Su aceite se obtiene de las hojas y puede presentar composiciones muy dispares. Algunos nombres comerciales de este material sugieren un perfil floral, pero la identificación botánica y las características del lote son necesarias para reconocer el destilado al que se refiere la ficha.",
+          "sources": [
+            "ericifoliaStudy"
+          ]
+        },
+        {
+          "title": "Las hojas de una muestra ecuatoriana",
+          "body": "Una publicación de 2026 analizó aceite de hojas frescas de plantas cultivadas cerca de Guayllabamba, Ecuador. La tabla informa de 61,85 % de 1,8-cineol, 11,23 % de limoneno y 7,99 % de alfa-terpineol como valores centrales. Las desviaciones aparecen en el artículo; los datos no representan todas las muestras de la especie.",
+          "sources": [
+            "ericifoliaStudy"
+          ]
+        },
+        {
+          "title": "Perfiles ricos en sustancias diferentes",
+          "body": "Farag y colaboradores describieron en 2004 un aceite con predominio de metileugenol. El trabajo de 2026 también recoge antecedentes de perfiles encabezados por linalool o cineol. Esto afecta a la interpretación de la documentación de seguridad: una clasificación sensorial o una descripción genérica no permite presuponer la composición de M. ericifolia.",
+          "sources": [
+            "ericifoliaStudy",
+            "ericifoliaFarag2004"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "De una prueba experimental a una hipótesis",
+        "body": "El estudio de 2026 incluye análisis de componentes y ensayos microbiológicos, químicos y de inhibición enzimática. Estos resultados no constituyen una demostración clínica ni validan su aplicación para tratar una infección o una alteración cognitiva. Cuando los perfiles químicos son distintos, extrapolar resultados entre muestras es especialmente problemático.",
+        "sources": [
+          "ericifoliaStudy"
+        ]
+      },
+      "caution": {
+        "title": "Atención al metileugenol",
+        "body": "El metileugenol es objeto de evaluación toxicológica por la EMA en el contexto de medicamentos vegetales. Un aceite cuyo perfil sea desconocido no puede suponerse rico en linalool ni considerarse seguro por su aroma. Solicita el análisis de lote y la valoración profesional de la formulación; no lo ingieras ni lo apliques puro.",
+        "sources": [
+          "emaMethyleugenol",
+          "ericifoliaFarag2004",
+          "general"
+        ]
+      }
+    },
+    "melaleuca-leucadendra": {
+      "sections": [
+        {
+          "title": "Corteza blanca como nombre común",
+          "body": "Melaleuca leucadendra recibe nombres relacionados con el aspecto de su corteza, pero el aceite de esta monografía procede de las hojas. Debe distinguirse de Melaleuca cajuputi y de destilados de frutos del mismo árbol. El nombre popular no indica qué órgano ha sido procesado ni cuál es el perfil químico de la muestra.",
+          "sources": [
+            "leucadendraStudy",
+            "melaleuca2024"
+          ]
+        },
+        {
+          "title": "Aceites de hojas y de frutos de Cuba",
+          "body": "En el trabajo de Pino de 2010 el aceite foliar presentaba 43,0 % de cineol, 24,2 % de viridiflorol y 7,0 % de alfa-terpineol. Mientras tanto, en los frutos predominaba viridiflorol. Conservar separadas ambas composiciones evita atribuir al destilado de hojas las cantidades medidas para otro órgano del árbol.",
+          "sources": [
+            "leucadendraStudy"
+          ]
+        },
+        {
+          "title": "Una muestra sin cineol detectado",
+          "body": "El estudio vietnamita de 2024 describe un aceite de hojas con beta-cariofileno, gamma-terpineno y terpinoleno destacados, sin cineol registrado en su tabla. También examina antecedentes de composiciones muy diferentes según procedencia. Así, la caracterización de la muestra cubana no puede convertirse en una regla universal para la especie.",
+          "sources": [
+            "melaleuca2024"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Ensayos sobre capacidad antioxidante",
+        "body": "El estudio cubano evaluó métodos químicos para observar la respuesta de los aceites frente a procesos de oxidación. Tales ensayos no prueban protección antioxidante clínica en personas ni indican una dosis. Los resultados deben conservarse asociados al material de hojas o frutos concreto, sin extrapolarlos a preparados comerciales de origen desconocido.",
+        "sources": [
+          "leucadendraStudy"
+        ]
+      },
+      "caution": {
+        "title": "Evita deducir el riesgo de un solo perfil",
+        "body": "Se han descrito también muestras de M. leucadendra ricas en metileugenol; la evaluación de seguridad debe atender a esa variación. Solicita documentación del lote y no introduzcas aceite concentrado en preparados caseros destinados a mucosas, niños o ingestión. No lo sustituyas automáticamente por cajeput aunque sus nombres comunes puedan confundirse.",
+        "sources": [
+          "melaleuca2024",
+          "emaMethyleugenol",
+          "general"
+        ]
+      }
+    },
+    "eucalipto-rojo": {
+      "sections": [
+        {
+          "title": "El follaje de Eucalyptus camaldulensis",
+          "body": "El eucalipto rojo es una mirtácea con identidad propia dentro del género Eucalyptus. En el atlas se describe el destilado de hojas y no el material aromático extraído de frutos. Los perfiles de origen diverso muestran por qué reconocer el árbol no basta para anticipar las proporciones químicas del producto obtenido.",
+          "sources": [
+            "eucCamDogan2017",
+            "eucLimam2020"
+          ]
+        },
+        {
+          "title": "Hojas y frutos de una muestra turca",
+          "body": "Dogan y colaboradores estudiaron muestras de árboles de Mersin, Turquía, en 2017. En el aceite de hojas registraron 42,1 % de p-cimeno y 14,1 % de 1,8-cineol, mientras que en el de frutos comunicaron 34,5 % de cineol y 30,0 % de p-cimeno. Son datos correspondientes a órganos distintos.",
+          "sources": [
+            "eucCamDogan2017"
+          ]
+        },
+        {
+          "title": "El mismo nombre puede ocultar diversidad",
+          "body": "Una investigación publicada en 2020 de trece especies cultivadas en Túnez identificó espatulenol como componente mayoritario en la muestra de E. camaldulensis. Este sesquiterpeno alcohólico contrasta con el predominio de hidrocarburos monoterpénicos del aceite foliar de Mersin. No se fusionan ambas descripciones ni se presupone que una sea más auténtica.",
+          "sources": [
+            "eucLimam2020",
+            "eucCamDogan2017"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un medio de cultivo no es un tratamiento",
+        "body": "El estudio de Turquía examinó aceites de hojas y frutos mediante pruebas de actividad antibacteriana y antifúngica en laboratorio. El trabajo ofrece observaciones relacionadas con las muestras analizadas, pero no permite afirmar que el aceite trate infecciones humanas ni que deba aplicarse sobre lesiones para conseguir ese resultado.",
+        "sources": [
+          "eucCamDogan2017"
+        ]
+      },
+      "caution": {
+        "title": "Precauciones aunque no predomine el cineol",
+        "body": "La proporción de cineol de la muestra turca es menor que la de varios aceites de eucalipto descritos en el atlas. Esto no demuestra ausencia de toxicidad. No ingieras el destilado ni lo utilices directamente en piel o mucosas; verifica la parte vegetal, la composición y las restricciones del producto.",
+        "sources": [
+          "eucCamDogan2017",
+          "euc",
+          "general"
+        ]
+      }
+    }
+  }
+}
