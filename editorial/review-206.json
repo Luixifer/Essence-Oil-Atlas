@@ -1,0 +1,369 @@
+{
+  "edition": "0.1.106",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Sexta revisión de precisión: ocho aceites de cáscara de cítricos y cuatro portadores de semillas. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "mandarina",
+    "pomelo",
+    "lima",
+    "yuzu",
+    "naranja-amarga",
+    "pummelo",
+    "calamondin",
+    "mano-buda",
+    "carrier-albaricoque",
+    "carrier-melocoton",
+    "carrier-ciruela",
+    "carrier-nuez"
+  ],
+  "modifiedBlocks": 29,
+  "newReferences": [
+    "citrusFurocoumarin22",
+    "citrusPeelLCMS13",
+    "limoneneHydroperoxides19",
+    "ifraPhototoxic51",
+    "yuzuTrial2014",
+    "euFragLabel23"
+  ],
+  "wordCountBefore": 47015,
+  "wordCountAfter": 47609,
+  "changes": [
+    {
+      "id": "mandarina",
+      "part": "evidence",
+      "reason": "Precisar los métodos y la naturaleza de los microorganismos estudiados, sin convertir un resultado de laboratorio en indicación.",
+      "referenceKeys": [
+        "citrus2023"
+      ],
+      "oldWords": 49,
+      "newWords": 69
+    },
+    {
+      "id": "mandarina",
+      "part": "caution",
+      "reason": "Distinguir dos mecanismos de reacción cutánea y contextualizar la población de las pruebas clínicas.",
+      "referenceKeys": [
+        "citrusSafety2018",
+        "sccsFragrance2012",
+        "limoneneHydroperoxides19",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 73
+    },
+    {
+      "id": "pomelo",
+      "part": "evidence",
+      "reason": "Explicar por qué las interacciones no son uniformes y distinguir claramente los productos alimentarios de los aromáticos.",
+      "referenceKeys": [
+        "fdaGrapefruit",
+        "citrusSafetyReview",
+        "general"
+      ],
+      "oldWords": 53,
+      "newWords": 74
+    },
+    {
+      "id": "pomelo",
+      "part": "caution",
+      "reason": "Aportar una técnica específica para la fracción no volátil y comparación de pomelos, diferenciándolas de los datos aromáticos.",
+      "referenceKeys": [
+        "citrusFurocoumarin22",
+        "ifraPhototoxic51",
+        "citrusSafety2018",
+        "general"
+      ],
+      "oldWords": 53,
+      "newWords": 72
+    },
+    {
+      "id": "lima",
+      "part": "evidence",
+      "reason": "Precisar los métodos experimentales y los resultados que no se evaluaron.",
+      "referenceKeys": [
+        "limePermadi2024"
+      ],
+      "oldWords": 49,
+      "newWords": 70
+    },
+    {
+      "id": "lima",
+      "part": "caution",
+      "reason": "Explicar la razón química de las diferencias entre procesos y mantener el alcance de las evaluaciones publicadas.",
+      "referenceKeys": [
+        "citrusSafety2018",
+        "citrusSafetyReview",
+        "ifraPhototoxic51",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 76
+    },
+    {
+      "id": "yuzu",
+      "part": "section-1",
+      "reason": "Añadir el contraste cuantitativo entre órganos conservando la identidad de la muestra de cáscara.",
+      "referenceKeys": [
+        "yuzuPapeda2021"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "yuzu",
+      "part": "evidence",
+      "reason": "Añadir una segunda investigación humana y distinguir los indicadores transitorios de resultados clínicos de trastornos.",
+      "referenceKeys": [
+        "yuzuTrial2014",
+        "yuzuTrial2016"
+      ],
+      "oldWords": 52,
+      "newWords": 71
+    },
+    {
+      "id": "yuzu",
+      "part": "caution",
+      "reason": "Vincular la advertencia a la vía real de los ensayos y evitar extrapolarla a la tolerancia cutánea.",
+      "referenceKeys": [
+        "yuzuTrial2014",
+        "yuzuTrial2016",
+        "citrusSafetyReview",
+        "sccsFragrance2012",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 70
+    },
+    {
+      "id": "naranja-amarga",
+      "part": "section-1",
+      "reason": "Documentar la diferencia cuantitativa entre cuatro materias primas de C. aurantium.",
+      "referenceKeys": [
+        "bitterPeel"
+      ],
+      "oldWords": 50,
+      "newWords": 73
+    },
+    {
+      "id": "naranja-amarga",
+      "part": "evidence",
+      "reason": "Concretar la incertidumbre de la evidencia y las limitaciones de atribución sin promover uso de suplementos.",
+      "referenceKeys": [
+        "nccihBitterOrange",
+        "bitterPeel"
+      ],
+      "oldWords": 51,
+      "newWords": 74
+    },
+    {
+      "id": "naranja-amarga",
+      "part": "caution",
+      "reason": "Introducir la evaluación conjunta de ingredientes con furocumarinas, sin establecer diluciones domésticas.",
+      "referenceKeys": [
+        "ifraPhototoxic51",
+        "citrusSafety2018",
+        "bitterPeel",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 75
+    },
+    {
+      "id": "pummelo",
+      "part": "section-1",
+      "reason": "Complementar la caracterización de volátiles con el análisis específico de sustancias poco volátiles.",
+      "referenceKeys": [
+        "pummeloStudy",
+        "citrusPeelLCMS13"
+      ],
+      "oldWords": 51,
+      "newWords": 73
+    },
+    {
+      "id": "pummelo",
+      "part": "evidence",
+      "reason": "Añadir la advertencia alimentaria específica del pummelo sin extrapolarla a exposición aromática.",
+      "referenceKeys": [
+        "fdaGrapefruit",
+        "pummeloStudy",
+        "citrusPeelLCMS13"
+      ],
+      "oldWords": 50,
+      "newWords": 70
+    },
+    {
+      "id": "pummelo",
+      "part": "caution",
+      "reason": "Explicar la diferencia de matrices y limitaciones de un resumen cromatográfico.",
+      "referenceKeys": [
+        "citrusPeelLCMS13",
+        "citrusSafetyReview",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 66
+    },
+    {
+      "id": "calamondin",
+      "part": "section-1",
+      "reason": "Incluir cifras verificables de la muestra sin convertirlas en datos obligatorios del catálogo ni duplicar un valor erróneo de alfa-pineno del resumen.",
+      "referenceKeys": [
+        "calamondinStudy",
+        "buddhaStudy"
+      ],
+      "oldWords": 51,
+      "newWords": 67
+    },
+    {
+      "id": "calamondin",
+      "part": "evidence",
+      "reason": "Identificar el mecanismo experimental y distinguirlo de los parámetros del proceso de extracción.",
+      "referenceKeys": [
+        "calamondinStudy",
+        "buddhaStudy"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "calamondin",
+      "part": "caution",
+      "reason": "Incorporar el resultado específico sin transformar una ausencia de detección limitada en garantía de seguridad.",
+      "referenceKeys": [
+        "citrusFurocoumarin22",
+        "sccsFragrance2012",
+        "limoneneHydroperoxides19",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "mano-buda",
+      "part": "evidence",
+      "reason": "Nombrar y contextualizar el objetivo enzimático sin divulgar concentraciones de intervención ni inferir eficacia médica.",
+      "referenceKeys": [
+        "buddhaStudy"
+      ],
+      "oldWords": 52,
+      "newWords": 70
+    },
+    {
+      "id": "mano-buda",
+      "part": "caution",
+      "reason": "Distinguir etiquetado, tolerancia y composición, sin convertir obligaciones normativas en receta.",
+      "referenceKeys": [
+        "buddhaChemotypes95",
+        "sccsFragrance2012",
+        "euFragLabel23",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "carrier-albaricoque",
+      "part": "evidence",
+      "reason": "Precisar el diseño de la prueba de biopelículas, sin extrapolar su inhibición al tratamiento de una herida.",
+      "referenceKeys": [
+        "prunus2021",
+        "skinOils"
+      ],
+      "oldWords": 50,
+      "newWords": 73
+    },
+    {
+      "id": "carrier-albaricoque",
+      "part": "caution",
+      "reason": "Nombrar el peligro documentado sin cantidades toxicológicas peligrosas y separar semilla de aceite procesado.",
+      "referenceKeys": [
+        "efsaApricotKernels",
+        "efsaCyanogenic19",
+        "prunus2021"
+      ],
+      "oldWords": 53,
+      "newWords": 70
+    },
+    {
+      "id": "carrier-melocoton",
+      "part": "section-2",
+      "reason": "Explicar una diferencia comparativa del mismo estudio sin repetir el dato de composición de forma descontextualizada.",
+      "referenceKeys": [
+        "prunus2021",
+        "plantLipids",
+        "lipidOxidation"
+      ],
+      "oldWords": 51,
+      "newWords": 68
+    },
+    {
+      "id": "carrier-melocoton",
+      "part": "evidence",
+      "reason": "Describir la especificidad del modelo experimental y qué falta para demostrar una aplicación clínica.",
+      "referenceKeys": [
+        "prunus2021",
+        "skinOils"
+      ],
+      "oldWords": 51,
+      "newWords": 74
+    },
+    {
+      "id": "carrier-melocoton",
+      "part": "caution",
+      "reason": "Contextualizar la evaluación alimentaria y mantener una advertencia específica para productos de semilla.",
+      "referenceKeys": [
+        "efsaCyanogenic19",
+        "prunus2021"
+      ],
+      "oldWords": 51,
+      "newWords": 73
+    },
+    {
+      "id": "carrier-ciruela",
+      "part": "evidence",
+      "reason": "Distinguir parámetros microbiológicos sin presentar una actividad experimental como indicación dermatológica.",
+      "referenceKeys": [
+        "prunus2021",
+        "skinOils"
+      ],
+      "oldWords": 50,
+      "newWords": 68
+    },
+    {
+      "id": "carrier-ciruela",
+      "part": "caution",
+      "reason": "Incluir la información de seguridad específica de la semilla de ciruela y diferenciar contaminantes de proteínas residuales.",
+      "referenceKeys": [
+        "efsaCyanogenic19",
+        "plantOilAllergyUK",
+        "prunus2021"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "carrier-nuez",
+      "part": "section-2",
+      "reason": "Introducir resultados comparativos de dos estudios y distinguir estabilidad experimental de caducidad de un frasco.",
+      "referenceKeys": [
+        "walnutStorage2022",
+        "walnutRefining24",
+        "lipidOxidation"
+      ],
+      "oldWords": 54,
+      "newWords": 77
+    },
+    {
+      "id": "carrier-nuez",
+      "part": "caution",
+      "reason": "Precisar la recomendación de evitar aceites no refinados ante alergia específica sin prometer tolerancia de los refinados.",
+      "referenceKeys": [
+        "nutOilAllergy",
+        "plantOilAllergyUK"
+      ],
+      "oldWords": 51,
+      "newWords": 73
+    }
+  ]
+}

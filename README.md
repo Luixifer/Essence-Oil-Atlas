@@ -140,3 +140,10 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - 47.015 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
 - 6 nuevas referencias: monografías finales EMA, actualización IARC, ensayo clínico de salvia española, y comparaciones químicas contextualizadas.
 - Auditoría reproducible: `editorial/review-205.json`. No equivale a validación sanitaria profesional.
+
+### 0.1.106 · Sexta revisión de precisión editorial
+
+- 12 fichas adicionales revisadas documentalmente (72 de 180 acumuladas), 29 bloques reajustados (167 acumulados).
+- 47.609 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
+- 6 nuevas referencias: furocumarinas y expresión, normas IFRA, ensayos de yuzu, alergia de contacto y etiquetado europeo, más caracterización de aceites de semillas.
+- Auditoría reproducible: `editorial/review-206.json`. No equivale a validación sanitaria profesional.

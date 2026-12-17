@@ -55,6 +55,30 @@
     "walnutRefining24": [
       "Estudio (2024) · refinado y estabilidad oxidativa de aceite de nuez",
       "https://pubmed.ncbi.nlm.nih.gov/39394048/"
+    ],
+    "citrusFurocoumarin22": [
+      "Molecules (2022) · análisis de cumarinas y furocumarinas en 374 aceites cítricos expresados",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9572141/"
+    ],
+    "citrusPeelLCMS13": [
+      "Estudio (2013) · cuantificación de cumarinas y furocumarinas en cáscaras cítricas por UPLC-MS",
+      "https://pubmed.ncbi.nlm.nih.gov/24117278/"
+    ],
+    "limoneneHydroperoxides19": [
+      "Dermatitis (2019) · revisión de alergia de contacto a hidroperóxidos de limoneno",
+      "https://pubmed.ncbi.nlm.nih.gov/31433385/"
+    ],
+    "ifraPhototoxic51": [
+      "IFRA · guía de aplicación de las normas, enmienda 51, ingredientes fototóxicos y mezclas",
+      "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-51st-amendment---guidance-for-the-use-of-ifra-standards.pdf"
+    ],
+    "yuzuTrial2014": [
+      "Matsumoto et al. (2014) · ensayo cruzado de aroma de yuzu y cromogranina A salival en 20 mujeres",
+      "https://pubmed.ncbi.nlm.nih.gov/24742226/"
+    ],
+    "euFragLabel23": [
+      "Reglamento (UE) 2023/1545 · etiquetado de alérgenos de fragancias en cosméticos",
+      "https://eur-lex.europa.eu/eli/reg/2023/1545/oj"
     ]
   },
   "profiles": {
@@ -86,18 +110,19 @@
         }
       ],
       "evidence": {
-        "title": "Estudios de aprovechamiento de cáscaras",
-        "body": "El trabajo marroquí examina la obtención de aceites de subproductos cítricos y analiza su comportamiento en pruebas antioxidantes y antimicrobianas de laboratorio. Estas investigaciones aportan información sobre composición y valorización de residuos, no evidencias suficientes para recomendar la mandarina como tratamiento de infecciones ni como sustituto de un medicamento.",
+        "title": "Antioxidación química y microorganismos en cultivo",
+        "body": "En el análisis marroquí de 2023 se compararon aceites de mandarina, limón y pomelo obtenidos de subproductos de cáscara. Los autores midieron respuestas antioxidantes mediante DPPH y FRAP y evaluaron cinco microorganismos, entre ellos bacterias y levaduras. Dichas técnicas describen reacciones químicas y resultados en cultivo, respectivamente. No evalúan la reducción de infecciones en personas ni prueban que el aceite aplicado a la piel tenga un efecto antioxidante clínico.",
         "sources": [
           "citrus2023"
         ]
       },
       "caution": {
-        "title": "La oxidación cambia el riesgo",
-        "body": "La exposición al aire puede transformar limoneno en productos de oxidación capaces de sensibilizar la piel. Aunque la mandarina no ocupa la misma categoría de fototoxicidad que la lima expresada en revisiones publicadas, su tolerancia no está garantizada. Comprueba el método, el estado del aceite y la evaluación del producto final.",
+        "title": "Fototoxicidad y sensibilización son riesgos diferentes",
+        "body": "Una revisión de 2018 clasifica la mandarina analizada como no fototóxica, a diferencia de determinados aceites cítricos expresados. Esto no equivale a ausencia de alergia: el limoneno se autooxida y origina hidroperóxidos que se reconocen como alérgenos de contacto. La literatura de pruebas epicutáneas se refiere a pacientes seleccionados por sospecha de dermatitis, no a toda la población. Respeta las restricciones y la conservación del producto sin presumir tolerancia por su origen natural.",
         "sources": [
-          "sccsFragrance2012",
           "citrusSafety2018",
+          "sccsFragrance2012",
+          "limoneneHydroperoxides19",
           "general"
         ]
       }
@@ -130,8 +155,8 @@
         }
       ],
       "evidence": {
-        "title": "Las interacciones del zumo no son datos del destilado",
-        "body": "La FDA advierte de interacciones entre el consumo de pomelo o su zumo y determinados medicamentos. Esa información se refiere a esas formas alimentarias y no permite clasificar automáticamente todas las exposiciones a aceites de cáscara. Los métodos de extracción también pueden modificar la fracción no volátil; no se recomienda ingerir el aceite.",
+        "title": "Interacciones del zumo: mecanismos y alcance",
+        "body": "La FDA explica que el pomelo consumido puede reducir la actividad intestinal de CYP3A4, aumentando la exposición a ciertos medicamentos; también puede afectar a transportadores y reducir la absorción de otros. Son mecanismos distintos y no afectan a todos los fármacos. Esos datos corresponden al fruto y al zumo, no caracterizan por sí solos la exposición a un aceite de cáscara. No ingieras el destilado ni infieras compatibilidad con medicamentos a partir del aroma.",
         "sources": [
           "fdaGrapefruit",
           "citrusSafetyReview",
@@ -139,11 +164,12 @@
         ]
       },
       "caution": {
-        "title": "La expresión y la sensibilidad a la luz",
-        "body": "Algunos aceites de pomelo obtenidos por expresión presentan riesgo fototóxico debido a furocumarinas. La evaluación depende de su composición y de la exposición posterior a radiación ultravioleta. Los porcentajes de limoneno del atlas no cuantifican esas moléculas; no utilices el concentrado directamente sobre la piel ni presupongas que sea apto para el sol.",
+        "title": "La cromatografía de volátiles no mide todo el riesgo",
+        "body": "Una investigación de 2022 analizó específicamente cumarinas y furocumarinas de aceites cítricos expresados mediante cromatografía líquida y espectrometría de masas. En sus pomelos rojos y blancos encontró diferencias relevantes en el contenido de estas sustancias. La guía IFRA incluye el aceite expresado de pomelo entre ingredientes con restricciones por fototoxicidad. Por eso el porcentaje de limoneno del atlas no certifica seguridad ante radiación ultravioleta; debe valorarse el producto y la formulación concretos.",
         "sources": [
+          "citrusFurocoumarin22",
+          "ifraPhototoxic51",
           "citrusSafety2018",
-          "citrusSafetyReview",
           "general"
         ]
       }
@@ -177,18 +203,19 @@
         }
       ],
       "evidence": {
-        "title": "Dos preparados en un mismo estudio",
-        "body": "El trabajo de referencia caracterizó un aceite y un extracto de cáscara, y analizó determinadas actividades antioxidantes y antimicrobianas. Los resultados dependen del material, los métodos y la concentración experimental. Ninguno permite extrapolar una actividad observada en laboratorio a la eficacia de un producto aromático utilizado sobre la piel.",
+        "title": "Qué compararon los ensayos del aceite y el extracto",
+        "body": "En el trabajo de 2024 se estudiaron por separado el aceite de cáscara y un extracto. La actividad antioxidante se midió mediante captación de radicales DPPH y ABTS; la antimicrobiana, con difusión en agar y otras pruebas de inhibición del crecimiento. Estos resultados no equivalen a medir tolerancia cutánea, curación de una herida o evolución clínica de una infección. Tampoco permiten sustituir los datos del destilado por los del extracto.",
         "sources": [
           "limePermadi2024"
         ]
       },
       "caution": {
-        "title": "Fototoxicidad: no todas las limas son iguales",
-        "body": "La lima expresada y la destilada se distinguen en revisiones de fototoxicidad, por la presencia de furocumarinas en determinadas fracciones. Un resultado negativo para un destilado no certifica el aceite comprado si se desconoce el proceso o si es una mezcla. Consulta su documentación y evita aplicar el aceite sin formular.",
+        "title": "La expresión y la destilación requieren evaluaciones distintas",
+        "body": "Las furocumarinas tienen una volatilidad baja respecto a muchos terpenos de la cáscara, y se retienen en mayor medida en aceites obtenidos por expresión. La revisión de 2018 diferencia la lima destilada, clasificada como no fototóxica en los datos recopilados, de la expresada; la guía IFRA considera esta última un ingrediente con restricciones específicas. Ni el nombre de la especie ni el olor confirman el método utilizado. Evita la aplicación directa y consulta documentación del producto.",
         "sources": [
           "citrusSafety2018",
           "citrusSafetyReview",
+          "ifraPhototoxic51",
           "general"
         ]
       }
@@ -204,8 +231,8 @@
           ]
         },
         {
-          "title": "Limoneno acompañado de gamma-terpineno",
-          "body": "La muestra del atlas procede de cáscaras frescas hidrodestiladas de una accesión de la colección INRAE-CIRAD. En ella destacan 79,9 % de limoneno y 8,8 % de gamma-terpineno. El artículo compara aceites de distintos órganos y accesiones; los datos seleccionados no representan el conjunto de muestras ni el aceite expresado.",
+          "title": "La hoja no reproduce la composición de la cáscara",
+          "body": "El aceite de cáscara fresca hidrodestilada de la accesión INRAE-CIRAD contiene 79,9 % de limoneno y 8,8 % de gamma-terpineno. Las hojas estudiadas en la misma investigación presentaron un perfil diferente, con 28,2 % de gamma-terpineno y otros volátiles destacados. La comparación ayuda a distinguir materias primas dentro de la misma planta. Estos porcentajes corresponden a las respectivas muestras destiladas; no se trasladan a un aceite de expresión ni a otra accesión.",
           "sources": [
             "yuzuPapeda2021"
           ]
@@ -221,16 +248,19 @@
         }
       ],
       "evidence": {
-        "title": "Un ensayo breve en personas",
-        "body": "Un estudio cruzado publicado en 2016 examinó una exposición breve al aroma de yuzu en 21 mujeres jóvenes, con mediciones autonómicas e indicadores de estado emocional. Su población reducida y el contexto experimental limitan la generalización. No establece que el aceite trate trastornos de ansiedad ni síntomas menstruales de manera clínicamente fiable.",
+        "title": "Dos pequeños ensayos aromáticos, resultados a corto plazo",
+        "body": "El ensayo cruzado de 2014 con 20 mujeres sanas comparó aroma de yuzu y agua sin perfume y midió cromogranina A salival y estado de ánimo. En 2016, otro trabajo cruzado con 21 mujeres jóvenes estudió variabilidad de la frecuencia cardíaca y escalas emocionales. Ambos observaron algunos cambios favorables de corta duración. Los tamaños, poblaciones y contexto experimental limitan la generalización; no demuestran tratamiento clínico de ansiedad, depresión o síntomas menstruales.",
         "sources": [
+          "yuzuTrial2014",
           "yuzuTrial2016"
         ]
       },
       "caution": {
-        "title": "El método de extracción debe constar",
-        "body": "La caracterización de la cáscara destilada no permite inferir el contenido de furocumarinas en un aceite obtenido por expresión. Además, los terpenos pueden oxidarse tras contacto con el aire. No apliques el concentrado directamente sobre la piel, ni conviertas el ensayo de inhalación en una pauta de exposición doméstica.",
+        "title": "Un ensayo olfativo no evalúa una aplicación cutánea",
+        "body": "Las dos investigaciones en personas estudiaron un contacto olfativo breve y no establecen seguridad dérmica de una preparación casera. La ficha analiza cáscara hidrodestilada, mientras que la expresión puede recuperar sustancias poco volátiles. También deben considerarse la oxidación de los terpenos y su sensibilización. El método de un ensayo no debe convertirse en una pauta general ni permite declarar que todos los productos de yuzu sean apropiados para exposición solar.",
         "sources": [
+          "yuzuTrial2014",
+          "yuzuTrial2016",
           "citrusSafetyReview",
           "sccsFragrance2012",
           "general"
@@ -248,8 +278,8 @@
           ]
         },
         {
-          "title": "Diferencias entre órganos vegetales",
-          "body": "En el análisis de naranjos cultivados en Grecia, los hidrocarburos monoterpénicos predominaban en el aceite de cáscara y destacaba limoneno. En flores y hojas la proporción de monoterpenos oxigenados era mayor. El atlas mantiene la identificación cualitativa de la cáscara; no asigna a esta los porcentajes de los otros órganos.",
+          "title": "Cáscara, flores y hojas de dos edades",
+          "body": "En el estudio de naranjos amargos de Grecia publicado en 2013, el aceite de cáscara presentó 94,67 % de limoneno. En flores se observó 12,04 %, y en hojas jóvenes y maduras los valores de este compuesto fueron inferiores al 1 %. Las diferencias se refieren a las muestras de cada órgano y no a todos los aceites comercializados. Esa comparación explica por qué neroli, petitgrain y cáscara no comparten una composición intercambiable.",
           "sources": [
             "bitterPeel"
           ]
@@ -264,19 +294,20 @@
         }
       ],
       "evidence": {
-        "title": "Extractos de fruto y destilados diferentes",
-        "body": "El NCCIH evalúa preparados de naranja amarga promovidos como suplementos, incluidos los que contienen p-sinefrina, e identifica incertidumbres de eficacia y seguridad. No se debe trasladar esa literatura a un aceite esencial de cáscara sin verificar el preparado. Tampoco existe fundamento para convertir el aroma en un método para perder peso.",
+        "title": "La incertidumbre de otros preparados no se resuelve con aromaterapia",
+        "body": "El NCCIH señala resultados cardiovasculares no concluyentes en investigaciones de suplementos de naranja amarga y recoge casos adversos graves en usuarios de productos frecuentemente multicomponente. Esa circunstancia impide determinar con seguridad qué ingrediente intervino. Los análisis también han detectado discrepancias entre etiquetado y contenido de algunos suplementos. Se trata de preparados orales distintos del aceite de cáscara; estas investigaciones no justifican efectos terapéuticos ni recomiendan utilizar el aroma con fines de pérdida de peso.",
         "sources": [
           "nccihBitterOrange",
           "bitterPeel"
         ]
       },
       "caution": {
-        "title": "La luz y el perfil real del lote",
-        "body": "En revisiones de seguridad el aceite expresado de cáscara amarga presenta posible fototoxicidad. No apliques el concentrado sobre la piel para comprobar tu tolerancia, ni deduzcas un riesgo idéntico al de neroli o petitgrain. Verifica la extracción y la evaluación de la formulación final, especialmente ante exposición a radiación ultravioleta.",
+        "title": "La cáscara expresada y las mezclas fototóxicas",
+        "body": "La guía de IFRA incluye el aceite de cáscara de naranja amarga obtenido por expresión entre los ingredientes sujetos a restricciones por fototoxicidad. En una formulación con varias materias primas que aporten furocumarinas, la valoración debe considerar conjuntamente esas aportaciones. El aceite de flor o de hoja del mismo árbol no tiene por qué presentar la misma composición. No deduzcas seguridad de un nombre comercial ni consideres suficiente comprobar cada esencia aislada de una mezcla.",
         "sources": [
+          "ifraPhototoxic51",
           "citrusSafety2018",
-          "citrusSafetyReview",
+          "bitterPeel",
           "general"
         ]
       }
@@ -292,10 +323,11 @@
           ]
         },
         {
-          "title": "Una comparación de dos extracciones",
-          "body": "El estudio de 2023 empleó expresión en frío e hidrodestilación de cáscaras de Citrus maxima y comparó por cromatografía los productos obtenidos. Identificó limoneno, mirceno, alfa-pineno y alfa-felandreno entre otros compuestos destacados. La ficha conserva una selección cualitativa, sin combinar las proporciones de ambos métodos ni atribuirlas a todas las variedades.",
+          "title": "Dos procesos, una comparación que no puede fusionarse",
+          "body": "El trabajo de 2023 sobre Citrus maxima compara la expresión en frío y la hidrodestilación de cáscaras, caracterizando los productos mediante GC-MS. Entre los cuatro componentes señalados destacan limoneno, beta-mirceno, alfa-pineno y alfa-felandreno. Una investigación distinta midió cumarinas y furocumarinas mediante cromatografía líquida en capas de la cáscara de diversos cítricos, incluido pummelo. Esas técnicas y matrices no describen lo mismo: no debe confundirse un perfil de volátiles con la fracción completa extraída.",
           "sources": [
-            "pummeloStudy"
+            "pummeloStudy",
+            "citrusPeelLCMS13"
           ]
         },
         {
@@ -309,19 +341,20 @@
         }
       ],
       "evidence": {
-        "title": "Resultados de investigación sobre la cáscara",
-        "body": "Las investigaciones de aceites de cáscara de pummelo comparan métodos de extracción y examinan actividades biológicas en condiciones experimentales. Permiten plantear aplicaciones industriales que requieren más validación. Un ensayo antimicrobiano o antioxidante no demuestra que utilizar el aceite en casa prevenga una infección o sustituya la evaluación de un cosmético.",
+        "title": "La evidencia alimentaria no describe este aceite",
+        "body": "La FDA señala que algunos cítricos, entre ellos los pummelos, pueden producir interacciones alimentarias semejantes a las del pomelo con ciertos medicamentos. El trabajo de aceites de pummelo, en cambio, compara la obtención y composición de la cáscara. Ninguna de esas investigaciones establece una indicación médica del aceite aromático. Si un medicamento contiene advertencias sobre cítricos, debe consultarse su información y no asumir que otras preparaciones son equivalentes o seguras.",
         "sources": [
+          "fdaGrapefruit",
           "pummeloStudy",
-          "buddhaStudy"
+          "citrusPeelLCMS13"
         ]
       },
       "caution": {
-        "title": "No asumir ausencia de furocumarinas",
-        "body": "La expresión puede recuperar sustancias que apenas pasan a un destilado. Una tabla de compuestos volátiles no basta para caracterizar todas las furocumarinas o su riesgo de fototoxicidad. El parentesco genético con otros cítricos tampoco determina una exposición segura. Comprueba las restricciones específicas del producto y evita usarlo puro.",
+        "title": "Separar la capa de cáscara y las moléculas que pasan al aceite",
+        "body": "La investigación de 2013 distingue el flavedo coloreado y el albedo interno para medir varias cumarinas y furocumarinas de cítricos, incluido Citrus maxima. Un extracto de esas capas no equivale al aceite terminado, y la destilación puede modificar mucho su presencia. La falta de estos compuestos en un listado de volátiles no demuestra ausencia analítica. Evita deducir tolerancia al sol por parentesco botánico con otros cítricos.",
         "sources": [
+          "citrusPeelLCMS13",
           "citrusSafetyReview",
-          "citrusSafety2018",
           "general"
         ]
       }
@@ -337,8 +370,8 @@
           ]
         },
         {
-          "title": "Una muestra vietnamita rica en limoneno",
-          "body": "El estudio de 2019 caracterizó por cromatografía el aceite obtenido de cáscaras vietnamitas y encontró marcado predominio de limoneno, además de componentes minoritarios como alfa-pineno y beta-mirceno. Otra comparación de seis cítricos de Vietnam también halló abundancia de limoneno en su muestra de calamondín. El atlas no fija una proporción universal.",
+          "title": "Una cáscara destilada con abundante limoneno",
+          "body": "El trabajo vietnamita de 2019 informa de 96,925 % de limoneno y 1,424 % de beta-mirceno en el aceite de calamondín que obtuvo por hidrodestilación. El estudio anterior de seis cítricos también encontró limoneno como componente mayoritario en este fruto. Las cifras corresponden a áreas cuantificadas en análisis concretos; su coincidencia cualitativa no establece una especificación de pureza ni de concentración universal para aceites de otros métodos.",
           "sources": [
             "calamondinStudy",
             "buddhaStudy"
@@ -354,19 +387,20 @@
         }
       ],
       "evidence": {
-        "title": "Optimizar la obtención no prueba un efecto médico",
-        "body": "El estudio de 2019 analiza parámetros del proceso de hidrodestilación y la composición del producto obtenido. La comparación de diferentes cítricos de 2016 en ensayos enzimáticos tampoco establece eficacia clínica de un aceite de calamondín. Es necesario distinguir el rendimiento de extracción y los resultados de laboratorio de los efectos en personas.",
+        "title": "Rendimiento de extracción frente a medición enzimática",
+        "body": "El estudio de hidrodestilación de 2019 busca caracterizar la extracción de cáscara vietnamita y sus volátiles; no es una investigación en pacientes. El trabajo de 2016 con seis cítricos mide actividad inhibitoria sobre alfa-glucosidasa en laboratorio. El rendimiento de aceite y la inhibición de una enzima son resultados distintos, ninguno de los cuales demuestra eficacia en personas para alterar la glucosa o para tratar una enfermedad con el destilado.",
         "sources": [
           "calamondinStudy",
           "buddhaStudy"
         ]
       },
       "caution": {
-        "title": "Identificar y proteger la fracción volátil",
-        "body": "El limoneno puede oxidarse durante el almacenamiento, y algunos de sus productos de oxidación presentan potencial sensibilizante. La caracterización de cáscaras hidrodestiladas no prueba que otro aceite vendido con el mismo nombre esté libre de fototoxicidad. Conserva su envase según las instrucciones y no experimentes con el concentrado sobre la piel.",
+        "title": "La muestra de expresión no es una garantía universal",
+        "body": "El análisis de 374 aceites cítricos expresados de 2022 encontró cantidades muy reducidas de las cumarinas objetivo en la muestra de calamansi y no detectó las furocumarinas incluidas en su método. El resultado depende del material analizado y de las sustancias buscadas; no acredita todos los lotes. La oxidación del limoneno sigue siendo otra consideración de seguridad. Identifica el método de extracción y conserva el producto conforme a sus instrucciones.",
         "sources": [
+          "citrusFurocoumarin22",
           "sccsFragrance2012",
-          "citrusSafetyReview",
+          "limoneneHydroperoxides19",
           "general"
         ]
       }
@@ -400,18 +434,19 @@
         }
       ],
       "evidence": {
-        "title": "Un ensayo enzimático no equivale a eficacia clínica",
-        "body": "El estudio vietnamita examinó la inhibición de una enzima relacionada con la digestión de carbohidratos bajo condiciones experimentales. Los resultados con cáscaras o sus aceites no prueban una reducción segura de la glucosa en personas ni acreditan un tratamiento de diabetes. No se debe convertir esa actividad de laboratorio en una pauta.",
+        "title": "Qué es la alfa-glucosidasa y qué midió el estudio",
+        "body": "La alfa-glucosidasa participa en la descomposición de ciertos carbohidratos. En el estudio vietnamita de 2016 se compararon seis aceites de cáscara y la mano de Buda mostró la mayor inhibición de la enzima bajo aquellas condiciones experimentales. El resultado no determina absorción, efecto en glucemia ni seguridad de empleo en personas; tampoco permite sustituir medicación antidiabética. La comparación sirve para identificar una línea de investigación, no una pauta de tratamiento.",
         "sources": [
           "buddhaStudy"
         ]
       },
       "caution": {
-        "title": "La forma del fruto no garantiza seguridad",
-        "body": "Aunque esta ficha describe aceite obtenido por hidrodestilación, otros productos de cidra pueden proceder de métodos diferentes. El método puede condicionar la fototoxicidad; el deterioro oxidativo también importa en seguridad. Confirma la identidad botánica y las restricciones del fabricante, evita el uso puro y no extrapoles los datos de otros cítricos.",
+        "title": "Composición cambiante y evaluación del cosmético completo",
+        "body": "Las muestras de cidra pueden diferir en sus compuestos mayoritarios y las distintas técnicas de extracción modifican las fracciones recuperadas. A ello se suma que moléculas aromáticas como el limoneno pueden oxidarse y generar alérgenos. La normativa cosmética europea incluye requisitos de declaración de alérgenos de fragancias; esa información no convierte un aceite puro en cosmético evaluado ni demuestra tolerancia en una persona sensibilizada. Verifica identidad y destino del producto.",
         "sources": [
-          "citrusSafetyReview",
+          "buddhaChemotypes95",
           "sccsFragrance2012",
+          "euFragLabel23",
           "general"
         ]
       }
@@ -443,19 +478,20 @@
         }
       ],
       "evidence": {
-        "title": "Los ensayos del aceite tienen límites",
-        "body": "El trabajo de referencia estudió la composición, actividades antioxidantes y efectos biológicos experimentales de los aceites prensados. Sus resultados no establecen que aplicar aceite de albaricoque trate inflamación, eccema o heridas. Una evaluación clínica de un cosmético exige considerar la formulación completa, las condiciones de aplicación y la población destinataria.",
+        "title": "Una prueba de biopelículas no es un estudio de heridas",
+        "body": "El trabajo de 2021 comparó cinco aceites de semillas de Prunus, con caracterización química y pruebas celulares y microbiológicas. Para el aceite de albaricoque encontró respuestas diferentes si el material se incorporaba al comienzo del crecimiento de una biopelícula bacteriana o sobre una ya formada. Se trata de un modelo de laboratorio que no reproduce todos los factores de una herida real. El resultado no establece una terapia tópica ni sustituye atención sanitaria.",
         "sources": [
           "prunus2021",
           "skinOils"
         ]
       },
       "caution": {
-        "title": "La semilla cruda no es un cosmético",
-        "body": "La EFSA advierte de que las semillas crudas de albaricoque pueden liberar cianuro a partir de glucósidos cianogénicos. Esa advertencia se refiere al consumo de la semilla y no determina por sí sola el contenido de un aceite procesado. No prepares extractos caseros ni consumas semillas; utiliza productos caracterizados y respeta su destino.",
+        "title": "La amigdalina de la semilla y el aceite son cuestiones distintas",
+        "body": "La EFSA ha advertido del riesgo de intoxicación por cianuro derivado del consumo de semillas crudas de albaricoque, que pueden contener amigdalina. La evaluación alimentaria de la semilla no cuantifica este contaminante en un aceite específico. Un perfil lipídico con predominio de oleico tampoco confirma su ausencia. No consumas semillas crudas ni elabores extractos caseros a partir del hueso; utiliza productos caracterizados por su fabricante y según su finalidad declarada.",
         "sources": [
           "efsaApricotKernels",
-          "efsaCyanogenic19"
+          "efsaCyanogenic19",
+          "prunus2021"
         ]
       }
     },
@@ -476,8 +512,8 @@
           ]
         },
         {
-          "title": "Cómo interpretar sus semejanzas",
-          "body": "La muestra de melocotón se aproxima a la de albaricoque en su proporción de ácido oleico, pero difiere en linoleico y otros ácidos grasos. El parecido no garantiza idéntico comportamiento en una formulación, ni la misma estabilidad durante el almacenamiento. También importan el procesamiento, la fracción minoritaria y la calidad analítica.",
+          "title": "Comparación dentro de la familia Prunus",
+          "body": "En el trabajo de 2021 las muestras de melocotón y albaricoque contienen proporciones de ácido oleico muy similares, pero el linoleico representa 19,1 % en melocotón y 24,5 % en albaricoque. Son porcentajes del perfil lipídico de aceites prensados y no del fruto. La similitud de un ácido graso no permite garantizar igual estabilidad oxidativa ni la misma composición minoritaria. Tampoco predice la tolerancia individual de un cosmético.",
           "sources": [
             "prunus2021",
             "plantLipids",
@@ -486,16 +522,16 @@
         }
       ],
       "evidence": {
-        "title": "Evidencia experimental del ingrediente",
-        "body": "Los ensayos de laboratorio publicados para aceites de semillas de Prunus incluyen pruebas de actividad antiinflamatoria y sobre biopelículas microbianas. No son pruebas de que una formulación casera de melocotón trate una infección o enfermedad cutánea. Es importante distinguir los efectos de un ingrediente aislado de los de un producto terminado.",
+        "title": "La etapa de la biopelícula cambia la respuesta experimental",
+        "body": "Al comparar aceites de Prunus en 2021, se observó que la respuesta del aceite de melocotón en algunas pruebas era diferente entre las fases temprana y madura de una biopelícula. Los investigadores midieron parámetros de crecimiento o metabolismo microbiano, no la curación de tejidos humanos. Para trasladar un efecto de este tipo a un producto sanitario harían falta datos que consideren seguridad, formulación y eficacia clínica. La ficha no propone su utilización antimicrobiana doméstica.",
         "sources": [
           "prunus2021",
           "skinOils"
         ]
       },
       "caution": {
-        "title": "Semillas y control de fabricación",
-        "body": "La EFSA incluye semillas de melocotón entre materiales vegetales que pueden contener glucósidos cianogénicos. No cabe trasladar de forma directa su concentración a un aceite industrial, ni deducir que un aceite prensado carezca de contaminantes. Evita elaborar preparados caseros a partir del hueso y consulta un producto identificado de destino cosmético.",
+        "title": "No confundir la pulpa comestible con la semilla interna",
+        "body": "La evaluación de glucósidos cianogénicos de la EFSA menciona semillas de melocotón y albaricoque en productos alimentarios sometidos a procesos industriales específicos. La cuestión de la exposición a dichos compuestos es distinta del perfil de ácidos grasos de un portador. El proceso de prensado por sí solo no certifica el control de contaminantes. No abras huesos para preparar extractos caseros ni utilices un cosmético como alimento; comprueba el origen de la materia prima.",
         "sources": [
           "efsaCyanogenic19",
           "prunus2021"
@@ -529,17 +565,18 @@
         }
       ],
       "evidence": {
-        "title": "Leer los ensayos según su finalidad",
-        "body": "El trabajo comparativo de semillas de Prunus caracteriza los aceites y examina actividades biológicas en laboratorio. El interés de estas observaciones no equivale a demostrar que el aceite de ciruela rejuvenezca la piel, elimine manchas o alivie una enfermedad. Cada formulación cosmética requiere valorar su propia composición, tolerancia y finalidad.",
+        "title": "Resultados distintos según el microorganismo y la prueba",
+        "body": "El estudio de 2021 señala que el aceite de ciruela mostró respuestas diferentes según las biopelículas y las condiciones investigadas. Una prueba de inhibición de crecimiento no es idéntica a otra que mida la actividad metabólica de células de una biopelícula ya formada. Por ello un resultado positivo no permite atribuir al aceite propiedades curativas ni demostrar eficacia cosmética frente a manchas, envejecimiento o enfermedades de la piel.",
         "sources": [
           "prunus2021",
           "skinOils"
         ]
       },
       "caution": {
-        "title": "Identidad del material y posible alergia",
-        "body": "Conviene verificar especie, órgano, extracción y destino del producto. En los aceites de semillas pueden variar las proteínas residuales según el procesamiento; no puede certificarse la tolerancia de un lote leyendo solo sus ácidos grasos. Si existe alergia alimentaria relevante, consulta a un especialista antes de probar un aceite de origen relacionado.",
+        "title": "Semilla, proteínas y control de fabricación",
+        "body": "El informe europeo sobre glucósidos cianogénicos también describe amigdalina en semillas de ciruela. Esto no permite deducir su concentración en el aceite terminado, por lo que deben separarse los datos de la semilla y la caracterización de la grasa. El proceso influye igualmente en proteínas residuales y su posible relevancia alérgica. No elabores extractos del hueso y, ante alergia alimentaria relevante, consulta la composición con un especialista antes de utilizar el cosmético.",
         "sources": [
+          "efsaCyanogenic19",
           "plantOilAllergyUK",
           "prunus2021"
         ]
@@ -562,8 +599,8 @@
           ]
         },
         {
-          "title": "Una grasa sensible al deterioro",
-          "body": "Los ácidos grasos poliinsaturados hacen especialmente relevante la estabilidad oxidativa del aceite de nuez. Un estudio de almacenamiento acelerado comparó aceites de semillas tostadas y sin tostar; otras investigaciones han examinado efectos de distintos procesos de refinado. La fecha, el envase y las indicaciones de conservación son información más útil que su aspecto aislado.",
+          "title": "Estabilidad oxidativa: el refinado tiene ventajas y costes",
+          "body": "En un estudio de almacenamiento acelerado de 2022 los perfiles de ácidos grasos de aceites de nuez tostada y sin tostar variaron poco durante el ensayo, pero cambiaron indicadores de deterioro. Un trabajo de 2024 comparó tres procesos de refinado: el desgomado acuoso conservó más componentes minoritarios, mientras que el aceite sometido a destilación molecular obtuvo mayor estabilidad en su prueba. No son plazos de conservación doméstica; ilustran que perfil lipídico, antioxidantes y estabilidad son variables distintas.",
           "sources": [
             "walnutStorage2022",
             "walnutRefining24",
@@ -580,13 +617,14 @@
         ]
       },
       "caution": {
-        "title": "Especial precaución con alergia a la nuez",
-        "body": "Anaphylaxis UK señala que algunos aceites de nuez no refinados pueden conservar proteínas capaces de desencadenar alergia. Un aceite refinado no debe considerarse automáticamente seguro para una persona alérgica. Consulta al especialista si tienes alergia conocida, comprueba los ingredientes y no pruebes el aceite en casa para comprobar si lo toleras.",
+        "title": "Prensado en frío y alergia a frutos secos",
+        "body": "Allergy UK diferencia los aceites de frutos secos plenamente refinados, con menos probabilidad de contener proteínas, de los no refinados como algunos aceites de nuez prensados en frío. La menor probabilidad de proteínas residuales no garantiza seguridad cutánea ni ausencia de contaminación cruzada. En caso de alergia conocida a la nuez, evita los productos no refinados de ese origen y consulta con un especialista antes de valorar cualquier otro producto que la contenga.",
         "sources": [
-          "plantOilAllergyUK",
-          "nutOilAllergy"
+          "nutOilAllergy",
+          "plantOilAllergyUK"
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-18"
 }
