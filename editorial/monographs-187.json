@@ -55,6 +55,34 @@
     "oliveSunflowerTrial": [
       "Danby et al. (2013) · comparación de oliva y girasol en barrera cutánea adulta",
       "https://pubmed.ncbi.nlm.nih.gov/22995032/"
+    ],
+    "lavandinBio23": [
+      "Molecules (2023) · lavandín, revisión de actividades biológicas y aplicaciones",
+      "https://pubmed.ncbi.nlm.nih.gov/37049749/"
+    ],
+    "camphorMedline": [
+      "MedlinePlus · intoxicación por alcanfor",
+      "https://medlineplus.gov/spanish/ency/article/002566.htm"
+    ],
+    "cloveOverdoseMedline": [
+      "MedlinePlus · intoxicación por aceite de eugenol (clavo)",
+      "https://medlineplus.gov/spanish/ency/article/002647.htm"
+    ],
+    "arganElasticity2015": [
+      "Boucetta et al. (2015) · elasticidad cutánea en 60 mujeres posmenopáusicas",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4321565/"
+    ],
+    "avocadoMarket2023": [
+      "UC Davis (2023) · análisis de 36 aceites alimentarios de aguacate de marca propia",
+      "https://aggiehero.ucdavis.edu/food/news/70%25-private-label-avocado-oil-rancid-or-mixed-other-oils"
+    ],
+    "skinPenetration2012": [
+      "Patzelt et al. (2012) · penetración y oclusión cutánea de aceites en seis voluntarios",
+      "https://pubmed.ncbi.nlm.nih.gov/22092829/"
+    ],
+    "claryProfile2023": [
+      "Molecules (2023) · composición de otra muestra de Salvia sclarea y ensayos experimentales",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10049179/"
     ]
   },
   "profiles": {
@@ -86,19 +114,19 @@
         }
       ],
       "evidence": {
-        "title": "Una literatura que no es intercambiable",
-        "body": "La revisión de lavandín describe composición, aplicaciones industriales y ensayos biológicos, muchos experimentales. Los resultados sobre preparados específicos de Lavandula angustifolia no demuestran beneficios clínicos del híbrido. La percepción de frescura o limpieza tampoco mide relajación, capacidad respiratoria ni eficacia frente a microorganismos en las condiciones reales de uso.",
+        "title": "Qué se ha investigado específicamente del híbrido",
+        "body": "Una revisión de 2023 dedicada al propio lavandín reúne ensayos sobre microorganismos y posibles efectos biológicos, incluidos trabajos relacionados con sueño y ansiedad. Los autores consideran que la investigación disponible es limitada o inconsistente. Es más pertinente que trasladar los resultados de la lavanda verdadera, pero tampoco demuestra que cualquier destilado de lavandín mejore esos síntomas.",
         "sources": [
-          "lavandinReview23",
+          "lavandinBio23",
           "lav"
         ]
       },
       "caution": {
         "title": "Atención a la fracción alcanforada",
-        "body": "La presencia y proporción de alcanfor son relevantes al evaluar el riesgo del aceite concentrado; una etiqueta genérica de lavanda no basta para decidir sobre su seguridad. Evita la ingestión y el contacto directo con ojos y mucosas. Mantén el frasco fuera del alcance infantil y guarda sus datos de composición.",
+        "body": "El contenido de alcanfor varía entre cultivares y no se deduce de la palabra lavanda en la etiqueta. Una intoxicación por esta sustancia puede producir alteraciones neurológicas graves, incluidas convulsiones. Mantén el concentrado fuera del alcance infantil. Ante ingestión accidental, solicita orientación toxicológica inmediata; no provoques el vómito salvo indicación sanitaria.",
         "sources": [
           "lavandinReview23",
-          "general"
+          "camphorMedline"
         ]
       }
     },
@@ -114,10 +142,9 @@
         },
         {
           "title": "Estación de recolección y muestra",
-          "body": "Un trabajo con plantas de tres localidades españolas comparó ramillas recogidas en floración y fructificación mediante cromatografía. Identificó diferencias en rendimiento y composición, con linalool, 1,8-cineol y alcanfor entre los materiales encontrados. La ficha no asigna un porcentaje universal a ninguno: momento de cosecha, material destilado y origen importan.",
+          "body": "Salido y colaboradores compararon seis destilados de ramillas de tres localidades del sur de España, recolectadas en floración o fructificación. En ese conjunto, el rendimiento de aceite durante la floración fue superior. Linalool, 1,8-cineol y alcanfor destacaron entre los compuestos. El resultado depende del material cosechado: no representa una especificación universal del espliego.",
           "sources": [
-            "spikeSpain04",
-            "lavenderReview26"
+            "spikeSpain04"
           ]
         },
         {
@@ -139,10 +166,10 @@
       },
       "caution": {
         "title": "Una precaución ligada a la identidad",
-        "body": "El espliego contiene compuestos volátiles también presentes en aceites cineólicos o alcanforados, con riesgos que dependen de concentración y vía de exposición. No debe confundirse el olor despejado con seguridad para inhalar intensamente. Evita usos no indicados por el fabricante y conserva los aceites concentrados lejos de niños.",
+        "body": "La presencia de cineol y alcanfor en los análisis de espliego impide valorar su seguridad a partir de un nombre comercial impreciso. El alcanfor en exposiciones tóxicas puede afectar al sistema nervioso. No ingieras ni apliques el concentrado sin evaluación específica del producto. Ante ingestión accidental, contacta con un servicio sanitario o toxicológico sin esperar síntomas.",
         "sources": [
           "spikeSpain04",
-          "general"
+          "camphorMedline"
         ]
       }
     },
@@ -173,18 +200,17 @@
         }
       ],
       "evidence": {
-        "title": "Uso tradicional frente a demostración clínica",
-        "body": "La EMA reconoce determinadas preparaciones medicinales de aceite de tomillo para síntomas del resfriado sobre la base de uso tradicional, no de ensayos clínicos concluyentes. Esta evaluación se circunscribe a productos y condiciones definidos en su monografía. No justifica tratar una infección con un aceite comercial ni extrapolar la actividad antimicrobiana experimental.",
+        "title": "Lo que cubre la evaluación europea",
+        "body": "La EMA distingue el aceite obtenido por arrastre de vapor de la planta fresca florida de los preparados de hojas y flores del tomillo. La evaluación del aceite contempla medicamentos tradicionales para síntomas de tos y resfriado, con evidencia clínica insuficiente. No evalúa como equivalente cualquier frasco aromático ni autoriza a tratar infecciones mediante usos caseros.",
         "sources": [
           "emaThymeOil"
         ]
       },
       "caution": {
-        "title": "Especial cuidado con los fenoles",
-        "body": "La concentración de timol importa al evaluar irritación y sensibilización. La EMA recoge posibles reacciones cutáneas y de hipersensibilidad. Una fragancia muy potente puede resultar desagradable antes de cualquier reacción visible, pero su intensidad tampoco predice el riesgo. No apliques el aceite esencial puro sobre piel o mucosas.",
+        "title": "Riesgo cutáneo y condiciones de uso",
+        "body": "Se han comunicado irritación de la piel y reacciones alérgicas con medicamentos que contienen aceite de tomillo; la EMA no establece su frecuencia. No asumas menor riesgo por un aroma suave. El concentrado no debe aplicarse puro; los prospectos de los productos medicinales recogen restricciones adicionales, incluidas las relativas al rostro y al baño en determinadas enfermedades.",
         "sources": [
-          "emaThymeOil",
-          "general"
+          "emaThymeOil"
         ]
       }
     },
@@ -199,7 +225,7 @@
         },
         {
           "title": "El carvacrol no es una constante",
-          "body": "El 60 % de carvacrol registrado corresponde a la muestra citada por el atlas. Investigaciones de oréganos de distintos orígenes muestran ejemplares ricos en carvacrol y otros dominados por timol, entre varias configuraciones posibles. Incluso hojas y tallos pueden presentar diferencias; no conviertas una muestra individual en una especificación de compra.",
+          "body": "El 60 % de carvacrol corresponde a la muestra citada por el atlas. Un trabajo de 2019 estudió aceites de hojas y tallos de Origanum vulgare de Arabia Saudí y Jordania: predominó el carvacrol en los primeros y el timol en los segundos. La comparación ilustra por qué ni el nombre ni un porcentaje aislado definen todos los lotes.",
           "sources": [
             "chem2026b",
             "oreganoDiversity19",
@@ -216,11 +242,11 @@
         }
       ],
       "evidence": {
-        "title": "Qué significan los ensayos antimicrobianos",
-        "body": "Numerosas publicaciones evalúan el aceite de orégano y sus moléculas frente a microorganismos en laboratorio. El resultado depende del método de ensayo, concentración y material estudiado. Inhibir el crecimiento en esas condiciones no prueba que respirar el aroma o aplicarlo en casa trate una infección ni sustituya una evaluación médica.",
+        "title": "Qué mide un ensayo antimicrobiano",
+        "body": "El trabajo de 2019 ensayó la actividad de destilados y compuestos como timol y carvacrol frente a microorganismos seleccionados. Se trata de resultados experimentales y el efecto varía con la metodología y el material. Un resultado positivo en un cultivo microbiano no establece eficacia, seguridad ni una vía adecuada para tratar infecciones en personas.",
         "sources": [
-          "oreganoReview25",
-          "oreganoDiversity19"
+          "oreganoDiversity19",
+          "oreganoReview25"
         ]
       },
       "caution": {
@@ -261,17 +287,17 @@
       ],
       "evidence": {
         "title": "El contexto del uso dental tradicional",
-        "body": "La evaluación europea contempla el uso tradicional de preparados medicinales específicos para alivio temporal del dolor dental. La documentación no equivale a evidencia clínica concluyente de beneficio para cualquier aceite. Una pieza dental dolorosa precisa valoración odontológica; la tradición descrita no constituye una fórmula doméstica ni una pauta de aplicación.",
+        "body": "El informe del comité europeo de medicamentos herbales reconoce que faltan estudios clínicos controlados sobre los preparados de clavo evaluados. Su conclusión tradicional sobre alivio temporal del dolor debido a una caries se refiere a medicamentos específicos y a un uso acotado. No demuestra el beneficio de aplicar un concentrado comercial; el dolor dental requiere valoración odontológica.",
         "sources": [
           "emaCloveOil"
         ]
       },
       "caution": {
-        "title": "Eugenol y contacto con tejidos",
-        "body": "Los productos que contienen eugenol pueden provocar irritación o reacción alérgica. La concentración elevada del aceite y la sensibilidad de las mucosas hacen especialmente importante no aplicar clavo puro en la boca. No lo ingieras ni improvises tratamientos dentales; evita exposiciones accidentales guardándolo bien cerrado y fuera del alcance infantil.",
+        "title": "Eugenol: irritación e intoxicación",
+        "body": "El aceite contiene eugenol y el concentrado puede lesionar o irritar tejidos y ocasionar reacciones alérgicas. Su ingestión accidental puede producir intoxicación grave, con afectación hepática y neurológica, especialmente preocupante en niños. No lo apliques puro en la boca ni lo ingieras; si ocurre una ingestión accidental, contacta de inmediato con toxicología o emergencias.",
         "sources": [
           "emaCloveOil",
-          "general"
+          "cloveOverdoseMedline"
         ]
       }
     },
@@ -302,10 +328,11 @@
         }
       ],
       "evidence": {
-        "title": "Estudios sobre jengibre y sus límites",
-        "body": "El NCCIH revisa estudios humanos de jengibre, sobre todo de suplementos, incluidos los relativos a náuseas. Los resultados no corresponden automáticamente a su aceite esencial ni a la aromaterapia. Para atribuir una propiedad sanitaria es esencial comprobar qué preparado, vía de administración, población y resultado fueron realmente objeto de investigación.",
+        "title": "Suplementos, destilado y resultados de laboratorio",
+        "body": "El NCCIH revisa estudios humanos sobre jengibre, principalmente suplementos, con resultados que dependen del tipo de náusea y de la calidad metodológica. El estudio químico de 2025 citado aquí evaluó el destilado en ensayos de actividad antioxidante y de tirosinasa. Ninguno permite trasladar automáticamente al aceite esencial las conclusiones obtenidas con jengibre oral ni atribuirle un efecto cosmético clínico.",
         "sources": [
-          "nccihGinger"
+          "nccihGinger",
+          "gingerRhizome2025"
         ]
       },
       "caution": {
@@ -346,18 +373,17 @@
       ],
       "evidence": {
         "title": "El límite de los ácidos boswélicos",
-        "body": "Los ácidos boswélicos son triterpenos no volátiles de la resina. El informe de CITES distingue su presencia en resinas o extractos de su ausencia en los aceites esenciales destilados. Los estudios con extractos que contienen estas sustancias no son evidencia de que el destilado tenga los mismos efectos médicos.",
+        "body": "El documento de identificación de derivados preparado para CITES separa las fracciones volátiles de la goma y los triterpenos de Boswellia. Los ácidos boswélicos pertenecen a los triterpenos de la resina, no al aceite esencial obtenido por destilación ordinaria. Un estudio de extractos que los contienen no demuestra beneficios médicos del destilado aunque comparta el nombre incienso.",
         "sources": [
           "boswelliaFractions"
         ]
       },
       "caution": {
-        "title": "Conservación de un aceite terpénico",
-        "body": "La oxidación de terpenos como el limoneno puede generar sustancias sensibilizantes durante el almacenamiento. El carácter tradicional del incienso no excluye reacciones alérgicas ni garantiza tolerancia individual. Conserva el frasco cerrado, registra su fecha de apertura y no sustituyas un extracto oral por un aceite esencial.",
+        "title": "Oxidación y exposición cutánea",
+        "body": "El limoneno puede reaccionar con el oxígeno durante el almacenamiento y formar hidroperóxidos capaces de sensibilizar la piel. El riesgo no se reconoce de forma fiable por el olor. Reduce la exposición innecesaria al aire, mantén el recipiente cerrado y sigue las instrucciones de conservación. No sustituyas por el aceite de incienso un extracto oral de Boswellia.",
         "sources": [
           "fragranceAllergy",
-          "boswelliaFractions",
-          "general"
+          "boswelliaFractions"
         ]
       }
     },
@@ -371,10 +397,11 @@
           ]
         },
         {
-          "title": "De las plantas cultivadas a los datos",
-          "body": "El perfil cuantitativo de esta ficha procede de un estudio polaco que comparó plantas regeneradas in vitro y plantas obtenidas de semilla. Los valores del atlas corresponden al segundo grupo, secado al aire e hidrodestilado: linalool 38,6 % y alfa-terpineol 14,3 %. No definen toda la producción comercial de esclarea.",
+          "title": "Dos análisis, dos perfiles de esclarea",
+          "body": "La tabla 1 del estudio polaco de 2009 recoge para las plantas obtenidas de semilla linalool 38,6 % y alfa-terpineol 14,3 %, valores reproducidos en la ficha. Otra publicación de 2023 describe una muestra en la que predominó el acetato de linalilo. Son análisis distintos, no datos intercambiables ni razones para corregir un lote a un supuesto patrón universal.",
           "sources": [
-            "claryPoland2009"
+            "claryPoland2009",
+            "claryProfile2023"
           ]
         },
         {
@@ -386,8 +413,8 @@
         }
       ],
       "evidence": {
-        "title": "De una comparación experimental al paciente",
-        "body": "El estudio que respalda la composición también investigó actividades biológicas experimentales. Sus análisis comparativos no prueban efectos clínicos sobre el equilibrio hormonal, el sueño o el ciclo menstrual. Las afirmaciones de ese tipo precisan otra clase de evidencia que especifique producto y vía de uso; esta ficha no ofrece recomendaciones terapéuticas.",
+        "title": "De las placas de laboratorio al paciente",
+        "body": "Además del análisis químico, el estudio polaco de 2009 evaluó la actividad frente a microorganismos y la citotoxicidad en líneas celulares. Son modelos experimentales, no ensayos de síntomas en personas. No permiten atribuir al destilado beneficios hormonales, menstruales o sobre el sueño; para esas preguntas serían necesarios estudios clínicos con preparaciones y vías bien identificadas.",
         "sources": [
           "claryPoland2009"
         ]
@@ -420,16 +447,17 @@
         },
         {
           "title": "Leer la calidad de un portador",
-          "body": "La revisión de argán explica la importancia de los controles de autenticidad y estabilidad oxidativa. Las notas tostadas pueden depender de cómo se prepararon las semillas, no de una categoría de pureza. Resulta más útil comparar envases por procedencia, método de extracción y documentación de calidad que deducir la autenticidad por el color.",
+          "body": "La revisión de Gharby y Charrouf explica que el proceso de extracción influye tanto en calidad como en estabilidad. El tostado distingue habitualmente la producción alimentaria de la cosmética tradicional, pero el aroma no certifica pureza. En el inventario registra el grado del aceite, el método de obtención y el lote; si está disponible, compara su documentación analítica.",
           "sources": [
             "arganReview22"
           ]
         }
       ],
       "evidence": {
-        "title": "Estudios cutáneos en contexto",
-        "body": "El argán aparece entre los aceites evaluados en estudios cutáneos recopilados en una revisión clínica de 2022. El diseño, la piel de los participantes y los productos aplicados varían entre investigaciones. La presencia de ácidos grasos no demuestra por sí misma eficacia antienvejecimiento, regeneración de cicatrices ni tratamiento de una enfermedad.",
+        "title": "Elasticidad cutánea: un estudio concreto",
+        "body": "En 2015 se estudiaron 60 mujeres posmenopáusicas durante 60 días: se comparó el consumo de argán con oliva y ambas cohortes aplicaron argán cosmético en un antebrazo. Se observaron cambios en parámetros instrumentales de elasticidad. La población, el diseño combinado y el resultado medido limitan la generalización; no acreditan regeneración de cicatrices ni un efecto antienvejecimiento universal.",
         "sources": [
+          "arganElasticity2015",
           "skinOils"
         ]
       },
@@ -468,8 +496,8 @@
         }
       ],
       "evidence": {
-        "title": "Qué enseñó una comparación clínica",
-        "body": "Un estudio mecanístico comparó oliva y girasol en los antebrazos de 19 adultos, con y sin antecedentes de dermatitis atópica. Encontró diferencias en la barrera cutánea, desfavorables para el aceite de oliva bajo las condiciones estudiadas. No permite afirmar que todos los productos con oliva causen daño ni extrapolar directamente a cualquier población.",
+        "title": "Qué enseñaron dos estudios mecanísticos",
+        "body": "Danby y colaboradores incluyeron a 19 adultos en dos estudios controlados en antebrazos. En uno de ellos compararon directamente oliva y girasol en brazos contralaterales. Tras cuatro semanas, el tratamiento con oliva redujo la integridad del estrato córneo y produjo eritema leve. El resultado no implica que toda formulación con oliva sea perjudicial ni que se haya ensayado en bebés.",
         "sources": [
           "oliveSunflowerTrial",
           "skinOils"
@@ -502,7 +530,7 @@
         },
         {
           "title": "Elección documental del portador",
-          "body": "El balance de ácidos grasos insaturados influye en la estabilidad frente a la oxidación. Un aceite alto oleico no debe documentarse utilizando valores convencionales ricos en linoleico. Comprueba variedad o categoría, extracción, refinado y fecha de apertura; en una biblioteca personal conviene conservar esas diferencias aunque ambos aceites tengan aromas tenues.",
+          "body": "La variedad determina qué ficha de composición corresponde al producto: no debes aplicar automáticamente los intervalos del girasol convencional al alto oleico. Los ácidos grasos poliinsaturados presentan mayor susceptibilidad a la oxidación, aunque la estabilidad real también depende del procesamiento y de las condiciones de conservación. Registra la categoría declarada, extracción, refinado y fecha de apertura.",
           "sources": [
             "codexHistorical",
             "lipidOxidation"
@@ -511,7 +539,7 @@
       ],
       "evidence": {
         "title": "Evidencia comparativa, no indicación",
-        "body": "En un estudio pequeño de adultos se observaron diferencias entre la aplicación de aceites de oliva y girasol, con conservación de la barrera cutánea en el grupo tratado con girasol bajo las condiciones evaluadas. No demuestra que cualquier aceite de girasol trate dermatitis ni valida su uso en bebés o piel lesionada.",
+        "body": "En el componente comparativo del trabajo de Danby, los mismos adultos usaron oliva en un antebrazo y girasol en el otro. El girasol conservó la integridad del estrato córneo y mejoró la hidratación en esas condiciones. No fue un grupo independiente ni demuestra que todo aceite de girasol cure dermatitis o sea adecuado para cualquier bebé.",
         "sources": [
           "oliveSunflowerTrial",
           "skinOils"
@@ -547,17 +575,19 @@
         },
         {
           "title": "Diferencias entre virgen y refinado",
-          "body": "El aceite no refinado puede conservar colores y aromas ligados a la pulpa y sus pigmentos. El refinado modifica algunas de estas propiedades; ni el tono verde ni la ausencia de olor permiten por sí solos autenticar el aceite. Para comparar portadores, conviene registrar cómo se obtuvo y si fue refinado.",
+          "body": "El refinado modifica pigmentos y características sensoriales; un color verde intenso no acredita autenticidad. En 2023 investigadores de UC Davis analizaron 36 aceites alimentarios de marca propia vendidos en Estados Unidos y Canadá y observaron problemas de pureza y calidad en parte de las muestras. Es una señal de la importancia del análisis, no una estimación del mercado cosmético actual.",
           "sources": [
             "avocadoExtraction",
-            "avocadoReview26"
+            "avocadoReview26",
+            "avocadoMarket2023"
           ]
         }
       ],
       "evidence": {
-        "title": "Lo que la investigación cutánea permite decir",
-        "body": "La revisión de 2022 reúne estudios clínicos de múltiples aceites vegetales, incluido aguacate. La respuesta cutánea depende de formulación, estado de la piel y diseño del estudio. Una composición rica en oleico o en pigmentos no demuestra que el producto cure heridas, repare dermatitis ni proporcione fotoprotección eficaz.",
+        "title": "Penetración cutánea: qué se midió",
+        "body": "Un estudio de 2012 con seis adultos sanos comparó varios lípidos, entre ellos aceite de aguacate. La microscopía mostró penetración limitada a las capas superiores del estrato córneo. La reducción de pérdida de agua indicó oclusión parcial con la mayoría de los aceites; la vaselina fue el control más oclusivo. No demuestra penetración profunda, curación de heridas ni eficacia fotoprotectora.",
         "sources": [
+          "skinPenetration2012",
           "skinOils"
         ]
       },
@@ -570,5 +600,6 @@
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-17"
 }

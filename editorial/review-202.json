@@ -1,0 +1,271 @@
+{
+  "edition": "0.1.102",
+  "date": "2026-12-17",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Segunda revisión documental consecutiva de 12 perfiles: se corrigen las interpretaciones de estudios, se identifican fuentes primarias y se completan advertencias. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "lavandin",
+    "espliego",
+    "tomillo",
+    "oregano",
+    "clavo",
+    "jengibre",
+    "incienso",
+    "salvia-esclarea",
+    "carrier-argan",
+    "carrier-oliva",
+    "carrier-girasol",
+    "carrier-aguacate"
+  ],
+  "modifiedBlocks": 22,
+  "newReferences": [
+    "lavandinBio23",
+    "camphorMedline",
+    "cloveOverdoseMedline",
+    "arganElasticity2015",
+    "avocadoMarket2023",
+    "skinPenetration2012",
+    "claryProfile2023"
+  ],
+  "wordCountBefore": 45674,
+  "wordCountAfter": 45818,
+  "changes": [
+    {
+      "id": "lavandin",
+      "part": "evidence",
+      "reason": "Sustituye la referencia principalmente botánica por la revisión de actividades biológicas y explicita la insuficiencia de la evidencia.",
+      "referenceKeys": [
+        "lavandinBio23",
+        "lav"
+      ],
+      "oldWords": 49,
+      "newWords": 56
+    },
+    {
+      "id": "lavandin",
+      "part": "caution",
+      "reason": "Precisa un riesgo del constituyente con referencia toxicológica y actuación prudente sin dosis.",
+      "referenceKeys": [
+        "lavandinReview23",
+        "camphorMedline"
+      ],
+      "oldWords": 51,
+      "newWords": 51
+    },
+    {
+      "id": "espliego",
+      "part": "section-1",
+      "reason": "Identifica las seis muestras, el ámbito geográfico y la dirección del cambio en rendimiento según el estudio original.",
+      "referenceKeys": [
+        "spikeSpain04"
+      ],
+      "oldWords": 49,
+      "newWords": 53
+    },
+    {
+      "id": "espliego",
+      "part": "caution",
+      "reason": "Ancla la advertencia a un constituyente identificado y añade una fuente toxicológica en vez de una referencia genérica.",
+      "referenceKeys": [
+        "spikeSpain04",
+        "camphorMedline"
+      ],
+      "oldWords": 48,
+      "newWords": 56
+    },
+    {
+      "id": "tomillo",
+      "part": "evidence",
+      "reason": "Diferencia explícitamente la monografía del aceite frente a la de la planta y acota el respaldo al uso medicinal tradicional.",
+      "referenceKeys": [
+        "emaThymeOil"
+      ],
+      "oldWords": 52,
+      "newWords": 56
+    },
+    {
+      "id": "tomillo",
+      "part": "caution",
+      "reason": "Sustituye inferencias sobre olor e irritación por riesgos documentados y restricciones de la evaluación sin ofrecer una pauta de uso.",
+      "referenceKeys": [
+        "emaThymeOil"
+      ],
+      "oldWords": 48,
+      "newWords": 57
+    },
+    {
+      "id": "oregano",
+      "part": "section-1",
+      "reason": "Identifica los orígenes y los compuestos predominantes en el estudio de diversidad química.",
+      "referenceKeys": [
+        "chem2026b",
+        "oreganoDiversity19",
+        "oreganoReview25"
+      ],
+      "oldWords": 51,
+      "newWords": 59
+    },
+    {
+      "id": "oregano",
+      "part": "evidence",
+      "reason": "Vincula el límite de inferencia a un ensayo concreto del aceite, en vez de una afirmación general.",
+      "referenceKeys": [
+        "oreganoDiversity19",
+        "oreganoReview25"
+      ],
+      "oldWords": 50,
+      "newWords": 54
+    },
+    {
+      "id": "clavo",
+      "part": "evidence",
+      "reason": "Precisa la indicación tradicional referida a caries y la ausencia de estudios controlados recogida por el informe.",
+      "referenceKeys": [
+        "emaCloveOil"
+      ],
+      "oldWords": 50,
+      "newWords": 57
+    },
+    {
+      "id": "clavo",
+      "part": "caution",
+      "reason": "Añade una fuente clínica de intoxicación y sus consecuencias relevantes sin cantidades ni pautas de aplicación.",
+      "referenceKeys": [
+        "emaCloveOil",
+        "cloveOverdoseMedline"
+      ],
+      "oldWords": 50,
+      "newWords": 54
+    },
+    {
+      "id": "jengibre",
+      "part": "evidence",
+      "reason": "Distingue dos cuerpos de investigación y vincula los ensayos del destilado con sus objetivos concretos.",
+      "referenceKeys": [
+        "nccihGinger",
+        "gingerRhizome2025"
+      ],
+      "oldWords": 50,
+      "newWords": 59
+    },
+    {
+      "id": "incienso",
+      "part": "evidence",
+      "reason": "Aclara el alcance del documento técnico y la diferencia entre resina, extracto y destilado ordinario.",
+      "referenceKeys": [
+        "boswelliaFractions"
+      ],
+      "oldWords": 49,
+      "newWords": 57
+    },
+    {
+      "id": "incienso",
+      "part": "caution",
+      "reason": "Identifica la familia de productos de oxidación y conserva la distinción de preparaciones.",
+      "referenceKeys": [
+        "fragranceAllergy",
+        "boswelliaFractions"
+      ],
+      "oldWords": 46,
+      "newWords": 57
+    },
+    {
+      "id": "salvia-esclarea",
+      "part": "section-1",
+      "reason": "Contrasta la muestra del atlas con un estudio independiente cuyo componente mayoritario difiere.",
+      "referenceKeys": [
+        "claryPoland2009",
+        "claryProfile2023"
+      ],
+      "oldWords": 50,
+      "newWords": 59
+    },
+    {
+      "id": "salvia-esclarea",
+      "part": "evidence",
+      "reason": "Especifica los modelos in vitro reales utilizados por la publicación, sin convertir actividad experimental en beneficio clínico.",
+      "referenceKeys": [
+        "claryPoland2009"
+      ],
+      "oldWords": 51,
+      "newWords": 55
+    },
+    {
+      "id": "carrier-argan",
+      "part": "section-2",
+      "reason": "Convierte la distinción entre elaboración y pureza en criterios prácticos de trazabilidad.",
+      "referenceKeys": [
+        "arganReview22"
+      ],
+      "oldWords": 53,
+      "newWords": 58
+    },
+    {
+      "id": "carrier-argan",
+      "part": "evidence",
+      "reason": "Añade el estudio original, población, diseño, duración y resultado medido sin extrapolarlo a otras indicaciones.",
+      "referenceKeys": [
+        "arganElasticity2015",
+        "skinOils"
+      ],
+      "oldWords": 51,
+      "newWords": 57
+    },
+    {
+      "id": "carrier-oliva",
+      "part": "evidence",
+      "reason": "Corrige la descripción de dos cohortes y precisa los resultados, la duración y la población real.",
+      "referenceKeys": [
+        "oliveSunflowerTrial",
+        "skinOils"
+      ],
+      "oldWords": 53,
+      "newWords": 60
+    },
+    {
+      "id": "carrier-girasol",
+      "part": "evidence",
+      "reason": "Corrige la atribución a un grupo distinto: la comparación fue intraindividual, en antebrazos contralaterales.",
+      "referenceKeys": [
+        "oliveSunflowerTrial",
+        "skinOils"
+      ],
+      "oldWords": 52,
+      "newWords": 56
+    },
+    {
+      "id": "carrier-girasol",
+      "part": "section-2",
+      "reason": "Aclara que el perfil compositivo es solo uno de los determinantes de estabilidad y concreta la documentación necesaria.",
+      "referenceKeys": [
+        "codexHistorical",
+        "lipidOxidation"
+      ],
+      "oldWords": 51,
+      "newWords": 56
+    },
+    {
+      "id": "carrier-aguacate",
+      "part": "section-2",
+      "reason": "Añade un estudio real de control comercial y delimita mercado, producto y fecha para no extrapolar.",
+      "referenceKeys": [
+        "avocadoExtraction",
+        "avocadoReview26",
+        "avocadoMarket2023"
+      ],
+      "oldWords": 51,
+      "newWords": 60
+    },
+    {
+      "id": "carrier-aguacate",
+      "part": "evidence",
+      "reason": "Identifica el estudio original, la muestra humana pequeña y las variables cutáneas, frente a afirmaciones generales.",
+      "referenceKeys": [
+        "skinPenetration2012",
+        "skinOils"
+      ],
+      "oldWords": 48,
+      "newWords": 60
+    }
+  ]
+}
