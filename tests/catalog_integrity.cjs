@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),45674);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),45818);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -446,6 +446,31 @@ assert.match(d.expandedMonographs.bergamota.evidence.body,/insuficiente.*monogra
 assert.match(d.expandedMonographs.menta.evidence.body,/certeza muy baja/);
 assert.match(d.expandedMonographs['carrier-coco'].sections[1].body,/aceite de coco tostado/);
 console.log('PASS: 12 documentary review profiles, 34 revised blocks and traceable editorial changes.');
+// Second review: preserve the first audit's historical count and validate the new documented edits.
+const review202=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-202.json'),'utf8'));
+assert.equal(review202.status,'editorial-documentary-review-not-professional');
+assert.equal(review202.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds]).size,24);
+assert.equal(review202.modifiedBlocks,22);
+assert.equal(review202.changes.length,22);
+assert.equal(review202.wordCountBefore,review201.wordCountAfter);
+assert.equal(review202.wordCountAfter,45818);
+assert.equal(review202.wordCountAfter-review202.wordCountBefore,review202.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review202.changes){
+ assert.ok(review202.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review202.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+assert.match(d.expandedMonographs['carrier-oliva'].evidence.body,/dos estudios.*contralaterales/);
+assert.match(d.expandedMonographs['carrier-girasol'].evidence.body,/mismos adultos.*No fue un grupo independiente/);
+assert.match(d.expandedMonographs['carrier-argan'].evidence.body,/60 mujeres posmenopáusicas/);
+assert.match(d.expandedMonographs.lavandin.evidence.body,/limitada o inconsistente/);
+assert.match(d.expandedMonographs.clavo.caution.body,/intoxicación grave/);
+console.log('PASS: 24 documentary review profiles, 56 revised blocks across two audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
