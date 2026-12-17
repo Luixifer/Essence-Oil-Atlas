@@ -1,0 +1,490 @@
+{
+  "schema": 1,
+  "version": "0.1.76",
+  "status": "integrated-editorial-draft",
+  "scope": "existing profiles only; no new oils or imagery",
+  "verifiedOn": "2026-12-17",
+  "baseline": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 32,
+    "qualitativeOnly": 88,
+    "undocumented": 30
+  },
+  "target": {
+    "oils": 150,
+    "carriers": 30,
+    "quantitative": 40,
+    "qualitativeOnly": 88,
+    "undocumented": 22
+  },
+  "sources": {
+    "cymboDangol2023": [
+      "Dangol et al. (2023), Molecules 28(2), 543 · tablas 3–4",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9863348/"
+    ],
+    "pepperBrazil2019": [
+      "Volatiles of Black Pepper Fruits (2019), Molecules 24(23), 4244 · tabla 2",
+      "https://www.mdpi.com/1420-3049/24/23/4244"
+    ],
+    "cardamomSeeds2026": [
+      "Queen of Spices, Cardamom (2026), Molecules 31(14), 2430 · tabla 2",
+      "https://www.mdpi.com/1420-3049/31/14/2430"
+    ],
+    "claryPoland2009": [
+      "Chemical Composition and Biological Activities of Essential Oil from Salvia sclarea Plants Regenerated in vitro (2009), Molecules 14(4), 1438–1447 · tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6254371/"
+    ],
+    "marjoramGhazal2022": [
+      "Abu Ghazal et al. (2022), Plants 11(11), 1432 · tabla 1",
+      "https://www.mdpi.com/2223-7747/11/11/1432"
+    ],
+    "gingerRhizome2025": [
+      "New Insights into the Synergistic Bioactivities of Zingiber officinale and Humulus lupulus Essential Oils (2025), Molecules 30(15), 3294 · tabla 1",
+      "https://www.mdpi.com/1420-3049/30/15/3294"
+    ],
+    "geraniumHsouna2012": [
+      "Ben Hsouna y Hamdi (2012), Lipids in Health and Disease 11, 167 · tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3539951/"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "hierba-limon",
+      "latin": "Cymbopogon citratus",
+      "catalogPart": "Hojas",
+      "sourceKey": "cymboDangol2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9863348/",
+      "type": "quantitative-sample",
+      "components": [
+        "Geranial",
+        "Neral",
+        "Óxido de cariofileno",
+        "β-cariofileno",
+        "Linalool"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules28020543",
+        "locator": "Tabla 3, columna Leaves; secciones 3.1–3.2",
+        "context": "Hojas separadas de plantas cultivadas en Sunsari (Nepal, marzo de 2021), hidrodestiladas y analizadas por GC-MS. Selección de la columna Leaves de la tabla 3; no se incluyen valores de raíces.",
+        "unit": "%",
+        "values": [
+          [
+            "Geranial",
+            53.1
+          ],
+          [
+            "Neral",
+            36.1
+          ],
+          [
+            "Óxido de cariofileno",
+            1.3
+          ],
+          [
+            "β-cariofileno",
+            1.0
+          ],
+          [
+            "Linalool",
+            0.6
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio documenta perfiles distintos entre hojas y raíces. La presencia de geranial y neral en una muestra no demuestra eficacia clínica ni seguridad del aceite comercial.",
+      "labelCheck": "Comprueba Cymbopogon citratus y hojas destiladas; no confundir con C. flexuosus, citronela ni aceite de raíces.",
+      "additionalSources": []
+    },
+    {
+      "id": "palmarosa",
+      "latin": "Cymbopogon martinii",
+      "catalogPart": "Partes aéreas",
+      "sourceKey": "cymboDangol2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9863348/",
+      "type": "quantitative-sample",
+      "components": [
+        "Geraniol",
+        "Acetato de geranilo",
+        "Linalool",
+        "Geranial",
+        "β-cariofileno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules28020543",
+        "locator": "Tabla 4, columna Leaves; secciones 3.1–3.2",
+        "context": "Hojas de palmarosa (denominada C. martini en el artículo) cultivada en Sunsari, Nepal (marzo de 2021), hidrodestiladas; GC-MS. La selección corresponde únicamente a hojas, no a raíces ni a todas las partes aéreas.",
+        "unit": "%",
+        "values": [
+          [
+            "Geraniol",
+            76.6
+          ],
+          [
+            "Acetato de geranilo",
+            15.2
+          ],
+          [
+            "Linalool",
+            2.0
+          ],
+          [
+            "Geranial",
+            0.6
+          ],
+          [
+            "β-cariofileno",
+            0.5
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La investigación separa hojas y raíces y encuentra perfiles diferentes. Los valores no se extrapolan a cualquier destilado de la planta ni establecen seguridad o eficacia clínica.",
+      "labelCheck": "Verifica especie, parte destilada y lote: hojas solas y conjunto de partes aéreas no equivalen automáticamente.",
+      "additionalSources": []
+    },
+    {
+      "id": "pimienta-negra",
+      "latin": "Piper nigrum",
+      "catalogPart": "Frutos",
+      "sourceKey": "pepperBrazil2019",
+      "url": "https://www.mdpi.com/1420-3049/24/23/4244",
+      "type": "quantitative-sample",
+      "components": [
+        "Limoneno",
+        "β-pineno",
+        "β-cariofileno",
+        "δ-3-careno",
+        "α-pineno",
+        "β-mirceno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules24234244",
+        "locator": "Tabla 2, columna Cingapura; sección 3.1",
+        "context": "Frutos del cultivar Cingapura, Pará (Brasil), hidrodestilados; GC-MS. Selección de la tabla 2, exclusivamente de ese cultivar, sin combinar las otras columnas.",
+        "unit": "%",
+        "values": [
+          [
+            "Limoneno",
+            31.1
+          ],
+          [
+            "β-pineno",
+            20.3
+          ],
+          [
+            "β-cariofileno",
+            14.8
+          ],
+          [
+            "δ-3-careno",
+            14.3
+          ],
+          [
+            "α-pineno",
+            6.8
+          ],
+          [
+            "β-mirceno",
+            2.5
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El análisis de varios cultivares demuestra diversidad química entre muestras; la composición del destilado no equivale a la de la especia entera ni a un extracto no volátil.",
+      "labelCheck": "Revisa que sea destilado de frutos de Piper nigrum y no oleorresina, extracto CO₂ ni pimienta de otra especie.",
+      "additionalSources": []
+    },
+    {
+      "id": "cardamomo",
+      "latin": "Elettaria cardamomum",
+      "catalogPart": "Semillas",
+      "sourceKey": "cardamomSeeds2026",
+      "url": "https://www.mdpi.com/1420-3049/31/14/2430",
+      "type": "quantitative-sample",
+      "components": [
+        "Acetato de α-terpinilo",
+        "1,8-cineol",
+        "α-terpineol",
+        "Linalool",
+        "Acetato de linalilo",
+        "Terpinen-4-ol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules31142430",
+        "locator": "Tabla 2; secciones 3.1–3.2",
+        "context": "Semillas separadas de sus cápsulas, trituradas e hidrodestiladas. GC-MS con porcentajes relativos de área semicuantitativos. Selección de la tabla 2; no se incluyen cápsulas completas ni extractos acuosos o etanólicos.",
+        "unit": "%",
+        "values": [
+          [
+            "Acetato de α-terpinilo",
+            57.5
+          ],
+          [
+            "1,8-cineol",
+            14.63
+          ],
+          [
+            "α-terpineol",
+            6.5
+          ],
+          [
+            "Linalool",
+            5.01
+          ],
+          [
+            "Acetato de linalilo",
+            3.2
+          ],
+          [
+            "Terpinen-4-ol",
+            2.41
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El estudio investiga por separado aceite esencial y otros preparados. Los porcentajes de este destilado no son indicación de consumo ni avalan efectos clínicos.",
+      "labelCheck": "Comprueba Elettaria cardamomum, semillas (sin cápsulas) y extracción; no confundir con cardamomo negro ni extractos.",
+      "additionalSources": []
+    },
+    {
+      "id": "salvia-esclarea",
+      "latin": "Salvia sclarea",
+      "catalogPart": "Partes aéreas floridas",
+      "sourceKey": "claryPoland2009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6254371/",
+      "type": "quantitative-sample",
+      "components": [
+        "Linalool",
+        "α-terpineol",
+        "Geraniol",
+        "Acetato de geranilo",
+        "β-mirceno"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules14041438",
+        "locator": "Tabla 1, columna S (in vivo); material vegetal y aislamiento",
+        "context": "Brotes y flores secados al aire de plantas de dos años cultivadas a partir de semillas en Łódź, Polonia. Hidrodestilación en floración; GC-FID/GC-MS y normalización de áreas. Selección de la columna S, no de plantas micropropagadas.",
+        "unit": "%",
+        "values": [
+          [
+            "Linalool",
+            38.6
+          ],
+          [
+            "α-terpineol",
+            14.3
+          ],
+          [
+            "Geraniol",
+            7.7
+          ],
+          [
+            "Acetato de geranilo",
+            5.8
+          ],
+          [
+            "β-mirceno",
+            3.4
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La investigación analiza plantas cultivadas en condiciones concretas. Este perfil rico en linalool no representa por sí solo todos los aceites de salvia esclarea ni permite inferir acción clínica.",
+      "labelCheck": "Comprueba especie y partes aéreas floridas; no confundir con otras salvias, absoluto ni un quimiotipo deducido del nombre comercial.",
+      "additionalSources": []
+    },
+    {
+      "id": "mejorana",
+      "latin": "Origanum majorana",
+      "catalogPart": "Partes aéreas",
+      "sourceKey": "marjoramGhazal2022",
+      "url": "https://www.mdpi.com/2223-7747/11/11/1432",
+      "type": "quantitative-sample",
+      "components": [
+        "Hidrato de sabineno trans",
+        "Terpinen-4-ol",
+        "γ-terpineno",
+        "Hidrato de sabineno cis",
+        "p-cimeno",
+        "Sabineno",
+        "α-terpineol"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/plants11111432",
+        "locator": "Tabla 1; sección de composición química",
+        "context": "Partes aéreas de la variedad húngara de O. majorana, hidrodestiladas y analizadas por GC-MS. Selección de la tabla del aceite esencial, sin incorporar valores del extracto de hexano.",
+        "unit": "%",
+        "values": [
+          [
+            "Hidrato de sabineno trans",
+            25.18
+          ],
+          [
+            "Terpinen-4-ol",
+            24.92
+          ],
+          [
+            "γ-terpineno",
+            6.48
+          ],
+          [
+            "Hidrato de sabineno cis",
+            5.44
+          ],
+          [
+            "p-cimeno",
+            4.72
+          ],
+          [
+            "Sabineno",
+            4.53
+          ],
+          [
+            "α-terpineol",
+            4.43
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El trabajo diferencia aceite y extracto orgánico. Los ensayos de laboratorio no demuestran tratamiento de infecciones en personas; la composición varía entre preparaciones.",
+      "labelCheck": "Distingue Origanum majorana de otros oréganos; verifica parte vegetal, método de extracción e informe analítico.",
+      "additionalSources": []
+    },
+    {
+      "id": "jengibre",
+      "latin": "Zingiber officinale",
+      "catalogPart": "Rizoma",
+      "sourceKey": "gingerRhizome2025",
+      "url": "https://www.mdpi.com/1420-3049/30/15/3294",
+      "type": "quantitative-sample",
+      "components": [
+        "Geranial",
+        "α-zingibereno",
+        "β-bisaboleno",
+        "α-curcumeno",
+        "Neral"
+      ],
+      "quantitativeSample": {
+        "doi": "10.3390/molecules30153294",
+        "locator": "Tabla 1, columna EOZ; secciones 3.1 y 3.3",
+        "context": "Rizomas de Nigeria cosechados en 2024, secados a 40 °C, triturados e hidrodestilados; GC-MS. Selección del aceite EOZ de jengibre, no del lúpulo ni de sus mezclas.",
+        "unit": "%",
+        "values": [
+          [
+            "Geranial",
+            12.7
+          ],
+          [
+            "α-zingibereno",
+            11.4
+          ],
+          [
+            "β-bisaboleno",
+            8.9
+          ],
+          [
+            "α-curcumeno",
+            7.8
+          ],
+          [
+            "Neral",
+            7.2
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "El artículo incluye pruebas de laboratorio y analiza el destilado volátil, no la composición completa del rizoma. No establece beneficios clínicos o seguridad de un producto doméstico.",
+      "labelCheck": "Comprueba rizoma destilado, origen y procesado; un extracto de jengibre rico en sustancias no volátiles es otra preparación.",
+      "additionalSources": []
+    },
+    {
+      "id": "geranio",
+      "latin": "Pelargonium graveolens",
+      "catalogPart": "Partes aéreas",
+      "sourceKey": "geraniumHsouna2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3539951/",
+      "type": "quantitative-sample",
+      "components": [
+        "Citronelol",
+        "Geraniol",
+        "Formiato de citronelilo",
+        "Linalool"
+      ],
+      "quantitativeSample": {
+        "doi": "10.1186/1476-511X-11-167",
+        "locator": "Tabla 1; sección de composición del aceite de hojas",
+        "context": "Hojas de P. graveolens cultivado en Túnez, hidrodestiladas y analizadas por GC-MS. Selección de cuatro compuestos publicados; no es un análisis de todas las partes aéreas.",
+        "unit": "%",
+        "values": [
+          [
+            "Citronelol",
+            27.53
+          ],
+          [
+            "Geraniol",
+            25.85
+          ],
+          [
+            "Formiato de citronelilo",
+            8.75
+          ],
+          [
+            "Linalool",
+            6.54
+          ]
+        ],
+        "interpretation": "Selección de valores publicados para la preparación descrita; no es la composición completa ni una especificación universal."
+      },
+      "evidence": "La publicación analiza el aceite de hoja y extractos orgánicos por separado. Su composición y los ensayos in vitro no prueban eficacia clínica. Se muestran compuestos seleccionados, no todos los principales identificados.",
+      "labelCheck": "Verifica Pelargonium graveolens, parte vegetal y lote; no confundir con otras especies o híbridos de geranio ni con un absoluto.",
+      "additionalSources": []
+    }
+  ],
+  "glossaryAdditions": [
+    [
+      "Hidrato de sabineno trans",
+      "Alcohol monoterpénico",
+      "Isómero trans del hidrato de sabineno, distinguido del cis en el análisis de mejorana."
+    ],
+    [
+      "Hidrato de sabineno cis",
+      "Alcohol monoterpénico",
+      "Isómero cis del hidrato de sabineno; no es el hidrocarburo sabineno."
+    ],
+    [
+      "α-zingibereno",
+      "Hidrocarburo sesquiterpénico",
+      "Componente identificado en el aceite de rizoma de jengibre. El nombre no especifica aquí su configuración absoluta."
+    ],
+    [
+      "α-curcumeno",
+      "Hidrocarburo sesquiterpénico",
+      "Componente descrito con este nombre en el análisis del aceite de jengibre; su presencia no acredita seguridad."
+    ],
+    [
+      "Formiato de citronelilo",
+      "Éster monoterpénico",
+      "Éster de citronelol y ácido fórmico, identificado en perfiles del geranio."
+    ]
+  ],
+  "molecularIdentities": {
+    "Formiato de citronelilo": {
+      "cid": "7778",
+      "formula": "C11H20O2"
+    },
+    "Hidrato de sabineno trans": {
+      "cid": null,
+      "formula": "C10H18O"
+    },
+    "Hidrato de sabineno cis": {
+      "cid": null,
+      "formula": "C10H18O"
+    },
+    "α-zingibereno": {
+      "cid": null,
+      "formula": "C15H24"
+    }
+  },
+  "limitations": "Selecciones de datos publicados; no especificaciones universales. Revisión profesional botánica y de seguridad pendiente. No contiene recomendaciones de aplicación, ingestión o dosis."
+}
