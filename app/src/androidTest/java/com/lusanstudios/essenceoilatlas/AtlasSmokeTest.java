@@ -190,6 +190,13 @@ public class AtlasSmokeTest {
       capture(scenario,"01-inicio-offline");
       selectLavender(scenario);
       capture(scenario,"02-ficha");
+      assertJs(scenario,"Object.keys(expandedMonographs).length===12 && document.querySelectorAll('#monograph .editorial-copy').length===3");
+      action(scenario,"document.querySelector('#readerSection').value='monograph';document.querySelector('#readerSection').dispatchEvent(new Event('change',{bubbles:true}))");
+      assertJs(scenario,"document.activeElement.id==='monograph' && document.querySelector('#evidence .editorial-copy').textContent.length>130");
+      action(scenario,"document.querySelector('#monograph summary').click()");
+      assertJs(scenario,"document.querySelector('#monograph details').open && document.querySelector('#monograph details a').getAttribute('href').startsWith('https://')");
+      capture(scenario,"08-monografia");
+      action(scenario,"document.querySelector('#monograph summary').click();document.querySelector('[data-reader-top]').click()");
       action(scenario,"document.querySelector('.detail-hero [data-photo=lavanda]').click()");
       waitFor(scenario,"document.querySelector('#photoViewer').open && document.querySelector('#photoViewer img').complete && document.querySelector('#photoViewer img').naturalWidth===720 && document.querySelector('#photoViewer img').naturalHeight===1080");
       nativeBack(scenario);
@@ -204,6 +211,7 @@ public class AtlasSmokeTest {
       waitFor(scenario,"document.querySelector('#carrierResults').dataset.layout==='grid' && !!document.querySelector('#carrierResults [data-carrier=carrier-jojoba]')");
       action(scenario,"document.querySelector('#carrierResults [data-carrier=carrier-jojoba] img').click()");
       waitFor(scenario,"screen==='carrier-detail' && document.querySelector('.detail-photo').complete && document.querySelector('.detail-photo').naturalWidth>0");
+      assertJs(scenario,"document.querySelectorAll('#monograph .editorial-copy').length===3 && !!document.querySelector('#evidence .editorial-copy') && document.querySelector('#monograph').textContent.includes('ésteres de cera')");
       nativeBack(scenario);
       waitFor(scenario,"screen==='carriers' && document.querySelector('#carrierSearch').value==='jojoba' && document.querySelector('#carrierResults').dataset.layout==='grid'");
       assertJs(scenario,"document.activeElement?.dataset.carrier==='carrier-jojoba' && JSON.parse(localStorage.getItem('eoa.carrierLayout'))==='grid'");
