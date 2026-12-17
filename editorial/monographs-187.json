@@ -1,0 +1,574 @@
+{
+  "edition": "0.1.87",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Segunda ampliación documental de perfiles existentes. Redacción original contrastada con bibliografía; revisión profesional botánica, toxicológica y sanitaria pendiente. Conserva imágenes y mediciones.",
+  "sources": {
+    "lavandinReview23": [
+      "Plants (2023) · lavandín, cultivo y composición",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10096058/"
+    ],
+    "spikeSpain04": [
+      "Journal of Essential Oil Research (2004) · espliego español, seis muestras",
+      "https://doi.org/10.1080/10412905.2004.9698698"
+    ],
+    "emaThymeOil": [
+      "EMA · evaluación del aceite esencial de tomillo",
+      "https://www.ema.europa.eu/en/medicines/herbal/thymi-aetheroleum"
+    ],
+    "emaCloveOil": [
+      "EMA · evaluación del aceite de botones florales de clavo",
+      "https://www.ema.europa.eu/en/medicines/herbal/caryophylli-floris-aetheroleum"
+    ],
+    "oreganoReview25": [
+      "Plants (2025) · composición y variabilidad del orégano",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11858988/"
+    ],
+    "oreganoDiversity19": [
+      "Scientific Reports (2019) · diversidad de aceites de hojas y tallos de orégano",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6823331/"
+    ],
+    "cloveCuba01": [
+      "Journal of Essential Oil Research (2001) · aceites de botones y hojas de clavo",
+      "https://doi.org/10.1080/10412905.2001.9699693"
+    ],
+    "nccihGinger": [
+      "NCCIH · jengibre, evidencia y seguridad de los preparados estudiados",
+      "https://www.nccih.nih.gov/health/ginger"
+    ],
+    "boswelliaFractions": [
+      "CITES · identificación y derivados de las resinas de Boswellia, apartados 3.1 y 3.2",
+      "https://cites.org/sites/default/files/documents/E-PC26-28-01.pdf"
+    ],
+    "arganReview22": [
+      "Gharby y Charrouf (2022) · extracción, composición y control de calidad del argán",
+      "https://pubmed.ncbi.nlm.nih.gov/35187023/"
+    ],
+    "avocadoReview26": [
+      "Revisión · factores de variación del aceite de aguacate",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12795345/"
+    ],
+    "avocadoExtraction": [
+      "AOCS · obtención del aceite de aguacate virgen no refinado",
+      "https://www.aocs.org/resource/what-is-unrefined-extra-virgin-cold-pressed-avocado-oil/"
+    ],
+    "oliveSunflowerTrial": [
+      "Danby et al. (2013) · comparación de oliva y girasol en barrera cutánea adulta",
+      "https://pubmed.ncbi.nlm.nih.gov/22995032/"
+    ]
+  },
+  "profiles": {
+    "lavandin": {
+      "sections": [
+        {
+          "title": "Un híbrido con identidad propia",
+          "body": "El lavandín nace del cruce entre la lavanda verdadera y el espliego. Es un híbrido habitualmente estéril, multiplicado de forma vegetativa en agricultura. La abundancia de sus inflorescencias y el rendimiento en aceite de numerosos cultivares explican su importancia en los cultivos de aromáticas; no es una lavanda verdadera de menor categoría.",
+          "sources": [
+            "lavandinReview23",
+            "lavandinGenome23"
+          ]
+        },
+        {
+          "title": "Del cultivo al frasco",
+          "body": "Se destilan sus sumidades floridas. Las selecciones de cultivo pueden diferir en proporciones de linalool, acetato de linalilo, alcanfor y otros monoterpenoides. El perfil de esta ficha es cualitativo: identifica moléculas documentadas, no porcentajes de todos los cultivares. Conviene conservar el nombre botánico, cultivar cuando conste, parte vegetal y lote juntos en el inventario.",
+          "sources": [
+            "lavandinReview23",
+            "lavenderReview26"
+          ]
+        },
+        {
+          "title": "La firma olfativa del híbrido",
+          "body": "Frente a la lavanda verdadera, el lavandín suele tener una impresión más incisiva y alcanforada, aunque conserva el fondo floral. La contribución herbácea puede ser útil para estudiar los contrastes de una composición perfumística. Comparar ambos aceites en el atlas permite observar el parentesco sin confundir identidad con semejanza aromática.",
+          "sources": [
+            "lavandinReview23",
+            "lavandinGenome23"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Una literatura que no es intercambiable",
+        "body": "La revisión de lavandín describe composición, aplicaciones industriales y ensayos biológicos, muchos experimentales. Los resultados sobre preparados específicos de Lavandula angustifolia no demuestran beneficios clínicos del híbrido. La percepción de frescura o limpieza tampoco mide relajación, capacidad respiratoria ni eficacia frente a microorganismos en las condiciones reales de uso.",
+        "sources": [
+          "lavandinReview23",
+          "lav"
+        ]
+      },
+      "caution": {
+        "title": "Atención a la fracción alcanforada",
+        "body": "La presencia y proporción de alcanfor son relevantes al evaluar el riesgo del aceite concentrado; una etiqueta genérica de lavanda no basta para decidir sobre su seguridad. Evita la ingestión y el contacto directo con ojos y mucosas. Mantén el frasco fuera del alcance infantil y guarda sus datos de composición.",
+        "sources": [
+          "lavandinReview23",
+          "general"
+        ]
+      }
+    },
+    "espliego": {
+      "sections": [
+        {
+          "title": "La lavanda de hoja ancha",
+          "body": "Lavandula latifolia es una de las especies parentales del lavandín. Su nombre botánico permite separarla de L. angustifolia aunque ambas se vendan bajo nombres relacionados con lavanda. En el atlas se documentan sus sumidades floridas; otras investigaciones han destilado ramillas enteras y deben interpretarse atendiendo a esa diferencia.",
+          "sources": [
+            "lavandinReview23",
+            "spikeSpain04"
+          ]
+        },
+        {
+          "title": "Estación de recolección y muestra",
+          "body": "Un trabajo con plantas de tres localidades españolas comparó ramillas recogidas en floración y fructificación mediante cromatografía. Identificó diferencias en rendimiento y composición, con linalool, 1,8-cineol y alcanfor entre los materiales encontrados. La ficha no asigna un porcentaje universal a ninguno: momento de cosecha, material destilado y origen importan.",
+          "sources": [
+            "spikeSpain04",
+            "lavenderReview26"
+          ]
+        },
+        {
+          "title": "Una lectura sensorial diferenciada",
+          "body": "En comparación con la lavanda verdadera, el espliego tiende a expresar un carácter herbal más penetrante, con matices cineólicos y alcanforados. Esa diferencia ayuda a distinguir notas frescas de florales en la lectura de un acorde, pero un aroma parecido no permite identificar por sí solo ni la especie ni su autenticidad.",
+          "sources": [
+            "spikeSpain04",
+            "lavandinReview23"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Alcance de los estudios",
+        "body": "Un análisis cromatográfico describe qué compuestos se detectan en una muestra y puede ayudar a distinguir especies. No es un ensayo sobre síntomas en pacientes. El conocimiento sobre lavanda verdadera y sus preparados no autoriza extrapolaciones al espliego; la ficha presenta una identidad aromática, no una indicación médica.",
+        "sources": [
+          "spikeSpain04",
+          "lav"
+        ]
+      },
+      "caution": {
+        "title": "Una precaución ligada a la identidad",
+        "body": "El espliego contiene compuestos volátiles también presentes en aceites cineólicos o alcanforados, con riesgos que dependen de concentración y vía de exposición. No debe confundirse el olor despejado con seguridad para inhalar intensamente. Evita usos no indicados por el fabricante y conserva los aceites concentrados lejos de niños.",
+        "sources": [
+          "spikeSpain04",
+          "general"
+        ]
+      }
+    },
+    "tomillo": {
+      "sections": [
+        {
+          "title": "De la mata aromática al aceite",
+          "body": "El tomillo común pertenece a las labiadas. La destilación de las partes aéreas permite recuperar su fracción volátil; el monográfico europeo del aceite medicinal se refiere a partes aéreas frescas en floración de Thymus vulgaris o Thymus zygis. Esa definición no abarca cualquier aceite vendido bajo el nombre tomillo.",
+          "sources": [
+            "emaThymeOil"
+          ]
+        },
+        {
+          "title": "Leer el quimiotipo y la muestra",
+          "body": "La ficha química conserva el 24,92 % de timol de una muestra publicada. Esa cifra no define un estándar de todos los tomillos: la identificación botánica y las condiciones de la muestra son indispensables. Un análisis por lote es más informativo para valorar la composición de un producto que la palabra quimiotipo sin respaldo documental.",
+          "sources": [
+            "chem2026b",
+            "thymeReview"
+          ]
+        },
+        {
+          "title": "De lo herbal a lo fenólico",
+          "body": "Los tomillos ricos en timol pueden tener un olor intenso y persistente, diferente de una faceta floral dominada por linalool. En una comparación sensorial con el orégano es útil observar qué compuestos se comparten y cuáles predominan en cada muestra. El atlas distingue el perfil olfativo de los resultados de laboratorio.",
+          "sources": [
+            "thymeReview",
+            "oreganoReview25"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Uso tradicional frente a demostración clínica",
+        "body": "La EMA reconoce determinadas preparaciones medicinales de aceite de tomillo para síntomas del resfriado sobre la base de uso tradicional, no de ensayos clínicos concluyentes. Esta evaluación se circunscribe a productos y condiciones definidos en su monografía. No justifica tratar una infección con un aceite comercial ni extrapolar la actividad antimicrobiana experimental.",
+        "sources": [
+          "emaThymeOil"
+        ]
+      },
+      "caution": {
+        "title": "Especial cuidado con los fenoles",
+        "body": "La concentración de timol importa al evaluar irritación y sensibilización. La EMA recoge posibles reacciones cutáneas y de hipersensibilidad. Una fragancia muy potente puede resultar desagradable antes de cualquier reacción visible, pero su intensidad tampoco predice el riesgo. No apliques el aceite esencial puro sobre piel o mucosas.",
+        "sources": [
+          "emaThymeOil",
+          "general"
+        ]
+      }
+    },
+    "oregano": {
+      "sections": [
+        {
+          "title": "Una especie con numerosas expresiones",
+          "body": "Origanum vulgare es una especie con poblaciones químicamente heterogéneas; el aceite de sus partes aéreas concentra una fracción volátil distinta de la hierba culinaria. El nombre orégano también puede designar plantas diferentes. Etiquetar el frasco con el nombre científico completo evita comparar productos que solo coinciden en su denominación popular.",
+          "sources": [
+            "oreganoReview25"
+          ]
+        },
+        {
+          "title": "El carvacrol no es una constante",
+          "body": "El 60 % de carvacrol registrado corresponde a la muestra citada por el atlas. Investigaciones de oréganos de distintos orígenes muestran ejemplares ricos en carvacrol y otros dominados por timol, entre varias configuraciones posibles. Incluso hojas y tallos pueden presentar diferencias; no conviertas una muestra individual en una especificación de compra.",
+          "sources": [
+            "chem2026b",
+            "oreganoDiversity19",
+            "oreganoReview25"
+          ]
+        },
+        {
+          "title": "Perfil aromático especiado y herbal",
+          "body": "El carácter penetrante de una muestra rica en fenoles permite reconocer un contraste con hierbas de faceta floral o cineólica. El parentesco químico entre algunos oréganos y tomillos explica semejanzas olfativas, pero ambas especies tienen perfiles independientes. La composición documentada ayuda a interpretar esa diferencia, no a establecer una clasificación por potencia terapéutica.",
+          "sources": [
+            "oreganoReview25",
+            "thymeReview"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué significan los ensayos antimicrobianos",
+        "body": "Numerosas publicaciones evalúan el aceite de orégano y sus moléculas frente a microorganismos en laboratorio. El resultado depende del método de ensayo, concentración y material estudiado. Inhibir el crecimiento en esas condiciones no prueba que respirar el aroma o aplicarlo en casa trate una infección ni sustituya una evaluación médica.",
+        "sources": [
+          "oreganoReview25",
+          "oreganoDiversity19"
+        ]
+      },
+      "caution": {
+        "title": "Concentrado fenólico, no condimento",
+        "body": "La seguridad culinaria de la planta como especia no se traslada al aceite esencial concentrado. Debe diferenciarse la concentración de carvacrol y timol del producto terminado; el contacto con piel o mucosas puede ocasionar irritación. No ingieras el aceite ni lo uses como desinfectante corporal o sustituto de medicamentos.",
+        "sources": [
+          "oreganoReview25",
+          "general"
+        ]
+      }
+    },
+    "clavo": {
+      "sections": [
+        {
+          "title": "El botón que se recoge antes de abrir",
+          "body": "El aceite de esta ficha procede de botones florales de Syzygium aromaticum, una materia prima distinta de la hoja de la misma planta. Ambos órganos pueden destilarse y comercializarse por separado. La denominación de clavo que acompaña un frasco debe indicar de qué parte procede para interpretar correctamente el análisis.",
+          "sources": [
+            "emaCloveOil",
+            "cloveCuba01"
+          ]
+        },
+        {
+          "title": "El significado del eugenol",
+          "body": "El eugenol aporta una faceta especiada reconocible y aparece tanto en aceites de botones como de hojas. El 62,21 % de esta ficha identifica una muestra publicada. No permite asumir que otros productos con un olor parecido tengan esa misma cantidad; el perfil del órgano elegido y las condiciones del lote cuentan.",
+          "sources": [
+            "chem2026b",
+            "cloveCuba01"
+          ]
+        },
+        {
+          "title": "Reconocer un acorde especiado",
+          "body": "En perfumería, la faceta cálida del clavo puede evocar especias secas y crear contraste con notas cítricas o amaderadas. Esa descripción es sensorial: un olor contundente no demuestra ausencia de adulteración. Conviene distinguir las preferencias subjetivas de aroma de los datos sobre identidad, composición y calidad del producto documentado.",
+          "sources": [
+            "cloveCuba01",
+            "emaCloveOil"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "El contexto del uso dental tradicional",
+        "body": "La evaluación europea contempla el uso tradicional de preparados medicinales específicos para alivio temporal del dolor dental. La documentación no equivale a evidencia clínica concluyente de beneficio para cualquier aceite. Una pieza dental dolorosa precisa valoración odontológica; la tradición descrita no constituye una fórmula doméstica ni una pauta de aplicación.",
+        "sources": [
+          "emaCloveOil"
+        ]
+      },
+      "caution": {
+        "title": "Eugenol y contacto con tejidos",
+        "body": "Los productos que contienen eugenol pueden provocar irritación o reacción alérgica. La concentración elevada del aceite y la sensibilidad de las mucosas hacen especialmente importante no aplicar clavo puro en la boca. No lo ingieras ni improvises tratamientos dentales; evita exposiciones accidentales guardándolo bien cerrado y fuera del alcance infantil.",
+        "sources": [
+          "emaCloveOil",
+          "general"
+        ]
+      }
+    },
+    "jengibre": {
+      "sections": [
+        {
+          "title": "El aroma nace bajo tierra",
+          "body": "La materia prima es el rizoma de Zingiber officinale, un tallo subterráneo, no una raíz en sentido botánico. La destilación selecciona material volátil de un tejido que también contiene sustancias no volátiles responsables de otras propiedades de la especia. Una infusión, un polvo y el aceite esencial representan preparaciones diferentes.",
+          "sources": [
+            "nccihGinger",
+            "gingerRhizome2025"
+          ]
+        },
+        {
+          "title": "Una muestra con contexto propio",
+          "body": "El análisis citado en la ficha corresponde a rizoma de Nigeria, secado a 40 °C antes de hidrodestilarlo. El geranial y el alfa-zingibereno destacan, junto con beta-bisaboleno, alfa-curcumeno y neral. El procedimiento, el origen y el estado del rizoma ayudan a entender por qué otro aceite de jengibre puede oler de manera diferente.",
+          "sources": [
+            "gingerRhizome2025"
+          ]
+        },
+        {
+          "title": "Del picante culinario al olor",
+          "body": "La sensación de pungencia al comer el rizoma no es idéntica a oler su destilado. En este último se percibe una faceta cálida y especiada, con matices cítricos en muestras que contienen aldehídos como geranial y neral. El atlas propone examinar la relación entre nombres de componentes y percepción sin identificar lotes por olfato.",
+          "sources": [
+            "gingerRhizome2025",
+            "nccihGinger"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Estudios sobre jengibre y sus límites",
+        "body": "El NCCIH revisa estudios humanos de jengibre, sobre todo de suplementos, incluidos los relativos a náuseas. Los resultados no corresponden automáticamente a su aceite esencial ni a la aromaterapia. Para atribuir una propiedad sanitaria es esencial comprobar qué preparado, vía de administración, población y resultado fueron realmente objeto de investigación.",
+        "sources": [
+          "nccihGinger"
+        ]
+      },
+      "caution": {
+        "title": "No equivale a jengibre alimentario",
+        "body": "La experiencia tolerando una especia en la cocina no predice la tolerancia de su destilado concentrado. No bebas el aceite esencial ni sustituyas por él los preparados estudiados; puede causar efectos distintos. Si buscas un producto cosmético, su formulación y etiquetado son más relevantes para la seguridad que la reputación culinaria del rizoma.",
+        "sources": [
+          "nccihGinger",
+          "general"
+        ]
+      }
+    },
+    "incienso": {
+      "sections": [
+        {
+          "title": "Una oleogomorresina, no una hoja",
+          "body": "Boswellia sacra produce una secreción resinosa de la que se obtiene el incienso. Contiene fracciones diferentes: goma, resina y material volátil. La destilación de esa materia prima recupera principalmente los compuestos que pasan con el vapor; no reproduce íntegramente la composición de la resina que se comercializa en lágrimas.",
+          "sources": [
+            "boswelliaFractions",
+            "boswellia2022"
+          ]
+        },
+        {
+          "title": "Distinguir especie y derivado",
+          "body": "Incienso es un nombre comercial aplicado a varias Boswellia. Los análisis comparativos muestran diferencias entre sus aceites. La ficha de B. sacra identifica alfa-pineno y limoneno de forma cualitativa; no establece rangos de pureza. El origen, especie declarada y el hecho de ser aceite destilado deben quedar claros antes de comparar productos.",
+          "sources": [
+            "boswelliaCompare",
+            "boswellia2022"
+          ]
+        },
+        {
+          "title": "Dos formas de percibir una resina",
+          "body": "El olor de la resina calentada puede incluir sustancias generadas durante su calentamiento, mientras que el aceite destilado expresa la fracción volátil recuperada. La impresión balsámica, con un comienzo resinoso y terpénico, permite estudiar un material de perfumería sin confundir la experiencia del destilado con la del humo del incienso.",
+          "sources": [
+            "boswelliaFractions",
+            "boswellia2022"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "El límite de los ácidos boswélicos",
+        "body": "Los ácidos boswélicos son triterpenos no volátiles de la resina. El informe de CITES distingue su presencia en resinas o extractos de su ausencia en los aceites esenciales destilados. Los estudios con extractos que contienen estas sustancias no son evidencia de que el destilado tenga los mismos efectos médicos.",
+        "sources": [
+          "boswelliaFractions"
+        ]
+      },
+      "caution": {
+        "title": "Conservación de un aceite terpénico",
+        "body": "La oxidación de terpenos como el limoneno puede generar sustancias sensibilizantes durante el almacenamiento. El carácter tradicional del incienso no excluye reacciones alérgicas ni garantiza tolerancia individual. Conserva el frasco cerrado, registra su fecha de apertura y no sustituyas un extracto oral por un aceite esencial.",
+        "sources": [
+          "fragranceAllergy",
+          "boswelliaFractions",
+          "general"
+        ]
+      }
+    },
+    "salvia-esclarea": {
+      "sections": [
+        {
+          "title": "Una salvia de identidad propia",
+          "body": "Salvia sclarea se destila a partir de sus partes aéreas floridas. No es intercambiable con la salvia común, aunque ambas compartan género y denominaciones comerciales próximas. El interés de los ensayos con plantas cultivadas radica en que describen de manera explícita el material, su preparación y las condiciones de obtención.",
+          "sources": [
+            "claryPoland2009"
+          ]
+        },
+        {
+          "title": "De las plantas cultivadas a los datos",
+          "body": "El perfil cuantitativo de esta ficha procede de un estudio polaco que comparó plantas regeneradas in vitro y plantas obtenidas de semilla. Los valores del atlas corresponden al segundo grupo, secado al aire e hidrodestilado: linalool 38,6 % y alfa-terpineol 14,3 %. No definen toda la producción comercial de esclarea.",
+          "sources": [
+            "claryPoland2009"
+          ]
+        },
+        {
+          "title": "Facetas florales y herbales",
+          "body": "Los alcoholes terpénicos identificados en la muestra, entre ellos linalool y geraniol, ayudan a interpretar su carácter floral-herbal. Otros aceites de esclarea pueden mostrar un equilibrio olfativo diferente. El uso del nombre muscatel en una descripción de aroma evoca una impresión sensorial; no constituye un análisis de composición ni una categoría de calidad.",
+          "sources": [
+            "claryPoland2009"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "De una comparación experimental al paciente",
+        "body": "El estudio que respalda la composición también investigó actividades biológicas experimentales. Sus análisis comparativos no prueban efectos clínicos sobre el equilibrio hormonal, el sueño o el ciclo menstrual. Las afirmaciones de ese tipo precisan otra clase de evidencia que especifique producto y vía de uso; esta ficha no ofrece recomendaciones terapéuticas.",
+        "sources": [
+          "claryPoland2009"
+        ]
+      },
+      "caution": {
+        "title": "El aspecto floral no excluye sensibilidad",
+        "body": "El linalool de la muestra puede oxidarse con el tiempo y originar alérgenos. Evita equiparar olor floral suave con inocuidad; no uses el aceite puro sobre la piel y conserva el envase y el registro de apertura. Los aceites esenciales no son suplementos ni sustitutos de una evaluación sanitaria.",
+        "sources": [
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "carrier-argan": {
+      "sections": [
+        {
+          "title": "Del árbol marroquí a la semilla",
+          "body": "El argán procede de las semillas contenidas en el fruto de Argania spinosa. La producción marroquí tiene una importante dimensión social y agrícola. La industria diferencia las semillas tostadas para el aceite alimentario tradicional de las no tostadas empleadas para producir aceite cosmético; esta distinción explica parte de sus diferencias sensoriales.",
+          "sources": [
+            "arganReview22"
+          ]
+        },
+        {
+          "title": "Equilibrio entre oleico y linoleico",
+          "body": "A diferencia de un aceite esencial, el argán está formado principalmente por lípidos no volátiles. La ficha recoge como referencia 45 % de ácido oleico y 35 % de linoleico. Se trata de valores orientativos: la materia prima y la obtención pueden modificar la composición. La fracción minoritaria también contiene sustancias como tocoferoles.",
+          "sources": [
+            "skinOils",
+            "arganReview22"
+          ]
+        },
+        {
+          "title": "Leer la calidad de un portador",
+          "body": "La revisión de argán explica la importancia de los controles de autenticidad y estabilidad oxidativa. Las notas tostadas pueden depender de cómo se prepararon las semillas, no de una categoría de pureza. Resulta más útil comparar envases por procedencia, método de extracción y documentación de calidad que deducir la autenticidad por el color.",
+          "sources": [
+            "arganReview22"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Estudios cutáneos en contexto",
+        "body": "El argán aparece entre los aceites evaluados en estudios cutáneos recopilados en una revisión clínica de 2022. El diseño, la piel de los participantes y los productos aplicados varían entre investigaciones. La presencia de ácidos grasos no demuestra por sí misma eficacia antienvejecimiento, regeneración de cicatrices ni tratamiento de una enfermedad.",
+        "sources": [
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Oxidación y tolerancia",
+        "body": "La fracción insaturada exige cuidar la exposición al aire, calor y luz. Atiende a las indicaciones del envase y descarta productos con señales de deterioro; la ausencia de olor rancio no valida su calidad. Para piel afectada o antecedentes de alergia, no sustituye al consejo dermatológico una etiqueta que diga natural.",
+        "sources": [
+          "arganReview22",
+          "skinOils"
+        ]
+      }
+    },
+    "carrier-oliva": {
+      "sections": [
+        {
+          "title": "Un aceite obtenido del fruto",
+          "body": "El aceite de oliva procede del fruto de Olea europaea. No es un destilado ni una fragancia esencial. El método de obtención y el grado de refinado modifican características organolépticas y componentes minoritarios, por lo que la descripción de un aceite vegetal para cosmética debe incluir su calidad y preparación, no solo el nombre de la planta.",
+          "sources": [
+            "skinOils"
+          ]
+        },
+        {
+          "title": "Un perfil dominado por oleico",
+          "body": "La referencia del atlas recoge 73–78 % de ácido oleico y 7–9 % de linoleico. Son valores orientativos procedentes de la literatura, no resultados del frasco del usuario. La proporción de ácidos grasos permite comparar portadores, aunque no predice por sí sola el tacto, la estabilidad, ni el comportamiento de una formulación completa.",
+          "sources": [
+            "skinOils"
+          ]
+        },
+        {
+          "title": "Una base con carácter sensorial",
+          "body": "Los aceites de oliva conservados sin refinado pueden aportar olor y color propios. En una formulación cosmética, esas características influyen en la percepción final, al igual que su fracción grasa. La categoría alimentaria de un aceite no sustituye la información sobre su idoneidad cosmética, calidad microbiológica o condiciones de almacenamiento.",
+          "sources": [
+            "skinOils",
+            "lipidOxidation"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué enseñó una comparación clínica",
+        "body": "Un estudio mecanístico comparó oliva y girasol en los antebrazos de 19 adultos, con y sin antecedentes de dermatitis atópica. Encontró diferencias en la barrera cutánea, desfavorables para el aceite de oliva bajo las condiciones estudiadas. No permite afirmar que todos los productos con oliva causen daño ni extrapolar directamente a cualquier población.",
+        "sources": [
+          "oliveSunflowerTrial",
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Piel alterada y uso cosmético",
+        "body": "La revisión clínica advierte de que aceites ricos en oleico y bajos en linoleico pueden comprometer la barrera de piel inflamada. No se debe presentar la oliva como tratamiento de eccema o dermatitis ni extrapolar su buena reputación alimentaria. La tolerancia en piel intacta tampoco garantiza seguridad en piel lesionada.",
+        "sources": [
+          "skinOils",
+          "oliveSunflowerTrial"
+        ]
+      }
+    },
+    "carrier-girasol": {
+      "sections": [
+        {
+          "title": "De la semilla a una familia de aceites",
+          "body": "Helianthus annuus proporciona aceites vegetales cuya composición varía según la variedad cultivada. El girasol convencional y el alto oleico pueden llevar el mismo nombre botánico, pero sus fracciones grasas son diferentes. Esta ficha representa el perfil convencional; no presupone que todo frasco de girasol tenga las mismas características.",
+          "sources": [
+            "codexHistorical"
+          ]
+        },
+        {
+          "title": "Por qué importa la variedad",
+          "body": "Según los intervalos históricos del Codex incluidos en la ficha, el girasol convencional contiene 48,3–74 % de linoleico y 14–39,4 % de oleico. El alto oleico constituye otra categoría compositiva. Son intervalos de caracterización de aceites, no una medición de un producto concreto ni límites de eficacia cosmética.",
+          "sources": [
+            "codexHistorical"
+          ]
+        },
+        {
+          "title": "Elección documental del portador",
+          "body": "El balance de ácidos grasos insaturados influye en la estabilidad frente a la oxidación. Un aceite alto oleico no debe documentarse utilizando valores convencionales ricos en linoleico. Comprueba variedad o categoría, extracción, refinado y fecha de apertura; en una biblioteca personal conviene conservar esas diferencias aunque ambos aceites tengan aromas tenues.",
+          "sources": [
+            "codexHistorical",
+            "lipidOxidation"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Evidencia comparativa, no indicación",
+        "body": "En un estudio pequeño de adultos se observaron diferencias entre la aplicación de aceites de oliva y girasol, con conservación de la barrera cutánea en el grupo tratado con girasol bajo las condiciones evaluadas. No demuestra que cualquier aceite de girasol trate dermatitis ni valida su uso en bebés o piel lesionada.",
+        "sources": [
+          "oliveSunflowerTrial",
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Cuidar la fracción poliinsaturada",
+        "body": "El girasol convencional presenta una fracción importante de linoleico, susceptible a la oxidación. El calor, aire y luz pueden acelerar el deterioro; respeta el plazo de uso del fabricante y conserva el recipiente cerrado. La ausencia de una sensación grasa intensa no garantiza que el aceite esté fresco o sea apropiado para piel sensible.",
+        "sources": [
+          "lipidOxidation",
+          "codexHistorical",
+          "skinOils"
+        ]
+      }
+    },
+    "carrier-aguacate": {
+      "sections": [
+        {
+          "title": "Un aceite que procede de la pulpa",
+          "body": "A diferencia de los aceites de semillas como girasol, el de aguacate se obtiene principalmente de la pulpa de Persea americana. En la producción virgen puede separarse el aceite por medios mecánicos del material triturado. La madurez del fruto, su cultivar y las decisiones de extracción influyen en el producto resultante.",
+          "sources": [
+            "avocadoExtraction",
+            "avocadoReview26"
+          ]
+        },
+        {
+          "title": "Una composición que admite variación",
+          "body": "Los intervalos orientativos de esta ficha sitúan el oleico entre 47–60 % y el palmítico entre 16–24 %. No son especificaciones de todos los aceites de aguacate. La literatura describe variabilidad por origen, madurez, estación y método de preparación; un análisis por lote es necesario para precisar valores reales.",
+          "sources": [
+            "skinOils",
+            "avocadoReview26"
+          ]
+        },
+        {
+          "title": "Diferencias entre virgen y refinado",
+          "body": "El aceite no refinado puede conservar colores y aromas ligados a la pulpa y sus pigmentos. El refinado modifica algunas de estas propiedades; ni el tono verde ni la ausencia de olor permiten por sí solos autenticar el aceite. Para comparar portadores, conviene registrar cómo se obtuvo y si fue refinado.",
+          "sources": [
+            "avocadoExtraction",
+            "avocadoReview26"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Lo que la investigación cutánea permite decir",
+        "body": "La revisión de 2022 reúne estudios clínicos de múltiples aceites vegetales, incluido aguacate. La respuesta cutánea depende de formulación, estado de la piel y diseño del estudio. Una composición rica en oleico o en pigmentos no demuestra que el producto cure heridas, repare dermatitis ni proporcione fotoprotección eficaz.",
+        "sources": [
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Precauciones más allá del color",
+        "body": "El almacenamiento y la materia prima influyen en la calidad del aceite de aguacate. No interpretes su aspecto verde como garantía de estabilidad ni lo uses en lugar de un fotoprotector. Cuando la piel esté alterada, consulta el uso de cosméticos con un profesional, especialmente si existen antecedentes de reacciones a estos productos.",
+        "sources": [
+          "avocadoReview26",
+          "skinOils"
+        ]
+      }
+    }
+  }
+}

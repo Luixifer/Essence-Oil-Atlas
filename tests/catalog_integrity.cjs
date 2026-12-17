@@ -385,14 +385,18 @@ for(const m of d.academyModules){assert.equal(m.questions.length,10);assert.ok(m
 for(const b of d.blendProfiles.slice(150))assert.ok(b.ids.length>=3&&b.ids.length<=4,'Advanced concept '+b.id);
 assert.equal(new Set(d.blendProfiles.map(b=>b.name)).size,200,'Distinct titles');
 // Editorial monographs: exact audited copy, field-specific citations and no new catalog entries.
-const editorial186=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/monographs-186.json'),'utf8'));
-assert.equal(editorial186.status,'integrated-editorial-draft');
-assert.equal(JSON.stringify(d.expandedMonographs),JSON.stringify(editorial186.profiles));
+const editorialBatches=fs.readdirSync(path.join(__dirname,'../editorial')).filter(n=>/^monographs-\d+\.json$/.test(n)).sort().map(n=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial',n),'utf8')));
+const expectedEditorial={};
+for(const batch of editorialBatches){
+ assert.equal(batch.status,'integrated-editorial-draft');
+ for(const [id,m] of Object.entries(batch.profiles)){assert.ok(!expectedEditorial[id],'Repeated profile '+id);expectedEditorial[id]=m;}
+ for(const [k,v] of Object.entries(batch.sources))assert.equal(JSON.stringify(d.sources[k]),JSON.stringify(v),k);
+}
+assert.equal(JSON.stringify(d.expandedMonographs),JSON.stringify(expectedEditorial));
 assert.equal(d.oils.length,150);assert.equal(d.carriers.length,30);
-assert.equal(Object.keys(d.expandedMonographs).length,12);
-assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,8);
-assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,4);
-for(const [k,v] of Object.entries(editorial186.sources))assert.equal(JSON.stringify(d.sources[k]),JSON.stringify(v),k);
+assert.equal(Object.keys(d.expandedMonographs).length,24);
+assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,16);
+assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,8);
 const editorialBodies=new Set();
 for(const o of all){
  const carrier=o.id.startsWith('carrier-'),m=d.monographFor(o);
@@ -415,6 +419,6 @@ for(const o of all){
  assert.ok(d.evidencePanel(o,carrier).includes('data-editorial-part="evidence"'));
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
-assert.equal(editorialBodies.size,60);
-console.log('PASS: 12 expanded monographs, 60 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
+assert.equal(editorialBodies.size,120);
+console.log('PASS: 24 expanded monographs, 120 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
