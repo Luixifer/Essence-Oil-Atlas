@@ -79,3 +79,9 @@ Doce esenciales existentes ampliados: ciprés mediterráneo, enebro común, pino
 
 ## 0.1.96 · Monografías editoriales ampliadas · undécima tanda
 Doce esenciales existentes ampliados: niaouli, cajeput, eucalipto radiata, limón, smithii, polybractea, dives, leucoxylon, maidenii y rojo, y melaleucas ericifolia y leucadendra. 3009 palabras nuevas, 60 apartados y 8 referencias nuevas. Se distinguen especies, muestras foliares y de frutos, quimiotipos ricos en cineol o metileugenol, perfiles de piperitona, medicamentos regulados frente a destilados, repelentes OLE/PMD frente al aceite de Corymbia, y límites de ensayos entomológicos, microbiológicos y químicos. Cobertura acumulada: 132/180 monografías ampliadas (102 esenciales y 30 portadores), 660 apartados y 33.599 palabras originales. Manifiesto `editorial/monographs-196.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
+
+## 0.1.97 · Monografías editoriales ampliadas · duodécima tanda
+
+Cantueso, hierbabuena, menta de campo, hisopo, ajedrea de montaña, ajedrea de jardín, tomillo cabezudo, tomillo aceitunero, orégano turco, tomillo blanco, serpol y tomillo marroquí: 3001 palabras originales nuevas, 60 apartados, 13 referencias nuevas. Se distinguen perfiles dependientes del lote, ensayos de laboratorio y precauciones específicas; no se atribuyen indicaciones clínicas sin evidencia.
+
+Cobertura acumulada: 144/180 monografías ampliadas (114 esenciales y 30 portadores), 720 apartados y 36.600 palabras originales. Manifiesto `editorial/monographs-197.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
