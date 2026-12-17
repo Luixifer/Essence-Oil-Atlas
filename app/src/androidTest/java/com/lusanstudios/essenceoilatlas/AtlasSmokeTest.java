@@ -61,7 +61,7 @@ public class AtlasSmokeTest {
       if("true".equals(last))return;
       SystemClock.sleep(200);
     }while(SystemClock.elapsedRealtime()<deadline);
-    fail("Condition did not pass: "+js+" (last: "+last+"; state: "+eval(scenario,"JSON.stringify({ready:document.readyState,url:location.href,marker:!!window.__qaReloadMarker,keys:Object.keys(localStorage),screen:typeof screen==='string'?screen:'unavailable'})")+")");
+    fail("Condition did not pass: "+js+" (last: "+last+"; state: "+eval(scenario,"JSON.stringify({ready:document.readyState,url:location.href,marker:!!window.__qaReloadMarker,keys:Object.keys(localStorage),image:document.querySelector('.detail-photo')?[document.querySelector('.detail-photo').naturalWidth,document.querySelector('.detail-photo').naturalHeight]:null,screen:typeof screen==='string'?screen:'unavailable'})")+")");
   }
 
   private static void action(ActivityScenario<MainActivity> scenario,String js) throws Exception {
@@ -89,7 +89,7 @@ public class AtlasSmokeTest {
     action(scenario,"document.querySelector('#homeSearch').value='lavanda verdadera';document.querySelector('#homeSearchForm button').click()");
     waitFor(scenario,"screen==='library' && !!document.querySelector('#results [data-oil=lavanda]')");
     action(scenario,"document.querySelector('#results [data-oil=lavanda]').click()");
-    waitFor(scenario,"screen==='detail' && document.querySelector('.detail-photo').complete && document.querySelector('.detail-photo').naturalWidth===508");
+    waitFor(scenario,"screen==='detail' && document.querySelector('.detail-photo').complete && document.querySelector('.detail-photo').naturalWidth===720 && document.querySelector('.detail-photo').naturalHeight===1080");
   }
 
   private static void nativeBack(ActivityScenario<MainActivity> scenario) {
@@ -125,7 +125,7 @@ public class AtlasSmokeTest {
       selectLavender(scenario);
       capture("02-ficha");
       action(scenario,"document.querySelector('.detail-hero [data-photo=lavanda]').click()");
-      waitFor(scenario,"document.querySelector('#photoViewer').open && document.querySelector('#photoViewer img').complete && document.querySelector('#photoViewer img').naturalWidth===508");
+      waitFor(scenario,"document.querySelector('#photoViewer').open && document.querySelector('#photoViewer img').complete && document.querySelector('#photoViewer img').naturalWidth===720 && document.querySelector('#photoViewer img').naturalHeight===1080");
       nativeBack(scenario);
       waitFor(scenario,"screen==='detail' && !document.querySelector('#photoViewer').open");
       nativeBack(scenario);
