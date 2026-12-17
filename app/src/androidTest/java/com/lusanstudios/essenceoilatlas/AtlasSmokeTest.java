@@ -1,10 +1,12 @@
 package com.lusanstudios.essenceoilatlas;
 
+import android.app.UiAutomation;
 import android.graphics.Bitmap;
 import android.os.Build;
 import android.os.SystemClock;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.webkit.WebView;
 import android.webkit.WebViewRenderProcess;
 
@@ -96,6 +98,53 @@ public class AtlasSmokeTest {
     scenario.onActivity(a->a.getOnBackPressedDispatcher().onBackPressed());
   }
 
+  private static boolean ownsWindowFocus(ActivityScenario<MainActivity> scenario) {
+    AtomicReference<Boolean> focused=new AtomicReference<>(false);
+    scenario.onActivity(a->focused.set(a.hasWindowFocus()));
+    return Boolean.TRUE.equals(focused.get());
+  }
+
+  private static void requireVisibleActivity(ActivityScenario<MainActivity> scenario) throws Exception {
+    UiAutomation ui=InstrumentationRegistry.getInstrumentation().getUiAutomation();
+    long deadline=SystemClock.elapsedRealtime()+20000;
+    String lastPackage="unknown";
+    boolean dismissedLauncher=false;
+    do{
+      if(ownsWindowFocus(scenario))return;
+      AccessibilityNodeInfo root=ui.getRootInActiveWindow();
+      if(root!=null){
+        lastPackage=String.valueOf(root.getPackageName());
+        // Only dismiss the known external Pixel Launcher ANR on the isolated emulator.
+        // Never dismiss an Atlas error dialog or any other system/user dialog.
+        if(!dismissedLauncher && ("ranchu".equals(Build.HARDWARE)||"goldfish".equals(Build.HARDWARE))
+            && "android".equals(lastPackage)){
+          boolean launcherAnr=false;
+          for(AccessibilityNodeInfo node:root.findAccessibilityNodeInfosByText("Pixel Launcher")){
+            String message=String.valueOf(node.getText());
+            if(message.contains("Pixel Launcher")&&(message.contains("isn't responding")||message.contains("isn’t responding"))){
+              launcherAnr=true;break;
+            }
+          }
+          if(launcherAnr){
+            for(AccessibilityNodeInfo node:root.findAccessibilityNodeInfosByText("Close app")){
+              if(!"Close app".equals(String.valueOf(node.getText())))continue;
+              for(AccessibilityNodeInfo candidate=node;candidate!=null;candidate=candidate.getParent()){
+                if(candidate.isClickable()&&candidate.performAction(AccessibilityNodeInfo.ACTION_CLICK)){
+                  dismissedLauncher=true;
+                  android.util.Log.w("AtlasSmoke","Dismissed external Pixel Launcher ANR before capture; Atlas stayed running.");
+                  break;
+                }
+              }
+              if(dismissedLauncher)break;
+            }
+          }
+        }
+      }
+      SystemClock.sleep(250);
+    }while(SystemClock.elapsedRealtime()<deadline);
+    fail("Atlas does not own the visible Android window; active package="+lastPackage);
+  }
+
   private static void capture(ActivityScenario<MainActivity> scenario,String name) throws Exception {
     CountDownLatch visualReady=new CountDownLatch(1);
     scenario.onActivity(a->{
@@ -111,8 +160,10 @@ public class AtlasSmokeTest {
     assertTrue("Visual state not ready for screenshot: "+name,visualReady.await(10,TimeUnit.SECONDS));
     InstrumentationRegistry.getInstrumentation().waitForIdleSync();
     SystemClock.sleep(750);
+    requireVisibleActivity(scenario);
     Bitmap bitmap=InstrumentationRegistry.getInstrumentation().getUiAutomation().takeScreenshot();
     assertNotNull("Screenshot was not available",bitmap);
+    assertTrue("Another Android window covered Atlas during capture",ownsWindowFocus(scenario));
     File dir=new File(InstrumentationRegistry.getInstrumentation().getTargetContext().getFilesDir(),"android-smoke");
     if(!dir.isDirectory())assertTrue(dir.mkdirs());
     try(FileOutputStream out=new FileOutputStream(new File(dir,name+".png"))){
