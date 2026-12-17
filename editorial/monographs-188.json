@@ -1,0 +1,587 @@
+{
+  "edition": "0.1.88",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Tercera ampliación de perfiles existentes: lectura botánica, composiciones y perfumería; portadores y métodos de extracción. Redacción original, fuentes por apartado; validación profesional pendiente. Sin modificaciones de mediciones ni imágenes.",
+  "sources": {
+    "ylangReview15": [
+      "Tan et al. (2015) · ylang-ylang, fracciones, fitoquímica y bioactividad",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4534619/"
+    ],
+    "patchouliReview18": [
+      "van Beek y Joulain (2018) · producción, composición y autenticidad del pachulí",
+      "https://doi.org/10.1002/ffj.3418"
+    ],
+    "vetiverRoots21": [
+      "Molecules (2021) · revisión de aceites esenciales de raíces, incluido vetiver",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8197530/"
+    ],
+    "roseExtraction22": [
+      "Molecules (2022) · métodos de extracción de volátiles de pétalos de rosa",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228154/"
+    ],
+    "rosePharmacology19": [
+      "Journal of Pharmacy and Pharmacology (2019) · preparados de rosa y estudios farmacológicos",
+      "https://doi.org/10.1111/jphp.13185"
+    ],
+    "neroliClinical14": [
+      "Choi et al. (2014) · ensayo breve de inhalación en mujeres posmenopáusicas",
+      "https://pubmed.ncbi.nlm.nih.gov/25024731/"
+    ],
+    "ylangInhalation04": [
+      "Hongratanaworakit y Buchbauer (2004) · estudio humano de inhalación de ylang-ylang",
+      "https://pubmed.ncbi.nlm.nih.gov/15303255/"
+    ],
+    "grapeSeedReview16": [
+      "Garavaglia et al. (2016) · composición de aceite de pepita de uva",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988453/"
+    ],
+    "sesameLignans15": [
+      "Wan et al. (2015) · lignanos y estabilidad oxidativa del sésamo",
+      "https://pubmed.ncbi.nlm.nih.gov/25472416/"
+    ],
+    "sesameRefining13": [
+      "Chen et al. (2013) · refinado del aceite de sésamo y estabilidad",
+      "https://doi.org/10.1111/ijfs.12074"
+    ],
+    "sesameAllergy": [
+      "FARE · alergia al sésamo y a productos derivados",
+      "https://www.foodallergy.org/living-food-allergy/food-allergy-essentials/common-allergens/sesame"
+    ],
+    "sheaGenome25": [
+      "Estudio (2025) · variabilidad genética de la grasa de karité y sus ácidos grasos",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11837308/"
+    ],
+    "sheaReview26": [
+      "JAOCS (2026) · composición, extracción y aplicaciones del karité",
+      "https://doi.org/10.1002/aocs.70065"
+    ],
+    "safflowerVarieties15": [
+      "Estudio (2015) · composición de dos cultivares de cártamo alto oleico",
+      "https://agris.fao.org/search/en/records/65df2d986eef00c2cea20f8b"
+    ]
+  },
+  "profiles": {
+    "geranio": {
+      "sections": [
+        {
+          "title": "La rosa evocada por una hoja",
+          "body": "El geranio aromático de esta ficha pertenece al género Pelargonium, no al género Rosa. En el comercio se destilan partes aéreas de pelargonios fragantes, por lo que su nombre botánico y la procedencia deben acompañar al nombre popular. La publicación seleccionada estudia específicamente hojas de P. graveolens cultivado en Túnez.",
+          "sources": [
+            "geraniumHsouna2012",
+            "perfumeOils"
+          ]
+        },
+        {
+          "title": "Un perfil de alcoholes y ésteres",
+          "body": "La hidrodestilación de las hojas tunecinas produjo un aceite en el que se identificaron 42 componentes por cromatografía. La selección de esta ficha incluye citronelol (27,53 %), geraniol (25,85 %), formiato de citronelilo (8,75 %) y linalool. Son cifras de aquella muestra y no representan todos los pelargonios aromáticos ni todos sus órganos.",
+          "sources": [
+            "geraniumHsouna2012"
+          ]
+        },
+        {
+          "title": "Comparar flores sin confundir su identidad",
+          "body": "El citronelol y el geraniol también aparecen en materiales de rosa. Esa coincidencia ayuda a comprender por qué el geranio se describe como floral, pero la faceta verde y la proporción de ésteres aportan un carácter distinto. La comparación con rosa de Damasco y palmarosa permite estudiar semejanzas sensoriales sin declarar equivalencia botánica.",
+          "sources": [
+            "geraniumHsouna2012",
+            "roseStudy",
+            "cymboDangol2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué se observó en el laboratorio",
+        "body": "El estudio tunecino evaluó el aceite frente a microorganismos en condiciones experimentales, además de investigar extractos de hojas obtenidos por otros procedimientos. Los resultados de estos extractos no se atribuyen al destilado. Una concentración que inhibe un cultivo microbiano no establece un método para tratar infecciones o conservar cosméticos en casa.",
+        "sources": [
+          "geraniumHsouna2012"
+        ]
+      },
+      "caution": {
+        "title": "La fragancia también puede sensibilizar",
+        "body": "El perfil de esta muestra incluye moléculas de fragancia que pueden intervenir en reacciones de contacto; por ejemplo, el linalool forma productos de oxidación sensibilizantes. La tolerancia a un perfume con geranio no garantiza la del aceite concentrado. Evita la aplicación directa, verifica el producto final y registra la apertura del frasco.",
+        "sources": [
+          "fragranceAllergy",
+          "geraniumHsouna2012",
+          "general"
+        ]
+      }
+    },
+    "palmarosa": {
+      "sections": [
+        {
+          "title": "Una gramínea con perfume floral",
+          "body": "La palmarosa pertenece a las gramíneas aromáticas del género Cymbopogon, al que también pertenecen diversas hierbas limón y citronelas. Pese a su olor floral no procede de pétalos de rosa. Esta distinción entre parentesco botánico y familia olfativa permite comprender por qué el atlas organiza ambas clasificaciones de forma independiente.",
+          "sources": [
+            "cymboDangol2023",
+            "perfumeOils"
+          ]
+        },
+        {
+          "title": "Hojas de una procedencia concreta",
+          "body": "El perfil de la ficha corresponde a hojas de plantas cultivadas en Sunsari, Nepal, que fueron hidrodestiladas. El geraniol (76,6 %) y el acetato de geranilo (15,2 %) destacan en esa muestra. El mismo estudio exploró raíces y otros Cymbopogon, pero esas comparaciones no convierten sus perfiles en un único aceite de palmarosa.",
+          "sources": [
+            "cymboDangol2023"
+          ]
+        },
+        {
+          "title": "La faceta de rosa en una hierba",
+          "body": "El predominio del geraniol puede contribuir a la impresión floral semejante a la rosa que caracteriza a este aceite. La presencia de otros materiales aromáticos modifica el conjunto y permite distinguirlo de un aceite de rosa o de geranio. En perfumería, la semejanza de una nota no implica que dos materias primas sean sustitutos idénticos.",
+          "sources": [
+            "cymboDangol2023",
+            "roseStudy",
+            "geraniumHsouna2012"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Resultados químicos y bioactividad",
+        "body": "Los investigadores de Nepal analizaron las composiciones de diferentes aceites y evaluaron en laboratorio la acción antimicrobiana de componentes seleccionados. Se trata de información experimental sobre sustancias y muestras específicas, no de ensayos de palmarosa aplicada como tratamiento en personas. No permite atribuirle una eficacia antimicótica, antibacteriana o regeneradora en condiciones domésticas.",
+        "sources": [
+          "cymboDangol2023"
+        ]
+      },
+      "caution": {
+        "title": "Geraniol y etiquetado de fragancias",
+        "body": "Debido a su contenido documentado de geraniol, conviene identificar el aceite como materia prima de fragancia concentrada y comprobar los alérgenos declarados en la formulación final. Un olor floral delicado no significa baja concentración de alérgenos. Evita confundir el destilado con un perfume ya preparado para contacto con la piel.",
+        "sources": [
+          "cymboDangol2023",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "neroli": {
+      "sections": [
+        {
+          "title": "El perfume de la flor de azahar",
+          "body": "El neroli es el aceite esencial de las flores del naranjo amargo. No es el aceite de naranja amarga obtenido de la cáscara ni el petitgrain de hojas y ramillas; los tres pueden proceder del mismo árbol. El agua de azahar de la destilación y los extractos florales son materiales diferentes.",
+          "sources": [
+            "sourOrangeSarrou2013",
+            "citrusSafetyReview"
+          ]
+        },
+        {
+          "title": "Una flor analizada en Grecia",
+          "body": "Las cifras del atlas proceden de flores frescas recogidas en Tesalónica en 2011 e hidrodestiladas. Se registran áreas cromatográficas medias de tres análisis: linalool (29,14 %), beta-pineno (19,08 %) y limoneno (12,04 %), además de otros componentes. El estudio permite comparar distintos órganos bajo un mismo contexto de cultivo, no certificar un producto comercial.",
+          "sources": [
+            "sourOrangeSarrou2013"
+          ]
+        },
+        {
+          "title": "Entre pétalos y cítricos",
+          "body": "Esta materia prima reúne una faceta floral con matices cítricos y verdes. A diferencia del perfil de cáscara rico en limoneno descrito por el estudio griego, el destilado floral incorpora una proporción relevante de otros volátiles. En la lectura de un perfume puede ayudar a reconocer el carácter de azahar frente al olor de la fruta.",
+          "sources": [
+            "sourOrangeSarrou2013",
+            "perfumeOils"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un ensayo breve en personas",
+        "body": "Un ensayo publicado en 2014 asignó aleatoriamente a 63 mujeres posmenopáusicas sanas a grupos de inhalación de neroli o control durante cinco días. Se observaron diferencias en algunos resultados físicos y cuestionarios. Es una investigación limitada a esa población y duración; no establece un tratamiento de hipertensión, trastornos hormonales ni síntomas de menopausia.",
+        "sources": [
+          "neroliClinical14"
+        ]
+      },
+      "caution": {
+        "title": "Distinguir extracción y riesgo",
+        "body": "La revisión de seguridad cítrica diferencia los aceites destilados, como neroli, de determinados aceites expresados de cáscara que pueden contener furocumarinas fototóxicas. Esa diferencia no garantiza tolerancia: el linalool del neroli puede oxidarse y sensibilizar. Comprueba órgano, extracción e ingredientes de mezclas, y evita aplicar el aceite puro.",
+        "sources": [
+          "citrusSafetyReview",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "petitgrain": {
+      "sections": [
+        {
+          "title": "El aspecto verde del naranjo amargo",
+          "body": "El petitgrain bigarade se obtiene de las hojas y pequeñas ramas del naranjo amargo, mientras que las flores proporcionan neroli. El nombre comercial petitgrain también puede aplicarse a aceites de otros cítricos; en un inventario conviene conservar la especie y la parte vegetal para que el nombre no oculte esa diferencia.",
+          "sources": [
+            "sourOrangeSarrou2013",
+            "citrusReview"
+          ]
+        },
+        {
+          "title": "Cuando las hojas tienen distinta edad",
+          "body": "El análisis registrado representa hojas maduras frescas de árboles cultivados en Tesalónica, no una partida comercial de hojas y ramillas. En la muestra se midieron linalool (36,03 %), acetato de linalilo (23 %) y alfa-terpineol (12,89 %). La comparación con hojas jóvenes del mismo estudio documenta variación incluso dentro de un órgano.",
+          "sources": [
+            "sourOrangeSarrou2013"
+          ]
+        },
+        {
+          "title": "Un puente entre dos familias olfativas",
+          "body": "El perfil verde y cítrico del petitgrain, con una faceta de alcoholes y ésteres terpénicos, contrasta con la primacía del limoneno en la muestra de cáscara. Frente al neroli, representa otra parte del árbol y otro equilibrio de olor. Estas diferencias explican su interés para estudiar acordes florales y herbales.",
+          "sources": [
+            "sourOrangeSarrou2013",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un resultado antioxidante de laboratorio",
+        "body": "Los autores del estudio griego compararon la actividad en una prueba química de captación de radicales, denominada DPPH, y observaron diferencias entre los órganos. No se midió protección de la piel de personas ni prevención de enfermedades. El resultado depende del método y no permite clasificar los aceites por beneficios sanitarios.",
+        "sources": [
+          "sourOrangeSarrou2013"
+        ]
+      },
+      "caution": {
+        "title": "Conservar una identidad completa",
+        "body": "El petitgrain destilado no presenta el mismo perfil de fototoxicidad que ciertos aceites de cáscara expresados, según la revisión de seguridad cítrica. No por ello resulta apropiado para cualquier uso cutáneo: contiene compuestos de fragancia que pueden oxidarse. Verifica si el envase contiene un destilado puro o una mezcla de ingredientes.",
+        "sources": [
+          "citrusSafetyReview",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "rosa-damasco": {
+      "sections": [
+        {
+          "title": "Del pétalo a distintos materiales",
+          "body": "La rosa de Damasco se cultiva para producir materiales aromáticos de sus flores. La presente ficha corresponde al aceite esencial destilado. El absoluto procede de otro proceso de extracción y el agua de rosas recoge una fracción acuosa diferente. Que todos huelan a rosa no significa que contengan las mismas sustancias.",
+          "sources": [
+            "roseExtraction22",
+            "rosePharmacology19"
+          ]
+        },
+        {
+          "title": "La autenticidad exige algo más que olor",
+          "body": "El estudio de aceites industriales de rosas cultivadas en China comparó perfiles de R. damascena y otros tipos de rosa. Se identificaron diferencias de composición, incluidas las proporciones y formas moleculares del citronelol. La ficha recoge citronelol, nerol y geraniol cualitativamente; no establece valores para certificar una rosa de procedencia específica.",
+          "sources": [
+            "roseStudy"
+          ]
+        },
+        {
+          "title": "Una faceta floral con numerosas capas",
+          "body": "En la percepción del aceite de rosa no participan solo sus compuestos mayoritarios. El perfil cambia con la materia prima y la obtención; por ejemplo, el alcohol feniletílico tiene una distribución diferente en destilados y absolutos. Comparar el acorde floral de rosa, pelargonio y palmarosa permite distinguir matices sin sustituir el análisis de autenticidad.",
+          "sources": [
+            "roseStudy",
+            "rosePharmacology19",
+            "roseExtraction22"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Preparados y estudios no equivalentes",
+        "body": "La literatura farmacológica revisa pétalos, extractos y aceites en investigaciones experimentales y en algunos estudios humanos. Estos preparados no tienen la misma composición. Un efecto observado en un extracto hidroalcohólico u otro material no prueba la eficacia del aceite esencial de esta ficha ni justifica una indicación sobre salud mental o dolor.",
+        "sources": [
+          "rosePharmacology19"
+        ]
+      },
+      "caution": {
+        "title": "Un producto valioso también exige control",
+        "body": "El precio, origen declarado y aroma agradable no acreditan pureza ni seguridad. El análisis de rosa muestra la utilidad de comparar perfiles químicos; además, los ingredientes de fragancia pueden causar alergia de contacto. Prefiere productos con identidad y documentación claras, respeta las indicaciones del fabricante y no apliques el destilado concentrado.",
+        "sources": [
+          "roseStudy",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "ylang-ylang": {
+      "sections": [
+        {
+          "title": "Flores fragantes y destilación fraccionada",
+          "body": "El aceite de ylang-ylang se obtiene de flores de Cananga odorata. Tradicionalmente se recogen fracciones según el avance de una destilación prolongada: extra, primera, segunda y tercera. Estas denominaciones describen materiales con composiciones y caracteres olfativos diferentes; no son una escala simple de inocuidad o capacidad terapéutica.",
+          "sources": [
+            "ylangReview15"
+          ]
+        },
+        {
+          "title": "La fracción modifica el carácter",
+          "body": "Las fracciones iniciales suelen ser más ricas en algunos componentes de olor floral, como linalool y acetato de bencilo; las posteriores incorporan mayor proporción de ciertos sesquiterpenos. La ficha identifica los dos primeros cualitativamente. Antes de comparar dos muestras, conviene conocer si se trata de una fracción seleccionada o un destilado completo.",
+          "sources": [
+            "ylangReview15"
+          ]
+        },
+        {
+          "title": "Una flor de presencia intensa",
+          "body": "El ylang-ylang tiene una faceta floral dulce característica de muchas composiciones perfumísticas. Su curva de evaporación y su impresión olfativa dependen de la fracción, por lo que no basta el nombre del aceite para elegir su papel en un acorde. La preferencia por una fracción refleja el propósito sensorial de la composición.",
+          "sources": [
+            "ylangReview15",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Cambios fisiológicos no son tratamiento",
+        "body": "Un estudio publicado en 2004 investigó la respuesta de personas a la inhalación del aceite y registró parámetros fisiológicos y valoraciones subjetivas. Distintos resultados no necesariamente evolucionaron en la misma dirección. Esto no demuestra eficacia sostenida para la ansiedad, depresión o hipertensión ni permite extrapolar a todas las fracciones comerciales.",
+        "sources": [
+          "ylangInhalation04",
+          "ylangReview15"
+        ]
+      },
+      "caution": {
+        "title": "Fragancia pronunciada y sensibilización",
+        "body": "El aceite contiene diversas moléculas de fragancia, algunas con potencial sensibilizante. Conocer la fracción puede ayudar a interpretar su composición, pero ninguna denominación comercial elimina el riesgo de reacción. No confundas el aceite esencial con una fragancia cosmética ya formulada, evita el contacto directo y suspende la exposición si causa molestias.",
+        "sources": [
+          "ylangReview15",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "pachuli": {
+      "sections": [
+        {
+          "title": "De la hoja al fondo amaderado",
+          "body": "Aunque su olor se asocia a maderas y tierra húmeda, el pachulí de esta ficha se destila de hojas de Pogostemon cablin, una planta de la familia de las labiadas. La preparación de la materia vegetal, incluido el secado y en algunos procesos la fermentación moderada, afecta a la recuperación del aceite durante la destilación.",
+          "sources": [
+            "patchouliReview18"
+          ]
+        },
+        {
+          "title": "Moléculas características, no certificado",
+          "body": "Entre los componentes identificados destacan el patchoulol, alcohol sesquiterpénico, y el alfa-guaieno, hidrocarburo sesquiterpénico. La revisión especializada documenta una composición bastante más compleja. La selección cualitativa de la ficha no contiene porcentajes ni constituye una prueba de autenticidad; la especie, método de obtención y análisis del lote siguen siendo importantes.",
+          "sources": [
+            "patchouliReview18"
+          ]
+        },
+        {
+          "title": "Persistencia sensorial y contraste",
+          "body": "Su carácter terroso y amaderado permite construir un contraste con aceites cítricos o con florales intensos. La persistencia en un acorde depende de las moléculas menos volátiles y de su interacción con otros ingredientes, no únicamente de la presencia de patchoulol. Una materia prima oscura tampoco tiene necesariamente mejor calidad o mayor antigüedad.",
+          "sources": [
+            "patchouliReview18",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "De la industria de fragancias a la investigación",
+        "body": "La bibliografía sobre pachulí incluye usos industriales, análisis sensoriales y estudios experimentales. El hecho de que una molécula pueda presentar una actividad en laboratorio no establece que el aceite comercial tenga una utilidad médica equivalente. La familiaridad del aroma en cosméticos no es evidencia de que trate lesiones cutáneas o infecciones.",
+        "sources": [
+          "patchouliReview18",
+          "aroma"
+        ]
+      },
+      "caution": {
+        "title": "Importa la autenticidad y el destino del producto",
+        "body": "La revisión de pachulí trata la adulteración y la sensibilización por contacto. Las características olfativas y el color del frasco no bastan para identificar sustancias añadidas. Al utilizar una materia prima de perfumería, conserva el etiquetado y respeta las limitaciones de la formulación; no apliques el aceite esencial concentrado directamente.",
+        "sources": [
+          "patchouliReview18",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "vetiver": {
+      "sections": [
+        {
+          "title": "Una gramínea cuyo aroma está en la raíz",
+          "body": "El vetiver pertenece a las gramíneas, pero el destilado se obtiene de sus raíces, a diferencia de los aceites aéreos de otras especies aromáticas. La producción y la composición pueden variar por el material cultivado, el lugar donde crece y las decisiones de extracción. El perfil no corresponde a una infusión de las raíces.",
+          "sources": [
+            "vetiverRoots21"
+          ]
+        },
+        {
+          "title": "Un perfil rico en sesquiterpenoides",
+          "body": "La revisión de aceites de raíces compara vetiveres procedentes de diversos países y materiales cultivados. Se identificaron numerosas sustancias, entre ellas khusimol y alfa-vetivona, junto con beta-vetivona en otras series de muestras. El atlas recoge esos nombres de forma cualitativa, sin inferir intervalos de composición a partir de aceites de procedencias distintas.",
+          "sources": [
+            "vetiverRoots21"
+          ]
+        },
+        {
+          "title": "Un fondo terroso de origen vegetal",
+          "body": "El vetiver puede aportar notas evocadoras de tierra, madera y humo sin proceder de madera quemada. En perfumería sus compuestos menos volátiles contribuyen a una impresión de fondo. Compararlo con pachulí resulta ilustrativo: ambas materias pueden ser persistentes y terrosas, aunque nacen de órganos diferentes y presentan composiciones moleculares distintas.",
+          "sources": [
+            "vetiverRoots21",
+            "patchouliReview18",
+            "perfumeOils"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué han evaluado las publicaciones",
+        "body": "La revisión de aceites de raíces reúne análisis de composición y experimentos biológicos, incluidos estudios de actividad antimicrobiana. Tales resultados informan de posibles líneas de investigación, no de un beneficio confirmado al inhalar el destilado. El uso del vetiver en perfumería no demuestra por sí mismo una acción sobre el sueño o la concentración.",
+        "sources": [
+          "vetiverRoots21",
+          "aroma"
+        ]
+      },
+      "caution": {
+        "title": "No confundir fondo olfativo con ausencia de riesgo",
+        "body": "El carácter persistente y terroso no indica una concentración segura ni una tolerancia garantizada. Como otros destilados de composición compleja, el vetiver puede comportarse de manera distinta según el material y su grado de conservación. No sustituyas por él tratamientos, no lo ingieras ni lo apliques concentrado sobre la piel.",
+        "sources": [
+          "vetiverRoots21",
+          "general"
+        ]
+      }
+    },
+    "carrier-uva": {
+      "sections": [
+        {
+          "title": "Aprovechar la semilla de la uva",
+          "body": "El aceite de pepita de uva se obtiene de las semillas recuperadas del fruto, incluidas las de subproductos de la industria vitivinícola. Es una grasa vegetal no volátil, no un extracto aromático de la pulpa ni un aceite esencial. El método de recuperación y la clarificación modifican la fracción de compuestos menores.",
+          "sources": [
+            "grapeSeedReview16"
+          ]
+        },
+        {
+          "title": "La fracción grasa frente a los polifenoles",
+          "body": "La referencia histórica del Codex registra 58–78 % de linoleico y 12–28 % de oleico para este tipo de aceite. La literatura también describe compuestos fenólicos, pero su solubilidad en el aceite clarificado es limitada. Un extracto concentrado de semilla de uva no tiene la misma composición que el aceite filtrado.",
+          "sources": [
+            "codexHistorical",
+            "grapeSeedReview16"
+          ]
+        },
+        {
+          "title": "Un portador de tacto y olor variables",
+          "body": "Su alto contenido de ácidos grasos poliinsaturados es útil al comparar bases vegetales. Sin embargo, la sensación sobre la piel depende de otros factores, como el refinado y la formulación. Conserva información sobre la extracción y el grado de filtrado; el aceite turbio y el clarificado pueden diferir en sustancias minoritarias.",
+          "sources": [
+            "grapeSeedReview16",
+            "plantLipids"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "El alcance de los estudios",
+        "body": "Las revisiones del aceite de pepita de uva reúnen datos sobre su fracción grasa y compuestos minoritarios, además de trabajos sobre propiedades biológicas. No deben confundirse con ensayos de extractos de semillas ricos en polifenoles. Tampoco una descripción antioxidante experimental demuestra un efecto clínico antienvejecimiento de un cosmético.",
+        "sources": [
+          "grapeSeedReview16"
+        ]
+      },
+      "caution": {
+        "title": "La estabilidad no depende del aroma",
+        "body": "Una fracción abundante de linoleico es susceptible a oxidación, que puede acelerarse por luz, calor y oxígeno. Guarda el producto cerrado de acuerdo con su etiqueta y evita utilizarlo si se deteriora. Un aceite sin olor rancio evidente no está necesariamente libre de oxidación; la documentación del lote sigue siendo importante.",
+        "sources": [
+          "lipidOxidation",
+          "grapeSeedReview16"
+        ]
+      }
+    },
+    "carrier-sesamo": {
+      "sections": [
+        {
+          "title": "Del grano a distintos aceites",
+          "body": "El sésamo es un aceite vegetal de las semillas de Sesamum indicum. Pueden prensarse materias primas crudas o tostadas y obtenerse productos con distintos grados de refinado. El carácter tostado de algunos aceites corresponde al proceso de preparación y no convierte la grasa en una materia prima aromática destilada.",
+          "sources": [
+            "sesameRefining13",
+            "sesameLignans15"
+          ]
+        },
+        {
+          "title": "Ácidos grasos y lignanos",
+          "body": "La ficha utiliza como referencia histórica 35,9–42,3 % de oleico y 41,5–47,9 % de linoleico. Además de los triglicéridos, el aceite de sésamo contiene compuestos como sesamina y sesamolina. El refinado puede alterar su contenido, de modo que no todos los aceites de sésamo presentan la misma estabilidad oxidativa.",
+          "sources": [
+            "codexHistorical",
+            "sesameLignans15",
+            "sesameRefining13"
+          ]
+        },
+        {
+          "title": "Interpretar un aceite de olor propio",
+          "body": "Un aceite prensado de semilla tostada puede aportar una nota sensorial marcada, mientras que un producto refinado puede tener características distintas. Por ello, identifica el proceso y los ingredientes cuando compares aceites para cosmética. Un color intenso o una fragancia a semilla tostada no son pruebas de frescura ni de pureza.",
+          "sources": [
+            "sesameRefining13",
+            "sesameLignans15"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Estabilidad de la grasa frente a efecto clínico",
+        "body": "Se ha investigado cómo los lignanos influyen en la estabilidad química del aceite durante el almacenamiento. Los índices de oxidación de una grasa no son mediciones de salud de una persona. La presencia de moléculas antioxidantes tampoco demuestra que aplicar el aceite evite enfermedades cutáneas ni que proporcione protección frente a la radiación solar.",
+        "sources": [
+          "sesameRefining13",
+          "sesameLignans15"
+        ]
+      },
+      "caution": {
+        "title": "La alergia al sésamo es importante",
+        "body": "El sésamo puede provocar reacciones alérgicas graves y sus derivados incluyen el aceite. Si existe alergia conocida, no des por supuesto que un producto cosmético que lo contenga sea seguro por estar refinado; consulta con el profesional que controla la alergia y comprueba la lista de ingredientes. No pruebes el aceite para comprobar tolerancia.",
+        "sources": [
+          "sesameAllergy"
+        ]
+      }
+    },
+    "carrier-cartamo": {
+      "sections": [
+        {
+          "title": "Una semilla de dos perfiles comerciales",
+          "body": "El cártamo pertenece a la familia de las compuestas y proporciona aceite a partir de las semillas. Existen variedades convencionales ricas en ácido linoleico y variedades seleccionadas por su mayor contenido de oleico. Que dos productos compartan el nombre científico Carthamus tinctorius no permite atribuirles la misma composición de ácidos grasos.",
+          "sources": [
+            "codexHistorical",
+            "safflowerVarieties15"
+          ]
+        },
+        {
+          "title": "Intervalos que describen el convencional",
+          "body": "Los datos históricos del Codex de esta ficha corresponden a cártamo convencional: linoleico 67,8–83,2 % y oleico 8,4–21,3 %. Como contraste, un estudio de dos cultivares alto oleico documentó valores cercanos al 78 % de oleico. Los datos no deben promediarse para obtener una composición universal del cártamo.",
+          "sources": [
+            "codexHistorical",
+            "safflowerVarieties15"
+          ]
+        },
+        {
+          "title": "Comparación consciente de portadores",
+          "body": "En el atlas, el cártamo convencional permite estudiar perfiles con predominio de linoleico junto a girasol y pepita de uva. El alto oleico presenta un equilibrio de insaturaciones distinto. Registra categoría, extracción y formulación, pues un mismo nombre de ingrediente no identifica con precisión su comportamiento físico ni su estabilidad.",
+          "sources": [
+            "codexHistorical",
+            "plantLipids",
+            "safflowerVarieties15"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Evidencia de formulaciones cutáneas",
+        "body": "Las revisiones de estudios sobre aceites vegetales describen aplicaciones sobre piel intacta y piel con alteraciones. El perfil de linoleico puede ser relevante para interpretar la barrera cutánea, pero no garantiza el beneficio de una aplicación de cártamo. Los resultados dependen del preparado, la población y el estado de la piel.",
+        "sources": [
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "No todos los cártamos se conservan igual",
+        "body": "Las grasas con diferente proporción de oleico y linoleico no presentan necesariamente la misma resistencia a la oxidación. La categoría alto oleico no garantiza ausencia de deterioro. Respeta las condiciones de conservación y caducidad indicadas, evita productos de origen incierto y consulta el uso cosmético si tienes piel inflamada o antecedentes de reacción.",
+        "sources": [
+          "lipidOxidation",
+          "skinOils",
+          "codexHistorical"
+        ]
+      }
+    },
+    "carrier-karite": {
+      "sections": [
+        {
+          "title": "Una manteca de las semillas del árbol",
+          "body": "El karité se obtiene de las semillas de Vitellaria paradoxa, un árbol de África. Sus grasas se recuperan mediante procesos tradicionales o industriales. A temperatura ambiente suele ser semisólido o sólido, lo que lo distingue funcionalmente de portadores líquidos como pepita de uva; no se trata de un aceite esencial.",
+          "sources": [
+            "sheaReview26"
+          ]
+        },
+        {
+          "title": "El papel de esteárico y oleico",
+          "body": "La referencia del atlas describe intervalos de 40–60 % de oleico y 30–45 % de esteárico. La composición en triacilglicéridos contribuye al comportamiento frente a cambios de temperatura. Se ha estudiado la variación de ácidos grasos entre árboles; estos valores orientativos no constituyen una medición de cualquier manteca comercial.",
+          "sources": [
+            "skinOils",
+            "sheaGenome25",
+            "sheaReview26"
+          ]
+        },
+        {
+          "title": "Entera, refinada o fraccionada",
+          "body": "El refinado modifica características sensoriales y sustancias minoritarias, como las de la fracción insaponificable. El fraccionamiento puede separar fracciones de distinta consistencia, de modo que una fracción líquida de karité no equivale a la manteca entera. Anota el tipo de producto, en especial al comparar texturas en cosmética.",
+          "sources": [
+            "sheaReview26"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Emoliencia no significa curación",
+        "body": "El karité figura entre las grasas investigadas para aplicaciones cutáneas. Su consistencia y composición pueden ser relevantes para el comportamiento de productos cosméticos empleados sobre la piel. Sin embargo, los estudios dependen de las formulaciones y condiciones evaluadas: no establecen que la manteca sin formular trate eccema, cicatrices o heridas.",
+        "sources": [
+          "skinOils",
+          "sheaReview26"
+        ]
+      },
+      "caution": {
+        "title": "Control de calidad y tolerancia",
+        "body": "Los cambios de textura con la temperatura no demuestran por sí mismos deterioro ni adulteración. Mantén el envase cerrado y verifica olor, etiquetado, fechas y composición del producto. Evita aplicar un producto de procedencia incierta sobre piel lesionada y no uses la manteca como sustituto de un fotoprotector o tratamiento dermatológico.",
+        "sources": [
+          "sheaReview26",
+          "skinOils"
+        ]
+      }
+    }
+  }
+}
