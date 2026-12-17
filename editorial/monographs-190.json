@@ -71,6 +71,30 @@
     "oecdRapeseed": [
       "OCDE (2011) · composición de semillas y aceites de colza",
       "https://one.oecd.org/document/env/jm/mono%282011%2955/en/pdf"
+    ],
+    "iarcMethyleugenol23": [
+      "IARC (2023) · reevaluación del peligro carcinogénico del metileugenol",
+      "https://monographs.iarc.who.int/news-events/iarc-monographs-evaluation-of-the-carcinogenicity-of-aspartame-methyleugenol-and-isoeugenol/"
+    ],
+    "emaMarjoramFinal16": [
+      "EMA (2016) · monografía final de la hierba de mejorana",
+      "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-origanum-majorana-l-herba_en.pdf"
+    ],
+    "emaSageLeaf17": [
+      "EMA (2017) · monografía de la hoja de salvia común, revisión 1",
+      "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-salvia-officinalis-l-folium-revision-1_en.pdf"
+    ],
+    "spanishSageTrial11": [
+      "Kennedy et al. (2011) · ensayo cruzado del aceite de salvia española en 36 adultos sanos",
+      "https://pubmed.ncbi.nlm.nih.gov/20937617/"
+    ],
+    "emaCinnamonFinal11": [
+      "EMA (2011) · monografía del aceite esencial de corteza de Cinnamomum verum",
+      "https://www.ema.europa.eu/en/documents/herbal-monograph/community-herbal-monograph-cinnamomum-verum-js-presl-corticis-aetheroleum_en.pdf"
+    ],
+    "emaCinnamonAssessment11": [
+      "EMA (2011) · informe de evaluación de corteza y aceite esencial de canela",
+      "https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-cinnamomum-verum-j-s-presl-cortex-and-corticis-aetheroleum_en.pdf"
     ]
   },
   "profiles": {
@@ -85,8 +109,8 @@
           ]
         },
         {
-          "title": "Hojas frente a flores y tallos",
-          "body": "El estudio que respalda la composición cualitativa del atlas comparó aceites de distintos órganos. En su muestra de hojas destacaron el estragol y el limoneno; las flores y tallos ofrecieron un reparto diferente. En la bibliografía también existen albahacas ricas en linalool. Conviene identificar el órgano y el perfil real del lote.",
+          "title": "Hojas, flores y tallos: tres perfiles de una misma especie",
+          "body": "Un análisis comparativo publicado en 2008 encontró estragol en el 58,26 % del aceite de flores, el 52,60 % del de hojas y el 15,91 % del de tallos. En esa misma serie el limoneno también fue menos abundante en los tallos. Estas cifras corresponden a los órganos de la muestra estudiada, no a todas las variedades de albahaca; otras investigaciones describen materiales ricos en linalool. Identificar especie, órgano y lote es esencial.",
           "sources": [
             "basilLeaves",
             "ocimumReview"
@@ -110,10 +134,11 @@
         ]
       },
       "caution": {
-        "title": "Estragol: una precaución específica",
-        "body": "La EMA evalúa el estragol por sus posibles riesgos genotóxicos y carcinogénicos, descritos principalmente mediante estudios experimentales. La evaluación depende de la exposición y no equivale a afirmar que cualquier contacto produzca cáncer. No ingieras este aceite ni traslades la tolerancia culinaria de la hoja a su destilado concentrado.",
+        "title": "Estragol: distinguir peligro y exposición",
+        "body": "La evaluación de la EMA considera que el estragol presenta evidencia de carcinogenicidad genotóxica en estudios animales y recomienda minimizar la exposición en medicamentos herbales. Distingue la exposición oral y cutánea, y reconoce incertidumbre en la extrapolación toxicológica. Esto no significa que cualquier contacto con albahaca cause cáncer ni que un valor cromatográfico defina una cantidad segura de destilado. No ingieras el concentrado ni utilices la tolerancia culinaria como garantía de seguridad.",
         "sources": [
           "emaEstragole",
+          "basilLeaves",
           "general"
         ]
       }
@@ -146,17 +171,18 @@
         }
       ],
       "evidence": {
-        "title": "Tradición y estudios en personas",
-        "body": "Una revisión sistemática de 2017 reunió investigaciones humanas con distintos preparados de tulsi. La heterogeneidad de los productos y diseños limita las conclusiones aplicables a cada uno. Los resultados de preparados de planta administrados por otras vías no establecen que el destilado aromático sea un tratamiento para el estrés o la diabetes.",
+        "title": "Veinticuatro estudios humanos, pero no de inhalación del aceite",
+        "body": "La revisión de 2017 seleccionó 24 estudios de ingestión de preparados de tulsi y excluyó los de aplicación tópica. Solo siete superaban el criterio de alta calidad de la revisión. Los autores señalaron resultados favorables publicados, pero también limitaciones metodológicas y la posible ausencia de estudios con resultados negativos. Estos datos no establecen que el aceite esencial difundido en el ambiente controle el estrés o la glucosa. Los productos y las vías no son equivalentes.",
         "sources": [
           "tulsiReview17"
         ]
       },
       "caution": {
-        "title": "No confundir eugenol con metileugenol",
-        "body": "El eugenol es relevante en la valoración de alergias de contacto; el metileugenol cuenta además con una evaluación toxicológica específica de la EMA. La preocupación por este último se relaciona con resultados genotóxicos y carcinogénicos experimentales. Sin conocer el lote y la exposición no puede determinarse su seguridad; evita ingerir el destilado.",
+        "title": "Metileugenol y eugenol: peligros distintos",
+        "body": "Mientras que el eugenol es relevante para las alergias de contacto, el metileugenol tiene una evaluación de peligro carcinogénico propia. En 2023 la IARC lo clasificó en el grupo 2A por la evidencia animal y mecanística, con evidencia insuficiente respecto al cáncer en humanos. Esa clasificación identifica un peligro y no cuantifica el riesgo de un frasco concreto. La composición íntegra y la exposición importan; evita ingerir el aceite esencial.",
         "sources": [
           "emaMethyleugenol",
+          "iarcMethyleugenol23",
           "fragranceAllergy",
           "general"
         ]
@@ -173,8 +199,8 @@
           ]
         },
         {
-          "title": "Una muestra rica en alcoholes terpénicos",
-          "body": "El atlas documenta una muestra hidrodestilada de mejorana cultivada en Hungría, analizada por cromatografía. Entre sus componentes destacados estaban el hidrato de sabineno trans y el terpinen-4-ol. Los datos del extracto con disolvente del mismo estudio no pertenecen a ese destilado. Cada preparación recupera una fracción diferente de la planta.",
+          "title": "La hidrodestilación frente al extracto",
+          "body": "En el trabajo de 2022, el aceite de mejorana contenía alrededor de un 25 % de hidrato de sabineno trans y una proporción similar de terpinen-4-ol. Los autores analizaron además extractos y moléculas por separado, con perfiles y resultados diferentes. Los valores identifican aquel destilado de mejorana y no una especificación de toda la especie. No atribuyas a un aceite un compuesto o resultado que pertenezca a otra preparación del estudio.",
           "sources": [
             "marjoramGhazal2022"
           ]
@@ -189,17 +215,18 @@
         }
       ],
       "evidence": {
-        "title": "La monografía europea se refiere a preparados específicos",
-        "body": "La EMA evalúa la hierba de mejorana y determinados preparados medicinales de uso tradicional. No se trata de una demostración clínica de que inhalar o aplicar el aceite esencial trate problemas digestivos o alteraciones del sueño. La parte vegetal, la extracción, el preparado y la vía de uso son esenciales para interpretar cada indicación.",
+        "title": "Dos usos tradicionales de la hierba, no del destilado",
+        "body": "La monografía europea de mejorana se refiere a preparados específicos de la hierba. Contempla por tradición preparados orales para molestias digestivas leves y una pomada formulada para irritación de la piel alrededor de las fosas nasales. El informe no considera establecida la eficacia clínica de estas preparaciones. Los estudios antibacterianos de aceite y extractos son otra línea experimental; no autorizan aplicar aceite esencial en la nariz ni emplearlo como tratamiento de infecciones.",
         "sources": [
-          "emaMarjoramHerb"
+          "emaMarjoramFinal16",
+          "marjoramGhazal2022"
         ]
       },
       "caution": {
-        "title": "Concentrado diferente del condimento",
-        "body": "El aceite esencial reúne compuestos volátiles en proporciones distintas a las de la planta utilizada para cocinar. Una evaluación del preparado vegetal no certifica la tolerancia del destilado. Evita la aplicación pura y la ingesta del concentrado; si existe sensibilidad a fragancias, comprueba los ingredientes y la formulación final.",
+        "title": "Una pomada regulada no es una mezcla aromática casera",
+        "body": "La monografía de la hierba contraindica los preparados contemplados en caso de hipersensibilidad a las labiadas y advierte que la pomada no debe penetrar profundamente en la nariz. Estas precauciones pertenecen a la formulación medicinal, no establecen seguridad para el aceite de hojas o partes aéreas. Evita aplicar el destilado en mucosas y no lo ingieras. Si la piel irritada muestra signos de infección, requiere valoración sanitaria.",
         "sources": [
-          "emaMarjoramHerb",
+          "emaMarjoramFinal16",
           "fragranceAllergy",
           "general"
         ]
@@ -236,18 +263,20 @@
         }
       ],
       "evidence": {
-        "title": "La evaluación del aceite merece atención",
-        "body": "La página de la EMA dedicada al aceite de salvia común no contiene una monografía europea adoptada para este destilado. Los resultados de investigaciones sobre preparados de la hoja, o sobre otros miembros del género, deben mantenerse separados. La falta de una indicación adoptada no se resuelve extrapolando el uso tradicional.",
+        "title": "La hoja sí tiene monografía; el aceite no",
+        "body": "La EMA publicó una monografía europea para preparaciones de hoja de Salvia officinalis, pero la evaluación del aceite esencial concluyó sin una monografía adoptada: el comité emitió una declaración pública. Se trata de resultados regulatorios diferentes dentro de una misma especie. Una indicación de una preparación de hoja no se puede trasladar al destilado, a opciones de inhalación ni a una composición comercial que no se ha evaluado.",
         "sources": [
+          "emaSageLeaf17",
           "emaSageOil"
         ]
       },
       "caution": {
-        "title": "Tuyona y riesgo neurológico",
-        "body": "La tuyona es objeto de una evaluación específica por sus efectos sobre el sistema nervioso. La presencia de alcanfor también exige valorar el concentrado con cautela. No es posible establecer una exposición segura leyendo solamente los componentes destacados del atlas. Evita ingerir el aceite y mantenlo fuera del alcance de niños.",
+        "title": "La tuyona y su efecto sobre el sistema nervioso",
+        "body": "La declaración científica europea describe neurotoxicidad de la tuyona, con convulsiones como manifestación relevante de intoxicación aguda. También distingue alfa y beta-tuyona, formas químicas cuya potencia no es idéntica en los estudios experimentales. El contenido de alcanfor añade otra consideración a la valoración del aceite completo. No interpretes la ausencia de tuyona en un resumen de composición como demostración de que el producto no la contiene; evita ingerir el destilado y mantenlo fuera del alcance infantil.",
         "sources": [
           "emaThujone",
           "emaSageOil",
+          "sageDistillation",
           "general"
         ]
       }
@@ -262,8 +291,8 @@
           ]
         },
         {
-          "title": "Ecotipos y variaciones entre campañas",
-          "body": "En aquella investigación se identificaron compuestos como alcanfor, 1,8-cineol, canfeno y alfa-pineno, con diferencias relacionadas con el material cultivado y el año. El atlas mantiene la identificación cualitativa, sin unificar las proporciones. Un resultado agronómico concreto no caracteriza todos los aceites comercializados bajo el nombre de salvia española.",
+          "title": "Cuatro ecotipos estudiados durante tres campañas",
+          "body": "En el ensayo de cultivo del sureste de España, los investigadores identificaron 36 componentes que representaban casi toda la fracción volátil analizada. El alcanfor y el 1,8-cineol destacaron, seguidos de canfeno y alfa-pineno. El cineol disminuyó en dos ecotipos, aumentó en otro y permaneció estable en el cuarto a lo largo de las campañas. El patrón agronómico demuestra variación dependiente del material estudiado, no una composición fija de la especie.",
           "sources": [
             "spanishSageStudy"
           ]
@@ -278,17 +307,19 @@
         }
       ],
       "evidence": {
-        "title": "Agronomía no es una prueba clínica",
-        "body": "El seguimiento de ecotipos y campañas aporta información sobre la producción y la variabilidad de la planta. No es un ensayo en pacientes ni acredita que inhalar el aceite mejore la memoria, la concentración o las molestias respiratorias. Sería necesario examinar estudios clínicos del preparado y vía de exposición específicos.",
+        "title": "Un ensayo humano controlado de alcance limitado",
+        "body": "Además del estudio agronómico, existe un ensayo cruzado de 2011 con placebo y doble enmascaramiento en 36 adultos sanos. Evaluó una preparación oral encapsulada del aceite de salvia española y observó cambios a corto plazo en determinadas tareas cognitivas y de atención. El trabajo no demuestra tratamiento de trastornos de memoria, seguridad prolongada ni eficacia del aceite inhalado. No debe reproducirse la intervención en casa a partir de un frasco aromático.",
         "sources": [
-          "spanishSageStudy"
+          "spanishSageStudy",
+          "spanishSageTrial11"
         ]
       },
       "caution": {
-        "title": "La identidad no excluye riesgos",
-        "body": "No debe considerarse que todos los lotes de salvia española carezcan de tuyona, ni que una menor proporción de un compuesto implique seguridad general. El alcanfor y otros volátiles también forman parte de la evaluación. Solicita documentación analítica del producto concreto; la ficha no establece una pauta de ingesta ni aplicación.",
+        "title": "No extrapolar un ensayo a cualquier lote",
+        "body": "La investigación de ecotipos describe variabilidad de alcanfor, cineol y otros volátiles. Ningún nombre comercial demuestra por sí mismo la ausencia de tuyona. Un estudio clínico de una preparación encapsulada de composición concreta tampoco permite establecer la seguridad oral del aceite adquirido por separado. La evaluación toxicológica del producto exige datos analíticos y de exposición; la ficha no propone ingestión ni aplicación directa.",
         "sources": [
           "spanishSageStudy",
+          "spanishSageTrial11",
           "emaThujone",
           "general"
         ]
@@ -320,18 +351,19 @@
         }
       ],
       "evidence": {
-        "title": "Resultados en sistemas alimentarios",
-        "body": "La revisión sobre laurel examina, entre otros temas, investigaciones de conservación de alimentos y actividades antimicrobianas. Los experimentos dependen del sistema estudiado, de la concentración y de la formulación. No permiten recomendar destilado de laurel para curar infecciones, conservar alimentos en casa o sustituir prácticas validadas de higiene alimentaria.",
+        "title": "Conservación alimentaria en condiciones experimentales",
+        "body": "La revisión de 2022 se centra en el aceite de hojas de laurel como posible ingrediente conservante en sistemas alimentarios, incluyendo productos de la industria oleícola. Distingue ensayos de actividad antioxidante y antimicrobiana, aspectos de calidad y aplicaciones concretas. Son resultados condicionados por el alimento y el procedimiento de ensayo. No constituyen instrucciones de conservación doméstica ni evidencia de que el aceite esencial trate una infección en personas.",
         "sources": [
           "bayStudy"
         ]
       },
       "caution": {
-        "title": "Atención a la composición completa",
-        "body": "El metileugenol se ha identificado en determinados aceites de laurel y tiene una evaluación de seguridad específica. El eugenol puede participar en sensibilización cutánea. Una lista abreviada que solo destaque cineol no permite descartar estos riesgos. El concentrado no debe ingerirse como si fuera el condimento ni utilizarse puro sobre la piel.",
+        "title": "El resumen cineólico no excluye metileugenol",
+        "body": "El aceite de hoja de laurel puede contener metileugenol aunque destaque el cineol en una descripción abreviada. En 2023 la IARC revisó la clasificación del metileugenol a grupo 2A, basándose principalmente en evidencia experimental. La clasificación de peligro no predice el riesgo de un producto sin datos de concentración y exposición. El eugenol, por otro lado, es relevante para sensibilización de contacto; no uses el destilado culinariamente ni puro en la piel.",
         "sources": [
           "bayStudy",
           "emaMethyleugenol",
+          "iarcMethyleugenol23",
           "fragranceAllergy",
           "general"
         ]
@@ -364,18 +396,18 @@
         }
       ],
       "evidence": {
-        "title": "Preparados medicinales frente al frasco aromático",
-        "body": "Existe documentación europea específica sobre preparados medicinales del aceite de corteza. El NCCIH también señala limitaciones de las investigaciones sobre canela y la importancia de identificar especie y órgano. Un estudio de un extracto o producto medicinal no valida un destilado comercial para tratar diabetes, infecciones o molestias digestivas por cuenta propia.",
+        "title": "La evaluación europea del aceite de corteza tiene límites",
+        "body": "La EMA publicó una monografía para aceite obtenido por destilación de corteza de Cinnamomum verum en preparados medicinales líquidos orales. Su alcance tradicional se limita a molestias digestivas leves de tipo espasmódico, como gases e hinchazón, no a eficacia bien establecida. Además, el NCCIH advierte que muchas investigaciones sobre canela no precisan la especie o el órgano. Ninguna de estas fuentes justifica consumir aceite aromático por cuenta propia para diabetes o infecciones.",
         "sources": [
-          "emaCinnamonBark",
+          "emaCinnamonFinal11",
           "nccihCinnamon"
         ]
       },
       "caution": {
-        "title": "Un concentrado especialmente irritante",
-        "body": "El cinamaldehído es relevante en la valoración de irritación y alergia de contacto. No utilices el aceite de corteza puro, ni en mucosas o como condimento improvisado. El olor familiar de la especia no indica tolerancia cutánea. El análisis del producto y la evaluación de la formulación final son imprescindibles.",
+        "title": "Irritación, alergia y lesiones de contacto",
+        "body": "El informe europeo sobre la canela de corteza recoge episodios de dermatitis, reacciones de contacto en la boca e incluso lesiones cutáneas por una exposición prolongada al aceite. El cinamaldehído contribuye a la irritación local y también puede sensibilizar. No pruebes el destilado puro sobre la piel, las encías o las mucosas, ni lo uses como condimento casero. El carácter cálido de la fragancia no permite valorar la seguridad de una exposición.",
         "sources": [
-          "cinnamomumReview21",
+          "emaCinnamonAssessment11",
           "fragranceAllergy",
           "general"
         ]
@@ -392,8 +424,8 @@
           ]
         },
         {
-          "title": "Eugenol no significa un perfil fijo",
-          "body": "En el estudio del norte de Brasil una muestra de hojas estuvo dominada por eugenol; en otra procedencia destacó el benzoato de bencilo. Investigaciones posteriores de hojas amazónicas describen igualmente diversidad química. El atlas destaca eugenol sin atribuir porcentajes universales ni presuponer que ningún lote contenga cinamaldehído.",
+          "title": "Dos quimiotipos de hoja radicalmente diferentes",
+          "body": "En las muestras del norte de Brasil publicadas en 2020, el aceite de hoja de São Luís presentó un 93,6 % de eugenol, mientras que el de Santa Inês tuvo un 95,3 % de benzoato de bencilo. No son porcentajes combinables: caracterizan aceites de procedencias y perfiles distintos. El análisis posterior de muestras cultivadas y comerciales amazónicas refuerza la variabilidad. No es válido definir todos los aceites de hoja como eugenólicos.",
           "sources": [
             "cinnamonStudy",
             "cinnamonLeaves22"
@@ -410,11 +442,12 @@
         }
       ],
       "evidence": {
-        "title": "Separar órgano y preparación en la investigación",
-        "body": "La literatura sobre el género estudia numerosos extractos y aceites de distintas partes vegetales. Al interpretar un resultado debe comprobarse si se refiere a la corteza, a las hojas o a una molécula aislada. La evaluación medicinal del aceite de corteza no establece la eficacia del aceite de hoja para las mismas indicaciones.",
+        "title": "Los estudios de corteza no validan los de hoja",
+        "body": "La bibliografía de Cinnamomum incluye destilados, extractos y moléculas aisladas. Incluso para una misma especie, el estudio del norte de Brasil compara composiciones de corteza y hoja y evalúa actividades experimentales de materiales definidos. La monografía medicinal europea corresponde únicamente al destilado de corteza. Para interpretar una investigación del aceite de hoja debe verificarse que el material, la formulación y la vía sean realmente los mismos; no basta el nombre canela.",
         "sources": [
+          "cinnamonStudy",
           "cinnamomumReview21",
-          "emaCinnamonBark"
+          "emaCinnamonFinal11"
         ]
       },
       "caution": {
@@ -439,15 +472,15 @@
           ]
         },
         {
-          "title": "Un perfil rico en alfa-linolénico",
-          "body": "La tabla de composición de referencia de 2025 muestra una muestra de linaza con abundante ácido alfa-linolénico, así como ácido linoleico. Ambos son poliinsaturados, pero pertenecen a las familias omega-3 y omega-6 respectivamente. Los valores analíticos de las semillas estudiadas no determinan la proporción exacta de cualquier otro producto.",
+          "title": "Dos familias de poliinsaturados en la muestra de referencia",
+          "body": "En la tabla de 2025 el aceite de linaza analizado contiene 63,56 % de alfa-linolénico y 11,55 % de linoleico, expresados dentro del perfil de ácidos grasos. El primero pertenece a los omega-3 y el segundo a los omega-6. No son porcentajes del peso total de la semilla. Los datos sirven para comparar perfiles lipídicos de aceites analizados, sin establecer la composición de una partida nueva.",
           "sources": [
             "seedOils2025"
           ]
         },
         {
-          "title": "La estabilidad es un rasgo importante",
-          "body": "La elevada insaturación de este aceite lo diferencia de grasas con predominio de ácidos grasos saturados o monoinsaturados. También favorece su susceptibilidad a la oxidación. La calidad depende de la extracción, antioxidantes presentes, envase y conservación. El olor o la apariencia por sí solos no sustituyen un análisis de estabilidad.",
+          "title": "El prensado influye también en la estabilidad",
+          "body": "Un estudio de Food Chemistry de 2026 comparó procedimientos de prensado y antioxidantes naturales en aceite de linaza. Obtuvo diferencias de estabilidad asociadas al proceso de extracción y a interacciones entre gamma-tocoferol y compuestos fenólicos. Este resultado corresponde a sus muestras y condiciones de ensayo; no convierte calentar semillas o añadir antioxidantes en una pauta casera. La fracción minoritaria y la conservación importan junto a la elevada insaturación.",
           "sources": [
             "flaxStability26",
             "lipidOxidation"
@@ -463,12 +496,12 @@
         ]
       },
       "caution": {
-        "title": "Usos industriales y conservación",
-        "body": "Utiliza únicamente un producto identificado y destinado al uso previsto: los aceites de linaza industriales pueden estar procesados o incluir otros ingredientes. Conserva el cosmético según su etiqueta, protegido de las condiciones que favorecen oxidación. No ingieras un aceite de uso cosmético ni atribuyas a un producto deteriorado la composición del aceite fresco.",
+        "title": "El destino cosmético y la seguridad del suplemento son distintos",
+        "body": "La linaza tiene usos industriales y alimentarios, y un producto industrial puede contener componentes no destinados a la piel. Para suplementos orales, el NCCIH recoge posibles molestias digestivas, interacciones potenciales con medicamentos y escasez de información en embarazo y lactancia. Estos datos no son una pauta de ingesta ni garantizan seguridad tópica. Conserva el aceite según su etiqueta y utiliza exclusivamente la presentación adecuada al destino cosmético.",
         "sources": [
-          "lipidOxidation",
+          "nccihFlax",
           "flaxStability26",
-          "nccihFlax"
+          "lipidOxidation"
         ]
       }
     },
@@ -483,8 +516,8 @@
           ]
         },
         {
-          "title": "Linoleico y alfa-linolénico",
-          "body": "Las muestras de cáñamo de la tabla de 2025 contienen proporciones importantes de ácido linoleico y alfa-linolénico. Se observan diferencias entre muestras de la misma categoría. Los porcentajes correspondientes a esas semillas describen su fracción grasa y no permiten calcular la composición de una partida determinada ni la presencia de cannabinoides.",
+          "title": "Dos variedades analizadas, dos perfiles lipídicos",
+          "body": "El estudio de 2025 diferencia aceites de cáñamo Futura y Codimono. El primero presenta 54,64 % de linoleico y 16,47 % de alfa-linolénico; el segundo, 55,30 % y 21,19 %, respectivamente, en el perfil analizado. El contenido de cada ácido graso no permite calcular la concentración de cannabinoides, que corresponde a otra clase de compuestos. Estas cifras no representan de forma universal todos los aceites de semilla de cáñamo.",
           "sources": [
             "seedOils2025"
           ]
@@ -508,8 +541,8 @@
         ]
       },
       "caution": {
-        "title": "Control de identidad y contaminantes",
-        "body": "Las semillas no se consideran una fuente natural significativa de cannabinoides, pero pueden contaminarse por contacto con otras partes de la planta durante cosecha o procesado. El nombre aceite de semilla no acredita ausencia absoluta de trazas. Comprueba la documentación del producto y las condiciones de conservación; no ingieras cosméticos.",
+        "title": "La evaluación de trazas corresponde al producto específico",
+        "body": "La FDA completó en 2018 la evaluación de ingredientes alimentarios específicos derivados de semilla de cáñamo y describió la posible presencia de trazas de THC y CBD por contacto con otras partes de la planta. No es una autorización genérica de cualquier cosmético ni una especificación aplicable a todo lote. La documentación australiana también diferencia este aceite por su composición. Solicita identificación y control analítico del producto según su uso y normativa aplicable.",
         "sources": [
           "hempSeedFDA",
           "tgaHempSeed",
@@ -536,11 +569,11 @@
           ]
         },
         {
-          "title": "Refinado y propiedades del producto",
-          "body": "El refinado modifica diferentes componentes minoritarios del aceite y puede reducir notablemente el contenido de proteínas residuales. Un aceite sin refinar no debe considerarse idéntico al refinado. Para comparar portadores conviene documentar este proceso, además del perfil de ácidos grasos y las condiciones de almacenamiento que afectan a la oxidación.",
+          "title": "Refinado, proteínas residuales y fracción grasa",
+          "body": "La alergia a la soja se relaciona con sus proteínas, no directamente con el ácido linoleico. El refinado completo reduce sustancialmente esas proteínas; por ello las organizaciones de alergia describen menor riesgo para aceites alimentarios plenamente refinados. Un aceite sin refinar y un cosmético con otros ingredientes no son equivalentes a ese producto. Conserva la información del proceso de obtención junto a la composición y las condiciones indicadas para su almacenamiento.",
           "sources": [
-            "plantLipids",
             "soyAllergyUK",
+            "plantLipids",
             "lipidOxidation"
           ]
         }
@@ -553,8 +586,8 @@
         ]
       },
       "caution": {
-        "title": "Precaución ante alergia a la soja",
-        "body": "El refinado intensivo puede eliminar gran parte de las proteínas asociadas con alergias a la soja; esto no acredita que todos los aceites, especialmente los no refinados, sean tolerables. Si tienes alergia conocida, consulta la composición con un especialista antes de usarlo y no experimentes en casa para comprobar tu tolerancia.",
+        "title": "Alergia conocida: el ingrediente exacto importa",
+        "body": "La información de Allergy UK distingue aceites completamente refinados de aceites de soja no refinados, con diferente probabilidad de contener proteínas residuales. Se refiere principalmente a exposición alimentaria y no garantiza tolerancia tópica individual. Un cosmético puede incorporar además otros derivados de soja. Ante alergia conocida, comprueba los ingredientes y la documentación con un especialista; no pruebes un aceite nuevo en casa para averiguar si provoca una reacción.",
         "sources": [
           "soyAllergyUK",
           "skinOils"
@@ -590,22 +623,25 @@
         }
       ],
       "evidence": {
-        "title": "Una evaluación de exposición alimentaria",
-        "body": "La EFSA ha evaluado los riesgos asociados a la exposición alimentaria al ácido erúcico. Esta valoración distingue concentración e ingesta y no constituye una evaluación tópica de cualquier aceite de colza. Un perfil bajo en erúcico tampoco demuestra efectos médicos o dermatológicos: cada formulación y vía requiere sus propios datos.",
+        "title": "La evidencia alimentaria y la investigación cutánea no son intercambiables",
+        "body": "La EFSA evaluó la exposición alimentaria al ácido erúcico; entre los datos toxicológicos se encuentra la acumulación de grasa en el miocardio observada en animales. Por otro lado, una revisión clínica dermatológica recoge un estudio en 21 adultos que comparó canola y otras grasas, incluyendo su fracción insaponificable, y midió irritación y pérdida de agua cutánea. Sus resultados pertenecen a esas muestras y condiciones: no prueban una indicación médica del aceite de colza cosmético.",
         "sources": [
           "efsaErucic",
+          "skinOils",
           "oecdRapeseed"
         ]
       },
       "caution": {
-        "title": "Documentación antes de la utilización",
-        "body": "Comprueba que el fabricante identifica el tipo de aceite y su destino, en lugar de extrapolar una tabla de colza baja en erúcico a un producto de composición desconocida. Los límites de exposición alimentaria no pueden transformarse directamente en límites cosméticos. No ingieras aceite destinado a cosmética ni ignores sus instrucciones de conservación.",
+        "title": "Bajo en erúcico no significa ausencia total ni seguridad universal",
+        "body": "La EFSA señala diferencias grandes entre las formas oleaginosas históricas de colza y variedades seleccionadas para consumo. Su evaluación se refiere a exposición dietética: no es un criterio suficiente para valorar un cosmético terminado. Verifica que el producto identifica la materia prima, tipo de aceite y finalidad, en lugar de inferir la composición desde su nombre. Un aceite de destino cosmético no se considera automáticamente apto para ingesta.",
         "sources": [
           "efsaErucic",
           "codexHistorical",
+          "oecdRapeseed",
           "lipidOxidation"
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-18"
 }
