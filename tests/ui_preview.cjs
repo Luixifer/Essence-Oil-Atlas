@@ -1186,7 +1186,7 @@ const dest = path.resolve('build/ui-previews');
        assert.ok(await contrast('#aroma p','#aroma')>=4.5);
        assert.ok(await contrast('.reader-action','.reader-action')>=4.5);
        assert.ok(await page.locator('#aroma p').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=16),'Secondary reading copy at least 16px');
-       assert.ok(await page.locator('#evidence p').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
+       assert.ok(await page.locator('#evidence > p, #evidence .editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
        await page.waitForFunction(()=>document.querySelector('.detail-photo').complete&&document.querySelector('.detail-photo').naturalWidth>0);
      }
      if(name==='seguridad')assert.ok(await contrast('.warn p','.warn')>=4.5);
