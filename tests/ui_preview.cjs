@@ -227,7 +227,7 @@ const dest = path.resolve('build/ui-previews');
      await page.setViewportSize({width:393,height:852});
      await capture('60-ficha-'+id);
      const sections=await page.locator('#readerSection option').evaluateAll(nodes=>nodes.map(n=>n.value).filter(Boolean));
-     assert.equal(sections.length,carrier?7:8);
+     assert.equal(sections.length,carrier?(id==="carrier-jojoba"?9:7):8);
      for(const section of sections){
        await page.locator('#readerSection').selectOption(section);
        assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
@@ -1186,7 +1186,7 @@ const dest = path.resolve('build/ui-previews');
        assert.ok(await contrast('#aroma p','#aroma')>=4.5);
        assert.ok(await contrast('.reader-action','.reader-action')>=4.5);
        assert.ok(await page.locator('#aroma p').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=16),'Secondary reading copy at least 16px');
-       assert.ok(await page.locator('#evidence p').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
+       assert.ok(await page.locator('#evidence > p, #evidence .editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
        await page.waitForFunction(()=>document.querySelector('.detail-photo').complete&&document.querySelector('.detail-photo').naturalWidth>0);
      }
      if(name==='seguridad')assert.ok(await contrast('.warn p','.warn')>=4.5);
@@ -1400,6 +1400,70 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(carrierErrors,[]);
    await carrierPage.close();
    console.log('PASS: 30 carrier cards, independent persisted list/grid, sorting, filters, full-card touch, restored search/position/focus, back origin and safe removal.');
+   // Source-linked monographs: every paragraph rendered, citations discoverable and reader navigation.
+   const editorialPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const editorialErrors=[];
+   editorialPage.on('pageerror',e=>editorialErrors.push(String(e)));
+   await editorialPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await editorialPage.goto('http://127.0.0.1:'+server.address().port);
+   await editorialPage.locator('#nav [data-go="library"]').click();
+   await editorialPage.locator('#catalogFiltersToggle').click();
+   await editorialPage.locator('#catalogFilter').selectOption('monograph');
+   assert.equal(await editorialPage.locator('#results .catalog-card').count(),8);
+   await editorialPage.locator('[data-go="carriers"]').click();
+   await editorialPage.locator('#carrierFiltersToggle').click();
+   await editorialPage.locator('#carrierFilter').selectOption('monograph');
+   assert.equal(await editorialPage.locator('#carrierResults .carrier-entry').count(),4);
+   const expanded=JSON.parse(await fs.readFile('editorial/monographs-186.json','utf8')).profiles;
+   for(const [id,m] of Object.entries(expanded)){
+     const carrier=id.startsWith('carrier-');
+     await editorialPage.evaluate(([id,carrier])=>{if(carrier){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else detail(id);},[id,carrier]);
+     await editorialPage.locator('#readerSection').selectOption('monograph');
+     assert.equal(await editorialPage.evaluate(()=>document.activeElement.id),'monograph');
+     const sections=editorialPage.locator('#monograph .editorial-block');
+     assert.equal(await sections.count(),3);
+     for(const [i,b] of m.sections.entries()){
+       assert.equal(await sections.nth(i).locator('h3').innerText(),b.title);
+       assert.equal(await sections.nth(i).locator('.editorial-copy').innerText(),b.body);
+     }
+     assert.equal(await editorialPage.locator('#evidence .editorial-copy').innerText(),m.evidence.body);
+     assert.equal(await editorialPage.locator('#precautions .editorial-copy').innerText(),m.caution.body);
+     for(const [i,b] of [...m.sections,m.evidence,m.caution].entries()){
+       const tag=i<3?'section-'+i:i===3?'evidence':'caution';
+       const item=editorialPage.locator('[data-editorial-part="'+tag+'"]');
+       assert.equal(await item.locator('details[open]').count(),0);
+       await item.locator('summary').click();
+       assert.equal(await item.locator('details[open]').count(),1);
+       const hrefs=await editorialPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),b.sources);
+       assert.deepEqual(await item.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),hrefs);
+       for(const url of hrefs)assert.ok(await editorialPage.locator('#references a[href="'+url+'"]').count());
+       await item.locator('summary').click();
+     }
+     if(['lavanda','carrier-jojoba'].includes(id)){
+       for(const width of [320,360,393,480,768]){
+         await editorialPage.setViewportSize({width,height:852});
+         assert.ok(await editorialPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Monograph overflow '+id+' '+width);
+       }
+       await editorialPage.setViewportSize({width:393,height:852});
+       await editorialPage.locator('#readerSection').selectOption('monograph');
+       await editorialPage.screenshot({path:path.join(dest,'78-monografia-'+id+'.png')});
+       assert.ok(await sections.first().locator('.editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18));
+       if(id==='carrier-jojoba'){
+         await editorialPage.evaluate(()=>{changeAppearance('theme','dark');changeAppearance('text','large')});
+         await editorialPage.locator('#readerSection').selectOption('monograph');
+         assert.ok(await sections.first().locator('.editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=21));
+         await sections.first().locator('summary').click();
+         await editorialPage.screenshot({path:path.join(dest,'79-monografia-oscura-fuentes.png')});
+         await editorialPage.evaluate(()=>{changeAppearance('theme','system');changeAppearance('text','normal')});
+       }
+     }
+   }
+   await editorialPage.evaluate(()=>detail('mirra'));
+   assert.equal(await editorialPage.locator('#monograph').count(),0);
+   assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),0);
+   assert.deepEqual(editorialErrors,[]);
+   await editorialPage.close();
+   console.log('PASS: 12 extended monographs, 60 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
