@@ -1,0 +1,510 @@
+{
+  "edition": "0.1.100",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Decimoquinta y última ampliación de doce monografías existentes",
+  "sources": {
+    "ravintsaraHealthCanada": [
+      "Health Canada · definición y requisitos analíticos del aceite foliar de ravintsara",
+      "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/ingredReq?id=17016"
+    ],
+    "cadePoison2005": [
+      "Juniper tar poisoning (2005) · caso de intoxicación por cade",
+      "https://pubmed.ncbi.nlm.nih.gov/15732446/"
+    ],
+    "balsamAgris1996": [
+      "FAO AGRIS · registro bibliográfico del estudio de aceite de corteza de Abies balsamea (1996)",
+      "https://agris.fao.org/search/en/providers/122535/records/65dfa4f44c5aef494fe3edd5"
+    ]
+  },
+  "profiles": {
+    "ravintsara": {
+      "sections": [
+        {
+          "title": "Dos nombres que no son equivalentes",
+          "body": "Ravintsara designa aquí el aceite de hojas de Cinnamomum camphora del quimiotipo rico en cineol, asociado a Madagascar. El parecido fonético con ravensara ha favorecido confusiones comerciales. La segunda denominación corresponde a otra especie botánica. Un nombre común en la etiqueta, sin identificación científica, no permite establecer qué materia prima contiene el envase.",
+          "sources": [
+            "ravintsaraHealthCanada"
+          ]
+        },
+        {
+          "title": "El quimiotipo importa más que el apellido",
+          "body": "El alcanforero puede producir destilados con composiciones diferentes. En esta ficha, el marcador que orienta la identificación es el 1,8-cineol, no el alcanfor. La designación del quimiotipo debe estar respaldada por un análisis real. Un aroma fresco o penetrante por sí solo no demuestra que se trate del perfil declarado.",
+          "sources": [
+            "ravintsaraHealthCanada",
+            "ravintsara2000"
+          ]
+        },
+        {
+          "title": "Qué pedir al proveedor",
+          "body": "La base de ingredientes de Health Canada especifica hojas del quimiotipo cineol y solicita documentación analítica sobre la ausencia de safrol y metileugenol para su ingrediente definido. Es una referencia útil para comprender por qué conviene revisar más que el compuesto principal, sin convertir un requisito canadiense en una autorización universal.",
+          "sources": [
+            "ravintsaraHealthCanada"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Identidad no significa eficacia respiratoria",
+        "body": "Un inventario de componentes químicos ayuda a distinguir muestras, pero no mide la recuperación de una persona con un cuadro respiratorio. Las afirmaciones comerciales sobre defensas, virus o congestión requieren pruebas clínicas específicas del producto y de la vía utilizada. El atlas no presenta el ravintsara como tratamiento de una infección.",
+        "sources": [
+          "ravintsaraHealthCanada",
+          "poisonEssential"
+        ]
+      },
+      "caution": {
+        "title": "Especial cuidado con las vías respiratorias",
+        "body": "No se debe ingerir el destilado ni acercarlo concentrado al rostro. La presencia de cineol exige prudencia particular con bebés, niños pequeños y personas sensibles a aromas intensos. No improvises inhalaciones ni lo utilices para retrasar asistencia ante dificultad respiratoria. Conserva el frasco protegido frente al acceso accidental infantil.",
+        "sources": [
+          "bfrSafety2026",
+          "poisonEssential"
+        ]
+      }
+    },
+    "cedro-texas": {
+      "sections": [
+        {
+          "title": "Un enebro americano con nombre de cedro",
+          "body": "El cedro de Texas del catálogo es Juniperus ashei, de la familia Cupressaceae. Su distribución se centra en Texas, con presencia también en otras áreas de Norteamérica. La materia prima de esta entrada es la madera; el nombre del árbol no debe conducir a identificarla con madera del género Cedrus.",
+          "sources": [
+            "cedarReview"
+          ]
+        },
+        {
+          "title": "Componentes de una madera aromática",
+          "body": "Cedrol, cedrenos y tujopseno figuran en las descripciones del aceite de esta madera. Son nombres que reaparecen en el cedro de Virginia y el de China. Precisamente por ese parecido, observar uno de ellos en un análisis aislado no basta para atribuir origen botánico ni asegurar equivalencia entre los tres destilados.",
+          "sources": [
+            "cedarReview"
+          ]
+        },
+        {
+          "title": "Comparación dentro de la colección",
+          "body": "Resulta útil contrastar Texas con Atlas o Líbano en las fichas del catálogo: los cedros del género Cedrus suelen mostrar otras familias de sesquiterpenos. La comparación debe hacerse entre aceites del mismo tipo de tejido y con perfiles documentados. Solicita trazabilidad de la madera, incluso cuando provenga de sobrantes de aprovechamiento forestal.",
+          "sources": [
+            "cedarReview"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Resultados negativos también cuentan",
+        "body": "La revisión de aceites de madera publicada en 2026 recoge ensayos de actividad antibacteriana y cicatrización del destilado de J. ashei en los que no se observó actividad en las condiciones estudiadas. No es adecuado importar promesas de otros cedros ni transformar el interés perfumístico de la especie en una recomendación sanitaria.",
+        "sources": [
+          "cedarReview"
+        ]
+      },
+      "caution": {
+        "title": "El olor persistente no acredita tolerancia",
+        "body": "Un fondo amaderado agradable puede seguir siendo irritante para determinadas personas. No uses aceite concentrado sobre heridas o piel alterada, no lo ingieras y sigue las instrucciones de productos formulados. No deduzcas un límite de exposición a partir del parecido químico con Virginia; solicita información de seguridad del producto específico.",
+        "sources": [
+          "poisonEssential",
+          "bfrSafety2026"
+        ]
+      }
+    },
+    "cedro-china": {
+      "sections": [
+        {
+          "title": "Ciprés de origen distinto",
+          "body": "La denominación cedro de China se aplica en esta ficha a Cupressus funebris. Es un miembro de Cupressaceae, no un cedro verdadero de Pinaceae. Debe figurar la madera como órgano de origen; las hojas de un ciprés y los destilados de madera se estudian como materiales diferentes aunque compartan el árbol.",
+          "sources": [
+            "cedarReview"
+          ]
+        },
+        {
+          "title": "Una huella, no un compuesto único",
+          "body": "Los aceites de madera descritos para esta especie contienen sesquiterpenos como cedrol, cedrenos y tujopseno. El conjunto de señales analíticas y sus proporciones ofrece más información que un nombre químico aislado. Conviene conservar informes de lotes sucesivos para detectar cuándo un producto cambia de composición, sin juzgarlo solo por intensidad aromática.",
+          "sources": [
+            "cedarReview"
+          ]
+        },
+        {
+          "title": "Distinguir extracción y destilación",
+          "body": "La revisión comparativa de 2026 reúne datos de aceites comerciales y otros preparados de madera, como extractos obtenidos con pentano. Antes de comparar una cifra concreta con una ficha de destilación, revisa el método utilizado. Un extracto con disolvente y un aceite esencial no tienen por qué reunir los mismos componentes en iguales proporciones.",
+          "sources": [
+            "cedarReview"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Una referencia de composición",
+        "body": "Los cuadros comparativos bibliográficos permiten situar Cupressus funebris junto a otros productos llamados cedarwood. No son un ensayo clínico ni una certificación de los frascos disponibles en tiendas. El atlas mantiene la identificación cualitativa y evita asociar un porcentaje universal a la especie cuando las muestras y sus procedimientos son distintos.",
+        "sources": [
+          "cedarReview"
+        ]
+      },
+      "caution": {
+        "title": "Evitar sustituciones automáticas",
+        "body": "Si una fórmula comercial especifica otra especie de cedro, no sustituyas automáticamente su ingrediente por C. funebris. El perfil del lote, el tipo de uso y la evaluación de seguridad del producto final son necesarios para valorar la compatibilidad. Descarta la aplicación directa del concentrado y evita el contacto con ojos o mucosas.",
+        "sources": [
+          "cedarReview",
+          "poisonEssential"
+        ]
+      }
+    },
+    "cedro-africa": {
+      "sections": [
+        {
+          "title": "El cedro de África oriental",
+          "body": "El nombre seleccionado en el atlas corresponde a Juniperus procera. El estudio de referencia analizó madera de los montes Aberdares, en Kenia. Esta identificación es más precisa que la etiqueta genérica cedro africano, que no permite diferenciar por sí misma especies de regiones y familias botánicas distintas. Comprueba también el origen documentado.",
+          "sources": [
+            "proceraAkenga1997"
+          ]
+        },
+        {
+          "title": "Una muestra singular rica en cedrol",
+          "body": "El trabajo de 1997 describe un aceite extraído por arrastre de vapor cuyo contenido de cedrol alcanzó el 79,10 % en una de las condiciones estudiadas. También identificó otros volátiles, entre ellos α-cedreno y alcanfor. Este dato pertenece al experimento citado; no constituye un valor que deba cumplir cualquier aceite de la especie.",
+          "sources": [
+            "proceraAkenga1997"
+          ]
+        },
+        {
+          "title": "El tiempo de extracción cambia la lectura",
+          "body": "Los investigadores variaron la duración de la destilación y examinaron el aceite resultante. Esto muestra por qué la preparación de una muestra debe acompañar sus datos analíticos. Dos productores pueden obtener resultados diferentes a partir de madera identificada de la misma manera; interesa conocer su proceso, lote y cadena de procedencia.",
+          "sources": [
+            "proceraAkenga1997"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué queda sin resolver",
+        "body": "El resumen disponible del trabajo keniano no proporciona una tabla completa de abundancias para todos los compuestos enumerados. Por esa razón la ficha mantiene el listado cualitativo, en lugar de fabricar un gráfico completo con cifras estimadas. El análisis informa sobre la muestra de madera, no sobre beneficios clínicos ni sobre todos los posibles quimiotipos.",
+        "sources": [
+          "proceraAkenga1997"
+        ]
+      },
+      "caution": {
+        "title": "Trazabilidad y precaución",
+        "body": "Busca información fiable del aprovechamiento forestal y no recolectes madera de origen incierto para producir un aceite doméstico. La identificación de alcanfor en una muestra no permite calcular la exposición en un frasco distinto. No ingieras ni apliques puro el producto; ante reacciones o contacto accidental busca orientación profesional.",
+        "sources": [
+          "proceraAkenga1997",
+          "poisonEssential"
+        ]
+      }
+    },
+    "mirto": {
+      "sections": [
+        {
+          "title": "El arbusto mediterráneo",
+          "body": "Myrtus communis, de la familia Myrtaceae, es el mirto común. Esta monografía trata del aceite esencial de sus hojas, no de licores, maceraciones, infusiones ni destilados procedentes de frutos. Su parentesco botánico con otras mirtáceas no convierte sus aceites en intercambiables; el órgano vegetal es una parte indispensable de la identificación.",
+          "sources": [
+            "myrtleStudy"
+          ]
+        },
+        {
+          "title": "Composición condicionada por el proceso",
+          "body": "En un estudio tunecino de 2025 se compararon condiciones de extracción utilizando hojas enteras y trituradas, frescas y secas. Los investigadores evaluaron, entre otros compuestos, α-pineno, cineol, limoneno y acetato de mirtenilo. La preparación de la materia vegetal puede alterar el perfil observado; no basta con conocer el país de origen.",
+          "sources": [
+            "myrtleStudy"
+          ]
+        },
+        {
+          "title": "Cómo leer una ficha del proveedor",
+          "body": "Un análisis que indique α-pineno y 1,8-cineol permite empezar a comparar el producto con referencias publicadas. Conviene revisar asimismo otros compuestos y no exigir que el más abundante sea siempre el mismo. La fecha, la parte destilada y el sistema de extracción aportan contexto al comparar dos aceites foliares de mirto.",
+          "sources": [
+            "myrtleStudy"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Antioxidante en un ensayo no es un tratamiento",
+        "body": "El estudio tunecino empleó ensayos químicos de capacidad antioxidante y un diseño experimental para estudiar la extracción. Esos resultados ayudan a seleccionar materiales para nuevas investigaciones, pero no demuestran efectos sobre el envejecimiento, las infecciones o las vías respiratorias humanas. No deben convertirse en instrucciones de consumo ni en indicaciones terapéuticas.",
+        "sources": [
+          "myrtleStudy"
+        ]
+      },
+      "caution": {
+        "title": "Prudencia con los extractos concentrados",
+        "body": "El mirto de cocina o jardín no sirve de referencia para tolerar un aceite esencial concentrado. Evita la ingestión y el contacto directo con mucosas; no improvises preparados destinados a niños. En personas que reaccionan a fragancias es particularmente importante comprobar el etiquetado del producto y suspender su utilización si aparece irritación.",
+        "sources": [
+          "poisonEssential",
+          "bfrSafety2026"
+        ]
+      }
+    },
+    "enebro-oxicedro": {
+      "sections": [
+        {
+          "title": "La hoja frente al alquitrán",
+          "body": "El oxicedro, Juniperus oxycedrus, es un enebro mediterráneo. El aceite de esta ficha corresponde a hojas, no al producto denominado cade o alquitrán de enebro, que proviene de otro órgano y proceso. Esta separación evita atribuir al destilado foliar características de materiales elaborados con ramas y madera.",
+          "sources": [
+            "juniperLeaves",
+            "cadePoison2005"
+          ]
+        },
+        {
+          "title": "Volátiles del material foliar",
+          "body": "En el análisis comparativo publicado en Plants en 2022 figuraron entre los compuestos representativos del oxicedro α-pineno, limoneno y β-pineno, además de otros volátiles. El mismo estudio evaluó también el enebro marino, cuyo perfil mostró diferencias. El aroma resinoso compartido no es una identificación botánica ni una garantía de composición.",
+          "sources": [
+            "juniperLeaves"
+          ]
+        },
+        {
+          "title": "Comparar hojas con hojas",
+          "body": "El estudio incluye aceites volátiles y extractos obtenidos mediante otros procedimientos. Los resultados de compuestos fenólicos de un extracto no deben trasladarse sin más al aceite leído en el atlas. Para comparar con un lote comercial, comprueba que la muestra, la especie y el procedimiento coincidan con los descritos en el trabajo.",
+          "sources": [
+            "juniperLeaves"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Investigación celular de alcance limitado",
+        "body": "La investigación de 2022 incluyó pruebas antioxidantes y ensayos sobre líneas celulares. Son modelos experimentales y no permiten afirmar que el aceite prevenga o trate enfermedades en seres humanos. Es especialmente importante distinguir los resultados de aceites y extractos, pues diferentes preparaciones del mismo arbusto pueden responder de otras maneras.",
+        "sources": [
+          "juniperLeaves"
+        ]
+      },
+      "caution": {
+        "title": "No intercambiarlo con cade",
+        "body": "Hay intoxicaciones descritas por preparados de cade elaborados a partir de madera y ramas. No emplees un producto denominado simplemente cade como sustituto del aceite foliar, ni prepares extractos caseros a partir del arbusto. El destilado de hojas tampoco se recomienda para ingerir ni aplicar directamente sobre la piel.",
+        "sources": [
+          "cadePoison2005",
+          "poisonEssential"
+        ]
+      }
+    },
+    "enebro-marino": {
+      "sections": [
+        {
+          "title": "Un enebro asociado al litoral",
+          "body": "Juniperus macrocarpa crece en ambientes costeros mediterráneos, incluidas las dunas. En parte de la literatura taxonómica se ha tratado como subespecie de J. oxycedrus. Para interpretar su aceite foliar, conviene identificar el nombre científico completo y evitar que el término enebro costero designe indiscriminadamente cualquier conífera de ambiente marítimo.",
+          "sources": [
+            "juniperLeaves"
+          ]
+        },
+        {
+          "title": "La comparación mediterránea",
+          "body": "En una investigación de 2022 destacaron α-pineno, sabineno, óxido de manoylo y germacreno D en el aceite de hojas analizado de J. macrocarpa. El conjunto de componentes difería del de J. oxycedrus. El atlas muestra compuestos documentados, no un rango obligatorio para las poblaciones costeras ni un certificado de origen.",
+          "sources": [
+            "juniperLeaves"
+          ]
+        },
+        {
+          "title": "Una materia prima con procedencia",
+          "body": "El nombre marino hace referencia al entorno de la planta, no a la presencia de sal ni a un método de extracción con agua de mar. Solicita origen, nombre científico, parte vegetal y trazabilidad. Es preferible recurrir a material de procedencia legal documentada que promover la recolección de arbustos en espacios dunares sensibles.",
+          "sources": [
+            "juniperLeaves"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Límites de una comparación experimental",
+        "body": "La publicación que compara ambos enebros incluye estudios fitoquímicos, pruebas antioxidantes y ensayos celulares de aceites y extractos. Esos resultados pertenecen a los preparados examinados y no equivalen a evidencia de beneficio clínico. Tampoco permiten determinar que uno de los dos destilados sea más seguro para todos los usuarios que el otro.",
+        "sources": [
+          "juniperLeaves"
+        ]
+      },
+      "caution": {
+        "title": "Seguridad del material concentrado",
+        "body": "No traslades al aceite foliar las prácticas tradicionales relacionadas con frutos o preparados de otros enebros. El contacto con una planta aromática no es equivalente a exponerse al concentrado. Evita ingestión, aplicación pura y exposición de menores; utiliza solamente productos adecuados a su finalidad y con instrucciones de seguridad legibles.",
+        "sources": [
+          "poisonEssential",
+          "bfrSafety2026"
+        ]
+      }
+    },
+    "abeto-balsamico-corteza": {
+      "sections": [
+        {
+          "title": "El órgano que define esta ficha",
+          "body": "Abies balsamea es una pinácea conocida como abeto balsámico. Sin embargo, la entrada del atlas no describe la esencia habitual de acículas ni la oleorresina denominada bálsamo de Canadá. La referencia elegida analiza el aceite de corteza. Son materias primas distintas que no deben compartir automáticamente las composiciones publicadas para una sola de ellas.",
+          "sources": [
+            "balsamRoss1996",
+            "balsamAgris1996"
+          ]
+        },
+        {
+          "title": "Cuatro señales de una muestra de corteza",
+          "body": "El trabajo de Ross y colaboradores recoge una composición caracterizada por β-pineno, α-pineno, β-felandreno y limoneno. La ficha representa estos componentes con los valores publicados para la muestra investigada. Cada cifra debe leerse junto al procedimiento descrito y nunca como porcentaje inherente a cualquier preparado comercial identificado como abeto balsámico.",
+          "sources": [
+            "balsamRoss1996"
+          ]
+        },
+        {
+          "title": "Rendimiento frente a composición",
+          "body": "El estudio informó del rendimiento obtenido respecto a corteza fresca, además de la distribución química del destilado. Son mediciones diferentes: la primera relaciona lo recuperado con el material procesado, mientras que la segunda caracteriza el aceite. Un compuesto abundante dentro de este no significa que se encuentre en idéntica proporción en toda la corteza.",
+          "sources": [
+            "balsamAgris1996"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Una referencia analítica, no una indicación",
+        "body": "La investigación de 1996 se ocupa de la caracterización del aceite obtenido mediante hidrodestilación. El registro bibliográfico no informa de ensayos de eficacia en pacientes. El atlas utiliza estos datos para identificar una preparación poco habitual y no para justificar tratamientos respiratorios, preparados sobre la piel u otros usos de índole médica.",
+        "sources": [
+          "balsamRoss1996",
+          "balsamAgris1996"
+        ]
+      },
+      "caution": {
+        "title": "Comprobar el nombre antes de utilizarlo",
+        "body": "Solicita que la etiqueta y el análisis indiquen corteza, especie y naturaleza del producto. No emplees cifras de esta ficha para formular con bálsamo, resina o aceite de acículas. Evita la extracción doméstica a partir de corteza arrancada de árboles vivos y no administres ni apliques puro un destilado concentrado.",
+        "sources": [
+          "balsamRoss1996",
+          "poisonEssential"
+        ]
+      }
+    },
+    "hinoki-hojas": {
+      "sections": [
+        {
+          "title": "La versión foliar del hinoki",
+          "body": "El hinoki corresponde a Chamaecyparis obtusa, una cupresácea. La ficha se dedica exclusivamente al aceite de hojas; un frasco vendido como hinoki wood oil corresponde a otro material. El interés aromático de un árbol no garantiza que el tejido foliar y la madera produzcan destilados con componentes idénticos o proporciones comparables.",
+          "sources": [
+            "hinokiRaha2018",
+            "cedarReview"
+          ]
+        },
+        {
+          "title": "Tres familias de compuestos",
+          "body": "El aceite analizado por Raha y colaboradores aportó sabineno, acetato de α-terpinilo y elemol entre sus constituyentes destacados. Se trata, respectivamente, de un monoterpeno, un derivado oxigenado y un alcohol sesquiterpénico. La coexistencia de estas familias ayuda a comprender por qué un perfil contiene información más rica que una sola molécula marcadora.",
+          "sources": [
+            "hinokiRaha2018"
+          ]
+        },
+        {
+          "title": "Cómo interpretar el gráfico de composición",
+          "body": "Los porcentajes de la ficha proceden de áreas cromatográficas de una muestra foliar obtenida en Corea. No representan una medición de cualquier hinoki cultivado en Japón ni una fórmula aromática. El porcentaje de área es una descripción de la señal analítica y no debe confundirse indiscriminadamente con la concentración en peso del producto.",
+          "sources": [
+            "hinokiRaha2018"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Investigación sobre células",
+        "body": "El trabajo estudió químicamente el destilado y evaluó respuestas en modelos celulares experimentales. El diseño no demuestra que inspirar el aroma de hinoki ni aplicarlo sobre la piel cause un efecto beneficioso en pacientes. La monografía diferencia los datos analíticos reproducidos en el gráfico de las hipótesis biológicas que necesitan otras investigaciones.",
+        "sources": [
+          "hinokiRaha2018"
+        ]
+      },
+      "caution": {
+        "title": "No heredar las recomendaciones de la madera",
+        "body": "No sustituyas automáticamente un preparado de madera por el aceite de hojas, aunque el nombre comercial sea idéntico. Exige información de seguridad correspondiente al órgano y lote reales. El destilado concentrado no debe ingerirse ni utilizarse directamente sobre piel, ojos o mucosas; guarda el envase lejos de pequeños y animales.",
+        "sources": [
+          "hinokiRaha2018",
+          "poisonEssential"
+        ]
+      }
+    },
+    "mirto-limon": {
+      "sections": [
+        {
+          "title": "Un aroma cítrico sin cáscara",
+          "body": "El mirto limón es Backhousia citriodora, una mirtácea distinta de Myrtus communis. El aceite de esta entrada procede de las hojas. Aunque su aroma recuerde al limón, no se extrae de un fruto cítrico y no debe confundirse con el aceite de cáscara de Citrus limon ni con un eucalipto de olor parecido.",
+          "sources": [
+            "backhousiaLim2022"
+          ]
+        },
+        {
+          "title": "Dos isómeros que forman el citral",
+          "body": "Geranial y neral son los principales componentes del aceite foliar estudiado por Lim y colaboradores en 2022. Ambos aldehídos, considerados conjuntamente como citral, explican el perfil químico característico de aquella muestra. El linalool figuró en proporción mucho menor. La composición publicada se refiere a hojas de una plantación de Malasia.",
+          "sources": [
+            "backhousiaLim2022"
+          ]
+        },
+        {
+          "title": "Qué significa un valor elevado de citral",
+          "body": "No se debe interpretar la suma de geranial y neral como la cantidad de aceite que puede añadirse a un cosmético. Describe la composición del material concentrado, no la exposición del consumidor. Identifica el perfil real del lote y conserva la documentación de alérgenos cuando compares distintos ingredientes con aroma de limón.",
+          "sources": [
+            "backhousiaLim2022",
+            "citralSCCS24"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "El laboratorio no es la piel humana",
+        "body": "El estudio de 2022 examinó actividad antioxidante, antibacteriana y frente a biopelículas bajo condiciones experimentales. Disponer de esos resultados no significa que el aceite pueda desinfectar tejidos humanos o sustituir un producto autorizado. Para trasladar los hallazgos a un uso concreto harían falta datos independientes de eficacia y seguridad.",
+        "sources": [
+          "backhousiaLim2022"
+        ]
+      },
+      "caution": {
+        "title": "Especial atención a la sensibilización",
+        "body": "El comité científico europeo SCCS evaluó el citral como ingrediente de fragancia en 2024 y señaló cuestiones metodológicas pendientes para establecer conclusiones firmes. Un olor agradable no excluye la posibilidad de alergia. Evita aplicar el aceite puro, no lo ingieras ni improvises fórmulas si existe sensibilidad conocida a las fragancias.",
+        "sources": [
+          "citralSCCS24",
+          "poisonEssential"
+        ]
+      }
+    },
+    "manuka": {
+      "sections": [
+        {
+          "title": "Del arbusto al destilado",
+          "body": "Leptospermum scoparium es el nombre botánico del mānuka. La guía australiana TGA define un ingrediente obtenido de hojas y ramas terminales trituradas mediante destilación por vapor. No guarda identidad material con la miel de mānuka, que tiene un origen y composición diferentes. Tampoco debe confundirse con aceites de Melaleuca o Kunzea.",
+          "sources": [
+            "manukaTga2022"
+          ]
+        },
+        {
+          "title": "Una especie con diversidad química",
+          "body": "Douglas y colaboradores compararon aceites de numerosas plantas de Nueva Zelanda y localizaron perfiles particularmente ricos en tricetonas en la región de East Cape. También describieron composiciones de otros tipos en distintas zonas. Es incorrecto asumir que todo aceite vendido como mānuka posee el mismo contenido de compuestos marcadores; el lote decide.",
+          "sources": [
+            "manukaDouglas2004"
+          ]
+        },
+        {
+          "title": "Una guía de ingrediente concreta",
+          "body": "La guía de TGA recoge leptospermona, isoleptospermona y flavesona dentro de los criterios de identificación de un ingrediente específico. Las especificaciones de aceptación de esa guía no son estadísticas de todos los aceites foliares de la especie. El atlas conserva estas moléculas como referencia cualitativa y distingue los posibles quimiotipos.",
+          "sources": [
+            "manukaTga2022",
+            "manukaDouglas2004"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "No confundir composición con autorización clínica",
+        "body": "La descripción australiana establece requisitos para un ingrediente contemplado en medicamentos listados en aquel país. No demuestra por sí misma eficacia del aceite esencial vendido en cualquier tienda ni autoriza automáticamente una indicación en otros mercados. Tampoco permite extrapolar al destilado los estudios que se hayan realizado con miel de mānuka.",
+        "sources": [
+          "manukaTga2022"
+        ]
+      },
+      "caution": {
+        "title": "Evitar aplicaciones improvisadas",
+        "body": "No uses mānuka esencial concentrado para sustituir un tratamiento de heridas o infecciones. No ingieras ni apliques directamente el destilado y comprueba la información del lote antes de utilizar un producto formulado. La pertenencia a Myrtaceae no permite heredar automáticamente las instrucciones de Melaleuca alternifolia ni de otras especies.",
+        "sources": [
+          "manukaTga2022",
+          "poisonEssential"
+        ]
+      }
+    },
+    "jengibre-blanco-rizoma": {
+      "sections": [
+        {
+          "title": "Un rizoma distinto del jengibre alimentario",
+          "body": "Hedychium coronarium pertenece a la familia Zingiberaceae, pero no es Zingiber officinale. Su denominación común jengibre blanco o mariposa puede evocar flores perfumadas; esta ficha, sin embargo, analiza el órgano subterráneo. Los aceites de flores y rizomas de la misma planta deben considerarse productos diferentes y no intercambiarse por compartir especie.",
+          "sources": [
+            "hedychiumArya2023"
+          ]
+        },
+        {
+          "title": "Una investigación en cuatro entornos",
+          "body": "Arya y colaboradores analizaron aceites de rizomas recolectados en cuatro hábitats de Uttarakhand, India. Entre los componentes identificados figuran cineol, coronarina E y α-terpineol, con variación entre muestras. El interés del trabajo es observar la diversidad química en función de la procedencia, no definir una composición única del jengibre blanco.",
+          "sources": [
+            "hedychiumArya2023"
+          ]
+        },
+        {
+          "title": "La muestra que acompaña el gráfico",
+          "body": "Los valores centrales mostrados en el atlas pertenecen al material de Pantnagar identificado en la tabla del estudio. No deben combinarse valores máximos de localidades diferentes para inventar un perfil ideal de la especie. Cuando un proveedor ofrezca un aceite de Hedychium, comprueba el órgano, el origen y su cromatograma real.",
+          "sources": [
+            "hedychiumArya2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Ensayos agrícolas y biológicos",
+        "body": "La investigación incorpora evaluaciones frente a nematodos, insectos, hongos y plantas bajo condiciones experimentales. Son resultados de investigación aplicada que no justifican instrucciones para tratar enfermedades humanas, desinfectar el hogar o fabricar plaguicidas domésticos. Los usos ambientales de un concentrado necesitan evaluaciones específicas independientes de su interés químico.",
+        "sources": [
+          "hedychiumArya2023"
+        ]
+      },
+      "caution": {
+        "title": "El nombre culinario no autoriza ingerir",
+        "body": "No consumas este aceite como si fuera el rizoma alimentario de otro jengibre. Evita también su aplicación concentrada, el contacto ocular y la utilización doméstica como producto de control de organismos. Para obtener muestras, solicita procedencia documentada y no fomentes la recolección ni la introducción de la planta en nuevos ambientes naturales.",
+        "sources": [
+          "hedychiumArya2023",
+          "poisonEssential"
+        ]
+      }
+    }
+  }
+}

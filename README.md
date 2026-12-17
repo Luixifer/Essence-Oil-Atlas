@@ -97,3 +97,9 @@ Cobertura acumulada: 156/180 monografías ampliadas (126 esenciales y 30 portado
 Litsea, cúrcuma, galanga menor, pimientas rosas molle y brasileña, cubeba, Tagetes minuta, lima dedo australiana, citronela de Ceilán, helicriso de Madagascar, tanaceto azul y pimienta de Jamaica: 3002 palabras originales nuevas, 60 apartados, 14 referencias nuevas. Se distinguen órganos, procedencias y métodos de extracción, además de incorporar precauciones específicas sobre fototoxicidad y constituyentes de interés toxicológico. Se corrige el nombre de la revista de un estudio de 2021 de zingiberáceas (Plants).
 
 Cobertura acumulada: 168/180 monografías ampliadas (138 esenciales y 30 portadores), 840 apartados y 42.572 palabras originales. Manifiesto `editorial/monographs-199.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
+
+## 0.1.100 · Monografías editoriales ampliadas · decimoquinta y última tanda
+
+Ravintsara, cedros de Texas, China y África, mirto, enebros oxicedro y marino, abeto balsámico de corteza, hinoki de hojas, mirto limón, mānuka y jengibre blanco de rizoma: 3064 palabras originales nuevas, 60 apartados y 3 referencias nuevas. Se distinguen identidades confundibles, órganos, métodos de extracción, quimiotipos y requisitos de documentación. No se derivan indicaciones clínicas de los ensayos de laboratorio.
+
+Cobertura editorial acumulada: 180/180 monografías ampliadas (150 esenciales y 30 portadores), 900 apartados y 45.636 palabras originales. Manifiesto `editorial/monographs-200.json` (numeración correlativa). La cobertura editorial del 100 % no equivale a aprobación científica, sanitaria o comercial. Se mantiene la revisión profesional pendiente y el bloqueo comercial. No se añaden aceites, imágenes, permisos ni dependencias. Se amplían las pruebas de navegación y referencias a todo el catálogo.

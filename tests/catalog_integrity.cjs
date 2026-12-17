@@ -394,15 +394,15 @@ for(const batch of editorialBatches){
 }
 assert.equal(JSON.stringify(d.expandedMonographs),JSON.stringify(expectedEditorial));
 assert.equal(d.oils.length,150);assert.equal(d.carriers.length,30);
-assert.equal(Object.keys(d.expandedMonographs).length,168);
-assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,138);
+assert.equal(Object.keys(d.expandedMonographs).length,180);
+assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,150);
 assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,30);
 const editorialBodies=new Set();
 for(const o of all){
  const carrier=o.id.startsWith('carrier-'),m=d.monographFor(o);
  const nav=d.readerSectionsFor(o,carrier).map(([id])=>id);
  assert.equal(new Set(nav).size,nav.length,o.id);
- if(!m){assert.ok(!nav.includes('monograph'));assert.equal(d.monographPanel(o),'');if(carrier)assert.equal(d.evidencePanel(o,true),'');continue;}
+ assert.ok(m,'Missing expanded monograph '+o.id);
  assert.equal(m.sections.length,3,o.id);assert.ok(nav.includes('monograph')&&nav.includes('evidence')&&nav.includes('precautions'));
  const blocks=[...m.sections,m.evidence,m.caution];
  const wordCount=blocks.reduce((n,b)=>n+b.body.trim().split(/\s+/).length,0);
@@ -419,10 +419,10 @@ for(const o of all){
  assert.ok(d.evidencePanel(o,carrier).includes('data-editorial-part="evidence"'));
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
-assert.equal(editorialBodies.size,840);
+assert.equal(editorialBodies.size,900);
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
-assert.ok(d.carriers.every(c=>d.monographFor(c)),'Every carrier must have an expanded monograph');
-console.log('PASS: 168 expanded monographs, 840 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
+assert.ok(all.every(o=>d.monographFor(o)),'Every oil must have an expanded monograph');
+console.log('PASS: 180 expanded monographs, 900 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
