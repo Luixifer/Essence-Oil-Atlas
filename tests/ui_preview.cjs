@@ -227,7 +227,7 @@ const dest = path.resolve('build/ui-previews');
      await page.setViewportSize({width:393,height:852});
      await capture('60-ficha-'+id);
      const sections=await page.locator('#readerSection option').evaluateAll(nodes=>nodes.map(n=>n.value).filter(Boolean));
-     assert.equal(sections.length,carrier?(id==="carrier-jojoba"?9:7):(["rosa-damasco","manzanilla"].includes(id)?9:8));
+     assert.equal(sections.length,carrier?(id==="carrier-jojoba"?9:7):(["rosa-damasco","manzanilla","mirra"].includes(id)?9:8));
      for(const section of sections){
        await page.locator('#readerSection').selectOption(section);
        assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
@@ -1409,7 +1409,7 @@ const dest = path.resolve('build/ui-previews');
    await editorialPage.locator('#nav [data-go="library"]').click();
    await editorialPage.locator('#catalogFiltersToggle').click();
    await editorialPage.locator('#catalogFilter').selectOption('monograph');
-   assert.equal(await editorialPage.locator('#results .catalog-card').count(),54);
+   assert.equal(await editorialPage.locator('#results .catalog-card').count(),66);
    await editorialPage.locator('[data-go="carriers"]').click();
    await editorialPage.locator('#carrierFiltersToggle').click();
    await editorialPage.locator('#carrierFilter').selectOption('monograph');
@@ -1439,7 +1439,7 @@ const dest = path.resolve('build/ui-previews');
        for(const url of hrefs)assert.ok(await editorialPage.locator('#references a[href="'+url+'"]').count());
        await item.locator('summary').click();
      }
-     if(['lavanda','carrier-jojoba','lavandin','carrier-argan','neroli','carrier-karite','manzanilla-alemana','carrier-borraja','canela-hoja','carrier-canamo','yuzu','carrier-albaricoque','sandalo','carrier-avellana'].includes(id)){
+     if(['lavanda','carrier-jojoba','lavandin','carrier-argan','neroli','carrier-karite','manzanilla-alemana','carrier-borraja','canela-hoja','carrier-canamo','yuzu','carrier-albaricoque','sandalo','carrier-avellana','mirra','incienso-papyrifera'].includes(id)){
        for(const width of [320,360,393,480,768]){
          await editorialPage.setViewportSize({width,height:852});
          assert.ok(await editorialPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Monograph overflow '+id+' '+width);
@@ -1458,12 +1458,12 @@ const dest = path.resolve('build/ui-previews');
        }
      }
    }
-   await editorialPage.evaluate(()=>detail('mirra'));
+   await editorialPage.evaluate(()=>detail('enebro'));
    assert.equal(await editorialPage.locator('#monograph').count(),0);
    assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),0);
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
-   console.log('PASS: 84 extended monographs, 420 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
+   console.log('PASS: 96 extended monographs, 480 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
