@@ -1,0 +1,334 @@
+{
+  "edition": "0.1.103",
+  "date": "2026-12-17",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Tercera revisión documental de 12 perfiles: se corrigen interpretaciones de estudios y metadatos de citas, se identifican fuentes primarias y se describen limitaciones. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "geranio",
+    "palmarosa",
+    "neroli",
+    "petitgrain",
+    "rosa-damasco",
+    "ylang-ylang",
+    "pachuli",
+    "vetiver",
+    "carrier-uva",
+    "carrier-sesamo",
+    "carrier-cartamo",
+    "carrier-karite"
+  ],
+  "modifiedBlocks": 27,
+  "newReferences": [
+    "neroliFull14",
+    "ivdkOil2022",
+    "roseMeta25",
+    "safflowerBlend18",
+    "sheaFractions23"
+  ],
+  "sourceCorrections": [
+    {
+      "key": "sesameRefining13",
+      "reason": "El primer autor del estudio es Shimin Wu, no Fengxiang Chen, que figura como coautor.",
+      "before": "Chen et al. (2013) · refinado del aceite de sésamo y estabilidad",
+      "after": "Wu et al. (2013) · refinado de aceite de semillas de sésamo tostadas y estabilidad oxidativa"
+    },
+    {
+      "key": "safflowerVarieties15",
+      "reason": "El registro bibliográfico AGRIS y el DOI identifican 2016, volumen 93, no 2015.",
+      "before": "Estudio (2015) · composición de dos cultivares de cártamo alto oleico",
+      "after": "Salaberría et al. (2016) · composición de dos cultivares alto oleico extraídos con hexano"
+    }
+  ],
+  "wordCountBefore": 45818,
+  "wordCountAfter": 45959,
+  "changes": [
+    {
+      "id": "geranio",
+      "part": "section-1",
+      "reason": "Precisa la tabla y la naturaleza de los porcentajes; mantiene los datos analíticos originales.",
+      "referenceKeys": [
+        "geraniumHsouna2012"
+      ],
+      "oldWords": 53,
+      "newWords": 56
+    },
+    {
+      "id": "geranio",
+      "part": "evidence",
+      "reason": "Distingue los objetivos del estudio y a qué preparaciones corresponde el análisis de fenólicos.",
+      "referenceKeys": [
+        "geraniumHsouna2012"
+      ],
+      "oldWords": 51,
+      "newWords": 53
+    },
+    {
+      "id": "palmarosa",
+      "part": "section-1",
+      "reason": "Documenta la inconsistencia de asignación de especies en el resumen y la resolución mediante la tabla 4 y el texto de resultados.",
+      "referenceKeys": [
+        "cymboDangol2023"
+      ],
+      "oldWords": 53,
+      "newWords": 63
+    },
+    {
+      "id": "palmarosa",
+      "part": "evidence",
+      "reason": "Identifica específicamente que los destilados ensayados fueron de citronela, no de palmarosa, además de componentes aislados.",
+      "referenceKeys": [
+        "cymboDangol2023"
+      ],
+      "oldWords": 52,
+      "newWords": 57
+    },
+    {
+      "id": "neroli",
+      "part": "evidence",
+      "reason": "Corrige la cifra inicial según el texto completo y separa los resultados significativos de los no significativos.",
+      "referenceKeys": [
+        "neroliClinical14",
+        "neroliFull14"
+      ],
+      "oldWords": 53,
+      "newWords": 63
+    },
+    {
+      "id": "neroli",
+      "part": "caution",
+      "reason": "Añade evidencia clínica de sensibilización y distingue población dermatológica seleccionada de población general.",
+      "referenceKeys": [
+        "citrusSafetyReview",
+        "fragranceAllergy",
+        "ivdkOil2022"
+      ],
+      "oldWords": 48,
+      "newWords": 63
+    },
+    {
+      "id": "petitgrain",
+      "part": "section-1",
+      "reason": "Resalta que el material registrado es hoja madura frente a otras partes, sin modificar los porcentajes.",
+      "referenceKeys": [
+        "sourOrangeSarrou2013"
+      ],
+      "oldWords": 52,
+      "newWords": 57
+    },
+    {
+      "id": "petitgrain",
+      "part": "evidence",
+      "reason": "Incluye el orden observado en el experimento sin convertirlo en clasificación terapéutica.",
+      "referenceKeys": [
+        "sourOrangeSarrou2013"
+      ],
+      "oldWords": 51,
+      "newWords": 53
+    },
+    {
+      "id": "rosa-damasco",
+      "part": "section-1",
+      "reason": "Especifica el tamaño y distribución de las muestras y explica enantiómero en lenguaje accesible.",
+      "referenceKeys": [
+        "roseStudy"
+      ],
+      "oldWords": 51,
+      "newWords": 55
+    },
+    {
+      "id": "rosa-damasco",
+      "part": "section-2",
+      "reason": "Vincula el ejemplo sensorial con el método experimental efectivamente comparado.",
+      "referenceKeys": [
+        "roseExtraction22",
+        "roseStudy"
+      ],
+      "oldWords": 54,
+      "newWords": 56
+    },
+    {
+      "id": "rosa-damasco",
+      "part": "evidence",
+      "reason": "Incorpora evidencia reciente favorable y negativa con diferencias de preparación y limitaciones reconocidas por el análisis.",
+      "referenceKeys": [
+        "rosePharmacology19",
+        "roseMeta25"
+      ],
+      "oldWords": 52,
+      "newWords": 55
+    },
+    {
+      "id": "ylang-ylang",
+      "part": "section-1",
+      "reason": "Concreta las fracciones y la distinción de clases químicas sin adjudicar valores no medidos.",
+      "referenceKeys": [
+        "ylangReview15"
+      ],
+      "oldWords": 52,
+      "newWords": 54
+    },
+    {
+      "id": "ylang-ylang",
+      "part": "evidence",
+      "reason": "Identifica muestra, comparador y dirección real de los resultados fisiológicos y subjetivos.",
+      "referenceKeys": [
+        "ylangInhalation04"
+      ],
+      "oldWords": 50,
+      "newWords": 55
+    },
+    {
+      "id": "ylang-ylang",
+      "part": "caution",
+      "reason": "Añade evidencia directa de sensibilización y aclara selección clínica y fracciones analizadas.",
+      "referenceKeys": [
+        "ivdkOil2022",
+        "ylangReview15",
+        "fragranceAllergy"
+      ],
+      "oldWords": 51,
+      "newWords": 60
+    },
+    {
+      "id": "pachuli",
+      "part": "section-1",
+      "reason": "Aclara la diferencia entre sustancias confirmadas y asignaciones tentativas de la revisión.",
+      "referenceKeys": [
+        "patchouliReview18"
+      ],
+      "oldWords": 50,
+      "newWords": 55
+    },
+    {
+      "id": "pachuli",
+      "part": "caution",
+      "reason": "Explica un límite analítico relevante y separa pureza de tolerancia sin enseñar procedimientos de adulteración.",
+      "referenceKeys": [
+        "patchouliReview18",
+        "fragranceAllergy"
+      ],
+      "oldWords": 50,
+      "newWords": 55
+    },
+    {
+      "id": "vetiver",
+      "part": "section-1",
+      "reason": "Identifica el alcance del análisis comparativo y evita generalizar intervalos de estudios heterogéneos.",
+      "referenceKeys": [
+        "vetiverRoots21"
+      ],
+      "oldWords": 52,
+      "newWords": 56
+    },
+    {
+      "id": "vetiver",
+      "part": "section-2",
+      "reason": "Explica la diferencia entre abundancia química y contribución olfativa, con referencia pertinente.",
+      "referenceKeys": [
+        "vetiverRoots21",
+        "patchouliReview18"
+      ],
+      "oldWords": 50,
+      "newWords": 54
+    },
+    {
+      "id": "carrier-uva",
+      "part": "section-1",
+      "reason": "Explica el motivo químico de la diferencia entre aceite filtrado, sedimento y extracto sin prometer efectos biológicos.",
+      "referenceKeys": [
+        "codexHistorical",
+        "grapeSeedReview16"
+      ],
+      "oldWords": 51,
+      "newWords": 58
+    },
+    {
+      "id": "carrier-uva",
+      "part": "evidence",
+      "reason": "Concreta los tipos de componentes y la limitación de extrapolar datos de extractos a un portador.",
+      "referenceKeys": [
+        "grapeSeedReview16"
+      ],
+      "oldWords": 48,
+      "newWords": 54
+    },
+    {
+      "id": "carrier-sesamo",
+      "part": "evidence",
+      "reason": "Corrige la atribución bibliográfica, identifica el material tostado, el período de almacenamiento y las variables químicas.",
+      "referenceKeys": [
+        "sesameRefining13",
+        "sesameLignans15"
+      ],
+      "oldWords": 54,
+      "newWords": 53
+    },
+    {
+      "id": "carrier-sesamo",
+      "part": "caution",
+      "reason": "Precisa el alcance alimentario de la fuente y da una recomendación conservadora para el contexto cosmético.",
+      "referenceKeys": [
+        "sesameAllergy"
+      ],
+      "oldWords": 54,
+      "newWords": 58
+    },
+    {
+      "id": "carrier-cartamo",
+      "part": "section-1",
+      "reason": "Corrige el año bibliográfico y especifica cultivares y método de extracción sin alterar los intervalos existentes.",
+      "referenceKeys": [
+        "codexHistorical",
+        "safflowerVarieties15"
+      ],
+      "oldWords": 48,
+      "newWords": 53
+    },
+    {
+      "id": "carrier-cartamo",
+      "part": "evidence",
+      "reason": "Añade el ensayo original y evita atribuir al componente individual los resultados de la formulación mixta.",
+      "referenceKeys": [
+        "skinOils",
+        "safflowerBlend18"
+      ],
+      "oldWords": 51,
+      "newWords": 57
+    },
+    {
+      "id": "carrier-karite",
+      "part": "section-1",
+      "reason": "Identifica los 122 árboles seleccionados y evita extrapolar datos de semillas a productos refinados o fraccionados.",
+      "referenceKeys": [
+        "skinOils",
+        "sheaGenome25",
+        "sheaReview26"
+      ],
+      "oldWords": 49,
+      "newWords": 55
+    },
+    {
+      "id": "carrier-karite",
+      "part": "section-2",
+      "reason": "Añade estudio comparativo primario y concreta las fracciones comerciales.",
+      "referenceKeys": [
+        "sheaFractions23",
+        "sheaReview26"
+      ],
+      "oldWords": 48,
+      "newWords": 54
+    },
+    {
+      "id": "carrier-karite",
+      "part": "evidence",
+      "reason": "Diferencia estudios dérmicos de ensayos químicos y biológicos de la manteca refinada y las fracciones.",
+      "referenceKeys": [
+        "skinOils",
+        "sheaFractions23",
+        "sheaReview26"
+      ],
+      "oldWords": 50,
+      "newWords": 57
+    }
+  ]
+}

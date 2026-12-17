@@ -41,7 +41,7 @@
       "https://pubmed.ncbi.nlm.nih.gov/25472416/"
     ],
     "sesameRefining13": [
-      "Chen et al. (2013) · refinado del aceite de sésamo y estabilidad",
+      "Wu et al. (2013) · refinado de aceite de semillas de sésamo tostadas y estabilidad oxidativa",
       "https://doi.org/10.1111/ijfs.12074"
     ],
     "sesameAllergy": [
@@ -57,8 +57,28 @@
       "https://doi.org/10.1002/aocs.70065"
     ],
     "safflowerVarieties15": [
-      "Estudio (2015) · composición de dos cultivares de cártamo alto oleico",
+      "Salaberría et al. (2016) · composición de dos cultivares alto oleico extraídos con hexano",
       "https://agris.fao.org/search/en/records/65df2d986eef00c2cea20f8b"
+    ],
+    "neroliFull14": [
+      "Choi et al. (2014) · texto completo: diagrama de participantes, resultados y tablas 2–4",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4082953/"
+    ],
+    "ivdkOil2022": [
+      "Geier et al. (2022) · estudio retrospectivo de pruebas epicutáneas con aceites esenciales en pacientes dermatológicos",
+      "https://pubmed.ncbi.nlm.nih.gov/35417610/"
+    ],
+    "roseMeta25": [
+      "Xu et al. (2025) · metaanálisis de 28 ensayos de aromaterapia de rosa, ánimo y sueño",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623198/"
+    ],
+    "safflowerBlend18": [
+      "Bielfeldt et al. (2018) · ensayo de una mezcla cosmética de cártamo, oliva y otros aceites",
+      "https://pubmed.ncbi.nlm.nih.gov/29094366/"
+    ],
+    "sheaFractions23": [
+      "Abdel-Razek et al. (2023) · refinado, oleína y estearina de karité, tablas 1–2",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10137687/"
     ]
   },
   "profiles": {
@@ -74,7 +94,7 @@
         },
         {
           "title": "Un perfil de alcoholes y ésteres",
-          "body": "La hidrodestilación de las hojas tunecinas produjo un aceite en el que se identificaron 42 componentes por cromatografía. La selección de esta ficha incluye citronelol (27,53 %), geraniol (25,85 %), formiato de citronelilo (8,75 %) y linalool. Son cifras de aquella muestra y no representan todos los pelargonios aromáticos ni todos sus órganos.",
+          "body": "La tabla 1 del análisis tunecino de 2012 describe el destilado de hojas: entre 42 componentes identificados destacan citronelol (27,53 %), geraniol (25,85 %) y formiato de citronelilo (8,75 %). El linalool y otros volátiles completan el perfil. Son abundancias cromatográficas de aquella muestra, no un patrón universal de Pelargonium ni una medición de otro lote.",
           "sources": [
             "geraniumHsouna2012"
           ]
@@ -90,8 +110,8 @@
         }
       ],
       "evidence": {
-        "title": "Qué se observó en el laboratorio",
-        "body": "El estudio tunecino evaluó el aceite frente a microorganismos en condiciones experimentales, además de investigar extractos de hojas obtenidos por otros procedimientos. Los resultados de estos extractos no se atribuyen al destilado. Una concentración que inhibe un cultivo microbiano no establece un método para tratar infecciones o conservar cosméticos en casa.",
+        "title": "Aceite de hojas y extractos: dos materiales",
+        "body": "Hsouna y Hamdi analizaron el destilado y diversos extractos de hojas frente a microorganismos; también evaluaron compuestos fenólicos de los extractos. Es importante no atribuir automáticamente al aceite el contenido fenólico de los preparados con disolventes. La actividad antimicrobiana en laboratorio no establece una indicación clínica ni valida al geranio como conservante doméstico.",
         "sources": [
           "geraniumHsouna2012"
         ]
@@ -118,7 +138,7 @@
         },
         {
           "title": "Hojas de una procedencia concreta",
-          "body": "El perfil de la ficha corresponde a hojas de plantas cultivadas en Sunsari, Nepal, que fueron hidrodestiladas. El geraniol (76,6 %) y el acetato de geranilo (15,2 %) destacan en esa muestra. El mismo estudio exploró raíces y otros Cymbopogon, pero esas comparaciones no convierten sus perfiles en un único aceite de palmarosa.",
+          "body": "La tabla 4 y el apartado de resultados del estudio nepalí de Dangol et al. asignan a las hojas de Cymbopogon martini geraniol (76,6 %) y acetato de geranilo (15,2 %). El resumen del artículo intercambia los nombres de palmarosa y hierba limón. Por eso se sigue la tabla 4 para identificar esta muestra, no el resumen ni los datos de las raíces.",
           "sources": [
             "cymboDangol2023"
           ]
@@ -134,8 +154,8 @@
         }
       ],
       "evidence": {
-        "title": "Resultados químicos y bioactividad",
-        "body": "Los investigadores de Nepal analizaron las composiciones de diferentes aceites y evaluaron en laboratorio la acción antimicrobiana de componentes seleccionados. Se trata de información experimental sobre sustancias y muestras específicas, no de ensayos de palmarosa aplicada como tratamiento en personas. No permite atribuirle una eficacia antimicótica, antibacteriana o regeneradora en condiciones domésticas.",
+        "title": "Qué materiales se ensayaron frente a microorganismos",
+        "body": "El trabajo nepalí comparó la composición de citronela, hierba limón y palmarosa. Los experimentos antimicrobianos incluyeron componentes puros seleccionados y destilados de raíces y hojas de citronela; no constituyeron un ensayo clínico de palmarosa. El predominio de geraniol en la muestra de esta última no demuestra eficacia antibacteriana, antimicótica o regeneradora de un producto aplicado a personas.",
         "sources": [
           "cymboDangol2023"
         ]
@@ -177,19 +197,20 @@
         }
       ],
       "evidence": {
-        "title": "Un ensayo breve en personas",
-        "body": "Un ensayo publicado en 2014 asignó aleatoriamente a 63 mujeres posmenopáusicas sanas a grupos de inhalación de neroli o control durante cinco días. Se observaron diferencias en algunos resultados físicos y cuestionarios. Es una investigación limitada a esa población y duración; no establece un tratamiento de hipertensión, trastornos hormonales ni síntomas de menopausia.",
+        "title": "Un ensayo breve: resultados y abandonos",
+        "body": "El informe completo de 2014 describe 81 participantes iniciales, 18 abandonos y 63 mujeres posmenopáusicas analizadas tras cinco días de intervención con neroli o control de aceite de almendra. Hubo diferencias en ciertos indicadores físicos, pero no en estrés percibido entre grupos ni en cortisol o estrógenos. Los resultados parciales y el seguimiento breve no demuestran regulación hormonal ni un tratamiento de hipertensión.",
         "sources": [
-          "neroliClinical14"
+          "neroliClinical14",
+          "neroliFull14"
         ]
       },
       "caution": {
-        "title": "Distinguir extracción y riesgo",
-        "body": "La revisión de seguridad cítrica diferencia los aceites destilados, como neroli, de determinados aceites expresados de cáscara que pueden contener furocumarinas fototóxicas. Esa diferencia no garantiza tolerancia: el linalool del neroli puede oxidarse y sensibilizar. Comprueba órgano, extracción e ingredientes de mezclas, y evita aplicar el aceite puro.",
+        "title": "Fototoxicidad y alergia son riesgos distintos",
+        "body": "Las furocumarinas poco volátiles pasan en menor medida al destilado que al aceite de cáscara expresado. El neroli no comparte automáticamente la fototoxicidad de la bergamota expresada, pero puede sensibilizar: una serie dermatológica de 2010 a 2019 registró reacciones positivas a neroli en pacientes seleccionados para pruebas. No es una estimación del riesgo poblacional; evita el concentrado y verifica los ingredientes de mezclas.",
         "sources": [
           "citrusSafetyReview",
           "fragranceAllergy",
-          "general"
+          "ivdkOil2022"
         ]
       }
     },
@@ -204,8 +225,8 @@
           ]
         },
         {
-          "title": "Cuando las hojas tienen distinta edad",
-          "body": "El análisis registrado representa hojas maduras frescas de árboles cultivados en Tesalónica, no una partida comercial de hojas y ramillas. En la muestra se midieron linalool (36,03 %), acetato de linalilo (23 %) y alfa-terpineol (12,89 %). La comparación con hojas jóvenes del mismo estudio documenta variación incluso dentro de un órgano.",
+          "title": "No es lo mismo una hoja madura que una joven",
+          "body": "En la muestra de hojas maduras estudiada en Tesalónica se registraron linalool (36,03 %), acetato de linalilo (23 %) y alfa-terpineol (12,89 %). El equipo analizó las hojas jóvenes por separado y halló otro equilibrio compositivo. Esta ficha conserva el contexto de hoja madura, sin hacer pasar el dato por un análisis de hojas y ramillas comerciales.",
           "sources": [
             "sourOrangeSarrou2013"
           ]
@@ -220,8 +241,8 @@
         }
       ],
       "evidence": {
-        "title": "Un resultado antioxidante de laboratorio",
-        "body": "Los autores del estudio griego compararon la actividad en una prueba química de captación de radicales, denominada DPPH, y observaron diferencias entre los órganos. No se midió protección de la piel de personas ni prevención de enfermedades. El resultado depende del método y no permite clasificar los aceites por beneficios sanitarios.",
+        "title": "Qué mide la prueba DPPH",
+        "body": "Sarrou et al. compararon los destilados de naranjo amargo mediante una prueba química de captación de radicales. En esas condiciones, la actividad fue mayor en las hojas maduras, seguidas de flores, hojas jóvenes y cáscara. El orden corresponde a ese ensayo y no mide protección cutánea, envejecimiento ni prevención de enfermedades en personas.",
         "sources": [
           "sourOrangeSarrou2013"
         ]
@@ -248,26 +269,26 @@
         },
         {
           "title": "La autenticidad exige algo más que olor",
-          "body": "El estudio de aceites industriales de rosas cultivadas en China comparó perfiles de R. damascena y otros tipos de rosa. Se identificaron diferencias de composición, incluidas las proporciones y formas moleculares del citronelol. La ficha recoge citronelol, nerol y geraniol cualitativamente; no establece valores para certificar una rosa de procedencia específica.",
+          "body": "La comparación de aceites industriales de China incluyó seis muestras: cuatro de Rosa damascena y una de cada tipo Kushui y R. rugosa. Se estudiaron la composición y las formas especulares del citronelol (enantiómeros), útiles en el análisis de identidad. La ficha recoge citronelol, nerol y geraniol cualitativamente; no impone criterios de pureza ni procedencia.",
           "sources": [
             "roseStudy"
           ]
         },
         {
-          "title": "Una faceta floral con numerosas capas",
-          "body": "En la percepción del aceite de rosa no participan solo sus compuestos mayoritarios. El perfil cambia con la materia prima y la obtención; por ejemplo, el alcohol feniletílico tiene una distribución diferente en destilados y absolutos. Comparar el acorde floral de rosa, pelargonio y palmarosa permite distinguir matices sin sustituir el análisis de autenticidad.",
+          "title": "La extracción cambia el acorde floral",
+          "body": "Los procedimientos de obtención modifican las sustancias recuperadas de la flor. Un estudio de 2022 comparó destilaciones convencionales con técnicas asistidas por microondas y describió diferencias en la recuperación de 2-feniletanol y alcohol bencílico. El absoluto, el hidrolato y el aceite destilado no son intercambiables aunque evoquen una rosa similar; conserva el método en el inventario.",
           "sources": [
-            "roseStudy",
-            "rosePharmacology19",
-            "roseExtraction22"
+            "roseExtraction22",
+            "roseStudy"
           ]
         }
       ],
       "evidence": {
-        "title": "Preparados y estudios no equivalentes",
-        "body": "La literatura farmacológica revisa pétalos, extractos y aceites en investigaciones experimentales y en algunos estudios humanos. Estos preparados no tienen la misma composición. Un efecto observado en un extracto hidroalcohólico u otro material no prueba la eficacia del aceite esencial de esta ficha ni justifica una indicación sobre salud mental o dolor.",
+        "title": "Aromaterapia de rosa: evidencia con límites",
+        "body": "Un metaanálisis de 2025 reunió 28 ensayos de aromaterapia de rosa con distintas preparaciones y poblaciones. Encontró resultados favorables en ansiedad, estrés y sueño, pero no diferencias significativas en depresión. La heterogeneidad y concentración geográfica de estudios restringen las conclusiones; no prueban que un aceite esencial comercial concreto trate trastornos del ánimo o del sueño.",
         "sources": [
-          "rosePharmacology19"
+          "rosePharmacology19",
+          "roseMeta25"
         ]
       },
       "caution": {
@@ -291,7 +312,7 @@
         },
         {
           "title": "La fracción modifica el carácter",
-          "body": "Las fracciones iniciales suelen ser más ricas en algunos componentes de olor floral, como linalool y acetato de bencilo; las posteriores incorporan mayor proporción de ciertos sesquiterpenos. La ficha identifica los dos primeros cualitativamente. Antes de comparar dos muestras, conviene conocer si se trata de una fracción seleccionada o un destilado completo.",
+          "body": "Las primeras fracciones del ylang-ylang suelen contener más compuestos oxigenados de carácter floral, como linalool y acetato de bencilo; las sucesivas pueden enriquecerse en hidrocarburos sesquiterpénicos. La ficha identifica los primeros cualitativamente. Pide la fracción declarada —extra, primera, segunda, tercera o completo— antes de interpretar el análisis, pues no describe una garantía de inocuidad.",
           "sources": [
             "ylangReview15"
           ]
@@ -307,19 +328,18 @@
       ],
       "evidence": {
         "title": "Cambios fisiológicos no son tratamiento",
-        "body": "Un estudio publicado en 2004 investigó la respuesta de personas a la inhalación del aceite y registró parámetros fisiológicos y valoraciones subjetivas. Distintos resultados no necesariamente evolucionaron en la misma dirección. Esto no demuestra eficacia sostenida para la ansiedad, depresión o hipertensión ni permite extrapolar a todas las fracciones comerciales.",
+        "body": "Un ensayo de 2004 evaluó la inhalación en 24 voluntarios sanos frente a un control sin olor. Se registraron reducciones de presión arterial y pulso junto a mayores valoraciones subjetivas de alerta y atención, no una sedación uniforme. Los efectos de una exposición breve no prueban eficacia clínica sostenida para ansiedad, insomnio, depresión o hipertensión.",
         "sources": [
-          "ylangInhalation04",
-          "ylangReview15"
+          "ylangInhalation04"
         ]
       },
       "caution": {
-        "title": "Fragancia pronunciada y sensibilización",
-        "body": "El aceite contiene diversas moléculas de fragancia, algunas con potencial sensibilizante. Conocer la fracción puede ayudar a interpretar su composición, pero ninguna denominación comercial elimina el riesgo de reacción. No confundas el aceite esencial con una fragancia cosmética ya formulada, evita el contacto directo y suspende la exposición si causa molestias.",
+        "title": "Sensibilización documentada en dermatología",
+        "body": "Un análisis retrospectivo de pruebas epicutáneas de la red IVDK encontró reacciones positivas al aceite de ylang-ylang de fracciones I y II en pacientes dermatológicos seleccionados. Estos datos no establecen la prevalencia de alergia en la población general, pero confirman que el olor floral no elimina ese riesgo. Evita la aplicación del concentrado y consulta si aparece una reacción cutánea.",
         "sources": [
+          "ivdkOil2022",
           "ylangReview15",
-          "fragranceAllergy",
-          "general"
+          "fragranceAllergy"
         ]
       }
     },
@@ -334,7 +354,7 @@
         },
         {
           "title": "Moléculas características, no certificado",
-          "body": "Entre los componentes identificados destacan el patchoulol, alcohol sesquiterpénico, y el alfa-guaieno, hidrocarburo sesquiterpénico. La revisión especializada documenta una composición bastante más compleja. La selección cualitativa de la ficha no contiene porcentajes ni constituye una prueba de autenticidad; la especie, método de obtención y análisis del lote siguen siendo importantes.",
+          "body": "El patchoulol es un alcohol sesquiterpénico destacado y el alfa-guaieno pertenece a los hidrocarburos sesquiterpénicos del aceite. La revisión especializada de 2018 distingue decenas de sustancias confirmadas de otras identificadas tentativamente. Esta ficha recoge componentes cualitativos: no verifica por sí sola el origen, pureza ni proporciones de un lote. Para ello se necesitan análisis adecuados.",
           "sources": [
             "patchouliReview18"
           ]
@@ -357,12 +377,11 @@
         ]
       },
       "caution": {
-        "title": "Importa la autenticidad y el destino del producto",
-        "body": "La revisión de pachulí trata la adulteración y la sensibilización por contacto. Las características olfativas y el color del frasco no bastan para identificar sustancias añadidas. Al utilizar una materia prima de perfumería, conserva el etiquetado y respeta las limitaciones de la formulación; no apliques el aceite esencial concentrado directamente.",
+        "title": "Control de pureza más allá del olor",
+        "body": "La revisión de van Beek y Joulain distingue adulteración intencionada de contaminación accidental y advierte que algunos materiales no volátiles no aparecen en una cromatografía de gases convencional. Exige documentación del proveedor y del lote en lugar de confiar en el color o el olor. También puede producirse sensibilización cutánea: evita aplicar directamente el concentrado.",
         "sources": [
           "patchouliReview18",
-          "fragranceAllergy",
-          "general"
+          "fragranceAllergy"
         ]
       }
     },
@@ -377,18 +396,17 @@
         },
         {
           "title": "Un perfil rico en sesquiterpenoides",
-          "body": "La revisión de aceites de raíces compara vetiveres procedentes de diversos países y materiales cultivados. Se identificaron numerosas sustancias, entre ellas khusimol y alfa-vetivona, junto con beta-vetivona en otras series de muestras. El atlas recoge esos nombres de forma cualitativa, sin inferir intervalos de composición a partir de aceites de procedencias distintas.",
+          "body": "La revisión de aceites de raíces reúne análisis de vetiveres cultivados en distintos lugares. Describe una comparación de aceites comerciales de nueve procedencias con más de cien constituyentes identificados, junto con estudios de cultivares que muestran variación en rendimiento y composición. Esta ficha destaca khusimol y vetivonas cualitativamente; no combina esas series para fabricar rangos universales.",
           "sources": [
             "vetiverRoots21"
           ]
         },
         {
-          "title": "Un fondo terroso de origen vegetal",
-          "body": "El vetiver puede aportar notas evocadoras de tierra, madera y humo sin proceder de madera quemada. En perfumería sus compuestos menos volátiles contribuyen a una impresión de fondo. Compararlo con pachulí resulta ilustrativo: ambas materias pueden ser persistentes y terrosas, aunque nacen de órganos diferentes y presentan composiciones moleculares distintas.",
+          "title": "El olor no depende solo de los mayoritarios",
+          "body": "El vetiver expresa una combinación de matices terrosos, amaderados y balsámicos. La revisión de 2021 señala que determinados constituyentes con importancia olfativa contribuyen de forma decisiva aunque no sean los más abundantes. Así, comparar los porcentajes de khusimol con el patchoulol del pachulí no basta para decidir qué aroma es más persistente o intenso.",
           "sources": [
             "vetiverRoots21",
-            "patchouliReview18",
-            "perfumeOils"
+            "patchouliReview18"
           ]
         }
       ],
@@ -420,7 +438,7 @@
         },
         {
           "title": "La fracción grasa frente a los polifenoles",
-          "body": "La referencia histórica del Codex registra 58–78 % de linoleico y 12–28 % de oleico para este tipo de aceite. La literatura también describe compuestos fenólicos, pero su solubilidad en el aceite clarificado es limitada. Un extracto concentrado de semilla de uva no tiene la misma composición que el aceite filtrado.",
+          "body": "Los intervalos históricos del Codex de esta ficha son 58–78 % de linoleico y 12–28 % de oleico. En cambio, gran parte de los polifenoles de la semilla tiene afinidad por medios acuosos: una revisión indica que la fracción de aceite clarificada contiene cantidades limitadas, mientras que los sedimentos pueden concentrarlos. No equivale al extracto rico en polifenoles.",
           "sources": [
             "codexHistorical",
             "grapeSeedReview16"
@@ -436,8 +454,8 @@
         }
       ],
       "evidence": {
-        "title": "El alcance de los estudios",
-        "body": "Las revisiones del aceite de pepita de uva reúnen datos sobre su fracción grasa y compuestos minoritarios, además de trabajos sobre propiedades biológicas. No deben confundirse con ensayos de extractos de semillas ricos en polifenoles. Tampoco una descripción antioxidante experimental demuestra un efecto clínico antienvejecimiento de un cosmético.",
+        "title": "Aceite filtrado y extracto no son equivalentes",
+        "body": "La revisión de 2016 distingue la fracción grasa, los compuestos liposolubles como tocoferoles y los fenólicos presentes en cantidades variables. Los trabajos sobre extractos concentrados de semilla de uva no establecen los efectos del aceite portador filtrado. La actividad antioxidante descrita en laboratorio tampoco demuestra que un cosmético reduzca arrugas o trate enfermedades cutáneas.",
         "sources": [
           "grapeSeedReview16"
         ]
@@ -480,8 +498,8 @@
         }
       ],
       "evidence": {
-        "title": "Estabilidad de la grasa frente a efecto clínico",
-        "body": "Se ha investigado cómo los lignanos influyen en la estabilidad química del aceite durante el almacenamiento. Los índices de oxidación de una grasa no son mediciones de salud de una persona. La presencia de moléculas antioxidantes tampoco demuestra que aplicar el aceite evite enfermedades cutáneas ni que proporcione protección frente a la radiación solar.",
+        "title": "Qué muestra el refinado de aceite tostado",
+        "body": "Wu y colaboradores compararon aceites de sésamo prensados de semillas tostadas y refinados durante siete meses de almacenamiento a temperatura ambiente. Midieron lignanos, peróxidos y otros indicadores de oxidación; el refinado cambió el contenido de lignanos. Son datos de estabilidad de esas muestras, no medidas de salud cutánea ni pruebas de eficacia fotoprotectora.",
         "sources": [
           "sesameRefining13",
           "sesameLignans15"
@@ -489,7 +507,7 @@
       },
       "caution": {
         "title": "La alergia al sésamo es importante",
-        "body": "El sésamo puede provocar reacciones alérgicas graves y sus derivados incluyen el aceite. Si existe alergia conocida, no des por supuesto que un producto cosmético que lo contenga sea seguro por estar refinado; consulta con el profesional que controla la alergia y comprueba la lista de ingredientes. No pruebes el aceite para comprobar tolerancia.",
+        "body": "FARE señala que el aceite de sésamo de uso alimentario no suele estar altamente refinado y recomienda evitarlo cuando se tiene alergia al sésamo. Esa información no certifica el riesgo de un cosmético concreto. Si existe alergia conocida, evita productos con sésamo sin evaluación de tu especialista y revisa ingredientes; no hagas una prueba doméstica para comprobar tolerancia.",
         "sources": [
           "sesameAllergy"
         ]
@@ -507,7 +525,7 @@
         },
         {
           "title": "Intervalos que describen el convencional",
-          "body": "Los datos históricos del Codex de esta ficha corresponden a cártamo convencional: linoleico 67,8–83,2 % y oleico 8,4–21,3 %. Como contraste, un estudio de dos cultivares alto oleico documentó valores cercanos al 78 % de oleico. Los datos no deben promediarse para obtener una composición universal del cártamo.",
+          "body": "Los datos históricos del Codex corresponden a cártamo convencional: linoleico 67,8–83,2 % y oleico 8,4–21,3 %. Un trabajo de 2016 estudió aceites extraídos con hexano de los cultivares alto oleico CW88-OL y CW99-OL, con alrededor de 78 % de oleico. No representan la misma categoría ni un defecto de calidad del aceite convencional.",
           "sources": [
             "codexHistorical",
             "safflowerVarieties15"
@@ -524,10 +542,11 @@
         }
       ],
       "evidence": {
-        "title": "Evidencia de formulaciones cutáneas",
-        "body": "Las revisiones de estudios sobre aceites vegetales describen aplicaciones sobre piel intacta y piel con alteraciones. El perfil de linoleico puede ser relevante para interpretar la barrera cutánea, pero no garantiza el beneficio de una aplicación de cártamo. Los resultados dependen del preparado, la población y el estado de la piel.",
+        "title": "Una mezcla cosmética, no el aceite aislado",
+        "body": "Un ensayo de 2018 con 80 participantes evaluó durante ocho semanas un producto que combinaba aceite de cártamo, oliva y otros aceites vegetales. Se observaron cambios en la apariencia de cicatrices no hipertróficas y estrías respecto a zonas sin tratamiento. El efecto corresponde a esa formulación; no demuestra que el cártamo aislado regenere tejidos o cure heridas.",
         "sources": [
-          "skinOils"
+          "skinOils",
+          "safflowerBlend18"
         ]
       },
       "caution": {
@@ -551,7 +570,7 @@
         },
         {
           "title": "El papel de esteárico y oleico",
-          "body": "La referencia del atlas describe intervalos de 40–60 % de oleico y 30–45 % de esteárico. La composición en triacilglicéridos contribuye al comportamiento frente a cambios de temperatura. Se ha estudiado la variación de ácidos grasos entre árboles; estos valores orientativos no constituyen una medición de cualquier manteca comercial.",
+          "body": "Los intervalos orientativos del atlas son 40–60 % de oleico y 30–45 % de esteárico. Un estudio genético de 2025 analizó la fracción grasa de semillas de 122 árboles de karité seleccionados e identificó variación de composición entre individuos. Estos resultados describen material vegetal y no certifican los porcentajes de una manteca refinada o fraccionada.",
           "sources": [
             "skinOils",
             "sheaGenome25",
@@ -560,17 +579,19 @@
         },
         {
           "title": "Entera, refinada o fraccionada",
-          "body": "El refinado modifica características sensoriales y sustancias minoritarias, como las de la fracción insaponificable. El fraccionamiento puede separar fracciones de distinta consistencia, de modo que una fracción líquida de karité no equivale a la manteca entera. Anota el tipo de producto, en especial al comparar texturas en cosmética.",
+          "body": "Un estudio de 2023 comparó manteca cruda, estearina refinada, oleína refinada y una mezcla de ambas fracciones. Detectó diferencias en triglicéridos y componentes minoritarios, incluso cuando la mezcla se aproximaba al perfil graso de la manteca cruda. Registra si el producto es manteca entera o una fracción, porque textura y composición no son equivalentes.",
           "sources": [
+            "sheaFractions23",
             "sheaReview26"
           ]
         }
       ],
       "evidence": {
-        "title": "Emoliencia no significa curación",
-        "body": "El karité figura entre las grasas investigadas para aplicaciones cutáneas. Su consistencia y composición pueden ser relevantes para el comportamiento de productos cosméticos empleados sobre la piel. Sin embargo, los estudios dependen de las formulaciones y condiciones evaluadas: no establecen que la manteca sin formular trate eccema, cicatrices o heridas.",
+        "title": "Emoliencia y datos experimentales",
+        "body": "La revisión de estudios dérmicos de 2022 incluye el karité. Además, el trabajo de 2023 sobre fraccionamiento evaluó indicadores de oxidación y actividad microbiana en laboratorio, con diferencias según el material. Estos ensayos químicos y experimentales no son pruebas de curación de heridas; el comportamiento de un cosmético depende de la formulación, la piel y su evaluación.",
         "sources": [
           "skinOils",
+          "sheaFractions23",
           "sheaReview26"
         ]
       },
@@ -583,5 +604,6 @@
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-17"
 }
