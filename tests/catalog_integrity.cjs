@@ -8,7 +8,11 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet})',ctx);
+assert.equal(d.readerTextSnippet('Ácido oleico y linoleico','acido'),'<mark>Ácido</mark> oleico y linoleico');
+assert.equal(d.readerTextSnippet('Ácido y <muestra>','<muestra>'),'Ácido y <mark>&lt;muestra&gt;</mark>');
+assert.equal(d.readerTextSnippet('Información sobre el aceite','no existe'),null);
+assert.match(d.readerTextSnippet('inicio '.repeat(18)+'quimiotipo '+'final '.repeat(20),'quimiotipo'),/^….*<mark>quimiotipo<\/mark>.*…$/);
 assert.equal(d.privateNoteCounts().total,0);
 assert.equal(d.favoriteCounts().total,0);
 assert.equal(d.noteWithUpdate('unknown','text'),null);
@@ -394,15 +398,15 @@ for(const batch of editorialBatches){
 }
 assert.equal(JSON.stringify(d.expandedMonographs),JSON.stringify(expectedEditorial));
 assert.equal(d.oils.length,150);assert.equal(d.carriers.length,30);
-assert.equal(Object.keys(d.expandedMonographs).length,168);
-assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,138);
+assert.equal(Object.keys(d.expandedMonographs).length,180);
+assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,150);
 assert.equal(d.carriers.filter(c=>d.carrierPhotoMatches(c,'monograph')).length,30);
 const editorialBodies=new Set();
 for(const o of all){
  const carrier=o.id.startsWith('carrier-'),m=d.monographFor(o);
  const nav=d.readerSectionsFor(o,carrier).map(([id])=>id);
  assert.equal(new Set(nav).size,nav.length,o.id);
- if(!m){assert.ok(!nav.includes('monograph'));assert.equal(d.monographPanel(o),'');if(carrier)assert.equal(d.evidencePanel(o,true),'');continue;}
+ assert.ok(m,'Missing expanded monograph '+o.id);
  assert.equal(m.sections.length,3,o.id);assert.ok(nav.includes('monograph')&&nav.includes('evidence')&&nav.includes('precautions'));
  const blocks=[...m.sections,m.evidence,m.caution];
  const wordCount=blocks.reduce((n,b)=>n+b.body.trim().split(/\s+/).length,0);
@@ -419,10 +423,11 @@ for(const o of all){
  assert.ok(d.evidencePanel(o,carrier).includes('data-editorial-part="evidence"'));
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
-assert.equal(editorialBodies.size,840);
+assert.equal(editorialBodies.size,900);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),45636);
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
-assert.ok(d.carriers.every(c=>d.monographFor(c)),'Every carrier must have an expanded monograph');
-console.log('PASS: 168 expanded monographs, 840 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
+assert.ok(all.every(o=>d.monographFor(o)),'Every oil must have an expanded monograph');
+console.log('PASS: 180 expanded monographs, 900 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);

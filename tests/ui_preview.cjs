@@ -227,7 +227,7 @@ const dest = path.resolve('build/ui-previews');
      await page.setViewportSize({width:393,height:852});
      await capture('60-ficha-'+id);
      const sections=await page.locator('#readerSection option').evaluateAll(nodes=>nodes.map(n=>n.value).filter(Boolean));
-     assert.equal(sections.length,carrier?(id==="carrier-jojoba"?9:7):(["rosa-damasco","manzanilla","mirra"].includes(id)?9:8));
+     assert.deepEqual(sections,carrier?['monograph','identity','precautions','lipids','physical','evidence','storage','references','my-note']:['aroma','monograph','identity','chemistry','evidence','precautions','storage','references','my-note']);
      for(const section of sections){
        await page.locator('#readerSection').selectOption(section);
        assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
@@ -272,6 +272,54 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: shared botanical reader, three 44px+ touch actions, section focus and sticky navigation at five widths, component return and carrier comparison.');
+
+   // Search in the current public reader document, not the user's collection.
+   await page.evaluate(()=>detail('ravintsara'));
+   for(const width of [320,360,393,480,768]){
+     await page.setViewportSize({width,height:852});
+     const controls=await page.locator('.reader-sticky select,.reader-sticky button').evaluateAll(nodes=>nodes.map(el=>[el.getBoundingClientRect().width,el.getBoundingClientRect().height]));
+     assert.ok(controls.every(([w,h])=>w>=44&&h>=44),'Reader search touch target '+width);
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Reader controls overflow '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
+   await page.locator('[data-reader-search-open]').click();
+   assert.equal(await page.locator('#readerSearchDialog').evaluate(d=>d.open),true);
+   assert.equal(await page.evaluate(()=>document.activeElement.id),'readerTextQuery');
+   await page.locator('#readerTextQuery').fill('quimiotipo');
+   assert.ok(await page.locator('.reader-search-result').count()>0);
+   assert.ok(await page.locator('.reader-search-result mark').count()>0);
+   await page.screenshot({path:path.join(dest,'80-busqueda-ficha-ravintsara.png')});
+   await page.locator('.reader-search-result').first().click();
+   assert.equal(await page.locator('#readerSearchDialog').evaluate(d=>d.open),false);
+   assert.equal(await page.locator('[data-reader-match]').count(),1);
+   assert.equal(await page.evaluate(()=>document.activeElement.hasAttribute('data-reader-match')),true);
+   assert.ok(await page.evaluate(()=>document.activeElement.getBoundingClientRect().top>=document.querySelector('.reader-sticky').getBoundingClientRect().bottom-2));
+   await page.locator('[data-reader-top]').click();
+   assert.equal(await page.locator('[data-reader-match]').count(),0);
+   await page.locator('#note').fill('secretoatlas349');
+   await page.locator('[data-reader-search-open]').click();
+   await page.locator('#readerTextQuery').fill('secretoatlas349');
+   assert.match(await page.locator('#readerSearchStatus').innerText(),/Sin coincidencias/);
+   await page.locator('#readerTextQuery').fill('<img src=x>');
+   assert.equal(await page.locator('#readerSearchResults img').count(),0);
+   await page.evaluate(()=>window.atlasBack());
+   await page.waitForFunction(()=>!document.querySelector('#readerSearchDialog').open&&document.activeElement.hasAttribute('data-reader-search-open'));
+   assert.equal(await page.locator('#note').inputValue(),'secretoatlas349');
+   await page.locator('#note').fill('');
+   await page.evaluate(()=>{carrierCurrent=carriers.find(c=>c.id==='carrier-argan');go('carrier-detail');changeAppearance('theme','dark');changeAppearance('text','large')});
+   await page.locator('[data-reader-search-open]').click();
+   await page.locator('#readerTextQuery').fill('acido');
+   assert.ok(await page.locator('.reader-search-result').count()>0);
+   assert.ok(await page.locator('.reader-search-result mark').evaluateAll(items=>items.some(el=>/ácido/i.test(el.textContent))));
+   await page.screenshot({path:path.join(dest,'81-busqueda-ficha-portador-oscura.png')});
+   await page.keyboard.press('Escape');
+   await page.waitForFunction(()=>!document.querySelector('#readerSearchDialog').open&&document.activeElement.hasAttribute('data-reader-search-open'));
+   await page.locator('[data-reader-search-open]').click();
+   await page.locator('[data-reader-search-close]').click();
+   await page.waitForFunction(()=>!document.querySelector('#readerSearchDialog').open&&document.activeElement.hasAttribute('data-reader-search-open'));
+   await page.evaluate(()=>{changeAppearance('theme','system');changeAppearance('text','normal')});
+   console.log('PASS: local document search, accent-insensitive matching, excerpts, precise focus, private notes excluded, native back, dark/large text and responsive controls.');
+   await page.locator('#nav [data-go="home"]').click();
    // Compare documented profiles without suggesting equivalence or compatibility.
    await page.locator('#main [data-go="compare"]').click();
    await page.locator('#ca').selectOption('lavanda');
@@ -1409,7 +1457,7 @@ const dest = path.resolve('build/ui-previews');
    await editorialPage.locator('#nav [data-go="library"]').click();
    await editorialPage.locator('#catalogFiltersToggle').click();
    await editorialPage.locator('#catalogFilter').selectOption('monograph');
-   assert.equal(await editorialPage.locator('#results .catalog-card').count(),138);
+   assert.equal(await editorialPage.locator('#results .catalog-card').count(),150);
    await editorialPage.locator('[data-go="carriers"]').click();
    await editorialPage.locator('#carrierFiltersToggle').click();
    await editorialPage.locator('#carrierFilter').selectOption('monograph');
@@ -1439,7 +1487,7 @@ const dest = path.resolve('build/ui-previews');
        for(const url of hrefs)assert.ok(await editorialPage.locator('#references a[href="'+url+'"]').count());
        await item.locator('summary').click();
      }
-     if(['lavanda','carrier-jojoba','lavandin','carrier-argan','neroli','carrier-karite','manzanilla-alemana','carrier-borraja','canela-hoja','carrier-canamo','yuzu','carrier-albaricoque','sandalo','carrier-avellana','mirra','incienso-papyrifera','hinojo','angelica-raiz','macis','cipres','picea-negra','pino-mugo','eucalipto-limon','melaleuca-ericifolia','eucalipto-dives','cantueso','hisopo','tomillo-cabezudo','menta-acuatica','hisopo-anisado','lippia-alba','tagetes-minuta','cubeba','tanaceto-azul'].includes(id)){
+     if(['lavanda','carrier-jojoba','lavandin','carrier-argan','neroli','carrier-karite','manzanilla-alemana','carrier-borraja','canela-hoja','carrier-canamo','yuzu','carrier-albaricoque','sandalo','carrier-avellana','mirra','incienso-papyrifera','hinojo','angelica-raiz','macis','cipres','picea-negra','pino-mugo','eucalipto-limon','melaleuca-ericifolia','eucalipto-dives','cantueso','hisopo','tomillo-cabezudo','menta-acuatica','hisopo-anisado','lippia-alba','tagetes-minuta','cubeba','tanaceto-azul','ravintsara','mirto-limon','manuka'].includes(id)){
        for(const width of [320,360,393,480,768]){
          await editorialPage.setViewportSize({width,height:852});
          assert.ok(await editorialPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Monograph overflow '+id+' '+width);
@@ -1459,11 +1507,12 @@ const dest = path.resolve('build/ui-previews');
      }
    }
    await editorialPage.evaluate(()=>detail('ravintsara'));
-   assert.equal(await editorialPage.locator('#monograph').count(),0);
-   assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),0);
+   assert.equal(await editorialPage.locator('#monograph .editorial-block').count(),3);
+   assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),1);
+   assert.equal(Object.keys(expanded).length,180);
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
-   console.log('PASS: 168 extended monographs, 840 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
+   console.log('PASS: 180 extended monographs, 900 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
