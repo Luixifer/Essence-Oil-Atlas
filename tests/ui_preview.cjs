@@ -1196,6 +1196,31 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(imageAudit.bad,[]);
    console.log('PASS: decoded all '+imageAudit.total+' catalog and cover images');
    assert.deepEqual(errors,[]);
+   // Independent browser storage fixture: valid local records survive alongside malformed entries.
+   const recoveryPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const recoveryErrors=[];
+   recoveryPage.on('pageerror',e=>recoveryErrors.push(String(e)));
+   await recoveryPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await recoveryPage.goto('http://127.0.0.1:'+server.address().port);
+   await recoveryPage.evaluate(()=>{
+     localStorage.setItem('eoa.saved',JSON.stringify(['lavanda',null,'unknown']));
+     localStorage.setItem('eoa.notes',JSON.stringify({lavanda:'QA válida',romero:null}));
+     localStorage.setItem('eoa.inventory',JSON.stringify([null,{id:'valid',oil:'lavanda',amount:10,brand:'QA válido',opened:'',limit:''},{id:'invalid',oil:'unknown',amount:10}]));
+     localStorage.setItem('eoa.blends',JSON.stringify([null,{id:'valid',name:'QA válido',ids:['lavanda','romero'],note:''},{id:'broken',name:'Broken',ids:['unknown'],note:''}]));
+     localStorage.setItem('eoa.journal',JSON.stringify([null,{id:'valid',title:'QA válido',date:'2026-01-01',ids:['lavanda'],rating:3,note:''}]));
+   });
+   await recoveryPage.reload();
+   assert.deepEqual(await recoveryPage.evaluate(()=>({saved:saved.length,notes:privateNoteCounts().total,inventory:inventory.length,blends:blends.length,journal:journal.length,untouched:JSON.parse(localStorage.getItem('eoa.inventory')).length})),{saved:1,notes:1,inventory:1,blends:1,journal:1,untouched:3});
+   await recoveryPage.locator('#nav [data-go="collection"]').click();
+   assert.match(await recoveryPage.locator('#storageRecoveryNotice').innerText(),/registros válidos siguen disponibles/);
+   await recoveryPage.screenshot({path:path.join(dest,'72-registros-locales-recuperados.png')});
+   await recoveryPage.locator('[data-go="inventory"]').click();
+   assert.equal(await recoveryPage.locator('.stock-card').count(),1);
+   await recoveryPage.locator('#nav [data-go="blends"]').click();
+   assert.equal(await recoveryPage.locator('#blendOwn .blend-card').count(),1);
+   assert.deepEqual(recoveryErrors,[]);
+   await recoveryPage.close();
+   console.log('PASS: malformed local records isolated across five collections without startup writes.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

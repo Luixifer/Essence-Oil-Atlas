@@ -6,8 +6,9 @@ android {
         applicationId = "com.lusanstudios.essenceoilatlas"
         minSdk = 26
         targetSdk = 36
-        versionCode = 82
-        versionName = "0.1.82"
+        versionCode = 83
+        versionName = "0.1.83"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
@@ -16,4 +17,9 @@ tasks.matching { it.name == "bundleRelease" }.configureEach {
     doFirst { error("Commercial release blocked: editorial review, imagery rights, Android tests and product approval required.") }
 }
 
-dependencies { implementation("androidx.activity:activity:1.10.1") }
+dependencies {
+    implementation("androidx.activity:activity:1.10.1")
+    androidTestImplementation("androidx.test:core:1.6.1")
+    androidTestImplementation("androidx.test:runner:1.6.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+}
