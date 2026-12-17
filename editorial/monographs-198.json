@@ -1,0 +1,550 @@
+{
+  "edition": "0.1.98",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Decimotercera ampliación: doce monografías existentes de Lamiaceae y Verbenaceae",
+  "sources": {
+    "agastacheReview2023": [
+      "Plants (2023) · revisión química de Agastache y sus aceites",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10459224/"
+    ],
+    "emaPulegone": [
+      "EMA (2016) · evaluación de seguridad de pulegona y mentofurano en medicamentos herbales",
+      "https://www.ema.europa.eu/en/scientific-guidelines/use-herbal-medicinal-products-containing-pulegone-menthofuran"
+    ],
+    "eugenolCanada": [
+      "Gobierno de Canadá (2018) · evaluación de eugenol y sensibilización",
+      "https://www.canada.ca/en/environment-climate-change/services/evaluating-existing-substances/screening-assessment-phenol-2-methoxy-5-2-propenyl-eugenol-rose-rosa-canina-ext.html"
+    ],
+    "longifoliaLithuania1996": [
+      "Journal of Essential Oil Research (1996) · material de Mentha longifolia de Lituania",
+      "https://doi.org/10.1080/10412905.1996.9700564"
+    ],
+    "longifoliaDiversity2025": [
+      "Moscow University Chemistry Bulletin (2025) · diversidad química de Mentha longifolia",
+      "https://www.chem.msu.ru/eng/journals/vmgu/251/abs007.html"
+    ],
+    "aquaticaCorsica2011": [
+      "Natural Product Communications (2011) · aceite de Mentha aquatica de Córcega",
+      "https://pubmed.ncbi.nlm.nih.gov/22164788/"
+    ],
+    "suaveolensAtlas2023": [
+      "Foods (2023) · mentas del Atlas medio, Marruecos",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9955515/"
+    ],
+    "suaveolensTimija2015": [
+      "Estudio (2015) · poblaciones de Mentha suaveolens subsp. timija",
+      "https://pubmed.ncbi.nlm.nih.gov/26010669/"
+    ],
+    "dentataAlgeria2005": [
+      "Journal of Essential Oil Research (2005) · dos poblaciones argelinas de Lavandula dentata",
+      "https://doi.org/10.1080/10412905.2005.9698907"
+    ]
+  },
+  "profiles": {
+    "salvia-griega": {
+      "sections": [
+        {
+          "title": "Una salvia mediterránea diferenciada",
+          "body": "La salvia griega, Salvia fruticosa, se comercializa también bajo el nombre histórico Salvia triloba. No debe identificarse indistintamente con Salvia officinalis o Salvia lavandulifolia. El olor herbal y alcanforado puede recordar otras salvias, pero esos parecidos sensoriales no permiten atribuir al destilado las mismas proporciones químicas ni las mismas condiciones de seguridad.",
+          "sources": [
+            "greekSageStudy"
+          ]
+        },
+        {
+          "title": "Procedencia y parte vegetal",
+          "body": "Una investigación publicada en 2023 caracterizó el aceite de partes aéreas floridas recogidas en Sicilia. La revisión de otros trabajos incluida en el artículo registra diferencias en las cantidades de 1,8-cineol, alcanfor y tuyona en diversas procedencias. Los datos de las partes floridas no deben confundirse con un análisis exclusivo de hojas.",
+          "sources": [
+            "greekSageStudy"
+          ]
+        },
+        {
+          "title": "Qué buscar en el certificado",
+          "body": "Además de comprobar el nombre de la especie, solicita información sobre la parte vegetal del material utilizado. El análisis del lote resulta particularmente importante cuando pueden aparecer cetonas como el alcanfor o las tuyonas. La denominación «griega» identifica una especie en esta ficha, pero por sí sola no certifica ni procedencia ni composición.",
+          "sources": [
+            "greekSageStudy"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un experimento en una hepática",
+        "body": "El estudio siciliano exploró respuestas frente al estrés causado por metales pesados en Conocephalum conicum, una planta hepática. El resultado pertenece al ámbito de la fisiología vegetal, no a la salud humana. No demuestra que inhalar salvia griega proteja a las personas contra contaminantes ni que prevenga daños celulares.",
+        "sources": [
+          "greekSageStudy"
+        ]
+      },
+      "caution": {
+        "title": "Atención a las cetonas",
+        "body": "Alcanfor y tuyona merecen especial consideración por sus posibles efectos neurológicos. Los riesgos dependen de la exposición y de la composición efectiva. No ingieras ni apliques puro este aceite; evita el uso doméstico en menores y solicita valoración profesional si existen antecedentes convulsivos, embarazo o lactancia.",
+        "sources": [
+          "greekSageStudy",
+          "seizures1999",
+          "bfrSafety2026"
+        ]
+      }
+    },
+    "oregano-compacto": {
+      "sections": [
+        {
+          "title": "Orégano de identidad concreta",
+          "body": "Origanum compactum es una especie aromática distinta de O. onites y O. vulgare. Los nombres comerciales asociados a orégano pueden ocultar esa diferencia. El aceite de sus partes aéreas suele asociarse a un olor especiado y penetrante, pero el perfil del frasco debe identificarse mediante su documentación, no solo por su fragancia.",
+          "sources": [
+            "oreganoCompact2021"
+          ]
+        },
+        {
+          "title": "Datos de un aceite marroquí",
+          "body": "Un trabajo de 2021 examinó plantas recogidas en la región de Taounate. En el destilado de O. compactum se comunicaron proporciones relativas de carvacrol del 47,80 %, γ-terpineno del 17,25 % y timol del 15,74 %. Se trata de resultados de una muestra caracterizada por cromatografía, no de una fórmula obligatoria de la especie.",
+          "sources": [
+            "oreganoCompact2021"
+          ]
+        },
+        {
+          "title": "Fenoles y otros componentes",
+          "body": "El timol y el carvacrol son compuestos fenólicos presentes en ese ejemplo, mientras que el γ-terpineno pertenece a los hidrocarburos monoterpénicos. Esta diferencia es útil al leer un análisis químico, especialmente si se compara con otro orégano o con una mejorana cuyo perfil no tiene necesariamente la misma concentración de fenoles.",
+          "sources": [
+            "oreganoCompact2021"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Investigación sobre mezclas antioxidantes",
+        "body": "En el trabajo citado se examinaron experimentalmente diversas combinaciones de aceites y sus respuestas en ensayos antioxidantes. El hecho de que una combinación ofrezca un resultado favorable bajo esas condiciones no proporciona una receta para el cuidado de la salud ni valida mezclas domésticas. Se necesita evidencia clínica específica.",
+        "sources": [
+          "oreganoCompact2021"
+        ]
+      },
+      "caution": {
+        "title": "Un destilado intenso no es un condimento",
+        "body": "La abundancia de fenoles de algunos lotes aconseja particular prudencia frente al contacto directo. No añadas gotas a las comidas, no emplees el concentrado como desinfectante de heridas y no lo apliques puro. Exige una formulación evaluada para su finalidad concreta y mantenlo fuera del alcance infantil.",
+        "sources": [
+          "oreganoCompact2021",
+          "bfrSafety2026",
+          "poisonEssential"
+        ]
+      }
+    },
+    "monarda-silvestre": {
+      "sections": [
+        {
+          "title": "La monarda de perfil variable",
+          "body": "Monarda fistulosa pertenece a las lamiáceas y comparte género con la monarda roja. El aceite destilado de sus partes aéreas puede presentar diferencias notables incluso entre plantas de la misma región. Por esa razón la denominación de especie debe acompañarse de la información analítica correspondiente a cada lote de aceite.",
+          "sources": [
+            "monardaFistulosa2021"
+          ]
+        },
+        {
+          "title": "Tres muestras de Alabama",
+          "body": "En el estudio de 2021, dos muestras de M. fistulosa mostraron 54,3 % y 62,2 % de timol, respectivamente. En la tercera descendió el timol y predominó la timoquinona, que representó el 41,3 %. Este contraste permite comprender que ni siquiera una misma especie garantiza un componente principal idéntico.",
+          "sources": [
+            "monardaFistulosa2021"
+          ]
+        },
+        {
+          "title": "Comparar perfiles, no solo aceites",
+          "body": "Además de las muestras estudiadas, los autores recopilaron perfiles publicados ricos en carvacrol, timol o geraniol. Una identificación de quimiotipo necesita más información que una descripción comercial del olor. Las moléculas minoritarias también contribuyen a caracterizar el material; el compuesto mayoritario es una referencia útil, no una descripción completa.",
+          "sources": [
+            "monardaFistulosa2021"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Alcance del análisis de volátiles",
+        "body": "La finalidad central del estudio fue caracterizar aceites de varias monardas, e incluyó el análisis de formas moleculares con distinta configuración espacial. Ofrece información sobre diversidad química y no constituye una demostración clínica de que el producto trate infecciones, dolor u otras dolencias. Describe las muestras, no una pauta terapéutica.",
+        "sources": [
+          "monardaFistulosa2021"
+        ]
+      },
+      "caution": {
+        "title": "La precaución depende del lote",
+        "body": "En un aceite con predominio de timol o carvacrol deben valorarse los riesgos de irritación antes de plantear cualquier exposición cutánea. Tampoco un cambio hacia otro perfil demuestra inocuidad. No ingieras el destilado ni lo uses directamente en piel, ojos o mucosas; verifica las advertencias del producto.",
+        "sources": [
+          "monardaFistulosa2021",
+          "poisonEssential",
+          "bfrSafety2026"
+        ]
+      }
+    },
+    "hisopo-anisado": {
+      "sections": [
+        {
+          "title": "No pertenece al género del hisopo",
+          "body": "Agastache foeniculum recibe el nombre de hisopo anisado por su expresión vegetal y aromática, aunque no pertenece al género Hyssopus. Su aceite tampoco equivale al destilado de anís verde. El carácter anisado puede indicar la presencia de ciertos compuestos aromáticos, pero no identifica por sí mismo la proporción presente ni la especie.",
+          "sources": [
+            "agastacheReview2023",
+            "agastache2024"
+          ]
+        },
+        {
+          "title": "Mentona, estragol y pulegona",
+          "body": "En una caracterización de 2024, el aceite de A. foeniculum presentó áreas relativas de 31,58 % de mentona, 21,80 % de estragol y 21,44 % de pulegona. El perfil revela que no basta describir el destilado mediante su aroma anisado; también contiene sustancias relevantes para una evaluación toxicológica.",
+          "sources": [
+            "agastache2024"
+          ]
+        },
+        {
+          "title": "Órgano y cultivar cambian la lectura",
+          "body": "Una revisión de 2023 recopila perfiles con estragol dominante y destaca diferencias asociadas a procedencia, parte vegetal y fase de crecimiento. Estas observaciones son una razón para solicitar el nombre completo del cultivar si está disponible y confirmar qué material llegó al alambique. Una descripción promedio podría ocultar diferencias importantes.",
+          "sources": [
+            "agastacheReview2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Pruebas que no definen una dosis",
+        "body": "El trabajo de 2024 incluyó ensayos antibacterianos y citotóxicos realizados in vitro. Que una sustancia afecte a células o bacterias en un ensayo no permite deducir una utilidad terapéutica en seres humanos. La citotoxicidad recuerda además que una respuesta biológica debe interpretarse junto a los riesgos y las condiciones de exposición.",
+        "sources": [
+          "agastache2024"
+        ]
+      },
+      "caution": {
+        "title": "Estragol y pulegona: especial cautela",
+        "body": "La Agencia Europea de Medicamentos considera el estragol, la pulegona y el mentofurano en documentos de evaluación de seguridad de preparados herbales. No traslades posibles umbrales de medicamentos a un frasco de aceite esencial. Evita su uso doméstico, la ingestión y la aplicación pura; requiere evaluación especializada del lote.",
+        "sources": [
+          "emaEstragole",
+          "emaPulegone",
+          "agastache2024"
+        ]
+      }
+    },
+    "albahaca-africana": {
+      "sections": [
+        {
+          "title": "Más allá de la albahaca común",
+          "body": "Ocimum gratissimum es una especie de albahaca que puede aportar matices especiados, herbales y reminiscentes del clavo en determinados aceites. No representa una variante indistinguible de Ocimum basilicum. Identificar la especie es el primer paso; para determinar las características del destilado hace falta conocer también su perfil de composición.",
+          "sources": [
+            "ocimumGratissimum2019",
+            "ocimumRwanda1987"
+          ]
+        },
+        {
+          "title": "Un ejemplo rico en eugenol",
+          "body": "En la muestra estudiada en una publicación de 2019, el eugenol alcanzó un 74,83 % y el 1,8-cineol un 15,16 %. Estas cifras corresponden al aceite investigado. Son útiles para entender ese perfil aromático, pero no significan que todos los destilados comerciales de albahaca africana presenten esos valores.",
+          "sources": [
+            "ocimumGratissimum2019"
+          ]
+        },
+        {
+          "title": "Cuando predomina el timol",
+          "body": "Una publicación de 1987 comparó aceites de plantas silvestres de Ruanda y plantas cultivadas allí a partir de semillas camerunesas. En ambos destacaba el timol, con diferencias importantes de eugenol. Esta evidencia histórica muestra que la identidad botánica por sí sola no distingue entre todos los perfiles químicos existentes.",
+          "sources": [
+            "ocimumRwanda1987"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Antibacteriano experimental no es antibiótico",
+        "body": "El estudio de 2019 evaluó el efecto del aceite frente a aislados de Staphylococcus aureus y Escherichia coli resistentes a distintos antimicrobianos. Sus resultados se obtuvieron bajo condiciones de laboratorio. No indican que el destilado pueda sustituir un antibiótico prescrito, tratar una infección cutánea o aplicarse sobre una herida.",
+        "sources": [
+          "ocimumGratissimum2019"
+        ]
+      },
+      "caution": {
+        "title": "Eugenol y sensibilización",
+        "body": "El eugenol merece atención en productos destinados a la piel porque puede provocar sensibilización. Los lotes ricos en timol también requieren prudencia por su potencial irritante. No apliques el aceite directamente, no lo infieras seguro a partir de su uso culinario y no lo ingieras; consulta la documentación específica.",
+        "sources": [
+          "eugenolCanada",
+          "ocimumGratissimum2019",
+          "ocimumRwanda1987",
+          "poisonEssential"
+        ]
+      }
+    },
+    "menta-silvestre": {
+      "sections": [
+        {
+          "title": "Una menta que no equivale a piperita",
+          "body": "Mentha longifolia, denominada menta silvestre en esta ficha, tiene una diversidad química que debe tenerse presente al comparar destilados. La expresión menta silvestre puede abarcar otras plantas en nombres populares. Comprueba el nombre científico completo y no asumas que el componente mayoritario sea mentol por pertenecer al género Mentha.",
+          "sources": [
+            "menthaTourabi2026",
+            "longifoliaLithuania1996"
+          ]
+        },
+        {
+          "title": "El óxido de piperitenona como ejemplo",
+          "body": "Una investigación de 1996 comparó fracciones volátiles de M. longifolia de Lituania obtenidas con dos procedimientos. En ellas se comunicaron porcentajes de óxido de piperitenona del 44,2 % y 57,2 %, junto con otras moléculas. El método de obtención forma parte del contexto necesario para interpretar esas cifras.",
+          "sources": [
+            "longifoliaLithuania1996"
+          ]
+        },
+        {
+          "title": "No todos los lotes son semejantes",
+          "body": "En la comparación de tres especies de Mentha de 2026 se detectó una proporción distinta de óxido de piperitenona en M. longifolia. Otros materiales pueden contener otros perfiles asociados a piperitona y pulegona. Conviene verificar el análisis completo y no tratar el valor de una molécula como la composición total del aceite.",
+          "sources": [
+            "menthaTourabi2026",
+            "longifoliaDiversity2025"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué significa un ensayo antioxidante",
+        "body": "La publicación de 2026 emplea herramientas computacionales y experimentos antioxidantes para explorar combinaciones de aceites. Esos métodos permiten estudiar respuestas bajo determinadas condiciones, pero no determinan eficacia para una persona ni ofrecen instrucciones seguras para aplicar o ingerir menta silvestre. No equivalen a ensayos clínicos con un producto definido.",
+        "sources": [
+          "menthaTourabi2026"
+        ]
+      },
+      "caution": {
+        "title": "Comprobar compuestos de interés toxicológico",
+        "body": "Si el análisis identifica pulegona o mentofurano, la evaluación de seguridad debe prestar atención a esas sustancias, tratadas específicamente por la EMA en preparados medicinales herbales. No ingieras el destilado, evita el contacto puro con piel o mucosas y solicita valoración profesional antes de contemplar su uso.",
+        "sources": [
+          "emaPulegone",
+          "longifoliaDiversity2025",
+          "poisonEssential"
+        ]
+      }
+    },
+    "menta-acuatica": {
+      "sections": [
+        {
+          "title": "Una especie de ambientes húmedos",
+          "body": "Mentha aquatica es una menta asociada a lugares húmedos, como márgenes de ríos y zonas encharcadas. El destilado de la planta difiere de otras mentas del atlas y no debe identificarse mediante el frescor percibido. El nombre científico es imprescindible para interpretar una descripción química, y sigue siendo necesario comprobar el lote.",
+          "sources": [
+            "aquaticaCorsica2011",
+            "menthaTourabi2026"
+          ]
+        },
+        {
+          "title": "El mentofurano puede dominar",
+          "body": "En 2011 se estudió M. aquatica silvestre de Córcega y se detectó mentofurano al 50,7 % en el aceite caracterizado. Se analizaron también destilados de plantas individuales de esa procedencia. Este perfil revela una diferencia importante respecto a las mentas habitualmente comercializadas por su abundancia de mentol.",
+          "sources": [
+            "aquaticaCorsica2011"
+          ]
+        },
+        {
+          "title": "Un contraste con otro estudio",
+          "body": "El estudio comparativo de 2026 describió otros constituyentes destacados en una muestra de menta acuática, entre ellos elemol y linalool. No se debe promediar esa muestra con la de Córcega para construir una composición ficticia de la especie. Cada publicación retrata su material y las condiciones bajo las que fue analizado.",
+          "sources": [
+            "menthaTourabi2026",
+            "aquaticaCorsica2011"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Caracterización antes de aplicar resultados",
+        "body": "El artículo de Córcega utilizó varias técnicas instrumentales para identificar compuestos, incluidas cromatografía y resonancia magnética nuclear. Esta información permite reconocer la complejidad del destilado, pero no evalúa su eficacia terapéutica. Una composición bien descrita tampoco establece por sí misma una forma de exposición segura para una persona.",
+        "sources": [
+          "aquaticaCorsica2011"
+        ]
+      },
+      "caution": {
+        "title": "Mentofurano y evaluación de seguridad",
+        "body": "La EMA aborda el mentofurano y la pulegona conjuntamente por su interés toxicológico en preparados herbales. En un material de menta acuática debe comprobarse expresamente el perfil antes de considerar cualquier utilización. No ingieras ni apliques puro el destilado, y evita usos domésticos sin una valoración especializada del producto concreto.",
+        "sources": [
+          "emaPulegone",
+          "aquaticaCorsica2011",
+          "poisonEssential"
+        ]
+      }
+    },
+    "mastranzo": {
+      "sections": [
+        {
+          "title": "Identidad de la menta de hoja redondeada",
+          "body": "El mastranzo descrito en el atlas es Mentha suaveolens. En diferentes regiones se utilizan nombres populares similares para otras mentas; por ello es importante consultar la denominación científica, y la subespecie cuando se declare. Un olor agradable, dulce o herbal no revela si el destilado contiene el mismo perfil que la hierbabuena.",
+          "sources": [
+            "suaveolensAtlas2023",
+            "suaveolensTimija2015"
+          ]
+        },
+        {
+          "title": "Dos procedencias del Atlas medio",
+          "body": "Un trabajo de 2023 analizó plantas recogidas en Azrou e Ifrane, Marruecos. Los aceites de M. suaveolens presentaron valores de óxido de piperitenona del 74,69 % y 60,3 %. Los valores identifican los materiales estudiados; no constituyen una especificación de todos los aceites de mastranzo ni de todas sus subespecies.",
+          "sources": [
+            "suaveolensAtlas2023"
+          ]
+        },
+        {
+          "title": "Subespecies y perfiles diferentes",
+          "body": "Una investigación de 2015 sobre poblaciones de M. suaveolens subsp. timija en Marruecos describió variaciones de mentona, pulegona y otros volátiles. Es importante no transferir esas proporciones a cualquier mastranzo; sirven para ilustrar la diversidad química del grupo y justificar que el producto identifique adecuadamente la planta y la composición.",
+          "sources": [
+            "suaveolensTimija2015"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Ensayos sobre la capacidad antirradical",
+        "body": "El trabajo de 2023 comparó la capacidad de distintos destilados de menta para reaccionar frente al radical empleado en un ensayo químico. No mide directamente beneficios antioxidantes en seres humanos. Tampoco establece que consumir aceite esencial de mastranzo prevenga enfermedades ni que pueda introducirse en alimentos de forma casera.",
+        "sources": [
+          "suaveolensAtlas2023"
+        ]
+      },
+      "caution": {
+        "title": "Precauciones en perfiles poco conocidos",
+        "body": "La diversidad de los destilados impide fijar una recomendación única a partir del nombre mastranzo. Si aparecen pulegona y mentofurano, hay que considerar específicamente su seguridad. No ingieras, apliques puro o improvises mezclas para menores, durante el embarazo o la lactancia. Solicita orientación profesional sobre el lote.",
+        "sources": [
+          "emaPulegone",
+          "suaveolensTimija2015",
+          "poisonEssential"
+        ]
+      }
+    },
+    "monarda-roja": {
+      "sections": [
+        {
+          "title": "Una monarda de flores vistosas",
+          "body": "Monarda didyma es la monarda roja, una lamiácea que no debe confundirse con Monarda fistulosa. Su destilado puede asociarse a notas especiadas y herbales. El color de las flores describe la apariencia de la planta; no constituye un indicador cuantitativo de sus componentes volátiles ni de la seguridad del aceite esencial.",
+          "sources": [
+            "monardaDidyma2017",
+            "monardaFistulosa2021"
+          ]
+        },
+        {
+          "title": "Un aceite de plantas de Italia",
+          "body": "Un estudio de 2017 analizó partes aéreas floridas de plantas cultivadas en Italia central. El timol alcanzó un 59,3 % en la muestra y se identificaron p-cimeno y terpinoleno al 10,3 % y 9,2 %. Hay que interpretar los datos como caracterización del aceite experimental, no del producto vendido por cualquier proveedor.",
+          "sources": [
+            "monardaDidyma2017"
+          ]
+        },
+        {
+          "title": "La comparación dentro del género",
+          "body": "En otras especies de Monarda se han identificado composiciones donde predominan timol, carvacrol o incluso timoquinona. No cabe asignar automáticamente esas proporciones a la monarda roja. Para contrastar dos fichas, comprueba si el análisis corresponde a la misma especie, el mismo órgano y una técnica de extracción comparable.",
+          "sources": [
+            "monardaDidyma2017",
+            "monardaFistulosa2021"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Una investigación dirigida a semillas",
+        "body": "Los investigadores de 2017 exploraron efectos del aceite sobre la germinación de distintas especies de plantas, observando respuestas en ese sistema experimental. Un ensayo sobre semillas no demuestra que la monarda sea un tratamiento medicinal para personas ni valida su utilización como herbicida doméstico. La finalidad del estudio importa al interpretar sus resultados.",
+        "sources": [
+          "monardaDidyma2017"
+        ]
+      },
+      "caution": {
+        "title": "Seguridad de un perfil rico en timol",
+        "body": "La abundancia de timol en la muestra descrita hace necesario considerar la irritación cuando se evalúe un producto para la piel. No utilices el destilado puro en heridas ni cerca de ojos o mucosas; no lo ingieras. Cualquier formulación requiere instrucciones verificadas para el producto y finalidad concretos.",
+        "sources": [
+          "monardaDidyma2017",
+          "bfrSafety2026",
+          "poisonEssential"
+        ]
+      }
+    },
+    "lavanda-dentada": {
+      "sections": [
+        {
+          "title": "Reconocer una lavanda diferente",
+          "body": "Lavandula dentata es la lavanda dentada, una especie cuyo nombre evoca sus hojas de bordes característicos. No es equivalente a todas las plantas que se comercializan como lavanda. En la descripción de un aceite interesa comprobar su identidad y su parte vegetal, en lugar de aplicar automáticamente la ficha de lavanda verdadera.",
+          "sources": [
+            "lavandaDentata2022",
+            "dentataAlgeria2005"
+          ]
+        },
+        {
+          "title": "La muestra marroquí de 2022",
+          "body": "En el trabajo de 2022 se detectaron dieciséis constituyentes del destilado estudiado. El linalool representó el 45,06 %, el alcanfor el 15,62 % y el borneol el 8,28 %. El ejemplo aporta una referencia de un material concreto, y no convierte esas proporciones en una composición universal de lavanda dentada.",
+          "sources": [
+            "lavandaDentata2022"
+          ]
+        },
+        {
+          "title": "Un perfil distinto en Argelia",
+          "body": "En 2005 se examinaron dos poblaciones argelinas con perfiles diferentes, en los que destacaron proporciones variables de β-pineno y 1,8-cineol. Las diferencias respecto al ejemplo marroquí ilustran el valor de conservar la procedencia y la identificación del lote cuando se consulta material de distintas fuentes bibliográficas.",
+          "sources": [
+            "dentataAlgeria2005"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Ensayos sobre hongos e insectos",
+        "body": "En el estudio marroquí se llevaron a cabo ensayos antioxidantes y pruebas experimentales con hongos e insectos. No puede inferirse de ellos que la lavanda dentada trate infecciones en personas ni que pueda emplearse directamente como repelente corporal. Es necesario conocer los objetivos, modelos y límites de cada investigación.",
+        "sources": [
+          "lavandaDentata2022"
+        ]
+      },
+      "caution": {
+        "title": "No hereda las precauciones de otra lavanda",
+        "body": "Los resultados publicados muestran que algunos destilados contienen alcanfor o 1,8-cineol de relevancia. Por ello no debe emplearse como equivalente doméstico de Lavandula angustifolia en menores o personas vulnerables. Evita la ingestión y el contacto directo; solicita evaluación profesional ante antecedentes neurológicos o condiciones especiales.",
+        "sources": [
+          "lavandaDentata2022",
+          "dentataAlgeria2005",
+          "bfrSafety2026",
+          "seizures1999"
+        ]
+      }
+    },
+    "pachuli-heyneanus": {
+      "sections": [
+        {
+          "title": "Un pachulí de otra especie",
+          "body": "Pogostemon heyneanus pertenece al mismo género que Pogostemon cablin, conocido ampliamente en perfumería como pachulí. La identidad de ambos destilados debe conservarse por separado. Su olor terroso o amaderado puede resultar familiar, pero la semejanza aromática no demuestra una composición idéntica ni permite trasladar límites de uso entre especies.",
+          "sources": [
+            "heyneanusStudy"
+          ]
+        },
+        {
+          "title": "Variabilidad a lo largo del año",
+          "body": "Un estudio de 2024 examinó aceites de P. heyneanus obtenidos en diferentes momentos del año. El patchoulol o alcohol de pachulí mostró valores entre 43,6 y 76,9 % en esa serie; también se detectaron compuestos como α-bulneseno y α-guaieno. Una cifra puntual no representa todas las cosechas posibles.",
+          "sources": [
+            "heyneanusStudy"
+          ]
+        },
+        {
+          "title": "Conocer la cosecha y el análisis",
+          "body": "Los investigadores compararon el comportamiento de varios constituyentes con parámetros ambientales. Sus resultados no permiten atribuir a un único factor meteorológico todas las variaciones de cada aceite. Al documentar el material, conviene conservar la fecha de cosecha, el método de procesamiento y el informe analítico, si el proveedor los facilita.",
+          "sources": [
+            "heyneanusStudy"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Resultados preclínicos sobre dolor",
+        "body": "La publicación de 2024 exploró respuestas en modelos animales de nocicepción e inflamación. Estos modelos permiten formular preguntas de investigación pero no prueban una indicación analgésica en personas. Tampoco se pueden extrapolar las dosis experimentales ni deducir que incorporar el destilado a un masaje produzca una respuesta equivalente.",
+        "sources": [
+          "heyneanusStudy"
+        ]
+      },
+      "caution": {
+        "title": "Distinguir perfume y seguridad",
+        "body": "Que el patchoulol sea un componente destacado o que un producto tenga aroma de pachulí no prueba su inocuidad. Comprueba las restricciones específicas del fabricante, evita aplicar puro el destilado y no lo ingieras. La evaluación debe tener en cuenta todos los constituyentes relevantes y la exposición prevista.",
+        "sources": [
+          "heyneanusStudy",
+          "poisonEssential",
+          "bfrSafety2026"
+        ]
+      }
+    },
+    "lippia-alba": {
+      "sections": [
+        {
+          "title": "Una ficha delimitada por su perfil",
+          "body": "Lippia alba pertenece a las verbenáceas y puede presentar composiciones muy distintas. Esta entrada del atlas se centra en el perfil limoneno-carvona; no pretende representar todas las formas de la especie. Tampoco debe confundirse con Aloysia citrodora o con otras plantas vendidas bajo el nombre de hierba luisa o similares.",
+          "sources": [
+            "lippiaBlank2015"
+          ]
+        },
+        {
+          "title": "Seis grupos químicos en un banco vegetal",
+          "body": "Blank y colaboradores caracterizaron en 2015 materiales de un banco de germoplasma brasileño y distinguieron seis grupos de aceite según sus principales volátiles. Uno de ellos destacaba por limoneno, carvona y sabineno; otro por carvona y limoneno junto a otros compuestos. El catálogo distingue el perfil elegido de otros grupos.",
+          "sources": [
+            "lippiaBlank2015"
+          ]
+        },
+        {
+          "title": "Qué dice y qué no dice el quimiotipo",
+          "body": "La composición puede orientar la diferenciación entre perfiles ricos en carvona y otros ricos en citral o linalool. No debe inferirse esa identidad de una fotografía, de un olor a limón o del país de compra. Solicita un análisis que permita confirmar a qué perfil pertenece efectivamente el producto.",
+          "sources": [
+            "lippiaBlank2015"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Diversidad vegetal, no demostración clínica",
+        "body": "El objetivo del estudio brasileño era caracterizar químicamente las accesiones y agruparlas según sus diferencias. No se trató de una investigación clínica sobre ansiedad, sueño o la función digestiva. No es válido atribuir a este perfil conclusiones de otro preparado de Lippia alba solo porque ambos comparten nombre de especie.",
+        "sources": [
+          "lippiaBlank2015"
+        ]
+      },
+      "caution": {
+        "title": "Precauciones según el perfil efectivo",
+        "body": "Una ficha centrada en limoneno y carvona no debe utilizarse para justificar la seguridad de otros quimiotipos de Lippia alba. Comprueba si el proveedor acredita esa composición y respeta las advertencias del producto. Evita la ingestión, la aplicación pura y el contacto con mucosas; ante dudas solicita valoración profesional.",
+        "sources": [
+          "lippiaBlank2015",
+          "poisonEssential",
+          "bfrSafety2026"
+        ]
+      }
+    }
+  }
+}

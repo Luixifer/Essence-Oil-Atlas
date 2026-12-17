@@ -85,3 +85,9 @@ Doce esenciales existentes ampliados: niaouli, cajeput, eucalipto radiata, limó
 Cantueso, hierbabuena, menta de campo, hisopo, ajedrea de montaña, ajedrea de jardín, tomillo cabezudo, tomillo aceitunero, orégano turco, tomillo blanco, serpol y tomillo marroquí: 3001 palabras originales nuevas, 60 apartados, 13 referencias nuevas. Se distinguen perfiles dependientes del lote, ensayos de laboratorio y precauciones específicas; no se atribuyen indicaciones clínicas sin evidencia.
 
 Cobertura acumulada: 144/180 monografías ampliadas (114 esenciales y 30 portadores), 720 apartados y 36.600 palabras originales. Manifiesto `editorial/monographs-197.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
+
+## 0.1.98 · Monografías editoriales ampliadas · decimotercera tanda
+
+Salvia griega, orégano compacto, monarda silvestre, hisopo anisado, albahaca africana, menta silvestre, menta acuática, mastranzo, monarda roja, lavanda dentada, pachulí heyneanus y Lippia alba (perfil limoneno-carvona): 2970 palabras originales nuevas, 60 apartados, 9 referencias nuevas. Se distinguen diferentes composiciones, órganos vegetales, modelos de experimentación y precauciones específicas incluyendo compuestos relevantes para seguridad. Sin indicaciones clínicas inferidas de ensayos preclínicos.
+
+Cobertura acumulada: 156/180 monografías ampliadas (126 esenciales y 30 portadores), 780 apartados y 39.570 palabras originales. Manifiesto `editorial/monographs-198.json`. Sin nuevos aceites, imágenes, cambios en mediciones, permisos ni dependencias. Se mantiene la revisión profesional pendiente y el bloqueo comercial.
