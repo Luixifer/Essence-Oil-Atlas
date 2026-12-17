@@ -1,0 +1,343 @@
+{
+  "edition": "0.1.105",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Quinta revisión de precisión: albahacas, mejorana, salvias, laurel, canelas y cuatro portadores. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "albahaca",
+    "tulsi",
+    "mejorana",
+    "salvia",
+    "salvia-espanola",
+    "laurel",
+    "canela-corteza",
+    "canela-hoja",
+    "carrier-linaza",
+    "carrier-canamo",
+    "carrier-soja",
+    "carrier-colza"
+  ],
+  "modifiedBlocks": 27,
+  "newReferences": [
+    "iarcMethyleugenol23",
+    "emaMarjoramFinal16",
+    "emaSageLeaf17",
+    "spanishSageTrial11",
+    "emaCinnamonFinal11",
+    "emaCinnamonAssessment11"
+  ],
+  "wordCountBefore": 46486,
+  "wordCountAfter": 47015,
+  "changes": [
+    {
+      "id": "albahaca",
+      "part": "section-1",
+      "reason": "Concretar el resultado experimental por órgano y evitar convertirlo en especificación general.",
+      "referenceKeys": [
+        "basilLeaves",
+        "ocimumReview"
+      ],
+      "oldWords": 52,
+      "newWords": 73
+    },
+    {
+      "id": "albahaca",
+      "part": "caution",
+      "reason": "Precisar la recomendación de minimización y evitar confundir clasificación de peligro con riesgo individual.",
+      "referenceKeys": [
+        "emaEstragole",
+        "basilLeaves",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 72
+    },
+    {
+      "id": "tulsi",
+      "part": "evidence",
+      "reason": "Incluir diseño de selección, limitación de calidad y posible sesgo de publicación, sin atribuir eficacia al destilado.",
+      "referenceKeys": [
+        "tulsiReview17"
+      ],
+      "oldWords": 52,
+      "newWords": 75
+    },
+    {
+      "id": "tulsi",
+      "part": "caution",
+      "reason": "Actualizar la evaluación del peligro de metileugenol y distinguirla de sensibilización por eugenol.",
+      "referenceKeys": [
+        "emaMethyleugenol",
+        "iarcMethyleugenol23",
+        "fragranceAllergy",
+        "general"
+      ],
+      "oldWords": 52,
+      "newWords": 70
+    },
+    {
+      "id": "mejorana",
+      "part": "section-1",
+      "reason": "Añadir el orden de magnitud de los dos constituyentes principales y distinguir matrices ensayadas.",
+      "referenceKeys": [
+        "marjoramGhazal2022"
+      ],
+      "oldWords": 50,
+      "newWords": 71
+    },
+    {
+      "id": "mejorana",
+      "part": "evidence",
+      "reason": "Definir las indicaciones y vías tradicionales, diferenciando una pomada medicinal del aceite esencial.",
+      "referenceKeys": [
+        "emaMarjoramFinal16",
+        "marjoramGhazal2022"
+      ],
+      "oldWords": 54,
+      "newWords": 72
+    },
+    {
+      "id": "mejorana",
+      "part": "caution",
+      "reason": "Trasladar la advertencia de la monografía con alcance explícito y evitar una receta intranasal.",
+      "referenceKeys": [
+        "emaMarjoramFinal16",
+        "fragranceAllergy",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 67
+    },
+    {
+      "id": "salvia",
+      "part": "evidence",
+      "reason": "Contrastar de forma verificable las dos evaluaciones regulatorias en lugar de dejar implícito su alcance.",
+      "referenceKeys": [
+        "emaSageLeaf17",
+        "emaSageOil"
+      ],
+      "oldWords": 51,
+      "newWords": 68
+    },
+    {
+      "id": "salvia",
+      "part": "caution",
+      "reason": "Explicar el riesgo neurológico y la diferencia entre composición resumida y ausencia analítica.",
+      "referenceKeys": [
+        "emaThujone",
+        "emaSageOil",
+        "sageDistillation",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 76
+    },
+    {
+      "id": "salvia-espanola",
+      "part": "section-1",
+      "reason": "Precisar el tamaño de la comparación y el comportamiento distinto de los ecotipos.",
+      "referenceKeys": [
+        "spanishSageStudy"
+      ],
+      "oldWords": 48,
+      "newWords": 70
+    },
+    {
+      "id": "salvia-espanola",
+      "part": "evidence",
+      "reason": "Incorporar evidencia clínica específica, revelando vía, población, diseño y límites de aplicación.",
+      "referenceKeys": [
+        "spanishSageStudy",
+        "spanishSageTrial11"
+      ],
+      "oldWords": 50,
+      "newWords": 71
+    },
+    {
+      "id": "salvia-espanola",
+      "part": "caution",
+      "reason": "Evitar convertir la nueva referencia clínica en una recomendación de empleo del aceite comercial.",
+      "referenceKeys": [
+        "spanishSageStudy",
+        "spanishSageTrial11",
+        "emaThujone",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 63
+    },
+    {
+      "id": "laurel",
+      "part": "evidence",
+      "reason": "Contextualizar el propósito industrial de la revisión para evitar usos domésticos no validados.",
+      "referenceKeys": [
+        "bayStudy"
+      ],
+      "oldWords": 49,
+      "newWords": 68
+    },
+    {
+      "id": "laurel",
+      "part": "caution",
+      "reason": "Actualizar la clasificación toxicológica y distinguirla del perfil resumido y la alergia de contacto.",
+      "referenceKeys": [
+        "bayStudy",
+        "emaMethyleugenol",
+        "iarcMethyleugenol23",
+        "fragranceAllergy",
+        "general"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "canela-corteza",
+      "part": "evidence",
+      "reason": "Precisar la preparación, la indicación tradicional y el límite de inferencia a otros usos.",
+      "referenceKeys": [
+        "emaCinnamonFinal11",
+        "nccihCinnamon"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "canela-corteza",
+      "part": "caution",
+      "reason": "Sustituir una advertencia genérica por riesgos documentados en el informe de evaluación.",
+      "referenceKeys": [
+        "emaCinnamonAssessment11",
+        "fragranceAllergy",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "canela-hoja",
+      "part": "section-1",
+      "reason": "Exponer el contraste cuantitativo de muestras documentadas sin cambiar los datos cualitativos de la ficha.",
+      "referenceKeys": [
+        "cinnamonStudy",
+        "cinnamonLeaves22"
+      ],
+      "oldWords": 47,
+      "newWords": 71
+    },
+    {
+      "id": "canela-hoja",
+      "part": "evidence",
+      "reason": "Vincular la diferencia de órganos con el ámbito preciso de la monografía medicinal.",
+      "referenceKeys": [
+        "cinnamonStudy",
+        "cinnamomumReview21",
+        "emaCinnamonFinal11"
+      ],
+      "oldWords": 53,
+      "newWords": 71
+    },
+    {
+      "id": "carrier-linaza",
+      "part": "section-1",
+      "reason": "Aclarar la unidad de los resultados y la diferencia entre semilla y perfil del aceite.",
+      "referenceKeys": [
+        "seedOils2025"
+      ],
+      "oldWords": 49,
+      "newWords": 66
+    },
+    {
+      "id": "carrier-linaza",
+      "part": "section-2",
+      "reason": "Añadir resultados específicos de estabilidad sin proponer modificaciones domésticas del producto.",
+      "referenceKeys": [
+        "flaxStability26",
+        "lipidOxidation"
+      ],
+      "oldWords": 50,
+      "newWords": 68
+    },
+    {
+      "id": "carrier-linaza",
+      "part": "caution",
+      "reason": "Añadir límites de seguridad de otros usos sin promover la ingesta y mantener la distinción de presentaciones.",
+      "referenceKeys": [
+        "nccihFlax",
+        "flaxStability26",
+        "lipidOxidation"
+      ],
+      "oldWords": 53,
+      "newWords": 67
+    },
+    {
+      "id": "carrier-canamo",
+      "part": "section-1",
+      "reason": "Documentar las dos variedades y diferenciar resultados de ácidos grasos de datos de cannabinoides.",
+      "referenceKeys": [
+        "seedOils2025"
+      ],
+      "oldWords": 51,
+      "newWords": 69
+    },
+    {
+      "id": "carrier-canamo",
+      "part": "caution",
+      "reason": "Delimitar la valoración regulatoria de ingredientes específicos y evitar atribuir ausencia universal de trazas.",
+      "referenceKeys": [
+        "hempSeedFDA",
+        "tgaHempSeed",
+        "lipidOxidation"
+      ],
+      "oldWords": 50,
+      "newWords": 73
+    },
+    {
+      "id": "carrier-soja",
+      "part": "section-2",
+      "reason": "Explicar la razón del distinto riesgo de los refinados sin extrapolar datos alimentarios a cosméticos.",
+      "referenceKeys": [
+        "soyAllergyUK",
+        "plantLipids",
+        "lipidOxidation"
+      ],
+      "oldWords": 50,
+      "newWords": 71
+    },
+    {
+      "id": "carrier-soja",
+      "part": "caution",
+      "reason": "Mantener la distinción por refinado y producto, sin prometer tolerancia a personas alérgicas.",
+      "referenceKeys": [
+        "soyAllergyUK",
+        "skinOils"
+      ],
+      "oldWords": 51,
+      "newWords": 68
+    },
+    {
+      "id": "carrier-colza",
+      "part": "evidence",
+      "reason": "Añadir el modelo toxicológico y una investigación dérmica concreta, distinguiendo fracción y vía.",
+      "referenceKeys": [
+        "efsaErucic",
+        "skinOils",
+        "oecdRapeseed"
+      ],
+      "oldWords": 50,
+      "newWords": 74
+    },
+    {
+      "id": "carrier-colza",
+      "part": "caution",
+      "reason": "Distinguir selección varietal, evaluación dietética y valoración de una formulación cosmética.",
+      "referenceKeys": [
+        "efsaErucic",
+        "codexHistorical",
+        "oecdRapeseed",
+        "lipidOxidation"
+      ],
+      "oldWords": 53,
+      "newWords": 68
+    }
+  ]
+}

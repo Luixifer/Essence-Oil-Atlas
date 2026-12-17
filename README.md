@@ -133,3 +133,10 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - 46.486 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
 - 4 nuevas referencias; alcance de monografías EMA, reservas del SCCS sobre citral, comparación de especies y vías de empleo, recomendaciones AEMPS, evidencia oral y controles de portadores.
 - Auditoría reproducible: `editorial/review-204.json`. No equivale a validación sanitaria profesional.
+
+### 0.1.105 · Quinta revisión de precisión editorial
+
+- 12 fichas adicionales revisadas documentalmente (60 de 180 acumuladas), 27 bloques reajustados (138 acumulados).
+- 47.015 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
+- 6 nuevas referencias: monografías finales EMA, actualización IARC, ensayo clínico de salvia española, y comparaciones químicas contextualizadas.
+- Auditoría reproducible: `editorial/review-205.json`. No equivale a validación sanitaria profesional.

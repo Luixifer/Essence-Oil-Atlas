@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),46486);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),47015);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -524,6 +524,33 @@ assert.match(d.expandedMonographs['melisa'].caution.body,/antes de una conclusi�
 assert.match(d.expandedMonographs['carrier-borraja'].evidence.body,/1\.596 participantes/);
 assert.match(d.expandedMonographs['citronela'].evidence.body,/AEMPS/);
 console.log('PASS: 48 documentary review profiles, 111 revised blocks across four audited batches.');
+// Fifth review: regulatory scope, constituent-specific safety and clinical study limitations.
+const review205=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-205.json'),'utf8'));
+assert.equal(review205.status,'editorial-documentary-review-not-professional');
+assert.equal(review205.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds]).size,60);
+assert.equal(review205.modifiedBlocks,27);
+assert.equal(review205.changes.length,27);
+assert.equal(review205.wordCountBefore,review204.wordCountAfter);
+assert.equal(review205.wordCountAfter,47015);
+assert.equal(review205.wordCountAfter-review205.wordCountBefore,review205.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review205.changes){
+ assert.ok(review205.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review205.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+assert.match(d.expandedMonographs.tulsi.evidence.body,/24 estudios de ingestión/);
+assert.match(d.expandedMonographs.tulsi.caution.body,/grupo 2A/);
+assert.match(d.expandedMonographs.salvia.evidence.body,/sin una monografía adoptada/);
+assert.match(d.expandedMonographs['salvia-espanola'].evidence.body,/36 adultos sanos/);
+assert.match(d.expandedMonographs['canela-corteza'].evidence.body,/no a eficacia bien establecida/);
+assert.match(d.expandedMonographs['canela-hoja'].sections[1].body,/93,6 % de eugenol/);
+assert.match(d.expandedMonographs['carrier-canamo'].sections[1].body,/Futura y Codimono/);
+console.log('PASS: 60 documentary review profiles, 138 revised blocks across five audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
