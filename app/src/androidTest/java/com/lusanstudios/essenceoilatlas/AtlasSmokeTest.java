@@ -96,9 +96,21 @@ public class AtlasSmokeTest {
     scenario.onActivity(a->a.getOnBackPressedDispatcher().onBackPressed());
   }
 
-  private static void capture(String name) throws Exception {
+  private static void capture(ActivityScenario<MainActivity> scenario,String name) throws Exception {
+    CountDownLatch visualReady=new CountDownLatch(1);
+    scenario.onActivity(a->{
+      WebView web=findWebView(a.getWindow().getDecorView());
+      assertNotNull(web);
+      web.postVisualStateCallback(SystemClock.elapsedRealtime(),new WebView.VisualStateCallback(){
+        @Override public void onComplete(long requestId){
+          web.postInvalidateOnAnimation();
+          visualReady.countDown();
+        }
+      });
+    });
+    assertTrue("Visual state not ready for screenshot: "+name,visualReady.await(10,TimeUnit.SECONDS));
     InstrumentationRegistry.getInstrumentation().waitForIdleSync();
-    SystemClock.sleep(350);
+    SystemClock.sleep(750);
     Bitmap bitmap=InstrumentationRegistry.getInstrumentation().getUiAutomation().takeScreenshot();
     assertNotNull("Screenshot was not available",bitmap);
     File dir=new File(InstrumentationRegistry.getInstrumentation().getTargetContext().getFilesDir(),"android-smoke");
@@ -114,6 +126,9 @@ public class AtlasSmokeTest {
       scenario.onActivity(a->{
         WebView web=findWebView(a.getWindow().getDecorView());
         assertNotNull(web);
+        androidx.core.view.WindowInsetsControllerCompat bars=androidx.core.view.WindowCompat.getInsetsController(a.getWindow(),web);
+        assertFalse(bars.isAppearanceLightStatusBars());
+        assertFalse(bars.isAppearanceLightNavigationBars());
         assertTrue(web.getSettings().getBlockNetworkLoads());
         assertFalse(web.getSettings().getAllowFileAccess());
         assertFalse(web.getSettings().getAllowContentAccess());
@@ -121,9 +136,9 @@ public class AtlasSmokeTest {
       });
       assertJs(scenario,"oils.length===150 && carriers.length===30 && blendProfiles.length===200 && academyModules.length===30");
       waitFor(scenario,"document.querySelector('.home-hero img').complete && document.querySelector('.home-hero img').naturalWidth>0");
-      capture("01-inicio-offline");
+      capture(scenario,"01-inicio-offline");
       selectLavender(scenario);
-      capture("02-ficha");
+      capture(scenario,"02-ficha");
       action(scenario,"document.querySelector('.detail-hero [data-photo=lavanda]').click()");
       waitFor(scenario,"document.querySelector('#photoViewer').open && document.querySelector('#photoViewer img').complete && document.querySelector('#photoViewer img').naturalWidth===720 && document.querySelector('#photoViewer img').naturalHeight===1080");
       nativeBack(scenario);
@@ -150,12 +165,12 @@ public class AtlasSmokeTest {
       waitFor(scenario,"academyRead.includes('identidad')");
       action(scenario,"go('collection');document.querySelector('[data-appearance-open]').click();document.querySelector('[name=atlasTheme][value=dark]').click();document.querySelector('[name=atlasText][value=large]').click();document.querySelector('#appearanceDialog [data-appearance-close]').click()");
       waitFor(scenario,"document.documentElement.dataset.theme==='dark'&&document.documentElement.dataset.textSize==='large'");
-      capture("03-coleccion-privada");
+      capture(scenario,"03-coleccion-privada");
       // Re-create the Activity and WebView from the packaged asset, keeping app storage intact.
       scenario.recreate();
       waitFor(scenario,READY);
       assertSavedData(scenario);
-      capture("04-recreacion");
+      capture(scenario,"04-recreacion");
       if(Build.VERSION.SDK_INT>=29){
         AtomicReference<WebView> old=new AtomicReference<>();
         terminateRenderer(scenario,old);
@@ -170,7 +185,7 @@ public class AtlasSmokeTest {
         assertTrue("WebView was not recreated after renderer termination",replaced);
         waitFor(scenario,READY);
         assertSavedData(scenario);
-        capture("05-recuperacion-renderizador");
+        capture(scenario,"05-recuperacion-renderizador");
       }
     }
   }
@@ -205,7 +220,7 @@ public class AtlasSmokeTest {
       assertJs(scenario,"JSON.parse(localStorage.getItem('eoa.inventory')).length===3 && JSON.parse(localStorage.getItem('eoa.blends')).length===3 && JSON.parse(localStorage.getItem('eoa.saved')).length===3");
       action(scenario,"go('collection')");
       waitFor(scenario,"!!document.querySelector('#storageRecoveryNotice')");
-      capture("06-registros-recuperados");
+      capture(scenario,"06-registros-recuperados");
       action(scenario,"go('inventory')");
       waitFor(scenario,"document.querySelectorAll('.stock-card').length===1");
       action(scenario,"go('blends')");

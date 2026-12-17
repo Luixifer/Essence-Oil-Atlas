@@ -17,8 +17,13 @@ public class MainActivity extends ComponentActivity {
   @Override public void onCreate(Bundle state) {
     super.onCreate(state);
     root=new FrameLayout(this);
+    // Android 15+ draws transparent system bars over this inset background.
+    root.setBackgroundColor(0xff203b30);
     if(android.os.Build.VERSION.SDK_INT>=29)root.setForceDarkAllowed(false);
     setContentView(root);
+    androidx.core.view.WindowInsetsControllerCompat barController=androidx.core.view.WindowCompat.getInsetsController(getWindow(),root);
+    barController.setAppearanceLightStatusBars(false);
+    barController.setAppearanceLightNavigationBars(false);
     root.setOnApplyWindowInsetsListener((v,insets)->{
       if(android.os.Build.VERSION.SDK_INT>=30){ android.graphics.Insets bars=insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime()); v.setPadding(bars.left,bars.top,bars.right,bars.bottom); }
       return insets;
