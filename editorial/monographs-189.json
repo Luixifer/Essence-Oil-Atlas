@@ -1,0 +1,601 @@
+{
+  "edition": "0.1.89",
+  "status": "integrated-editorial-draft",
+  "reviewedOn": "2026-12-17",
+  "scope": "Cuarta ampliación de perfiles existentes: flores de asteráceas, aromáticas alimonadas y portadores. Bibliografía y precauciones por apartado; validación profesional pendiente. Sin modificaciones de mediciones ni imágenes.",
+  "sources": {
+    "emaRomanFlower": [
+      "EMA · evaluación de las flores de manzanilla romana",
+      "https://www.ema.europa.eu/en/medicines/herbal/chamomillae-romanae-flos"
+    ],
+    "emaMatricariaOil": [
+      "EMA · evaluación del aceite de manzanilla alemana",
+      "https://www.ema.europa.eu/en/medicines/herbal/matricariae-aetheroleum"
+    ],
+    "germanChamReview22": [
+      "Plants (2022) · biología, cultivo y extracción de manzanilla alemana",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747680/"
+    ],
+    "emaMelissaLeaf": [
+      "EMA · evaluación de preparados de hoja de melisa",
+      "https://www.ema.europa.eu/en/medicines/herbal/melissae-folium"
+    ],
+    "melissaReview21": [
+      "Plants (2021) · composición de hojas y aceites de melisa",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8229312/"
+    ],
+    "emaVerbenaLeaf": [
+      "EMA · evaluación de preparados de hoja de hierba luisa",
+      "https://www.ema.europa.eu/en/medicines/herbal/verbenae-citriodorae-folium"
+    ],
+    "citralSCCS24": [
+      "Comité Científico de Seguridad de los Consumidores de la UE (2024) · sensibilización por citral",
+      "https://health.ec.europa.eu/publications/sccs-opinion-citral-cas-no-5392-40-5-ec-no-226-394-6-sensitisation-endpoint_en"
+    ],
+    "citronellaEPA": [
+      "EPA · ingredientes activos en repelentes cutáneos registrados en Estados Unidos",
+      "https://www.epa.gov/insect-repellents/skin-applied-repellent-ingredients"
+    ],
+    "cymboLeafAge15": [
+      "Acta Biologica Szegediensis (2015) · edad de hoja y composición de Cymbopogon flexuosus",
+      "https://www2.sci.u-szeged.hu/ABS/2015/Acta%20HPe/59119.pdf"
+    ],
+    "cochraneEczema13": [
+      "Cochrane (2013) · revisión de onagra y borraja por vía oral en eccema",
+      "https://www.cochrane.org/es/evidence/CD004416_oral-evening-primrose-oil-and-borage-oil-eczema"
+    ],
+    "borageSafetyMSK": [
+      "Memorial Sloan Kettering · borraja, contaminantes y seguridad",
+      "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/borage"
+    ],
+    "nccihEveningPrimrose": [
+      "NCCIH · evidencia y seguridad del aceite de onagra",
+      "https://www.nccih.nih.gov/health/evening-primrose-oil"
+    ],
+    "pumpkinOilReview24": [
+      "Hu et al. (2024) · extracción, composición y estudios del aceite de semilla de calabaza",
+      "https://pubmed.ncbi.nlm.nih.gov/37650308/"
+    ],
+    "pumpkinRoast17": [
+      "Estudio (2017) · tostado de semillas y estabilidad del aceite de calabaza",
+      "https://pubmed.ncbi.nlm.nih.gov/29055977/"
+    ],
+    "riceStabilize23": [
+      "Foods (2023) · estabilización del salvado de arroz",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10178138/"
+    ],
+    "riceRefine14": [
+      "Estudio (2014) · fitoesteroles y gamma-orizanol durante el refinado físico",
+      "https://academic.oup.com/ijfst/article/49/9/2030/7864248"
+    ],
+    "riceOilReview24": [
+      "Foods (2024) · extracción y composición del aceite de salvado de arroz",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11507353/"
+    ]
+  },
+  "profiles": {
+    "manzanilla": {
+      "sections": [
+        {
+          "title": "Una flor compuesta, una especie concreta",
+          "body": "La manzanilla romana pertenece a la familia de las asteráceas. Su capítulo floral reúne numerosas flores pequeñas y es el material vegetal del que se obtiene el aceite. Chamaemelum nobile también aparece en bibliografía como Anthemis nobilis. No es la misma especie que la manzanilla alemana y ambas deben identificarse por separado.",
+          "sources": [
+            "romanChamEma2012",
+            "emaRomanFlower"
+          ]
+        },
+        {
+          "title": "El predominio de los ésteres",
+          "body": "La evaluación europea de la flor recoge diferentes análisis de su aceite volátil, en los que aparecen ésteres como los angelatos de isobutilo y de 2-metilbutilo. Otros ésteres proceden también de distintos ácidos y alcoholes. El atlas conserva sus nombres, sin combinar mediciones de varias publicaciones como si constituyeran una sola muestra.",
+          "sources": [
+            "romanChamEma2012"
+          ]
+        },
+        {
+          "title": "Un carácter afrutado y herbal",
+          "body": "El aroma de manzanilla romana puede evocar fruta fresca y hierba seca, con un carácter distinto al destilado de manzanilla alemana. Su perfil contiene varios ésteres, mientras que los bisabololes y el camazuleno son relevantes en la otra especie. La semejanza de las flores no predice la composición ni la apariencia del aceite.",
+          "sources": [
+            "romanChamEma2012",
+            "chamomileReview"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Una evaluación de flores, no cualquier aceite",
+        "body": "La documentación de la EMA sobre manzanilla romana se refiere a la materia vegetal floral y a preparados específicos. Su evaluación se apoya en el uso tradicional documentado y no convierte un destilado aromático cualquiera en un medicamento. Los resultados de la flor o de un extracto no se transfieren automáticamente al aceite esencial.",
+        "sources": [
+          "emaRomanFlower",
+          "romanChamEma2012"
+        ]
+      },
+      "caution": {
+        "title": "Atención a la familia botánica",
+        "body": "El informe europeo documenta reacciones alérgicas y posibles sensibilidades cruzadas con otras asteráceas. Si existe alergia conocida a estas plantas, no utilices el aceite para experimentar con la tolerancia. La familiaridad con una infusión de manzanilla no demuestra seguridad del concentrado, que debe mantenerse fuera del alcance de niños.",
+        "sources": [
+          "romanChamEma2012",
+          "general"
+        ]
+      }
+    },
+    "manzanilla-alemana": {
+      "sections": [
+        {
+          "title": "El destilado azul de los capítulos florales",
+          "body": "La manzanilla alemana se identifica como Matricaria chamomilla, citada también como M. recutita en documentos farmacéuticos. Durante la destilación puede formarse camazuleno a partir de precursores de la planta, entre ellos la matricina. El tono azulado del aceite refleja esa transformación y no significa que la flor fresca contenga un pigmento idéntico.",
+          "sources": [
+            "germanChamReview22",
+            "emaMatricariaOil"
+          ]
+        },
+        {
+          "title": "Muestras ricas en distintos bisabololes",
+          "body": "Un análisis de trece muestras de manzanilla procedentes de diversos países encontró variaciones relevantes. En varias predominaba el óxido de bisabolol A; en otras, alfa-bisabolol. El atlas identifica estos componentes y el camazuleno cualitativamente. Las diferencias de procedencia, genética y preparación impiden fijar una única proporción universal.",
+          "sources": [
+            "chamomileReview",
+            "germanChamReview22"
+          ]
+        },
+        {
+          "title": "Color, aroma y composición",
+          "body": "El carácter dulce-herbal y el color del destilado pueden distinguirlo sensorialmente de la manzanilla romana, que presenta otro conjunto de volátiles. Sin embargo, la intensidad del azul no permite comprobar toda la composición, pureza ni estabilidad. El aceite de manzanilla tampoco equivale a extractos de flores que conservan otros grupos químicos.",
+          "sources": [
+            "germanChamReview22",
+            "romanChamEma2012"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Un uso medicinal de alcance limitado",
+        "body": "La EMA reconoce el uso tradicional de preparados medicinales específicos de este aceite para determinados casos de irritación cutánea y de mucosas, con condiciones de empleo. El fundamento es histórico y no una demostración clínica concluyente de eficacia. Esa evaluación no autoriza aplicar aceite puro ni sustituye un diagnóstico dermatológico.",
+        "sources": [
+          "emaMatricariaOil"
+        ]
+      },
+      "caution": {
+        "title": "Posible alergia incluso con uso tradicional",
+        "body": "La evaluación europea recoge reacciones de hipersensibilidad a preparados de manzanilla y advierte sobre alergias a las asteráceas. Algunas reacciones se han observado tras contacto con mucosas. No confundas el destilado con un medicamento formulado; evita la aplicación concentrada, el contacto ocular y su uso ante alergia conocida a la familia.",
+        "sources": [
+          "emaMatricariaOil",
+          "general"
+        ]
+      }
+    },
+    "helicriso": {
+      "sections": [
+        {
+          "title": "La siempreviva mediterránea",
+          "body": "Helichrysum italicum es una asterácea aromática reconocible por sus pequeñas inflorescencias amarillas. En la producción del aceite esencial se utilizan las partes aéreas floridas, no exclusivamente pétalos. El nombre helicriso también se aplica a otras especies como H. gymnocephalum; compartir género no convierte sus destilados en materiales equivalentes.",
+          "sources": [
+            "immortelleReview",
+            "helicrisoGymno2011"
+          ]
+        },
+        {
+          "title": "La huella química de distintas poblaciones",
+          "body": "La revisión de H. italicum describe diferencias entre plantas procedentes de Italia, Córcega y otras regiones. Algunos perfiles destacan por acetato de nerilo; otros, por distintos sesquiterpenos. La ficha documenta acetato de nerilo, alfa-pineno y nerol sin fijar porcentajes. La procedencia y la identificación de subespecie o cultivar ayudan a interpretar cada análisis.",
+          "sources": [
+            "immortelleReview"
+          ]
+        },
+        {
+          "title": "Entre hierba seca y matiz meloso",
+          "body": "Una descripción sensorial del helicriso italiano puede incluir notas de hierbas secas y matices dulces, distintos del perfil de las manzanillas. La proporción de ésteres y otros volátiles influye en la impresión de cada muestra. En una comparación de perfumería, el olor meloso no es indicador de la presencia de una sustancia terapéutica.",
+          "sources": [
+            "immortelleReview",
+            "perfumeryEngineering"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Estudios experimentales y extractos diferenciados",
+        "body": "La literatura sobre helicriso incluye trabajos con extractos, aceites y formulaciones de investigación. Se describen actividades biológicas experimentales, pero estas pruebas no demuestran que un aceite esencial aplicado en casa resuelva hematomas, cicatrices o alteraciones circulatorias. Debe comprobarse qué producto se estudió y si existen resultados clínicos pertinentes.",
+        "sources": [
+          "immortelleReview"
+        ]
+      },
+      "caution": {
+        "title": "Sensibilidad y cautela con la piel",
+        "body": "A pesar de su reputación cosmética, el helicriso contiene una mezcla compleja de volátiles y pertenece a una familia de plantas asociada a posibles alergias. La piel dañada requiere especial valoración. No pruebes el destilado concentrado sobre una herida o hematoma; una fragancia agradable no sustituye una evaluación de seguridad.",
+        "sources": [
+          "immortelleReview",
+          "romanChamEma2012",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "melisa": {
+      "sections": [
+        {
+          "title": "Una labiada con aroma de cítrico",
+          "body": "La melisa es Melissa officinalis, una planta de la familia de las labiadas. Se obtienen preparados de sus hojas, como infusiones, extractos y aceite esencial, por vías diferentes. Su olor alimonado procede de volátiles de una planta que no es un cítrico; eso explica tanto su familia olfativa como su identidad botánica independiente.",
+          "sources": [
+            "melissaReview21",
+            "emaMelissaLeaf"
+          ]
+        },
+        {
+          "title": "Una muestra de hojas argelinas",
+          "body": "La ficha utiliza como referencia un estudio de aceite de hojas procedentes de Argelia, que identifica geranial, neral y citronelal. La bibliografía describe numerosas composiciones en función de origen y material vegetal. La selección de nombres es cualitativa y no permite concluir que todos los lotes tengan las mismas proporciones.",
+          "sources": [
+            "melissaStudy",
+            "melissaReview21"
+          ]
+        },
+        {
+          "title": "El olor compartido no es equivalencia",
+          "body": "Geranial y neral, conocidos conjuntamente como citral, contribuyen al carácter alimonado de diferentes plantas, entre ellas melisa y hierba limón. La presencia de citronelal y otros volátiles modifica la impresión del conjunto. Dos aceites de olor parecido no son intercambiables: su composición, procedencia y etiqueta deben examinarse por separado.",
+          "sources": [
+            "melissaStudy",
+            "melissaReview21",
+            "cymboDangol2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué estudia la monografía de hoja",
+        "body": "La EMA describe el uso tradicional de determinados preparados de hoja de melisa para molestias leves de estrés, sueño y digestión, con evidencia clínica insuficiente. Se refiere a hoja fragmentada, polvo y ciertos extractos o tinturas, no al aceite destilado de esta ficha. No cabe trasladar esas indicaciones al aroma inhalado.",
+        "sources": [
+          "emaMelissaLeaf"
+        ]
+      },
+      "caution": {
+        "title": "Citral y reacciones a fragancias",
+        "body": "El Comité Científico de Seguridad de los Consumidores europeo ha evaluado específicamente la sensibilización del citral en productos cosméticos. La concentración y la formulación final son importantes; la etiqueta natural no garantiza una reacción cutánea favorable. No ingieras este concentrado ni lo uses como sustituto de los preparados de hoja evaluados.",
+        "sources": [
+          "citralSCCS24",
+          "emaMelissaLeaf",
+          "general"
+        ]
+      }
+    },
+    "hierba-luisa": {
+      "sections": [
+        {
+          "title": "Un arbusto aromático de otra familia",
+          "body": "Aloysia citrodora es un arbusto de la familia de las verbenáceas, denominado también Lippia citriodora en diversas fuentes. Las hojas se utilizan en distintos preparados y se puede recuperar por destilación su fracción volátil. No debe confundirse con Cymbopogon citratus, gramínea a la que también se llama hierba limón.",
+          "sources": [
+            "emaVerbenaLeaf",
+            "verbenaStudy"
+          ]
+        },
+        {
+          "title": "La influencia del método de extracción",
+          "body": "Un estudio de 2023 comparó la hidrodestilación convencional y la asistida por microondas de hierba luisa. Se observaron diferencias en las proporciones de varios compuestos, incluidos geranial y neral. La ficha conserva esos nombres y el limoneno como identificación cualitativa; no fusiona los datos de ambos procesos en una composición universal.",
+          "sources": [
+            "verbenaStudy"
+          ]
+        },
+        {
+          "title": "Un perfil alimonado con fondo verde",
+          "body": "La combinación de aldehídos terpénicos y otros volátiles permite explicar su descripción verde y cítrica. Puede evocar la melisa o la hierba limón, aunque procede de otra familia y su equilibrio químico cambia según el material. Un nombre comercial semejante no basta para decidir qué planta se destiló ni la calidad del producto.",
+          "sources": [
+            "verbenaStudy",
+            "melissaStudy",
+            "cymboDangol2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Los preparados de hoja no son destilados",
+        "body": "La evaluación europea de la hoja de hierba luisa contempla determinados preparados tradicionales. El estudio de destilación, por su parte, analiza composición y actividades biológicas en laboratorio. Ninguno proporciona por sí solo evidencia de que inhalar el aceite esencial trate problemas de sueño, ansiedad o trastornos digestivos en personas.",
+        "sources": [
+          "emaVerbenaLeaf",
+          "verbenaStudy"
+        ]
+      },
+      "caution": {
+        "title": "La concentración importa más que el nombre",
+        "body": "La presencia de citral y limoneno es relevante para valorar posibles reacciones de contacto. Algunos terpenos pueden oxidarse durante el almacenamiento. No extrapoles la tolerancia a una infusión de hierba luisa al concentrado aromático; conserva el envase cerrado, identificado y respeta las restricciones de la formulación final.",
+        "sources": [
+          "citralSCCS24",
+          "fragranceAllergy",
+          "general"
+        ]
+      }
+    },
+    "hierba-limon": {
+      "sections": [
+        {
+          "title": "La gramínea de las hojas fragantes",
+          "body": "Cymbopogon citratus pertenece a las poáceas y proporciona el aceite esencial de hierba limón que documenta el atlas. Las hojas y raíces pueden proporcionar aceites diferentes. Su carácter alimonado no procede de la cáscara de un limón, y compartir nombre popular con otras gramíneas no permite identificar la especie.",
+          "sources": [
+            "cymboDangol2023"
+          ]
+        },
+        {
+          "title": "Neral y geranial en una muestra de Nepal",
+          "body": "Los valores del atlas proceden de hojas cultivadas en Sunsari, recogidas en 2021 e hidrodestiladas. El geranial representa 53,1 % y el neral 36,1 % en la columna correspondiente a hojas; también se documentan compuestos minoritarios. Los porcentajes de raíces del mismo estudio no pertenecen a esa muestra.",
+          "sources": [
+            "cymboDangol2023"
+          ]
+        },
+        {
+          "title": "Cómo se construye la nota cítrica",
+          "body": "El citral agrupa geranial y neral, dos aldehídos que contribuyen a la impresión intensa de limón. Otros aceites, como los de melisa y hierba luisa, también contienen estos compuestos. El parecido sensorial no sustituye el análisis: se trata de materiales de distintas plantas y cada uno tiene su propio perfil químico.",
+          "sources": [
+            "cymboDangol2023",
+            "melissaStudy",
+            "verbenaStudy"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Resultados de investigación sin pauta médica",
+        "body": "Los investigadores de Cymbopogon estudiaron la composición de varios aceites y la actividad de sustancias seleccionadas en ensayos antimicrobianos. Un resultado bajo las condiciones de laboratorio no demuestra que usar hierba limón como fragancia trate infecciones. Tampoco establece una eficacia clínica para los compuestos aislados dentro de cualquier formulación.",
+        "sources": [
+          "cymboDangol2023"
+        ]
+      },
+      "caution": {
+        "title": "Un aceite rico en aldehídos requiere cautela",
+        "body": "En esta muestra la fracción de citral es especialmente relevante al interpretar la sensibilización cutánea. El comité científico europeo analiza los riesgos de este ingrediente según concentración y categoría cosmética. No utilices el aceite puro en la piel, ni deduzcas un límite de uso doméstico de un porcentaje cromatográfico.",
+        "sources": [
+          "citralSCCS24",
+          "cymboDangol2023",
+          "general"
+        ]
+      }
+    },
+    "citronela": {
+      "sections": [
+        {
+          "title": "La citronela de Java y sus parientes",
+          "body": "El nombre citronela designa aceites de gramíneas aromáticas, entre ellas Cymbopogon winterianus y C. nardus. Esta ficha corresponde a la primera y a sus hojas. No equivale al aceite de hierba limón C. citratus, aun cuando comparta algunas notas cítricas y componentes. La identidad comercial requiere reconocer esas diferencias botánicas.",
+          "sources": [
+            "citronella2023",
+            "nardusEFSA"
+          ]
+        },
+        {
+          "title": "El perfil varía dentro de una planta",
+          "body": "En el estudio de Nepal la muestra de hojas de C. winterianus contiene 37,1 % de geraniol, 13,7 % de citronelal y 11,3 % de acetato de geranilo. Los aceites de raíz y combinaciones de otros órganos exhiben perfiles diferentes. Los tres valores seleccionados no representan toda la producción comercial.",
+          "sources": [
+            "citronella2023"
+          ]
+        },
+        {
+          "title": "Una frescura distinta del citral dominante",
+          "body": "Los aldehídos y alcoholes de citronela contribuyen a una faceta fresca, entre cítrica y herbal. Comparada con la muestra de hierba limón de Nepal, dominada por geranial y neral, la hoja de citronela tiene una proporción relevante de otros volátiles. El nombre común no permite predecir la composición del lote.",
+          "sources": [
+            "citronella2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Repelencia en productos formulados",
+        "body": "La agencia estadounidense EPA incluye aceite de citronela entre ingredientes activos de determinados repelentes cutáneos registrados. La evaluación corresponde a productos concretos, no a cualquier frasco de aceite esencial ni a la duración de una vela aromática. Para protegerse de picaduras, importa el producto repelente autorizado y su etiqueta, no únicamente su olor.",
+        "sources": [
+          "citronellaEPA"
+        ]
+      },
+      "caution": {
+        "title": "Fragancia no equivale a protección ni seguridad",
+        "body": "El geraniol y otros componentes de citronela pueden ser relevantes en la evaluación de alergia de contacto. No apliques el aceite esencial puro como repelente improvisado, ni consideres su olor prueba de que una zona está protegida frente a mosquitos. Respeta las instrucciones de productos debidamente formulados y evita el contacto ocular.",
+        "sources": [
+          "fragranceAllergy",
+          "citronellaEPA",
+          "general"
+        ]
+      }
+    },
+    "hierba-limon-india": {
+      "sections": [
+        {
+          "title": "La hierba limón de India oriental",
+          "body": "Cymbopogon flexuosus es una gramínea aromática diferente de C. citratus, aunque ambas presentan un perfil alimonado y reciben nombres comerciales próximos. La ficha corresponde al aceite de hojas. En la planta también son potencialmente destilables vainas foliares, inflorescencias y órganos subterráneos, con composiciones que no deben confundirse.",
+          "sources": [
+            "flexuosusParts"
+          ]
+        },
+        {
+          "title": "La lámina foliar y su edad",
+          "body": "La investigación de diferentes órganos de C. flexuosus encontró neral y geranial en el aceite de la lámina foliar. Un segundo estudio describe cambios en el equilibrio de volátiles según la edad de las hojas. Por eso el atlas identifica esas moléculas de modo cualitativo, sin asignar a toda la especie una proporción única.",
+          "sources": [
+            "flexuosusParts",
+            "cymboLeafAge15"
+          ]
+        },
+        {
+          "title": "Dos gramíneas, un carácter próximo",
+          "body": "El carácter alimonado de C. flexuosus se puede comparar con el de C. citratus a partir del citral que contienen algunas muestras. La similitud de olor no implica igual concentración ni autenticidad. Es útil conservar el nombre botánico, edad o etapa de recolección si consta, y el órgano que se analizó.",
+          "sources": [
+            "flexuosusParts",
+            "cymboLeafAge15",
+            "cymboDangol2023"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué aporta un estudio de partes vegetales",
+        "body": "Los análisis comparativos de esta especie ayudan a reconocer la variación química desde raíces a hojas, pero no son ensayos médicos. Una diferencia de composición puede motivar investigación adicional y no demuestra eficacia antibacteriana, analgésica ni calmante. No se debe trasladar a este aceite un resultado obtenido con otro Cymbopogon.",
+        "sources": [
+          "flexuosusParts",
+          "cymboLeafAge15"
+        ]
+      },
+      "caution": {
+        "title": "La misma nota no implica el mismo riesgo",
+        "body": "El geranial y neral identificados forman parte del citral, ingrediente cuyo potencial de sensibilización se ha evaluado específicamente. Cuando faltan porcentajes de un producto concreto, dos aceites de igual olor no pueden evaluarse como si fueran el mismo. Evita la aplicación directa y consulta documentación del fabricante sobre el producto completo.",
+        "sources": [
+          "citralSCCS24",
+          "flexuosusParts",
+          "general"
+        ]
+      }
+    },
+    "carrier-borraja": {
+      "sections": [
+        {
+          "title": "Un aceite de las semillas, no de la flor",
+          "body": "El aceite de borraja de esta ficha procede de semillas de Borago officinalis. Es una grasa vegetal, distinta de las infusiones y extractos de hojas o flores. El tipo de obtención y el control de materias primas son especialmente relevantes en esta planta, que puede contener alcaloides pirrolizidínicos tóxicos en sus tejidos.",
+          "sources": [
+            "borageReview",
+            "borageSafetyMSK"
+          ]
+        },
+        {
+          "title": "Dos ácidos grasos poliinsaturados",
+          "body": "La tabla de referencia incluida en el atlas describe 35–38 % de ácido linoleico y 26–38 % de gamma-linolénico en aceite de borraja. Son intervalos recogidos en una revisión, no cifras de una partida específica. El gamma-linolénico no debe confundirse con el alfa-linolénico; son moléculas de familias diferentes.",
+          "sources": [
+            "borageReview"
+          ]
+        },
+        {
+          "title": "Comparación con otras grasas vegetales",
+          "body": "La proporción de gamma-linolénico permite distinguir la borraja de la onagra a partir de los datos orientativos de ambas fichas. Sin embargo, la composición grasa no describe por sí sola el estado de oxidación, los contaminantes ni la tolerancia de un cosmético. Documenta el proveedor, la extracción y la pureza declarada.",
+          "sources": [
+            "borageReview",
+            "lipidOxidation",
+            "borageSafetyMSK"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Los ensayos de eccema por vía oral",
+        "body": "Una revisión Cochrane examinó 27 ensayos de borraja y onagra administradas por vía oral, incluidos ocho sobre borraja. No encontró una ventaja clínica respecto a placebo en la mejoría del eccema. La riqueza en gamma-linolénico no establece por tanto un tratamiento, y estos ensayos no evalúan todos los posibles preparados tópicos.",
+        "sources": [
+          "cochraneEczema13"
+        ]
+      },
+      "caution": {
+        "title": "Pureza y uso declarado",
+        "body": "El centro Memorial Sloan Kettering advierte sobre la necesidad de comprobar el control de alcaloides pirrolizidínicos insaturados en productos de borraja. Un proceso de prensado por sí solo no certifica su ausencia. No ingieras un aceite de destino cosmético; ante piel alterada, consulta el producto con un profesional sanitario.",
+        "sources": [
+          "borageSafetyMSK",
+          "skinOils"
+        ]
+      }
+    },
+    "carrier-onagra": {
+      "sections": [
+        {
+          "title": "Una grasa de las semillas de onagra",
+          "body": "Oenothera biennis proporciona un aceite vegetal de semillas que contiene ácidos grasos omega-6. Se distingue de cualquier destilado floral o preparado de hojas de la planta. El nombre inglés evening primrose hace referencia a sus flores, pero no identifica el órgano del que procede la grasa; el etiquetado debe especificarlo.",
+          "sources": [
+            "nccihEveningPrimrose",
+            "borageReview"
+          ]
+        },
+        {
+          "title": "La proporción de gamma-linolénico",
+          "body": "La referencia del atlas describe 70–75 % de linoleico y 8–14 % de gamma-linolénico en el aceite de onagra. Ambos son poliinsaturados omega-6, pero presentan distinta estructura. No confundirlos con alfa-linolénico, de la serie omega-3. Estos intervalos son orientativos y no sustituyen el análisis químico de un producto comercial.",
+          "sources": [
+            "borageReview",
+            "nccihEveningPrimrose"
+          ]
+        },
+        {
+          "title": "Una base rica en insaturaciones",
+          "body": "La fracción grasa diferencia la onagra de aceites como jojoba o coco y de la borraja, que presenta otra proporción de gamma-linolénico. Los aceites muy insaturados requieren atención a las condiciones de conservación. No es posible deducir la frescura, la estabilidad o el comportamiento sobre la piel solo a partir de los porcentajes.",
+          "sources": [
+            "borageReview",
+            "lipidOxidation"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Qué concluyen las revisiones en personas",
+        "body": "El NCCIH considera insuficiente la evidencia que respalda el empleo del aceite de onagra para problemas de salud. La revisión Cochrane tampoco observó una mejoría del eccema con onagra oral superior al placebo. No corresponde convertir estas investigaciones en una pauta, y sus resultados no se extrapolan a una formulación cosmética concreta.",
+        "sources": [
+          "nccihEveningPrimrose",
+          "cochraneEczema13"
+        ]
+      },
+      "caution": {
+        "title": "No confundir cosmético con suplemento",
+        "body": "Los suplementos de onagra pueden tener efectos adversos e interacciones; el NCCIH recomienda consultar con profesionales cuando se utilizan otros medicamentos. Un aceite etiquetado para cosmética no es apto para ingesta por el mero hecho de proceder de una semilla. Respeta el destino declarado y las condiciones de almacenamiento.",
+        "sources": [
+          "nccihEveningPrimrose",
+          "lipidOxidation"
+        ]
+      }
+    },
+    "carrier-calabaza": {
+      "sections": [
+        {
+          "title": "De la semilla al aceite vegetal",
+          "body": "La ficha identifica aceite de semillas de Cucurbita pepo. Otras especies y cultivares de calabaza también se aprovechan para obtener grasas. El aceite no equivale a la pulpa de la calabaza ni a un extracto concentrado de semilla; el proceso y la materia prima deben acompañar el nombre del producto.",
+          "sources": [
+            "pumpkinOilReview24"
+          ]
+        },
+        {
+          "title": "Composición y fracción minoritaria",
+          "body": "La referencia del atlas recoge intervalos orientativos de 45–60 % de linoleico y 20–40 % de oleico. Las revisiones describen igualmente compuestos minoritarios, incluidos tocoferoles y fitoesteroles. Las proporciones varían con la variedad y preparación. Un valor tomado de la literatura no es un certificado analítico del frasco comprado.",
+          "sources": [
+            "pumpkinReview",
+            "pumpkinOilReview24"
+          ]
+        },
+        {
+          "title": "Qué cambia al tostar las semillas",
+          "body": "Un estudio comparativo sobre aceite de semillas tostadas describe diferencias en la fracción de fitoesteroles y tocoferoles y en estabilidad oxidativa. En aquel estudio no se detectó una modificación del perfil de ácidos grasos por tostado. El olor característico y el aspecto del aceite no deben usarse solos para evaluar calidad.",
+          "sources": [
+            "pumpkinRoast17"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Separar nutrición de cosmética",
+        "body": "La bibliografía sobre aceite de calabaza abarca métodos de extracción, composición y actividades biológicas, con estudios de productos de diferentes variedades y vías de empleo. Los resultados de estudios alimentarios o de suplementos no demuestran que un aceite cosmético trate alteraciones del cuero cabelludo, piel o problemas urinarios.",
+        "sources": [
+          "pumpkinOilReview24"
+        ]
+      },
+      "caution": {
+        "title": "Control de conservación y destino",
+        "body": "La porción insaturada puede oxidarse, y el grado de tostado y procesamiento puede modificar el comportamiento durante el almacenamiento. Revisa las indicaciones del envase y conserva la identificación de especie y proceso. La denominación alimentaria no basta para acreditar que un producto es apropiado para cualquier formulación cosmética o piel sensible.",
+        "sources": [
+          "pumpkinRoast17",
+          "lipidOxidation"
+        ]
+      }
+    },
+    "carrier-arroz": {
+      "sections": [
+        {
+          "title": "La fracción externa del grano",
+          "body": "El aceite de salvado de arroz se obtiene de las capas externas recuperadas durante el procesamiento de Oryza sativa. No corresponde al agua de arroz ni a un extracto acuoso del grano. Tras la molienda, enzimas del salvado pueden favorecer la liberación de ácidos grasos, por lo que su estabilización es relevante en la industria.",
+          "sources": [
+            "riceStabilize23",
+            "riceOilReview24"
+          ]
+        },
+        {
+          "title": "Una composición con tres protagonistas",
+          "body": "Los intervalos de referencia presentes en la ficha son 40–50 % de oleico, 28–42 % de linoleico y 16–21 % de palmítico. El aceite también puede contener gamma-orizanol y distintos tocoferoles o fitoesteroles. El equilibrio entre componentes minoritarios depende de la obtención y no representa una proporción universal.",
+          "sources": [
+            "riceReview",
+            "riceOilReview24"
+          ]
+        },
+        {
+          "title": "Refinado y documentación del origen",
+          "body": "El refinado del aceite puede modificar las proporciones de gamma-orizanol y fitoesteroles. Un estudio de refinado físico describe su reducción y recuperación parcial en otras fracciones industriales. Para comparar portadores, conserva la identidad del producto entero, sin atribuirle las concentraciones de un extracto aislado o una fracción industrial enriquecida.",
+          "sources": [
+            "riceRefine14"
+          ]
+        }
+      ],
+      "evidence": {
+        "title": "Los estudios no validan un fotoprotector",
+        "body": "Las investigaciones del salvado de arroz incluyen composición, estabilidad, usos alimentarios y efectos evaluados con productos específicos. El gamma-orizanol no justifica afirmar que la aplicación del aceite puro sea un tratamiento del envejecimiento de la piel ni un protector solar. Una formulación fotoprotectora requiere su propia evaluación de eficacia y seguridad.",
+        "sources": [
+          "riceOilReview24",
+          "riceRefine14",
+          "skinOils"
+        ]
+      },
+      "caution": {
+        "title": "Un producto estable requiere control",
+        "body": "La actividad enzimática del salvado antes de extraerlo y la exposición posterior de la grasa a aire, luz o calor son factores distintos de deterioro. Revisa el almacenamiento y fecha de uso recomendados; un aceite refinado no está exento de oxidación. No confundas la fracción cosmética con productos de gamma-orizanol concentrado.",
+        "sources": [
+          "riceStabilize23",
+          "lipidOxidation",
+          "riceRefine14"
+        ]
+      }
+    }
+  }
+}
