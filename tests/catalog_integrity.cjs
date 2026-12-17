@@ -424,7 +424,28 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),45636);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),45674);
+// Documentary review: audit trail must correspond to the real, deployed text and sources.
+const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
+assert.equal(review201.status,'editorial-documentary-review-not-professional');
+assert.equal(review201.profileIds.length,12);assert.equal(new Set(review201.profileIds).size,12);
+assert.equal(review201.modifiedBlocks,34);assert.equal(review201.changes.length,34);
+assert.equal(review201.wordCountAfter,45674);
+assert.equal(review201.wordCountAfter-review201.wordCountBefore,review201.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+const reviewedParts=new Set();
+for(const c of review201.changes){
+ assert.ok(review201.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review201.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+assert.match(d.expandedMonographs.bergamota.evidence.body,/insuficiente.*monografía de uso tradicional/);
+assert.match(d.expandedMonographs.menta.evidence.body,/certeza muy baja/);
+assert.match(d.expandedMonographs['carrier-coco'].sections[1].body,/aceite de coco tostado/);
+console.log('PASS: 12 documentary review profiles, 34 revised blocks and traceable editorial changes.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);

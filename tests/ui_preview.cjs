@@ -130,7 +130,11 @@ const dest = path.resolve('build/ui-previews');
      }
    }
    await page.evaluate(()=>detail('bergamota'));
-   assert.match(await page.locator('#precautions').innerText(),/fototóxica.*furocumarinas/);
+   const bergamotPrecautions=await page.locator('#precautions').innerText();
+   assert.match(bergamotPrecautions,/bergapteno.*furocumarina/i);
+   assert.match(bergamotPrecautions,/radiación ultravioleta.*reacciones fototóxicas/i);
+   assert.match(bergamotPrecautions,/FCF.*no[s]?|no interpretes una declaración FCF como garantía absoluta de seguridad/i);
+   assert.match(bergamotPrecautions,/No utilices el concentrado sobre la piel/i);
    await page.locator('#nav [data-go="home"]').click();
    console.log('PASS: seven existing profiles enriched, sample provenance and qualitative sources displayed without fabricated values.');
    const quality176=JSON.parse(await fs.readFile(path.resolve('editorial/quality-chemistry-176.json'),'utf8'));
