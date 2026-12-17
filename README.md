@@ -107,3 +107,4 @@ Cobertura editorial acumulada: 180/180 monografías ampliadas (150 esenciales y 
 ### Acabado premium del lector documental
 
 Búsqueda local dentro de las fichas de esenciales y portadores: encuentra títulos y fragmentos del texto, incluso si se escribe sin tildes; muestra coincidencias resaltadas y lleva al apartado exacto con foco accesible. Excluye notas privadas e inventario. Se integra con navegación Android, modo oscuro y texto ampliado. Se refuerza la jerarquía tipográfica de las monografías y se corrige una aserción antigua del índice que aún distinguía fichas sin ampliación. Sin dependencias ni permisos nuevos.
+La caja de búsqueda conserva visibles los controles mientras se recorren los resultados; Escape cierra de forma explícita el cuadro y devuelve el foco al acceso de búsqueda.

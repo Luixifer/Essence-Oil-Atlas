@@ -464,6 +464,8 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
 .reader-sticky button{min-width:44px;padding-inline:9px;white-space:nowrap}
 .reader-sticky [data-reader-search-open]{background:var(--white);border-color:var(--input-border,var(--line));color:var(--ink)}
 .reader-search-dialog{width:min(94vw,520px);max-width:94vw;max-height:88vh;max-height:88dvh;padding:16px;overflow:auto;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 40px #0005}
+.reader-search-dialog[open]{display:grid;grid-template-rows:auto auto auto auto minmax(0,1fr);overflow:hidden}
+.reader-search-dialog #readerSearchResults{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px 3px 2px 0}
 .reader-search-dialog::backdrop{background:#09150fbd}
 .reader-search-dialog .appearance-heading{margin-bottom:5px}
 .reader-search-dialog .appearance-heading h2{font-size:24px;line-height:1.15}
@@ -1157,6 +1159,7 @@ function updateReaderTextSearch(){
  status.textContent=readerTextResults.length?countText(readerTextResults.length,'apartado encontrado','apartados encontrados'):'Sin coincidencias en esta ficha.';
  list.innerHTML=readerTextResults.map((item,i)=>'<button type="button" class="reader-search-result" data-reader-search-result="'+i+'"><span class="reader-result-section">'+esc(item.section)+'</span><strong>'+esc(item.title)+'</strong><span class="reader-result-snippet">'+item.snippet+'</span></button>').join('');
 }
+document.getElementById('readerSearchDialog')?.addEventListener?.('keydown',e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();e.currentTarget.close();}});
 function openReaderTextSearch(origin){
  const o=screen==='carrier-detail'?carrierCurrent:current;if(!o||!['detail','carrier-detail'].includes(screen))return;
  const dialog=document.getElementById('readerSearchDialog');
