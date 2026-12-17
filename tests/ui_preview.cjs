@@ -441,6 +441,13 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.locator('#nav [data-go="collection"]').click();
    assert.match(await page.locator('#private-note-count').innerText(),/2 fichas/);
+   for(const width of [320,393,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Collection overflow at '+width);
+     assert.ok(await page.evaluate(()=>[...document.querySelectorAll('.collection-actions button')].every(b=>b.getBoundingClientRect().height>=44)));
+   }
+   await page.setViewportSize({width:393,height:852});
+
    assert.doesNotMatch(await page.locator('#main').innerText(),/Anotación privada para comprobar accesos/);
    await capture('49-coleccion-notas');
    for(const [kind,id] of [['essential','lavanda'],['carrier','carrier-jojoba']]){
@@ -540,6 +547,18 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#journalTitle').fill('Bosque verde');
    await page.locator('#journalOil0').selectOption('cedro');
    await page.locator('#journalOil1').selectOption('lavanda');
+   assert.match(await page.locator('#journalSelection').innerText(),/Cedro.*Lavanda/s);
+   await page.locator('#journalOil2').selectOption('lavanda');
+   assert.equal(await page.locator('#journalDuplicate').isVisible(),true);
+   assert.equal(await page.locator('#journalSave').isDisabled(),true);
+   await page.locator('#journalOil2').selectOption('');
+   assert.equal(await page.locator('#journalDuplicate').isVisible(),false);
+   assert.equal(await page.locator('#journalSave').isEnabled(),true);
+   for(const width of [320,393,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Journal editor overflow at '+width);
+   }
+   await page.setViewportSize({width:393,height:852});
    await page.locator('[name=journalRating][value="5"]').check();
    await page.locator('#journalNote').fill('Madera seca y facetas florales. Observación ficticia para pruebas.');
    await capture('02-editor-diario');
@@ -826,11 +845,40 @@ const dest = path.resolve('build/ui-previews');
    await page.locator('#blendSearch').fill('Invernadero de flores');
    assert.equal(await page.locator('#blendIdeas .blend-card').count(),1);
    assert.match(await page.locator('#blendIdeas .blend-card .eyebrow').innerText(),/4 aceites/i);
+   assert.equal(await page.locator('#blendIdeas .blend-card .blend-pictures img').count(),4);
+   assert.ok(await page.evaluate(()=>document.querySelector('#blendOwn').compareDocumentPosition(document.querySelector('#blendIdeas'))&Node.DOCUMENT_POSITION_FOLLOWING),'Private notebook precedes inspiration');
+
    assert.match(await page.locator('#blendIdeas').innerText(),/Geranio.*Palmarosa.*Petitgrain.*Bergamota/s);
    await capture('34-composicion-cuatro-aceites');
    await page.locator('#blendIdeas [data-idea="floral-luz-verde"]').click();
    assert.equal(await page.locator('#blendName').inputValue(),'Invernadero de flores');
    assert.equal(await page.locator('#blendForm input[name="blendOil"]:checked').count(),4);
+   assert.equal(await page.locator('#blendSelection .selection-chip').count(),4);
+   await page.locator('#blendPickerSearch').fill('bergamota');
+   assert.ok(await page.locator('#blendPickList .blend-pick:visible input[value="bergamota"]').count()===1);
+   assert.equal(await page.locator('#blendForm input[name="blendOil"]:checked').count(),4);
+   await page.locator('#blendPickerSearch').fill('zzzz aceite inexistente');
+   assert.equal(await page.locator('#blendPickerEmpty').isVisible(),true);
+   assert.equal(await page.locator('#blendForm input[name="blendOil"]:checked').count(),4);
+   await page.locator('#blendPickerSearch').fill('');
+   await page.locator('#blendSelectedOnly').check();
+   assert.equal(await page.locator('#blendPickList .blend-pick:visible').count(),4);
+   await page.locator('#blendSelection [data-blend-remove="bergamota"]').click();
+   assert.equal(await page.locator('#blendPickList .blend-pick:visible').count(),3);
+   await page.locator('#blendSelectedOnly').uncheck();
+   await page.locator('#blendPickerSearch').fill('bergamota');
+   await page.locator('#blendPickList input[value="bergamota"]').check();
+   assert.equal(await page.locator('#blendForm input[name="blendOil"]:checked').count(),4);
+   for(const width of [320,393,768]){
+     await page.setViewportSize({width,height:852});
+     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Blend editor overflow at '+width);
+     assert.ok(await page.evaluate(()=>[...document.querySelectorAll('#blendSelection button')].every(b=>b.getBoundingClientRect().height>=44)));
+   }
+   await page.setViewportSize({width:393,height:852});
+   await capture('56-editor-mezcla-selector');
+   await page.locator('#blendPickerSearch').scrollIntoViewIfNeeded();
+   await page.screenshot({path:path.join(dest,'57-editor-mezcla-busqueda.png')});
+
    await page.locator('#blendForm button[type="submit"]').click();
    await page.locator('#blendSearch').fill('Invernadero de flores');
    assert.equal(await page.locator('#blendOwn .blend-card').count(),1);
