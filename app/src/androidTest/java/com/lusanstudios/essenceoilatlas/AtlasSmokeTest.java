@@ -197,6 +197,20 @@ public class AtlasSmokeTest {
       nativeBack(scenario);
       waitFor(scenario,"screen==='library' && document.querySelector('#search').value==='lavanda verdadera'");
       assertJs(scenario,"!!document.querySelector('#results [data-oil=lavanda]')");
+      // The carrier library uses the same full-card layout, with its own view preference.
+      action(scenario,"document.querySelector('[data-go=carriers]').click()");
+      waitFor(scenario,"screen==='carriers' && document.querySelectorAll('#carrierResults .carrier-entry').length===30");
+      action(scenario,"document.querySelector('[data-carrier-layout=grid]').click();document.querySelector('#carrierSearch').value='jojoba';document.querySelector('#carrierSearch').dispatchEvent(new Event('input',{bubbles:true}))");
+      waitFor(scenario,"document.querySelector('#carrierResults').dataset.layout==='grid' && !!document.querySelector('#carrierResults [data-carrier=carrier-jojoba]')");
+      action(scenario,"document.querySelector('#carrierResults [data-carrier=carrier-jojoba] img').click()");
+      waitFor(scenario,"screen==='carrier-detail' && document.querySelector('.detail-photo').complete && document.querySelector('.detail-photo').naturalWidth>0");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='carriers' && document.querySelector('#carrierSearch').value==='jojoba' && document.querySelector('#carrierResults').dataset.layout==='grid'");
+      assertJs(scenario,"document.activeElement?.dataset.carrier==='carrier-jojoba' && JSON.parse(localStorage.getItem('eoa.carrierLayout'))==='grid'");
+      capture(scenario,"07-portadores");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='library' && document.querySelector('#search').value==='lavanda verdadera'");
+
     }
   }
 
