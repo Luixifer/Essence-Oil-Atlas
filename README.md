@@ -103,3 +103,7 @@ Cobertura acumulada: 168/180 monografías ampliadas (138 esenciales y 30 portado
 Ravintsara, cedros de Texas, China y África, mirto, enebros oxicedro y marino, abeto balsámico de corteza, hinoki de hojas, mirto limón, mānuka y jengibre blanco de rizoma: 3064 palabras originales nuevas, 60 apartados y 3 referencias nuevas. Se distinguen identidades confundibles, órganos, métodos de extracción, quimiotipos y requisitos de documentación. No se derivan indicaciones clínicas de los ensayos de laboratorio.
 
 Cobertura editorial acumulada: 180/180 monografías ampliadas (150 esenciales y 30 portadores), 900 apartados y 45.636 palabras originales. Manifiesto `editorial/monographs-200.json` (numeración correlativa). La cobertura editorial del 100 % no equivale a aprobación científica, sanitaria o comercial. Se mantiene la revisión profesional pendiente y el bloqueo comercial. No se añaden aceites, imágenes, permisos ni dependencias. Se amplían las pruebas de navegación y referencias a todo el catálogo.
+
+### Acabado premium del lector documental
+
+Búsqueda local dentro de las fichas de esenciales y portadores: encuentra títulos y fragmentos del texto, incluso si se escribe sin tildes; muestra coincidencias resaltadas y lleva al apartado exacto con foco accesible. Excluye notas privadas e inventario. Se integra con navegación Android, modo oscuro y texto ampliado. Se refuerza la jerarquía tipográfica de las monografías y se corrige una aserción antigua del índice que aún distinguía fichas sin ampliación. Sin dependencias ni permisos nuevos.
