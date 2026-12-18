@@ -1,0 +1,315 @@
+{
+  "edition": "0.1.107",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Séptima revisión de precisión: seis aceites de madera y seis portadores. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "cedro",
+    "cedro-himalaya",
+    "cedro-libano",
+    "cedro-virginia",
+    "sandalo",
+    "sandalo-australiano",
+    "carrier-marula",
+    "carrier-kukui",
+    "carrier-sacha-inchi",
+    "carrier-comino-negro",
+    "carrier-macadamia",
+    "carrier-avellana"
+  ],
+  "modifiedBlocks": 25,
+  "newReferences": [
+    "cedarAlopecia98",
+    "sandalCommercial21",
+    "waSandalwoodTransition26"
+  ],
+  "sourceCorrections": [
+    {
+      "key": "sachaRoasting2014",
+      "before": "Food Chemistry (2014) · composición y estabilidad del aceite de semillas tostadas de sacha inchi",
+      "after": "Journal of Agricultural and Food Chemistry (2014) · tostado, composición y estabilidad del aceite de sacha inchi",
+      "reason": "El PMID 24823227 corresponde a J Agric Food Chem, DOI 10.1021/jf500936j, no a Food Chemistry."
+    }
+  ],
+  "wordCountBefore": 47609,
+  "wordCountAfter": 48079,
+  "changes": [
+    {
+      "id": "cedro",
+      "part": "evidence",
+      "reason": "Añadir evidencia humana de una intervención combinada sin atribuir al cedro individual el resultado de la mezcla.",
+      "referenceKeys": [
+        "atlasWoodAilli2023",
+        "cedarAlopecia98"
+      ],
+      "oldWords": 51,
+      "newWords": 77
+    },
+    {
+      "id": "cedro",
+      "part": "caution",
+      "reason": "Precisar la categoría de conservación y separar trazabilidad de seguridad cosmética.",
+      "referenceKeys": [
+        "kewAtlasCedar",
+        "cedarReview2026",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 67
+    },
+    {
+      "id": "cedro-himalaya",
+      "part": "evidence",
+      "reason": "Precisar resultados y número de compuestos sin mezclar las dos preparaciones.",
+      "referenceKeys": [
+        "deodaraChaudhary2009"
+      ],
+      "oldWords": 52,
+      "newWords": 70
+    },
+    {
+      "id": "cedro-himalaya",
+      "part": "caution",
+      "reason": "Relacionar la identidad química con la necesidad de una evaluación específica del producto.",
+      "referenceKeys": [
+        "cedarReview2026",
+        "deodaraChaudhary2009",
+        "fragranceAllergy",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 68
+    },
+    {
+      "id": "cedro-libano",
+      "part": "evidence",
+      "reason": "Identificar el objetivo del estudio y excluir la extrapolación antiviral a uso doméstico.",
+      "referenceKeys": [
+        "libaniWood2007"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "cedro-libano",
+      "part": "caution",
+      "reason": "Distinguir la categoría de conservación de la regulación y trazabilidad efectiva del producto.",
+      "referenceKeys": [
+        "kewLebanonCedar",
+        "cedarReview2026",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 70
+    },
+    {
+      "id": "cedro-virginia",
+      "part": "section-1",
+      "reason": "Vincular la comparación de muestras a la diferenciación química de familias botánicas.",
+      "referenceKeys": [
+        "cedarReview2026"
+      ],
+      "oldWords": 52,
+      "newWords": 67
+    },
+    {
+      "id": "cedro-virginia",
+      "part": "evidence",
+      "reason": "Mostrar el riesgo de extrapolar un nombre comercial y una intervención combinada a un ingrediente individual.",
+      "referenceKeys": [
+        "cedarReview2026",
+        "cedarAlopecia98"
+      ],
+      "oldWords": 52,
+      "newWords": 68
+    },
+    {
+      "id": "sandalo",
+      "part": "section-1",
+      "reason": "Añadir una comparación comercial concreta y delimitar su alcance y edición histórica de la especificación.",
+      "referenceKeys": [
+        "sandalCommercial21",
+        "fragrance2021"
+      ],
+      "oldWords": 52,
+      "newWords": 70
+    },
+    {
+      "id": "sandalo",
+      "part": "evidence",
+      "reason": "Precisar el conflicto declarado y distinguir una revisión de desarrollo de una prueba confirmatoria independiente.",
+      "referenceKeys": [
+        "sandalDerm2017"
+      ],
+      "oldWords": 53,
+      "newWords": 71
+    },
+    {
+      "id": "sandalo",
+      "part": "caution",
+      "reason": "Contextualizar la evidencia humana de sensibilización y añadir la categoría de conservación comprobada.",
+      "referenceKeys": [
+        "essentialOilAllergy2022",
+        "kewSandalAlbum",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 73
+    },
+    {
+      "id": "sandalo-australiano",
+      "part": "section-1",
+      "reason": "Especificar el material genético analizado y evitar inferir composición cuantitativa a partir del transcriptoma.",
+      "referenceKeys": [
+        "sandalwoodMoniodis2015"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "sandalo-australiano",
+      "part": "caution",
+      "reason": "Incluir la actualización oficial fechada y distinguir la transición comercial de la situación jurídica de cada producto.",
+      "referenceKeys": [
+        "waSandalwood",
+        "waSandalwoodTransition26",
+        "sandalwoodMoniodis2015Botany",
+        "sccsFragrance2012",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "carrier-marula",
+      "part": "section-2",
+      "reason": "Añadir tamaño muestral y criterios de autenticación sin atribuir fraude a muestras no confirmadas.",
+      "referenceKeys": [
+        "marulaOrigin2023",
+        "skinOils"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "carrier-marula",
+      "part": "evidence",
+      "reason": "Precisar tamaño de las evaluaciones, población y significado del parámetro cutáneo sin extrapolarlo a enfermedad.",
+      "referenceKeys": [
+        "marulaClinical2015"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "carrier-kukui",
+      "part": "evidence",
+      "reason": "Describir diseño, duración, pérdidas de seguimiento y resultado sin confundir mejoría intragrupo con eficacia comparativa.",
+      "referenceKeys": [
+        "kukuiTrial2005"
+      ],
+      "oldWords": 52,
+      "newWords": 68
+    },
+    {
+      "id": "carrier-kukui",
+      "part": "caution",
+      "reason": "Incluir la recomendación de actuación del centro toxicológico y mantener el alcance referido a la semilla cruda.",
+      "referenceKeys": [
+        "kukuiPoisons",
+        "plantOilAllergyUK"
+      ],
+      "oldWords": 51,
+      "newWords": 63
+    },
+    {
+      "id": "carrier-sacha-inchi",
+      "part": "section-2",
+      "reason": "Explicar los resultados en dos etapas y corregir la referencia bibliográfica del estudio.",
+      "referenceKeys": [
+        "sachaRoasting2014",
+        "sachaOxidation2014",
+        "lipidOxidation"
+      ],
+      "oldWords": 54,
+      "newWords": 74
+    },
+    {
+      "id": "carrier-sacha-inchi",
+      "part": "evidence",
+      "reason": "Concretar parámetros analíticos y diferenciar resultados de estabilidad de los ensayos cutáneos.",
+      "referenceKeys": [
+        "sachaOxidation2014",
+        "sachaRoasting2014",
+        "skinOils"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    },
+    {
+      "id": "carrier-comino-negro",
+      "part": "section-2",
+      "reason": "Precisar muestra, materia prima y método de extracción sin extrapolar los resultados a todos los portadores.",
+      "referenceKeys": [
+        "nigellaVariability24"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "carrier-comino-negro",
+      "part": "caution",
+      "reason": "Concretar que los casos se refieren al aceite vegetal y añadir señales de alarma sin extrapolar frecuencia.",
+      "referenceKeys": [
+        "nigellaDermatitis18",
+        "nigellaSafetyReview"
+      ],
+      "oldWords": 50,
+      "newWords": 70
+    },
+    {
+      "id": "carrier-macadamia",
+      "part": "section-2",
+      "reason": "Añadir una comparación compositiva concreta y distinguir asociación experimental de beneficio clínico.",
+      "referenceKeys": [
+        "macadamia2021",
+        "lipidOxidation"
+      ],
+      "oldWords": 51,
+      "newWords": 67
+    },
+    {
+      "id": "carrier-macadamia",
+      "part": "caution",
+      "reason": "Precisar la diferencia entre refinado y no refinado en el contexto de la alergia sin asegurar tolerancia.",
+      "referenceKeys": [
+        "plantOilAllergyUK",
+        "nutOilAllergy"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "carrier-avellana",
+      "part": "section-2",
+      "reason": "Precisar el denominador de los resultados de esteroles y mostrar una diferencia entre etapas.",
+      "referenceKeys": [
+        "hazelnut2020"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "carrier-avellana",
+      "part": "caution",
+      "reason": "Diferenciar explícitamente la finalidad del análisis químico de la evaluación individual de alergia.",
+      "referenceKeys": [
+        "hazelnut2020",
+        "plantOilAllergyUK",
+        "nutOilAllergy"
+      ],
+      "oldWords": 50,
+      "newWords": 69
+    }
+  ]
+}

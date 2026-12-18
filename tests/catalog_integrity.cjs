@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),47609);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),48079);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -579,6 +579,34 @@ assert.match(d.expandedMonographs['mano-buda'].evidence.body,/alfa-glucosidasa/)
 assert.match(d.expandedMonographs['carrier-ciruela'].caution.body,/amigdalina/);
 for(const id of ['naranja-amarga','pummelo','calamondin','mano-buda'])assert.match(d.expandedMonographs[id].caution.title+' '+d.expandedMonographs[id].caution.body,/fototoxicidad/i,id);
 console.log('PASS: 72 documentary review profiles, 167 revised blocks across six audited batches.');
+// Seventh review: wood authenticity, conservation, clinical scope and carrier safety.
+const review207=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-207.json'),'utf8'));
+assert.equal(review207.status,'editorial-documentary-review-not-professional');
+assert.equal(review207.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds,...review206.profileIds,...review207.profileIds]).size,84);
+assert.equal(review207.modifiedBlocks,25);
+assert.equal(review207.changes.length,25);
+assert.equal(review207.wordCountBefore,review206.wordCountAfter);
+assert.equal(review207.wordCountAfter,48079);
+assert.equal(review207.wordCountAfter-review207.wordCountBefore,review207.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review207.changes){
+ assert.ok(review207.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review207.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+for(const c of review207.sourceCorrections)assert.equal(d.sources[c.key][0],c.after,c.key);
+assert.match(d.expandedMonographs.cedro.evidence.body,/86 personas/);
+assert.match(d.expandedMonographs.cedro.caution.body,/En Peligro/);
+assert.match(d.expandedMonographs.sandalo.sections[1].body,/seis aceites/);
+assert.match(d.expandedMonographs['sandalo-australiano'].caution.body,/junio de 2027/);
+assert.match(d.expandedMonographs['carrier-marula'].sections[2].body,/44 aceites/);
+assert.match(d.expandedMonographs['carrier-kukui'].evidence.body,/24 participantes/);
+assert.match(d.expandedMonographs['carrier-comino-negro'].caution.body,/atención médica urgente/);
+console.log('PASS: 84 documentary review profiles, 192 revised blocks across seven audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);

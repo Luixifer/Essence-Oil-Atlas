@@ -149,3 +149,10 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Auditoría reproducible: `editorial/review-206.json`. No equivale a validación sanitaria profesional.
 
 - Corrección de la prueba visual: se explicita la fototoxicidad en pummelo, calamondín y mano de Buda, conservando el criterio de interfaz.
+
+### 0.1.107 · Séptima revisión de precisión editorial
+
+- 12 fichas adicionales revisadas documentalmente (84 de 180 acumuladas), 25 bloques reajustados (192 acumulados).
+- 48.079 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
+- 3 referencias nuevas y una corrección bibliográfica. Autenticidad y conservación de maderas, ensayos de portadores, alergias y control de fabricación.
+- Auditoría reproducible: `editorial/review-207.json`. No equivale a validación sanitaria profesional.
