@@ -71,6 +71,18 @@
     "ifraSafrole": [
       "IFRA · estándar de safrol, isosafrol y dihidrosafrol",
       "https://ifrafragrance.org/standards/IFRA_STD_179.pdf"
+    ],
+    "emaAniseSummaryEs": [
+      "EMA · resumen público en español del aceite de anís",
+      "https://www.ema.europa.eu/es/documents/herbal-summary/anise-oil-summary-public_es.pdf"
+    ],
+    "euCeleryAllergen": [
+      "Reglamento (UE) 1169/2011 · anexo II, sustancias o productos que causan alergias o intolerancias",
+      "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32011R1169"
+    ],
+    "poisonEssentialOils": [
+      "Poison Control · riesgos de intoxicación por aceites esenciales",
+      "https://www.poison.org/articles/essential-oils"
     ]
   },
   "profiles": {
@@ -85,8 +97,8 @@
           ]
         },
         {
-          "title": "El anetol domina el destilado",
-          "body": "El trabajo comparativo de 2024 identifica anetol como compuesto predominante del aceite hidrodestilado de anís. La tabla publicada fue objeto de una corrección editorial. El atlas mantiene la identificación cualitativa y remite a la investigación corregida: el perfil de un producto comercial requiere su propio análisis, no una composición asumida.",
+          "title": "Una familia química dominante, no una concentración universal",
+          "body": "El estudio de siete apiáceas de 2024 encontró un 94,87 % de fenilpropanoides en la fracción analizada del anís; el anetol fue su componente destacado. La corrección editorial posterior recolocó los valores de las clases químicas en la tabla. El porcentaje de una familia incluye sus diferentes componentes, no equivale automáticamente al del anetol puro. Por ello la ficha conserva un perfil cualitativo y remite al resultado del lote cuando se requiere una composición cuantitativa.",
           "sources": [
             "apiaceae2024",
             "apiaceaeCorrection2024"
@@ -110,10 +122,11 @@
         ]
       },
       "caution": {
-        "title": "Precauciones por estragol y edad",
-        "body": "La evaluación europea considera tanto estragol como anetol y desaconseja la administración de medicamentos de aceite de anís a menores. No extrapoles la tolerancia de una infusión alimentaria al concentrado. Si existe alergia a apiáceas, consulta a un profesional antes de exponerte; evita la ingesta y la aplicación pura.",
+        "title": "Anetol, estragol y contraindicaciones de medicamentos",
+        "body": "La documentación europea distingue el fruto de anís de su aceite esencial. Para los medicamentos de aceite de anís, el HMPC contraindica su uso en menores de 18 años y en quienes tienen alergia al anís, a otras apiáceas o al anetol. Considera además la exposición al estragol. Son precauciones de preparados medicinales concretos, no instrucciones para emplear un destilado doméstico; evita ingerirlo o aplicarlo puro y no extrapoles la tolerancia de una infusión.",
         "sources": [
           "emaAniseAssessment",
+          "emaAniseSummaryEs",
           "emaEstragole",
           "general"
         ]
@@ -130,8 +143,8 @@
           ]
         },
         {
-          "title": "Anetol, fenchona y estragol",
-          "body": "La investigación de 2024 identifica anetol como principal constituyente del destilado de fruto estudiado. La evaluación europea del hinojo amargo distingue también fenchona y estragol al definir la materia prima. Las especificaciones de ese tipo de aceite no acreditan el perfil de cualquier hinojo: no asignamos esos intervalos a la ficha genérica.",
+          "title": "Diferenciar familias y variantes del hinojo",
+          "body": "En la muestra de fruto de 2024 se registró un 92,52 % de fenilpropanoides y se describió el anetol entre los volátiles dominantes. Ese total de familia química no representa exclusivamente anetol. La evaluación del aceite de fruto de hinojo amargo considera además fenchona y estragol como relevantes para identificar y valorar el material. Un aceite sin identificación de variedad no puede recibir automáticamente las especificaciones del hinojo amargo ni del dulce.",
           "sources": [
             "apiaceae2024",
             "apiaceaeCorrection2024",
@@ -149,11 +162,12 @@
         }
       ],
       "evidence": {
-        "title": "La evaluación europea cambió el panorama",
-        "body": "La revisión europea de 2024 del aceite de fruto de hinojo amargo terminó con una declaración pública, no con una monografía europea de medicamento herbal. La valoración del estragol y la disponibilidad de opciones terapéuticas más seguras son relevantes. No debe interpretarse la tradición de uso como evidencia de eficacia del destilado casero.",
+        "title": "Por qué la evaluación europea terminó en una declaración",
+        "body": "La EMA concluyó la revisión del aceite de fruto de hinojo amargo con una declaración pública actualizada en 2024, en lugar de establecer una monografía europea de medicamento herbal. La evaluación de beneficio y riesgo continuó siendo desfavorable, teniendo en cuenta las preocupaciones por el estragol. Esta conclusión se aplica al preparado evaluado; no es una prohibición general de la hortaliza ni demuestra que inhalar o ingerir un destilado diferente sea seguro o eficaz.",
         "sources": [
           "emaFennelOil",
-          "emaFennelAssessment"
+          "emaFennelAssessment",
+          "emaEstragole"
         ]
       },
       "caution": {
@@ -177,19 +191,18 @@
           ]
         },
         {
-          "title": "Carotol y diferencias entre materiales",
-          "body": "En un estudio de 2007 el carotol fue abundante en el destilado de semillas de zanahoria de Konya, Turquía. Una investigación polaca encontró diferencias entre órganos silvestres y variedades cultivadas. El carotol es un alcohol sesquiterpénico, no caroteno; su identificación no indica contenido de beta-caroteno en el aceite.",
+          "title": "Dos fracciones de una misma semilla",
+          "body": "El estudio turco de Özcan y Chalchat de 2007 registró en el destilado de semillas de Konya un 66,78 % de carotol y un 8,74 % de dauceno. En el análisis del aceite graso recuperado de las semillas destacaba un perfil distinto. El carotol es un alcohol sesquiterpénico, no beta-caroteno: su proporción no permite estimar vitaminas ni protección solar. Además, el perfil varía entre materiales de zanahoria cultivada y silvestre.",
           "sources": [
             "carrotOzcan2007",
             "carrotPoland2005"
           ]
         },
         {
-          "title": "La fracción grasa frente a la volátil",
-          "body": "El trabajo turco caracteriza por separado el aceite graso, que contiene ácidos grasos como el petroselínico, y el destilado aromático. El primero se valora como una materia lipídica; el segundo por sus volátiles y restricciones específicas. La sensación terrosa del destilado tampoco permite determinar si procede de planta cultivada o silvestre.",
+          "title": "Rendimiento de extracción frente a composición",
+          "body": "El estudio de Konya obtuvo aceite esencial y aceite graso con rendimientos distintos, documentados por separado. El ácido petroselínico era el principal ácido graso encontrado en la fracción lipídica; ello no convierte al destilado en una fuente equivalente de ese ácido. Tampoco una concentración elevada de carotol en la fracción volátil significa que se obtenga mucho destilado por unidad de fruto. Rendimiento y composición describen dos magnitudes distintas.",
           "sources": [
-            "carrotOzcan2007",
-            "perfumeryEngineering"
+            "carrotOzcan2007"
           ]
         }
       ],
@@ -222,12 +235,12 @@
           ]
         },
         {
-          "title": "Limoneno y componentes de gran impacto olfativo",
-          "body": "En el estudio de apiáceas de 2024 predominaron limoneno y beta-selineno en el aceite estudiado de apio. Una revisión de la química del apio resalta además las ftálidas como contribuyentes importantes a su aroma, incluso cuando aparecen en proporciones pequeñas. El componente más abundante no siempre es el más reconocible por el olfato.",
+          "title": "Las ftálidas explican un matiz que no revela el compuesto mayoritario",
+          "body": "La revisión de Sowbhagya describe limoneno y selineno como volátiles abundantes del apio, pero señala la importancia olfativa de ftálidas, como sedanenólida, sedanólida y 3-n-butilftálida, presentes en proporciones menores. En la comparación de apiáceas de 2024 dominaron los hidrocarburos monoterpénicos en el destilado de fruto de apio. Una sustancia poco abundante puede tener una contribución sensorial relevante; el porcentaje cromatográfico y la intensidad percibida no son magnitudes equivalentes.",
           "sources": [
+            "celeryReview2014",
             "apiaceae2024",
-            "apiaceaeCorrection2024",
-            "celeryReview2014"
+            "apiaceaeCorrection2024"
           ]
         },
         {
@@ -248,11 +261,12 @@
         ]
       },
       "caution": {
-        "title": "Cuando existe sensibilidad al apio",
-        "body": "La alergia a apio o a otras apiáceas requiere especial prudencia. La EMA la considera en la evaluación de medicamentos con aceite de alcaravea; no se puede inferir tolerancia al destilado de apio a partir de ese informe. Evita la exposición si existe alergia conocida sin evaluación profesional, así como la ingesta o el uso puro.",
+        "title": "Alergia al apio y diferencias de preparación",
+        "body": "El apio y los productos derivados figuran entre los alérgenos alimentarios del anexo II del Reglamento europeo 1169/2011. Ese marco se refiere a información de alimentos y no establece la seguridad cutánea ni respiratoria del aceite esencial. La destilación cambia el conjunto de componentes respecto a la hortaliza, pero no permite declarar un producto seguro para una persona alérgica. Si existe alergia conocida, busca evaluación profesional y evita experimentar con el concentrado.",
         "sources": [
-          "emaCaraway",
+          "euCeleryAllergen",
           "emaCarawayAddendum",
+          "celeryReview2014",
           "general"
         ]
       }
@@ -268,8 +282,8 @@
           ]
         },
         {
-          "title": "Carvona y efecto de la luz de cultivo",
-          "body": "Un estudio de 2024 comparó plantas cultivadas al aire libre con las cultivadas bajo mallas de sombreado. En la segunda condición se observó más carvona y menos limoneno en los destilados de frutos analizados. El resultado ilustra una variación agrícola real, sin definir porcentajes exigibles a todos los aceites de eneldo.",
+          "title": "La luz de cultivo cambia el equilibrio de volátiles",
+          "body": "Milenković y colaboradores compararon cultivos de eneldo sin sombra y bajo una malla de sombreado. En la primera condición, el destilado de frutos contenía 46,1 % de carvona y 43,8 % de limoneno; bajo malla, 49,8 % y 37,8 %, respectivamente. Estos porcentajes corresponden a las preparaciones analizadas en el estudio de 2024. Sirven para apreciar una variación agrícola documentada, no para establecer valores de autenticidad de cualquier aceite comercial.",
           "sources": [
             "dillShade2024"
           ]
@@ -284,8 +298,8 @@
         }
       ],
       "evidence": {
-        "title": "Los ensayos bacterianos no son tratamientos",
-        "body": "La investigación de sombreado también evaluó el efecto de los aceites sobre microorganismos y mecanismos antioxidantes en laboratorio. El comportamiento de una muestra en un disco de ensayo no determina una dosis ni una vía eficaz para personas. No debe emplearse como sustituto de un antibiótico ni para tratar molestias digestivas.",
+        "title": "Calidad agronómica y actividad de laboratorio",
+        "body": "El estudio de sombreado cuantificó tanto la producción de frutos como la cantidad de aceite recuperado y su composición. Registró además actividad antioxidante y antimicrobiana en condiciones experimentales. El cambio en un parámetro agrícola o químico no certifica el rendimiento de una intervención en personas; tampoco indica qué producto sería tolerable al contacto con la piel. Los ensayos no permiten recomendar el aceite de eneldo para infecciones o molestias digestivas.",
         "sources": [
           "dillShade2024"
         ]
@@ -312,8 +326,8 @@
           ]
         },
         {
-          "title": "El linalool cambia durante la maduración",
-          "body": "Una investigación de 2009 siguió cuatro etapas de desarrollo del fruto y mostró variaciones en su composición, con linalool como constituyente destacado. El trabajo comparativo de 2024 comunicó un perfil especialmente rico en linalool. El atlas no convierte aquella composición descrita en porcentaje universal ni requisito de autenticidad.",
+          "title": "La maduración transforma el aceite del fruto",
+          "body": "Una investigación publicada en 2009 siguió cuatro fases de maduración del cilantro y encontró linalool como componente principal, con valores entre 36,69 y 72,35 % según la etapa. El estudio de 2024 observó un perfil de fruto muy rico en monoterpenos oxigenados, familia de la que forma parte el linalool. Las dos investigaciones son comparaciones concretas; no configuran un intervalo obligatorio de calidad y no describen el destilado de hojas frescas.",
           "sources": [
             "corianderMature2009",
             "apiaceae2024",
@@ -338,8 +352,8 @@
         ]
       },
       "caution": {
-        "title": "Sensibilización y alergias de especias",
-        "body": "El linalool puede oxidarse, generando sustancias capaces de sensibilizar la piel. Además, existen informes de alergia a especias de apiáceas, recogidos por la EMA en su revisión de alcaravea. La tolerancia al cilantro en una receta no acredita seguridad del concentrado. No lo ingieras ni lo pruebes puro sobre la piel.",
+        "title": "El linalool cambia durante la conservación",
+        "body": "El linalool del destilado puede reaccionar con el oxígeno durante su almacenamiento y formar productos de oxidación, incluidos hidroperóxidos, relevantes para la sensibilización de contacto. Un análisis realizado al producir el aceite no describe necesariamente su estado meses después. Conserva el frasco conforme a sus instrucciones y revisa la información del lote antes de utilizarlo en formulaciones. No pruebes el concentrado directamente ni asumas tolerancia por consumir cilantro en alimentos.",
         "sources": [
           "sccsFragrance2012",
           "emaCarawayAddendum",
@@ -358,11 +372,11 @@
           ]
         },
         {
-          "title": "Aldehídos característicos del destilado",
-          "body": "La revisión de 2023 separa los componentes detectados en hojas y semillas. Un estudio de hojas hidrodestiladas de Turquía halló entre los volátiles destacados (E)-2-decenal, linalool y (E)-2-dodecenal. La identificación cualitativa del atlas no combina los resultados de diversos estudios en un único porcentaje de composición.",
+          "title": "La hoja concentra aldehídos característicos",
+          "body": "Un análisis turco del destilado de hojas encontró 29,87 % de (E)-2-decenal, 21,61 % de linalool y 7,03 % de (E)-2-dodecenal. A diferencia del perfil del fruto maduro, esa muestra contenía una combinación destacada de aldehídos y alcoholes. Estos valores pertenecen a la preparación del estudio y no definen una composición mínima comercial. La distinción entre órganos sigue siendo necesaria incluso cuando ambos contienen linalool.",
           "sources": [
-            "corianderReview",
-            "corianderLeafTurkey2016"
+            "corianderLeafTurkey2016",
+            "corianderMature2009"
           ]
         },
         {
@@ -376,8 +390,8 @@
         }
       ],
       "evidence": {
-        "title": "El extracto alcohólico no es el aceite esencial",
-        "body": "El estudio turco evaluó por separado el destilado y un extracto etanólico de hoja, con diferencias en sus componentes y resultados experimentales. Los ensayos antioxidantes o antimicrobianos no son pruebas de eficacia clínica de un producto casero. Una crema terminada o un medicamento exigirían además su propia caracterización y evaluación.",
+        "title": "Comparar el destilado y el extracto de hojas",
+        "body": "La investigación de cilantro turco analizó aceite esencial y extracto etanólico de la hoja por separado y evaluó actividades antioxidantes y antimicrobianas. Los dos materiales no contienen necesariamente las mismas moléculas: el etanol extrae componentes que pueden no pasar a la fracción volátil. Un ensayo que mida la inhibición del crecimiento microbiano no certifica la eficacia de una crema ni demuestra tolerancia cutánea; requiere una evaluación específica del producto final.",
         "sources": [
           "corianderLeafTurkey2016"
         ]
@@ -413,8 +427,8 @@
           ]
         },
         {
-          "title": "Una especia de aroma profundo",
-          "body": "Los aldehídos aromáticos y monoterpenos contribuyen de forma conjunta al carácter cálido, penetrante y especiado del destilado. El estudio de Túnez e India examinó además por separado la fracción lipídica rica en ácido petroselínico. No debe atribuirse el perfil graso de la semilla al aceite esencial solo por compartir materia vegetal.",
+          "title": "El ácido graso de comino pertenece a otra fracción",
+          "body": "En 2011 se compararon frutos de Túnez e India. El ácido petroselínico supuso el 55,90 % de los ácidos grasos totales en la muestra tunecina y el 41,42 % en la india. Esas cifras pertenecen al perfil lipídico, no a la composición del destilado, donde se estudian volátiles como cuminaldehído y gamma-terpineno. La procedencia influye en ambas fracciones, pero cada una necesita mediciones y documentación diferentes.",
           "sources": [
             "cuminOrigins2011",
             "perfumeryEngineering"
@@ -422,11 +436,11 @@
         }
       ],
       "evidence": {
-        "title": "Análisis de componentes y usos industriales",
-        "body": "Las investigaciones de composición son útiles para valorar materias primas de perfumería o alimentos bajo formulación profesional. Los resultados experimentales frente a microorganismos no prueban que utilizar aceite esencial de comino mejore la digestión o trate una infección. Tampoco equivalen a datos de tolerancia de una aplicación cutánea.",
+        "title": "Qué significan los ensayos antioxidantes",
+        "body": "La comparación de siete destilados de apiáceas empleó en 2024 métodos químicos de capacidad antioxidante, CUPRAC y DPPH, y ensayos frente a cuatro bacterias. En ese material se observaron diferencias entre especies, incluido comino. Estos métodos miden reacciones de muestras en un entorno experimental y no constituyen una prueba de absorción, eficacia clínica o protección antioxidante en seres humanos. No permiten recomendar el destilado como suplemento ni tratamiento.",
         "sources": [
           "apiaceae2024",
-          "cuminOrigins2011"
+          "apiaceaeCorrection2024"
         ]
       },
       "caution": {
@@ -467,16 +481,16 @@
         }
       ],
       "evidence": {
-        "title": "Qué significa la monografía medicinal",
-        "body": "La EMA reconoce el uso tradicional de medicamentos de aceite de alcaravea en ciertas molestias digestivas y señala la insuficiencia de ensayos clínicos. Se trata de preparados concretos con instrucciones y evaluación propias. No equivale a recomendar la ingesta del concentrado del atlas, ni a atribuirle eficacia probada en personas.",
+        "title": "La tradición de medicamentos no sustituye un ensayo clínico",
+        "body": "El HMPC de la EMA considera plausible el uso tradicional de determinados medicamentos de aceite de alcaravea para aliviar molestias digestivas como distensión abdominal y gases. La valoración se refiere a preparados definidos y a su empleo medicinal, con información propia de seguridad; no demuestra eficacia mediante ensayos clínicos concluyentes del aceite genérico. Un frasco aromático sin documentación farmacéutica no es equivalente a esas presentaciones ni admite trasladar sus instrucciones.",
         "sources": [
           "emaCaraway",
           "emaCarawayReport2015"
         ]
       },
       "caution": {
-        "title": "Precauciones en el contexto correcto",
-        "body": "La EMA identifica la hipersensibilidad a apiáceas y recoge precauciones relativas a problemas biliares en el contexto de la evaluación medicinal. Su adenda revisa nueva información de seguridad. Si tienes alergia a la alcaravea o a plantas relacionadas, solicita valoración profesional; no ingieras el aceite ni lo apliques puro.",
+        "title": "Las precauciones biliares tienen un motivo específico",
+        "body": "El informe europeo de 2015 recoge que el aceite de alcaravea inhibió el vaciamiento de la vesícula biliar en un estudio con voluntarios sanos, circunstancia que fundamenta advertencias para determinados trastornos biliares y hepáticos en la documentación medicinal. También contempla hipersensibilidad a apiáceas y una revisión posterior de información de seguridad. No interpretes el efecto como un beneficio digestivo general ni utilices aceite concentrado por cuenta propia para tratar síntomas.",
         "sources": [
           "emaCarawayReport2015",
           "emaCarawayAddendum",
@@ -496,8 +510,8 @@
           ]
         },
         {
-          "title": "Una muestra de raíces silvestres serbias",
-          "body": "Aćimović y colaboradores analizaron por GC-MS raíces hidrodestiladas del monte Ozren en Serbia. Encontraron alfa-pineno, delta-3-careno y una señal descrita conjuntamente para beta-felandreno y limoneno. Al no separar esa proporción compartida, el atlas no reparte arbitrariamente el porcentaje entre ambas moléculas ni asigna un perfil numérico completo.",
+          "title": "Una señal cromatográfica compartida no son dos porcentajes",
+          "body": "El análisis GC-MS de raíces silvestres del monte Ozren, publicado en 2017, informó 29,7 % de alfa-pineno, 14,2 % de delta-3-careno y 13,2 % de una señal conjunta asignada a beta-felandreno y limoneno. No se puede deducir cuánto correspondía a cada uno separadamente. El estudio registró además un rendimiento de aceite del 0,10 % en aquellas raíces, magnitud distinta de la composición. El atlas mantiene la identificación cualitativa.",
           "sources": [
             "angelicaAcimovic2017"
           ]
@@ -520,8 +534,8 @@
         ]
       },
       "caution": {
-        "title": "Precaución específica frente al sol",
-        "body": "IFRA contempla restricciones de fototoxicidad para el aceite de raíz de angélica en productos de fragancia. La valoración depende de la categoría de producto y de otros ingredientes fototóxicos presentes. Evita las aplicaciones caseras antes de exposición solar, no lo utilices puro y consulta la documentación específica de una formulación evaluada.",
+        "title": "Fototoxicidad: no basta con que el aceite se haya destilado",
+        "body": "IFRA publica una restricción de fragancia específica para el aceite de raíz de angélica debido a sus efectos fototóxicos. La valoración se realiza según la categoría del producto terminado y considera posibles efectos combinados con determinados ingredientes que contienen furocumarinas. Que un aceite sea destilado no permite ignorar esa evaluación. No calcules una dilución doméstica a partir de un límite de perfumería ni lo apliques puro o antes de exposición solar.",
         "sources": [
           "ifraAngelicaRoot",
           "general"
@@ -539,8 +553,8 @@
           ]
         },
         {
-          "title": "Semilla y núcleo sin cubierta",
-          "body": "Un estudio de los Ghats occidentales de India analizó por separado hoja, arilo, semilla y núcleo sin cubierta. En los destilados de semilla y núcleo destacaron sabineno, alfa-pineno, beta-pineno y limoneno. La revisión de 2022 también recoge perfiles variables con miristicina. No se promedian muestras ni órganos distintos.",
+          "title": "Semilla, núcleo y hoja no comparten la misma composición",
+          "body": "La investigación de los Ghats occidentales publicada en 2022 analizó por separado hoja, arilo, núcleo y semilla mediante hidrodestilación y GC-MS. Los aceites de semilla y núcleo destacaron por sabineno, pinenos y limoneno; la hoja presentó además eugenol entre sus principales constituyentes. El rendimiento de cada órgano y el porcentaje relativo de sus volátiles son magnitudes distintas. No se asigna a una semilla un perfil medido en hojas o arilos.",
           "sources": [
             "nutmegOrgans2022",
             "nutmegReview"
@@ -564,10 +578,11 @@
         ]
       },
       "caution": {
-        "title": "Riesgo de intoxicación",
-        "body": "La nuez moscada alimentaria puede causar intoxicaciones cuando se consume en exceso, según Poison Control. El destilado, que puede contener miristicina, no debe ingerirse ni utilizarse para buscar efectos sobre el sistema nervioso. Evita exposiciones concentradas y guarda el frasco fuera del alcance infantil. Ante ingestión accidental, busca asesoramiento toxicológico.",
+        "title": "La especia alimentaria puede causar una intoxicación",
+        "body": "Poison Control advierte de intoxicaciones por uso indebido de la nuez moscada y de los riesgos de los aceites esenciales concentrados. La composición varía entre órganos y destilados; la tolerancia de la especia culinaria no permite inferir una cantidad segura de aceite. No lo ingieras ni lo utilices para buscar efectos sobre el sistema nervioso. Mantén el frasco fuera del alcance infantil y, ante ingestión accidental, solicita asistencia toxicológica sin esperar a que aparezcan síntomas.",
         "sources": [
           "nutmegPoison",
+          "poisonEssentialOils",
           "nutmegReview",
           "general"
         ]
@@ -584,20 +599,18 @@
           ]
         },
         {
-          "title": "Sabineno y otros volátiles del arilo",
-          "body": "El estudio de los Ghats occidentales de India de 2022 encontró sabineno entre los principales constituyentes del aceite de arilo, acompañado de pinenos y limoneno. En la revisión del mismo género también se describen miristicina y safrol en determinadas muestras de macis. El atlas no asigna a todos los lotes porcentajes uniformes.",
+          "title": "Una muestra de arilo con sabineno destacado",
+          "body": "En el estudio de los Ghats occidentales de 2022, el destilado de macis presentó 38,37 % de sabineno, 8,16 % de alfa-pineno, 7,61 % de beta-pineno y 7,07 % de limoneno. Los datos corresponden al arilo analizado, no al núcleo de la semilla. Aunque otras muestras de macis puedan presentar fenilpropenos como safrol o miristicina, no se puede predecir su contenido a partir de esos cuatro compuestos principales.",
           "sources": [
             "nutmegOrgans2022",
             "nutmegReview"
           ]
         },
         {
-          "title": "El órgano modifica rendimiento y aroma",
-          "body": "Los autores compararon el aceite recuperado del arilo, la semilla, el núcleo y la hoja. Encontraron diferente rendimiento de destilación: la cantidad de aceite obtenida y su composición son magnitudes diferentes. El carácter cálido de macis puede resultar conveniente para comparar aromas, pero no identifica el material por sí solo.",
+          "title": "El arilo y el núcleo dan rendimientos diferentes",
+          "body": "En las condiciones de hidrodestilación del estudio indio, el rendimiento registrado para el macis fue 8,10 %, frente a 6,24 % en el núcleo, 5,21 % en la semilla y 3,16 % en la hoja. Estos resultados describen cantidad recuperada de cada órgano, no concentraciones de sabineno o propiedades terapéuticas. Permiten entender por qué importa identificar la materia prima y no utilizar indistintamente las denominaciones macis y nuez moscada.",
           "sources": [
-            "nutmegOrgans2022",
-            "nutmegReview",
-            "perfumeryEngineering"
+            "nutmegOrgans2022"
           ]
         }
       ],
@@ -610,8 +623,8 @@
         ]
       },
       "caution": {
-        "title": "Componentes que requieren evaluación",
-        "body": "El safrol tiene restricciones específicas en el marco de estándares de fragancia de IFRA. La presencia de miristicina y otros fenilpropenos en muestras de macis requiere documentación del lote y del producto terminado. No ingieras ni apliques puro el destilado, y no lo sustituyas automáticamente por un aceite de nuez moscada.",
+        "title": "El safrol debe evaluarse aunque sea minoritario",
+        "body": "El estándar IFRA para safrol, isosafrol y dihidrosafrol distingue el uso intencionado de esas sustancias de su presencia natural en extractos de fragancia. La evaluación de la formulación requiere conocer su contribución total en el producto terminado. No se deduce el contenido de safrol de la intensidad del aroma, de la identidad del árbol ni del porcentaje de sabineno. No ingieras el destilado ni realices aplicaciones puras o sustituciones automáticas por aceite de semilla.",
         "sources": [
           "ifraSafrole",
           "nutmegReview",
@@ -619,5 +632,6 @@
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-18"
 }

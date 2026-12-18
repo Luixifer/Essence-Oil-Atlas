@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),48507);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),49009);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -634,6 +634,34 @@ assert.match(d.expandedMonographs.davana.sections[1].body,/66,36 %.*60,56 %.*40,
 assert.match(d.expandedMonographs['palo-santo'].sections[2].body,/68,52 % de limoneno y 20,37 % de mentofurano/);
 assert.match(d.expandedMonographs['pimienta-negra'].evidence.body,/no equivale a abstinencia sostenida/);
 console.log('PASS: 96 documentary review profiles, 217 revised blocks across eight audited batches.');
+// Ninth documentary review: Apiaceae and Myristica.
+const review209=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-209.json'),'utf8'));
+assert.equal(review209.status,'editorial-documentary-review-not-professional');
+assert.equal(review209.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds,...review206.profileIds,...review207.profileIds,...review208.profileIds,...review209.profileIds]).size,108);
+assert.equal(review209.modifiedBlocks,25);
+assert.equal(review209.changes.length,25);
+assert.equal(review209.wordCountBefore,review208.wordCountAfter);
+assert.equal(review209.wordCountAfter,49009);
+assert.equal(review209.wordCountAfter-review209.wordCountBefore,review209.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review209.changes){
+ assert.ok(review209.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review209.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+for(const c of review209.sourceCorrections)assert.equal(d.sources[c.key][0],c.after,c.key);
+assert.match(d.expandedMonographs.anis.caution.body,/menores de 18 años/);
+assert.match(d.expandedMonographs.hinojo.evidence.body,/beneficio y riesgo continuó siendo desfavorable/);
+assert.match(d.expandedMonographs.eneldo.sections[1].body,/46,1 %.*43,8 %.*49,8 %.*37,8 %/);
+assert.match(d.expandedMonographs['angelica-raiz'].sections[1].body,/13,2 % de una señal conjunta asignada a beta-felandreno y limoneno/);
+assert.match(d.expandedMonographs['angelica-raiz'].caution.title,/fototoxicidad/i);
+assert.match(d.expandedMonographs.comino.sections[2].body,/pertenecen al perfil lipídico, no a la composición del destilado/);
+assert.match(d.expandedMonographs.macis.sections[2].body,/8,10 %.*6,24 %.*5,21 %.*3,16 %/);
+console.log('PASS: 108 documentary review profiles, 242 revised blocks across nine audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
