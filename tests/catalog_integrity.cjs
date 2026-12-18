@@ -8,7 +8,80 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+
+// Independently validated long-form edition; the earlier review audit remains intact.
+const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
+assert.equal(deep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(deep.profileId,'lavanda');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters});
+assert.equal(deep.chapters.length,12);
+assert.equal(new Set(deep.chapters.map(c=>c.id)).size,12);
+assert.equal(deep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2197);
+assert.equal(Object.keys(deep.sources).length,9);
+const lavender=d.oils.find(o=>o.id==='lavanda'),deepPanel=d.longReadPanel(lavender);
+assert.equal((deepPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+const art=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/lavanda-image-provenance.json'),'utf8'));
+assert.equal(art.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(art.images).length,8);
+assert.equal((deepPanel.match(/class="reading-photo"/g)||[]).length,8);
+assert.equal((deepPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((deepPanel.match(/Recreación generada por IA/g)||[]).length,8);
+for(const [chapter,a] of Object.entries(art.images)){
+ assert.ok(deep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/lavanda/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.lavanda[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(deepPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(art.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.lavanda)),{botanica:['lavanda','espliego','lavandin','cantueso'],olfato:['bergamota','cedro','romero','geranio','incienso','vetiver']});
+console.log('PASS: eight validated WebP chapter assets, accessible captions and two catalog galleries.');
+
+assert.equal((deepPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(lavender).filter(x=>x[0]==='longread').length,1);
+for(const c of deep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(deepPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(lavender).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(deep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('lavanda').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.match(deepPanel,/51 productos etiquetados/);
+assert.match(deepPanel,/91 562 04 20/);
+assert.match(deepPanel,/No se recomienda ingerir/);
+assert.equal(d.longReadPanel(d.oils.find(o=>o.id==='lavandin')),'');
+assert.equal(d.readerSectionsFor(d.oils.find(o=>o.id==='lavandin')).some(x=>x[0]==='longread'),false);
+console.log('PASS: 12 long-form lavender chapters, 2197 words, nine new sources, linked directory and chapter navigation.');
+const directory=d.sourceDirectoryRecords();
+assert.equal(directory.length,Object.keys(d.sources).length);
+assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);
+assert.ok(directory.every(x=>x.url.startsWith('https://')&&x.title&&Number.isInteger(x.profileCount)));
+assert.equal(d.sourceDirectoryMatches('   ').length,directory.length);
+assert.equal(d.sourceDirectoryMatches('zz-nada-1234').length,0);
+assert.ok(d.sourceDirectoryMatches('TOXICOLÓGICA').some(x=>x.key==='safetySitSpain'));
+assert.ok(d.sourceDirectoryMatches('lavanda').length>0);
+assert.equal(d.sourceDirectoryPage('',24).shown,24);
+assert.equal(d.sourceDirectoryPage('',48).shown,48);
+assert.equal(d.sourceDirectoryPage('zz-nada-1234',24).shown,0);
+assert.equal(d.sourceDirectoryPage('<script> oops',24).shown,0);
+assert.match(d.safetyScreen(),/91 562 04 20/);
+assert.match(d.safetyScreen(),/aria-label="112"/);
+assert.match(d.safetyScreen(),/No provoques el vómito/);
+assert.match(d.safetyScreen(),/revisión profesional independiente permanece pendiente/);
+for(const k of ['safetySitSpain','safety112EU','safetyFirstAid','safetyAnses','safetyAnsesAir'])assert.ok(d.sources[k]?.[1].startsWith('https://'));
+console.log('PASS: offline safety center, official emergency contacts, full bibliography index and bounded search.');
+
 assert.equal(d.readerTextSnippet('Ácido oleico y linoleico','acido'),'<mark>Ácido</mark> oleico y linoleico');
 assert.equal(d.readerTextSnippet('Ácido y <muestra>','<muestra>'),'Ácido y <mark>&lt;muestra&gt;</mark>');
 assert.equal(d.readerTextSnippet('Información sobre el aceite','no existe'),null);

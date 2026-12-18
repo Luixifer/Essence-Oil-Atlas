@@ -1,0 +1,141 @@
+{
+  "edition": "0.1.118",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "lavanda",
+  "sources": {
+    "lavKew": ["Kew · Plants of the World Online: Lavandula angustifolia Mill.", "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A449008-1"],
+    "lavRhs": ["Royal Horticultural Society · las lavandas en cultivo", "https://www.rhs.org.uk/plants/lavender"],
+    "lavOdeuropa": ["Jessica P. Clark · Lavender, Encyclopedia of Smell History and Heritage", "https://encyclopedia.odeuropa.eu/items/show/10"],
+    "lavNcState": ["NC State Extension · historia, taxonomía y producción de lavanda", "https://newcropsorganics.ces.ncsu.edu/herb/lavender-history-taxonomy-and-production/"],
+    "lavInao": ["INAO · pliego de la denominación de origen del aceite de lavanda de Alta Provenza", "https://extranet.inao.gouv.fr/fichier/CDCHuileEssentielleLavandeHauteProvence.pdf"],
+    "lavComparison22": ["Molecules (2022), 27, 2152 · comparación de cultivares y tabla de normas químicas", "https://doi.org/10.3390/molecules27072152"],
+    "lavSilexan23": ["Metaanálisis (2023) · ensayos controlados con placebo de la preparación Silexan", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465640/"],
+    "lavAuthenticity24": ["Pokajewicz et al. (2024) · análisis de 55 aceites de lavanda comercializados", "https://www.sciencedirect.com/science/article/pii/S0926669024017217"],
+    "lavOxidation08": ["Hagvall et al. (2008) · oxidación del aceite de lavanda y alérgenos de contacto", "https://doi.org/10.1111/j.1600-0536.2008.01402.x"]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "Una planta que guarda el verano",
+      "paragraphs": [
+        "Hay aromas capaces de evocar un paisaje incluso lejos de él. El de la lavanda recuerda a una ladera soleada, donde las hojas de un gris verdoso parecen contradecir la riqueza de las espigas violetas. Su esencia combina la frescura de una hierba mediterránea con una delicadeza floral que no resulta fácil encontrar en otras plantas.",
+        "La lavanda verdadera no es simplemente una fragancia agradable. Su interés está en la relación entre el territorio, el material vegetal, la destilación y el perfil final de la esencia. Dos frascos con el mismo nombre pueden oler de manera distinta sin que uno sea necesariamente inferior; también pueden parecerse sin proceder de la misma especie.",
+        "Esta monografía te invita a seguir ese recorrido desde la planta hasta el frasco. Aprenderás qué significa realmente el nombre lavanda, qué moléculas suelen formar su perfume, cómo interpretar las investigaciones y por qué la etiqueta, el lote y la conservación importan tanto como el aroma."
+      ],
+      "sources": ["lavKew", "lavComparison22"]
+    },
+    {
+      "id": "historia",
+      "title": "El perfume de la limpieza",
+      "paragraphs": [
+        "Mucho antes de que existieran los difusores eléctricos, la lavanda ya pertenecía al mundo de los olores domésticos. En Europa se relacionó con el cuidado de la ropa, los preparados de tocador, los baños aromáticos y los jardines. Tradicionalmente se vincula su nombre con el latín lavare, lavar; esa asociación cultural ayuda a entender por qué su perfume sigue evocando orden y ropa recién lavada.",
+        "La historia no es solo la de una planta medicinal. En la Edad Media aparece en escritos de autores como Hildegarda de Bingen, que reunían observaciones sobre la naturaleza y creencias de su época. Sus atribuciones históricas son documentos culturales, no indicaciones sanitarias contemporáneas. A partir del siglo XVIII se consolidó el uso de lavanda en aguas perfumadas y composiciones comerciales, especialmente en Francia y Gran Bretaña.",
+        "En el siglo XIX la perfumería y la agricultura estrecharon sus vínculos; una cosecha podía convertirse en materia prima para jabones, aguas de colonia y esencias vendidas lejos de los cultivos. La identidad francesa o inglesa que adquirieron ciertas fragancias también fue una construcción comercial. La lavanda recuerda así que un aroma puede formar parte tanto de la vida diaria como de la historia de una industria."
+      ],
+      "sources": ["lavOdeuropa", "lav"]
+    },
+    {
+      "id": "botanica",
+      "title": "Reconocer la especie detrás del nombre",
+      "paragraphs": [
+        "Lavandula angustifolia Mill., descrita con ese nombre en 1768, pertenece a las lamiáceas, familia en la que también encontramos tomillos, mentas y salvias. Es un pequeño arbusto leñoso en la base, de hojas estrechas y floración agrupada en espigas. Existen cultivares cuyas flores no son violetas: también pueden ser rosas o blancas. El color no basta para decidir qué planta tenemos delante.",
+        "Kew sitúa su área nativa desde el nordeste de España hasta Italia, incluyendo Francia, y reconoce dos subespecies: angustifolia y pyrenaica. El calificativo inglés asociado a la lavanda en jardinería no indica que la especie sea originaria del Reino Unido. Del mismo modo, el nombre de una variedad o la procedencia comercial de un lote no equivale a su distribución natural.",
+        "El espliego (Lavandula latifolia) suele presentar un perfil más fresco y alcanforado. El lavandín (Lavandula × intermedia) es un híbrido de ambas especies, muy apreciado por su rendimiento. El cantueso (Lavandula stoechas), con sus brácteas superiores tan visibles, constituye otra identidad botánica y química. Ninguno debe sustituirse automáticamente por otro en una formulación o evaluación de seguridad."
+      ],
+      "sources": ["lavKew", "lavRhs", "lavComparison22", "lavandinReview23", "stoechasGreece2009"]
+    },
+    {
+      "id": "cultivo",
+      "title": "El paisaje también deja huella",
+      "paragraphs": [
+        "En jardines y explotaciones agrícolas, la lavanda prefiere mucho sol y terrenos que evacuen bien el agua. Los suelos ligeros, arenosos o calcáreos reproducen parte de las condiciones a las que está adaptada. Que resista la sequía no significa que una planta recién establecida deba mantenerse sin riego; lo decisivo es evitar el encharcamiento y adecuar el cultivo al lugar.",
+        "La cosecha destinada a flor seca y la destinada a destilación tienen objetivos diferentes. NC State Extension sitúa aproximadamente a mitad de floración una pauta de recolección para aceite, mientras que para conservar ramos se busca un estado anterior. Son referencias agronómicas, no reglas universales: el cultivar, la climatología y el objetivo aromático pueden llevar a otras decisiones.",
+        "La denominación de origen de Alta Provenza ilustra hasta qué punto importa el lugar. Su pliego contempla, con excepciones regladas, una altitud mínima de 800 metros para las parcelas de las comunas autorizadas. No significa que una lavanda cultivada a menor altitud sea de mala calidad. Significa que ese origen protegido responde a unos requisitos concretos y no solo a una frase bonita en una etiqueta."
+      ],
+      "sources": ["lavRhs", "lavNcState", "lavInao"]
+    },
+    {
+      "id": "destilacion",
+      "title": "Qué sucede entre la flor y el frasco",
+      "paragraphs": [
+        "La monografía europea identifica el aceite de lavanda como el obtenido al hacer pasar vapor a través de sus sumidades floridas. Durante la destilación el vapor incorpora componentes volátiles del vegetal; al enfriarse, se condensa. La fracción oleosa se separa de la fase acuosa, que contiene sustancias aromáticas en otra proporción.",
+        "Esa fase acuosa es el hidrolato. No es el aceite esencial simplemente mezclado con agua: su propia composición depende de la solubilidad de los compuestos y del proceso. Un absoluto obtenido mediante disolventes, una fragancia formulada o una maceración de flores en aceite vegetal tampoco son equivalentes al destilado.",
+        "La cantidad de aceite que se recupera depende de la materia prima y de la operación. El lavandín, por ejemplo, suele ofrecer un rendimiento mayor que la lavanda verdadera. Por eso un precio bajo puede tener una explicación agrícola legítima si el producto está correctamente identificado. El problema llega cuando se vende una especie, mezcla o preparación bajo el nombre de otra."
+      ],
+      "sources": ["emaLav", "lavNcState", "lavandinReview23"]
+    },
+    {
+      "id": "quimica",
+      "title": "Un perfume construido por moléculas",
+      "paragraphs": [
+        "El linalool es un alcohol monoterpénico y el acetato de linalilo un éster; juntos son dos de los protagonistas del perfil típico. El primero puede evocar facetas florales y frescas, mientras que el segundo suele asociarse a una impresión más redonda, floral y afrutada. Las notas no se deducen de una sola molécula: aparecen del conjunto y de su evolución en el aire.",
+        "Una comparación publicada en Molecules en 2022 reproduce intervalos de referencia de la Farmacopea Europea para lavanda verdadera: linalool 20–45 %, acetato de linalilo 25–47 %, alcanfor 0–1,2 % y 1,8-cineol 0–2,5 %. No son porcentajes para preparar mezclas ni una fórmula única de la especie. Los límites de una norma concreta y los datos de una muestra comercial son categorías diferentes.",
+        "En la ficha técnica de este atlas, la muestra del estudio de 2026 contiene un 33,5 % de acetato de linalilo, un 22,3 % de linalool y un 11,6 % de (Z)-β-ocimeno. Son datos del material analizado, no promedios mundiales. Consulta el panel de composición para conocer su contexto y fuente.",
+        "La tabla de 2022 también permite entender por qué el espliego y el lavandín pueden oler más punzantes: los intervalos de alcanfor de las normas citadas para el espliego español (8–16 %) y lavandín Grosso (6,5–8 %) son superiores al de la lavanda verdadera. La química ayuda a reconocer diferencias; no certifica por sí sola el origen o la seguridad de un frasco."
+      ],
+      "sources": ["lavComparison22", "chem2026a"]
+    },
+    {
+      "id": "olfato",
+      "title": "Leer el aroma como un perfumista",
+      "paragraphs": [
+        "La descripción olfativa que proponemos para la lavanda verdadera comienza con un carácter fresco y floral, continúa hacia una faceta herbácea y deja una sensación más seca, que puede recordar a heno o plantas calentadas al sol. No todos los lotes tienen esa misma secuencia, ni todos los lectores perciben los mismos matices.",
+        "En perfumería funciona como un puente entre las notas luminosas de salida y otras más persistentes de madera o resina. Bergamota: aporta un contraste cítrico. Cedro: prolonga una faceta seca. Romero: enfatiza el carácter mediterráneo. Geranio: lleva la composición hacia un corazón floral y verde. Incienso: sugiere un contraste balsámico. Vetiver: introduce una profundidad terrosa.",
+        "Estas son propuestas de afinidad, no recetas. Puedes registrar en tu diario qué facetas distingues en los productos aromáticos que ya utilizas conforme a su etiqueta. Anota también si conoces la especie y el lote: los recuerdos personales del olor resultan mucho más valiosos cuando sabes de qué material hablas. No hace falta exponerse a un aceite concentrado para aprender a describir una fragancia."
+      ],
+      "sources": ["lavOdeuropa", "lavComparison22"]
+    },
+    {
+      "id": "investigacion",
+      "title": "Relajación, sueño y ansiedad: qué sabemos",
+      "paragraphs": [
+        "La familiaridad de un perfume puede contribuir a que una persona lo relacione con el descanso. No debemos confundir esa experiencia individual con la capacidad de tratar una enfermedad. El NCCIH señala que la investigación de la aromaterapia con lavanda en ansiedad, estrés, sueño y otros resultados todavía presenta incertidumbres.",
+        "El comité europeo de medicamentos herbales reconoce usos tradicionales de determinados preparados medicinales de aceite de lavanda para síntomas leves de estrés mental y agotamiento y como ayuda al sueño. La categoría de uso tradicional se refiere a la experiencia documentada con preparados específicos; no equivale a que cualquier esencia comercial sea un medicamento demostrado.",
+        "Un metaanálisis de 2023 estudió ensayos con placebo de Silexan, una preparación oral concreta. Encontró resultados favorables en síntomas de ansiedad. El nombre del producto y la preparación son esenciales para interpretar el hallazgo: una cápsula estandarizada estudiada en un ensayo no puede sustituirse por gotas de aceite doméstico. No se recomienda ingerir el aceite esencial de uso ambiental o cosmético.",
+        "Con el sueño sucede algo similar. Combinar estudios de inhalación, masaje o fórmulas diferentes sin distinguirlos puede exagerar las conclusiones. Un experimento exploratorio de 2026 con 28 participantes, recogido en el atlas, no encontró diferencias globales significativas en los registros electroencefalográficos entre las condiciones examinadas. No basta para demostrar un tratamiento del insomnio, ni la lavanda debe retrasar una atención profesional."
+      ],
+      "sources": ["lav", "emaLav", "lavSilexan23", "chem2026a"]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La etiqueta no siempre cuenta toda la historia",
+      "paragraphs": [
+        "En 2024 un equipo de investigación compró 55 aceites comercializados como lavanda y los sometió a análisis cromatográfico y otros procedimientos. De los 51 etiquetados como Lavandula angustifolia, aproximadamente el 51 % eran auténticos, el 6 % correspondía a lavandín, el 14 % había sido modificado con sustancias sintéticas y algo más del 29 % presentaba ambas formas de adulteración.",
+        "Es el resultado de aquel conjunto de productos, no una estimación de la frecuencia de fraude de todos los países. Entre las sustancias sintéticas halladas figuraban linalool y acetato de linalilo, moléculas que también pueden estar presentes de forma natural. Precisamente por ello, detectar una molécula conocida no permite descubrir siempre su procedencia. Incluso hubo productos caros adulterados.",
+        "Antes de elegir un aceite, comprueba el nombre botánico, la parte destilada, el método de extracción, el productor y el lote. Si existe un informe analítico, debe corresponder al mismo lote. Un espectrómetro de masas ayuda a identificar compuestos y el análisis cromatográfico a estudiar su perfil; en casos complejos hacen falta procedimientos adicionales, como estudiar la proporción de las formas moleculares especulares.",
+        "Ejemplo: si dos envases dicen lavanda pero uno declara Lavandula angustifolia y el otro Lavandula × intermedia, regístralos como aceites diferentes. Si uno solo indica esencia floral, no presupongas que sea un destilado. Una mancha en papel, un olor agradable o una frase como pureza terapéutica no sustituyen la trazabilidad."
+      ],
+      "sources": ["lavAuthenticity24", "lavComparison22"]
+    },
+    {
+      "id": "conservacion",
+      "title": "Un frasco que cambia con el tiempo",
+      "paragraphs": [
+        "El aceite esencial no queda químicamente detenido una vez envasado. En 2008 Hagvall y colaboradores estudiaron la exposición del aceite de lavanda al aire y encontraron que sus componentes se oxidaban, generando sustancias entre ellas hidroperóxidos capaces de aumentar su potencial sensibilizante.",
+        "La conservación tiene por tanto un objetivo que va más allá de mantener el perfume. Cierra bien el envase después de utilizarlo, mantenlo apartado de la luz directa y del calor, en su recipiente original y fuera del alcance de niños y animales. Sigue la fecha y las condiciones indicadas por el fabricante. No hay un plazo idéntico aplicable a todo lote y envase.",
+        "En Mi colección puedes anotar la apertura del frasco, su lote y la fecha recomendada por el proveedor. Esta información permite reconocer productos antiguos y evita tener que decidir solo a partir del olor. Un aroma que aún resulta agradable no demuestra que la composición se haya mantenido intacta."
+      ],
+      "sources": ["lavOxidation08", "safetyAnses"]
+    },
+    {
+      "id": "uso-responsable",
+      "title": "Disfrutar del aroma con criterio",
+      "paragraphs": [
+        "La suavidad del perfume no significa que el aceite esencial sea inocuo. Puede provocar reacciones alérgicas en la piel, irritación, tos o cefalea. El aceite concentrado no debe aplicarse puro sobre la piel, ingerirse ni ponerse en contacto con ojos o mucosas. Para usos cosméticos, elige productos formulados para ese fin y respeta su etiquetado.",
+        "No improvises aplicaciones en menores, durante el embarazo o lactancia, ni en animales. Ante alergias, problemas respiratorios, tratamientos farmacológicos o dudas de exposición consulta al profesional sanitario correspondiente; para animales, al veterinario. En ambientación se deben respetar las indicaciones del producto y ventilar. Si aparecen molestias, interrumpe la exposición.",
+        "Si se produce una ingestión accidental, no provoques el vómito. En España, el Servicio de Información Toxicológica atiende en el 91 562 04 20 durante todo el día; ante síntomas graves, llama al 112. Conserva el envase para que los profesionales puedan identificar el producto. El centro de seguridad del atlas reúne más información y contactos oficiales."
+      ],
+      "sources": ["lav", "safetyAnses", "safetyFirstAid", "safetySitSpain", "safety112EU"]
+    },
+    {
+      "id": "curiosidades",
+      "title": "Volver al campo con otros ojos",
+      "paragraphs": [
+        "Una plantación violeta no tiene por qué ser de lavanda verdadera. Buena parte de la producción comercial corresponde al lavandín, apreciado por el rendimiento de sus cultivares. Si te interesa la identidad del aroma, pregunta antes por la especie.",
+        "Las flores son también una fuente de alimento para muchos insectos polinizadores. Una lavanda en flor forma parte de un entorno ecológico mucho más amplio que un catálogo de perfumes. Su valor no termina cuando entra en un alambique.",
+        "La próxima vez que veas un frasco de lavanda, fíjate antes en el nombre y la procedencia, después en la extracción y el lote. Quizá hayas empezado por la belleza de una flor, pero ahora puedes apreciar lo que hay detrás de su esencia: botánica, agricultura, química, memoria olfativa y conocimiento."
+      ],
+      "sources": ["lavRhs", "lavNcState", "lavandinReview23"]
+    }
+  ]
+}

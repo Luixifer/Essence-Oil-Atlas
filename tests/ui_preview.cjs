@@ -1255,7 +1255,7 @@ const dest = path.resolve('build/ui-previews');
        assert.ok(await page.locator('#evidence > p, #evidence .editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
        await page.waitForFunction(()=>document.querySelector('.detail-photo').complete&&document.querySelector('.detail-photo').naturalWidth>0);
      }
-     if(name==='seguridad')assert.ok(await contrast('.warn p','.warn')>=4.5);
+     if(name==='seguridad'){assert.ok(await contrast('.safety-emergency p','.safety-emergency')>=4.5);assert.ok(await contrast('.safety-emergency .muted','.safety-emergency')>=4.5);}
      await capture('71-oscuro-grande-'+name);
    }
    await appearanceOpen();
@@ -1531,6 +1531,106 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
    console.log('PASS: 180 extended monographs, 900 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
+   // Long-form chapter index, search in later paragraphs, linked sources and small screens.
+   const deepPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const deepErrors=[];deepPage.on('pageerror',e=>deepErrors.push(String(e)));
+   await deepPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await deepPage.goto('http://127.0.0.1:'+server.address().port);
+   await deepPage.evaluate(()=>detail('lavanda'));
+   const deep=JSON.parse(await fs.readFile('editorial/premium-118-lavanda.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),8);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing editorial photo or alternative text: '+img.src);}
+   });
+   assert.ok(await deepPage.locator('#longread .reading-photo figcaption').allTextContents().then(captions=>captions.every(c=>c.includes('generada por IA'))));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'85-lavanda-fotografia-editorial.png')});
+
+   await deepPage.locator('#longread .reading-toc summary').click();
+   assert.equal(await deepPage.locator('#longread .reading-toc button').count(),12);
+   await deepPage.screenshot({path:path.join(dest,'82-lavanda-indice-profundo.png')});
+   await deepPage.locator('[data-jump="reading-autenticidad"]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-autenticidad');
+   for(const c of deep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('especulares');
+   assert.equal(await deepPage.locator('#readerSearchResults [data-reader-search-result]').count(),1);
+   await deepPage.locator('#readerSearchResults [data-reader-search-result]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-autenticidad');
+   await deepPage.screenshot({path:path.join(dest,'83-lavanda-investigacion-fraude.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Long read overflow '+width);
+   }
+   await deepPage.setViewportSize({width:393,height:852});
+   await deepPage.evaluate(()=>{changeAppearance('theme','dark');changeAppearance('text','large')});
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.ok(await deepPage.locator('#reading-descubrir .editorial-copy').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=21));
+   assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
+   await deepPage.screenshot({path:path.join(dest,'84-lavanda-lectura-oscura.png')});
+   await deepPage.evaluate(()=>detail('lavandin'));
+   assert.equal(await deepPage.locator('#longread').count(),0);
+   assert.deepEqual(deepErrors,[]);
+   await deepPage.close();
+   console.log('PASS: lavender long-form layout, chapter jumps, all paragraph search, citations, accessible text and mobile widths.');
+   // Offline safety center and responsive indexed bibliography.
+   const safetyPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const safetyErrors=[];safetyPage.on('pageerror',e=>safetyErrors.push(String(e)));
+   await safetyPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await safetyPage.goto('http://127.0.0.1:'+server.address().port);
+   await safetyPage.locator('header [data-go=safety]').click();
+   assert.match(await safetyPage.locator('.safety-emergency').innerText(),/91 562 04 20/);
+   assert.match(await safetyPage.locator('.safety-emergency').innerText(),/112/);
+   assert.equal(await safetyPage.locator('#sourceDirectory').getAttribute('open'),null);
+   await safetyPage.screenshot({path:path.join(dest,'80-seguridad-contactos.png')});
+   await safetyPage.locator('#sourceDirectory summary').click();
+   assert.equal(await safetyPage.locator('#sourceResults [data-source-key]').count(),24);
+   await safetyPage.locator('[data-source-more]').click();
+   assert.equal(await safetyPage.locator('#sourceResults [data-source-key]').count(),48);
+   assert.ok(await safetyPage.evaluate(()=>document.activeElement?.dataset.sourceKey));
+   await safetyPage.locator('#sourceSearch').fill('toxicologica');
+   assert.ok(await safetyPage.locator('[data-source-key=safetySitSpain]').count());
+   await safetyPage.locator('#sourceSearch').fill('lavanda');
+   assert.ok(await safetyPage.locator('#sourceResults [data-source-key]').count()>0);
+   await safetyPage.locator('#sourceSearch').fill('zz-no-existe-123456');
+   assert.equal(await safetyPage.locator('#sourceResults [data-source-key]').count(),0);
+   assert.match(await safetyPage.locator('#sourceCount').innerText(),/0 de 0/);
+   assert.equal(await safetyPage.locator('[data-source-more]').isVisible(),false);
+   await safetyPage.locator('[data-source-clear]').click();
+   assert.equal(await safetyPage.locator('#sourceSearch').inputValue(),'');
+   assert.equal(await safetyPage.locator('#sourceResults [data-source-key]').count(),24);
+   assert.equal(await safetyPage.evaluate(()=>document.activeElement?.id),'sourceSearch');
+   for(const width of [320,360,393,480,768]){
+     await safetyPage.setViewportSize({width,height:852});
+     assert.ok(await safetyPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Safety overflow at '+width);
+   }
+   await safetyPage.setViewportSize({width:393,height:852});
+   await safetyPage.evaluate(()=>{changeAppearance('theme','dark');changeAppearance('text','large')});
+   assert.ok(await safetyPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Dark/large safety overflow');
+   await safetyPage.locator('#sourceDirectory summary').scrollIntoViewIfNeeded();
+   await safetyPage.screenshot({path:path.join(dest,'81-fuentes-buscador-oscuro.png')});
+   await safetyPage.locator('#main .back').click();
+   assert.equal(await safetyPage.evaluate(()=>screen),'home');
+   await safetyPage.evaluate(()=>detail('lavanda'));
+   await safetyPage.locator('#precautions [data-go=safety]').click();
+   await safetyPage.locator('#main .back').click();
+   assert.equal(await safetyPage.evaluate(()=>screen),'detail');
+   assert.equal(await safetyPage.evaluate(()=>document.activeElement?.dataset.go),'safety');
+   assert.deepEqual(safetyErrors,[]);
+   await safetyPage.close();
+   console.log('PASS: safety contacts, bibliography pagination, normalized matching, empty results, focus, back navigation, responsive and dark/large views.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
