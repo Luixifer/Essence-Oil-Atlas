@@ -180,3 +180,11 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Comparaciones de tejidos, extracción, preparaciones, fase líquida y vapor; identificación botánica y distribución de Douglas y pino cembro.
 - 120 fichas revisadas documentalmente de 180: 90 esenciales y 30 portadores; 267 bloques auditados acumulados, 900 bloques originales y 49.515 palabras originales. Catálogo inalterado.
 - Auditoría reproducible: `editorial/review-210.json`. Pendiente de revisión profesional independiente.
+
+### 0.1.111 · Undécima revisión de precisión editorial
+
+- 12 monografías de eucaliptos y melaleucas; 26 bloques auditados, seis referencias nuevas y una corrección bibliográfica.
+- Frecuencia de quimiotipos de niaouli, perfiles distintos por órgano y procedencia, nomenclatura botánica contrastada y resultado negativo de microdilución de Melaleuca ericifolia.
+- Distinción de destilados, medicamentos de eucalipto y repelentes OLE/PMD; fuentes EMA, AEMPS y asesoramiento toxicológico oficial español, sin pautas caseras de administración.
+- 132 fichas revisadas documentalmente de 180: 102 esenciales y 30 portadores; 293 bloques auditados acumulados, 900 bloques originales y 50.050 palabras originales. Catálogo inalterado.
+- Auditoría reproducible: `editorial/review-211.json`. Pendiente de revisión profesional independiente.

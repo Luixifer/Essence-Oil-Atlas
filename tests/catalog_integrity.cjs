@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),49515);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),50050);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -690,6 +690,34 @@ assert.match(d.expandedMonographs['picea-comun'].sections[2].body,/12,4 %.*11,3 
 assert.match(d.expandedMonographs['pino-cembro'].sections[1].body,/36,2 %.*34,3 %.*52,9 %.*29,3 %/);
 assert.match(d.expandedMonographs['pino-silvestre'].evidence.body,/no demuestra un efecto antitumoral en seres humanos/);
 console.log('PASS: 120 documentary review profiles, 267 revised blocks across ten audited batches.');
+// Eleventh documentary review: Eucalyptus and Melaleuca oil identities and evidence.
+const review211=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-211.json'),'utf8'));
+assert.equal(review211.status,'editorial-documentary-review-not-professional');
+assert.equal(review211.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds,...review206.profileIds,...review207.profileIds,...review208.profileIds,...review209.profileIds,...review210.profileIds,...review211.profileIds]).size,132);
+assert.equal(review211.modifiedBlocks,26);
+assert.equal(review211.changes.length,26);
+assert.equal(review211.wordCountBefore,review210.wordCountAfter);
+assert.equal(review211.wordCountAfter,50050);
+assert.equal(review211.wordCountAfter-review211.wordCountBefore,review211.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review211.changes){
+ assert.ok(review211.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review211.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+for(const c of review211.sourceCorrections)assert.equal(d.sources[c.key][0],c.after,c.key);
+assert.match(d.expandedMonographs.niaouli.sections[1].body,/65,4 %.*24,8 %.*9,8 %.*frecuencias de muestras clasificadas/);
+assert.match(d.expandedMonographs['melaleuca-ericifolia'].evidence.body,/No pudieron determinar una concentración mínima inhibitoria frente a ninguna/);
+assert.match(d.expandedMonographs['eucalipto-limon'].sections[2].body,/OLE.*PMD.*destilado puro.*AEMPS/);
+assert.match(d.expandedMonographs['eucalipto-smithii'].caution.body,/no provoques el vómito.*91 562 04 20/);
+assert.match(d.expandedMonographs['eucalipto-polybractea'].caution.body,/menores de 30 meses.*espasmo laríngeo/);
+assert.match(d.expandedMonographs['eucalipto-smithii'].evidence.body,/no dispone de ensayos clínicos controlados/);
+assert.match(d.expandedMonographs['melaleuca-leucadendra'].sections[2].body,/14,11 %.*12,94 %.*11,77 %.*sin cineol registrado/);
+console.log('PASS: 132 documentary review profiles, 293 revised blocks across eleven audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
