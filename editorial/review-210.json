@@ -1,0 +1,298 @@
+{
+  "edition": "0.1.110",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Décima revisión de precisión editorial, centrada en coníferas: órganos, métodos de extracción, fase de vapor y alcance experimental. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "cipres",
+    "enebro",
+    "pino-silvestre",
+    "abeto-siberiano",
+    "alerce-siberiano",
+    "picea-negra",
+    "picea-comun",
+    "alerce-europeo",
+    "douglas",
+    "pino-mugo",
+    "abeto-blanco",
+    "pino-cembro"
+  ],
+  "modifiedBlocks": 25,
+  "newReferences": [
+    "emaJuniperMonograph",
+    "emaJuniperAddendum",
+    "kewDouglas",
+    "kewCembra"
+  ],
+  "sourceCorrections": [
+    {
+      "key": "spruceStudy",
+      "before": "BioResources (2017) · corteza y acículas de Picea mariana",
+      "after": "BioResources (2017) · aceite esencial e hidrolato de residuos de corteza de Picea mariana",
+      "reason": "El trabajo experimental destiló residuos de corteza; compara acículas mediante referencias previas, no como una muestra propia."
+    }
+  ],
+  "wordCountBefore": 49009,
+  "wordCountAfter": 49515,
+  "changes": [
+    {
+      "id": "cipres",
+      "part": "section-1",
+      "reason": "Separar lugar de adquisición, órgano analizado y origen botánico del lote.",
+      "referenceKeys": [
+        "cypress2023"
+      ],
+      "oldWords": 49,
+      "newWords": 70
+    },
+    {
+      "id": "cipres",
+      "part": "evidence",
+      "reason": "Precisar sustratos y tipo de ensayos sin convertirlos en indicaciones.",
+      "referenceKeys": [
+        "cypress2023"
+      ],
+      "oldWords": 49,
+      "newWords": 71
+    },
+    {
+      "id": "enebro",
+      "part": "evidence",
+      "reason": "Identificar los usos tradicionales y la conclusión de la evaluación periódica sin dar pautas de administración.",
+      "referenceKeys": [
+        "emaJuniperReport2010",
+        "emaJuniperMonograph",
+        "emaJuniperAddendum"
+      ],
+      "oldWords": 50,
+      "newWords": 67
+    },
+    {
+      "id": "enebro",
+      "part": "caution",
+      "reason": "Precisar contraindicaciones de la preparación medicinal y evitar la extrapolación al concentrado.",
+      "referenceKeys": [
+        "emaJuniperReport2010",
+        "emaJuniperMonograph",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 67
+    },
+    {
+      "id": "pino-silvestre",
+      "part": "section-2",
+      "reason": "Añadir escala del estudio y distinguir sus muestras de las de acículas.",
+      "referenceKeys": [
+        "conifers2022",
+        "pineNeedles2026"
+      ],
+      "oldWords": 52,
+      "newWords": 70
+    },
+    {
+      "id": "pino-silvestre",
+      "part": "evidence",
+      "reason": "Explicar el modelo experimental y reforzar la ausencia de demostración clínica.",
+      "referenceKeys": [
+        "pineNeedles2026"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "abeto-siberiano",
+      "part": "section-1",
+      "reason": "Comparar el mismo componente en tres procedimientos sin redefinir el perfil estructurado.",
+      "referenceKeys": [
+        "firAyupova2026"
+      ],
+      "oldWords": 54,
+      "newWords": 74
+    },
+    {
+      "id": "abeto-siberiano",
+      "part": "evidence",
+      "reason": "Identificar microorganismo y método de preparación pertinente, sin trasladar resultados a dosis humanas.",
+      "referenceKeys": [
+        "firAyupova2026"
+      ],
+      "oldWords": 50,
+      "newWords": 69
+    },
+    {
+      "id": "alerce-siberiano",
+      "part": "section-2",
+      "reason": "Aportar escala real del inventario y corregir cualquier interpretación como perfil único de aceite.",
+      "referenceKeys": [
+        "larixReview2026"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    },
+    {
+      "id": "alerce-siberiano",
+      "part": "evidence",
+      "reason": "Especificar limitaciones reconocidas por los autores y no extrapolar actividad farmacológica.",
+      "referenceKeys": [
+        "larixReview2026"
+      ],
+      "oldWords": 48,
+      "newWords": 69
+    },
+    {
+      "id": "picea-negra",
+      "part": "section-1",
+      "reason": "Identificar ambos métodos de preparación y contrastar el perfil de corteza.",
+      "referenceKeys": [
+        "spruceNeedlePreparation1989",
+        "spruceStudy"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "picea-negra",
+      "part": "section-2",
+      "reason": "Cuantificar diferencias de los aceites de corteza y explicar el perfil acuoso separado.",
+      "referenceKeys": [
+        "spruceStudy"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "picea-comun",
+      "part": "section-1",
+      "reason": "Aportar el valor del segundo estudio y mantener los perfiles independientes.",
+      "referenceKeys": [
+        "coniferVisan2021",
+        "pineNeedles2026"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "picea-comun",
+      "part": "section-2",
+      "reason": "Comparar cuantitativamente dos fases y evitar su interpretación como exposición inhalada.",
+      "referenceKeys": [
+        "coniferVapors"
+      ],
+      "oldWords": 49,
+      "newWords": 73
+    },
+    {
+      "id": "alerce-europeo",
+      "part": "section-1",
+      "reason": "Conservar la dispersión de la tabla y distinguirla de intervalos de especificación.",
+      "referenceKeys": [
+        "coniferVisan2021"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "alerce-europeo",
+      "part": "evidence",
+      "reason": "Explicar el significado de virulencia y el alcance de las pruebas con antibióticos.",
+      "referenceKeys": [
+        "coniferVisan2021"
+      ],
+      "oldWords": 44,
+      "newWords": 69
+    },
+    {
+      "id": "douglas",
+      "part": "section-0",
+      "reason": "Añadir información botánica contrastada y distinguir área nativa de procedencia de la muestra.",
+      "referenceKeys": [
+        "kewDouglas",
+        "coniferVisan2021"
+      ],
+      "oldWords": 47,
+      "newWords": 72
+    },
+    {
+      "id": "douglas",
+      "part": "section-2",
+      "reason": "Convertir la comparación genérica en una lectura precisa de cuatro columnas de la tabla.",
+      "referenceKeys": [
+        "coniferVisan2021"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "pino-mugo",
+      "part": "section-1",
+      "reason": "Integrar tres órganos claramente identificados sin combinar porcentajes independientes.",
+      "referenceKeys": [
+        "mugoOrgans"
+      ],
+      "oldWords": 50,
+      "newWords": 64
+    },
+    {
+      "id": "pino-mugo",
+      "part": "evidence",
+      "reason": "Precisar las especies receptoras y no extrapolar una actividad fitotóxica a tratamientos o herbicidas.",
+      "referenceKeys": [
+        "coniferVapors"
+      ],
+      "oldWords": 48,
+      "newWords": 71
+    },
+    {
+      "id": "abeto-blanco",
+      "part": "section-1",
+      "reason": "Cuantificar cambio entre fases y explicar que el espacio de cabeza no representa una habitación.",
+      "referenceKeys": [
+        "coniferVapors"
+      ],
+      "oldWords": 50,
+      "newWords": 71
+    },
+    {
+      "id": "abeto-blanco",
+      "part": "section-2",
+      "reason": "Explicar el método SPME y los límites de la interpretación del vapor.",
+      "referenceKeys": [
+        "coniferVapors"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "pino-cembro",
+      "part": "section-0",
+      "reason": "Precisar área nativa e identidad del pino sin confundir origen comercial y distribución.",
+      "referenceKeys": [
+        "kewCembra",
+        "coniferVapors"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "pino-cembro",
+      "part": "section-1",
+      "reason": "Dar valores de ambos componentes en ambas fases sin extrapolar a exposición real.",
+      "referenceKeys": [
+        "coniferVapors"
+      ],
+      "oldWords": 50,
+      "newWords": 70
+    },
+    {
+      "id": "pino-cembro",
+      "part": "evidence",
+      "reason": "Identificar el resultado relativo de especies receptoras y delimitarlo a la investigación agrícola.",
+      "referenceKeys": [
+        "coniferVapors"
+      ],
+      "oldWords": 49,
+      "newWords": 72
+    }
+  ]
+}
