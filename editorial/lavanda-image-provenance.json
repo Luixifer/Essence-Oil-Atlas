@@ -1,0 +1,103 @@
+{
+  "profile": "lavanda",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/lavanda/lavanda-paisaje.webp",
+      "alt": "Lavanda en un paisaje mediterráneo calcáreo.",
+      "caption": "Lavanda en un paisaje mediterráneo calcáreo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 258926,
+      "sha256": "4132b08b148ecff3fd97e2b75c4da0252cdf00e3ef9d00bcc50485873a4d84eb",
+      "prompt": "Fotografía editorial de naturaleza de máxima calidad para una enciclopedia botánica móvil. Paisaje mediterráneo en verano: campo de lavanda verdadera Lavandula angustifolia en flor, filas bajas y naturales sobre suelo calcáreo, colinas lejanas soleadas, luz suave de primera hora; espigas violetas y follaje gris verdoso, color realista, no saturación excesiva. Composición horizontal 16:9, vista a nivel de campo, textura auténtica, aspecto de fotografía profesional documental, sin botella ni personas. Nada de texto, rótulos ni marcas de agua."
+    },
+    "botanica": {
+      "path": "photos/editorial/lavanda/lavanda-botanica.webp",
+      "alt": "Detalle recreado de espigas y hojas estrechas de lavanda verdadera.",
+      "caption": "Detalle recreado de espigas y hojas estrechas de lavanda verdadera.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 132360,
+      "sha256": "803b7fe58d04b91f36db30387f1e517bcf3b090060875a1ae5558f8d60a1c7b0",
+      "prompt": "Fotografía macro botánica editorial científicamente orientada de una planta viva Lavandula angustifolia (lavanda verdadera), en su ambiente mediterráneo. Mostrar varias espigas florales terminales con pequeños verticilos de flores tubulares violetas, hojas opuestas muy estrechas lineares enteras gris-verdosas y parte del tallo visible, NO brácteas gigantes de cantueso ni espigas artificiales. Fondo natural desenfocado suave, luz natural, enfoque muy nítido en flores y hojas, fotografía realista de campo, encuadre horizontal 16:9. Sin texto, flechas, etiquetas ni marcas."
+    },
+    "historia": {
+      "path": "photos/editorial/lavanda/lavanda-historia.webp",
+      "alt": "Recreación de una botica o perfumería artesanal del siglo XIX.",
+      "caption": "Recreación de una botica o perfumería artesanal del siglo XIX.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 117126,
+      "sha256": "6aa600f773eb09e307ddb42a11b8bfdfabfb2fe8e4aa40c5520edb797257dbb4",
+      "prompt": "Fotografía editorial realista de recreación histórica, botica/perfumería artesanal europea del siglo XIX, ramitas naturales de lavanda seca atadas con cuerda sobre mesa de madera envejecida, frascos pequeños antiguos de cristal sin etiqueta, mortero sencillo y un cuenco discreto al fondo. Escena sobria y verosímil, luz natural lateral desde una ventana, tonos cálidos apagados, profundidad de campo natural, composición horizontal 16:9, no collage, no persona, no texto, sin letras visibles ni marca de agua. No insertar objetos modernos ni exagerar la decoración."
+    },
+    "cultivo": {
+      "path": "photos/editorial/lavanda/lavanda-recoleccion.webp",
+      "alt": "Ramos recién cortados junto al cultivo de lavanda.",
+      "caption": "Ramos recién cortados junto al cultivo de lavanda.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 284370,
+      "sha256": "a25b9637f31b8b0c8c89acb00e332f5b9e48e7e10e32cec7205942d0984c7170",
+      "prompt": "Foto documental agrícola realista en un cultivo de lavanda verdadera en la Provenza mediterránea durante el verano: hileras de plantas bajas floridas, una pequeña cantidad de ramos recién cortados con tallos largos sobre una cesta de recolección de fibra natural en el primer plano, tierra seca y campo al fondo. Que parezca una cosecha real, no un escaparate; sin botella, sin maquinaria fantasiosa, sin manos ni personas. Luz de mañana, gama violeta moderada, verdes cenicientos y ocres. Fotografía horizontal 16:9 sin textos ni marcas."
+    },
+    "destilacion": {
+      "path": "photos/editorial/lavanda/lavanda-destilacion.webp",
+      "alt": "Recreación de un alambique artesanal de cobre y su condensador.",
+      "caption": "Recreación de un alambique artesanal de cobre y su condensador.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 160722,
+      "sha256": "fcdf7c7c0ff487185153e0c1adec85864e110ed086f5fe44ad6e063a32380dba",
+      "prompt": "Fotografía documental de una pequeña destilería artesanal de lavanda. Mostrar un alambique tradicional de cobre funcional y creíble, recipiente cerrado, tubo de vapor que conduce hacia el condensador, conexiones sobrias, recipiente con lavanda recién cortada en primer plano, ambiente limpio de taller rural con luz natural. Composición horizontal 16:9, fiel a una foto de instalaciones reales, no diagrama, no montaje fantástico ni embudos flotantes, sin personas, sin texto ni marcas de agua. Cobre envejecido natural, flores violeta discretas, profundidad de campo moderada."
+    },
+    "investigacion": {
+      "path": "photos/editorial/lavanda/lavanda-ambiente.webp",
+      "alt": "Escena ambiental con flores secas; no representa un tratamiento.",
+      "caption": "Escena ambiental con flores secas; no representa un tratamiento.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 72570,
+      "sha256": "9ca42a27325d880dedb802ec3ae361278ec1a741581fadcfa343ab51e4b293a4",
+      "prompt": "Fotografía de estilo editorial de interior para capítulo de aroma y bienestar, dormitorio sencillo luminoso y tranquilo con ropa de cama de lino neutro, pequeño jarrón de cerámica con ramitas secas de lavanda sobre mesita de madera, luz cálida de atardecer natural, perspectiva realista acogedora y refinada, sin difusor funcionando, sin representar ningún tratamiento médico ni uso del aceite. Composición horizontal 16:9, fotografía realista sin texto, sin personas, sin marcas de agua."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/lavanda/lavanda-laboratorio.webp",
+      "alt": "Recreación de un laboratorio de análisis químico, no de un estudio concreto.",
+      "caption": "Recreación de un laboratorio de análisis químico, no de un estudio concreto.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 65144,
+      "sha256": "91b1731a3e24d1cdb617ed95c4fec8497a21b7f6dd45656c2d44778973ed81ad",
+      "prompt": "Fotografía documental editorial de un laboratorio moderno de control analítico de aceites esenciales: cromatógrafo de gases acoplado a espectrómetro de masas al fondo (equipamiento sobrio y físicamente plausible, sin mostrar pantalla ni texto), bandeja de viales pequeños transparentes y ámbar sellados con muestras, ramita de lavanda discreta en bandeja separada como contexto botánico. Mesada limpia, luz natural neutra, sensación de precisión científica, fotografía horizontal 16:9 sin rótulos, etiquetas legibles, logos ni marcas. Sin personas ni manos."
+    },
+    "conservacion": {
+      "path": "photos/editorial/lavanda/lavanda-conservacion.webp",
+      "alt": "Frascos de vidrio ámbar cerrados en un armario protegido de la luz.",
+      "caption": "Frascos de vidrio ámbar cerrados en un armario protegido de la luz.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 97188,
+      "sha256": "4da7510d56d69be6d600843c8c9f6d2b857ecd1e39ff2bc8e9c1d108ba9fd8da",
+      "prompt": "Fotografía editorial macro de conservación responsable: tres pequeños frascos de vidrio ámbar de aceite esencial, cerrados con tapones negros bien enroscados, colocados de pie en un cajón de madera abierto dentro de un armario oscuro y fresco; luz ambiente suave lateral suficiente para leer la escena, una pequeña ramita seca de lavanda al lado, sobrio, textura real y elegancia natural, sin velas, fuego, sol directo, manos, texto, etiquetas legibles o marcas de agua. Encuadre horizontal 16:9, foto profesional realista."
+    }
+  }
+}

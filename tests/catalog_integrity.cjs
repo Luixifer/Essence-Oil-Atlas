@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -21,6 +21,27 @@ assert.equal(deep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).lengt
 assert.equal(Object.keys(deep.sources).length,9);
 const lavender=d.oils.find(o=>o.id==='lavanda'),deepPanel=d.longReadPanel(lavender);
 assert.equal((deepPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+const art=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/lavanda-image-provenance.json'),'utf8'));
+assert.equal(art.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(art.images).length,8);
+assert.equal((deepPanel.match(/class="reading-photo"/g)||[]).length,8);
+assert.equal((deepPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((deepPanel.match(/Recreación generada por IA/g)||[]).length,8);
+for(const [chapter,a] of Object.entries(art.images)){
+ assert.ok(deep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/lavanda/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.lavanda[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(deepPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(art.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.lavanda)),{botanica:['lavanda','espliego','lavandin','cantueso'],olfato:['bergamota','cedro','romero','geranio','incienso','vetiver']});
+console.log('PASS: eight validated WebP chapter assets, accessible captions and two catalog galleries.');
+
 assert.equal((deepPanel.match(/data-jump="reading-/g)||[]).length,12);
 assert.equal(d.readerSectionsFor(lavender).filter(x=>x[0]==='longread').length,1);
 for(const c of deep.chapters){

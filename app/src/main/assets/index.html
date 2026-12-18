@@ -448,6 +448,16 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
 /* Source-linked extended editorial reader */
 
 /* In-depth reading: chapter navigation and comfortable multiline text. */
+
+.reader-screen .reading-photo{margin:12px 0 18px;min-width:0}
+.reader-screen .reading-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:12px;background:var(--line)}
+.reader-screen .reading-photo figcaption,.reader-screen .reading-gallery-note{font-size:13px;line-height:1.45;color:var(--muted);margin:7px 0 0;overflow-wrap:anywhere}
+.reader-screen .reading-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:16px 0 6px}
+.reader-screen .reading-gallery li{min-width:0;margin:0;padding:0;background:var(--white);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.reader-screen .reading-gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.reader-screen .reading-gallery strong{font:inherit;font-weight:650;font-size:15px;line-height:1.3;display:block;overflow-wrap:anywhere;padding:8px 9px}
+:root[data-text-size=large] main.reader-screen .reading-photo figcaption,:root[data-text-size=large] main.reader-screen .reading-gallery-note{font-size:15px}
+
 .reader-screen .longread{min-width:0}
 .reader-screen .longread .reading-deck{font-size:16px;line-height:1.55;color:var(--muted);margin:8px 0 16px}
 .reader-screen .reading-toc{border:1px solid var(--line);border-radius:14px;padding:0 12px;margin:12px 0 18px}
@@ -699,10 +709,21 @@ function readingMetrics(c){
  if(!values)return '';
  return `<aside class="reading-metrics"><h4>${esc(values.title)}</h4><dl>${values.rows.map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl><p class="muted">${esc(values.note)}</p></aside>`;
 }
+const chapterPhotos={"lavanda":{"descubrir":{"path":"photos/editorial/lavanda/lavanda-paisaje.webp","alt":"Lavanda en un paisaje mediterráneo calcáreo.","caption":"Lavanda en un paisaje mediterráneo calcáreo.","width":1200,"height":675},"botanica":{"path":"photos/editorial/lavanda/lavanda-botanica.webp","alt":"Detalle recreado de espigas y hojas estrechas de lavanda verdadera.","caption":"Detalle recreado de espigas y hojas estrechas de lavanda verdadera.","width":1200,"height":675},"historia":{"path":"photos/editorial/lavanda/lavanda-historia.webp","alt":"Recreación de una botica o perfumería artesanal del siglo XIX.","caption":"Recreación de una botica o perfumería artesanal del siglo XIX.","width":1200,"height":675},"cultivo":{"path":"photos/editorial/lavanda/lavanda-recoleccion.webp","alt":"Ramos recién cortados junto al cultivo de lavanda.","caption":"Ramos recién cortados junto al cultivo de lavanda.","width":1200,"height":675},"destilacion":{"path":"photos/editorial/lavanda/lavanda-destilacion.webp","alt":"Recreación de un alambique artesanal de cobre y su condensador.","caption":"Recreación de un alambique artesanal de cobre y su condensador.","width":1200,"height":675},"investigacion":{"path":"photos/editorial/lavanda/lavanda-ambiente.webp","alt":"Escena ambiental con flores secas; no representa un tratamiento.","caption":"Escena ambiental con flores secas; no representa un tratamiento.","width":1200,"height":675},"autenticidad":{"path":"photos/editorial/lavanda/lavanda-laboratorio.webp","alt":"Recreación de un laboratorio de análisis químico, no de un estudio concreto.","caption":"Recreación de un laboratorio de análisis químico, no de un estudio concreto.","width":1200,"height":675},"conservacion":{"path":"photos/editorial/lavanda/lavanda-conservacion.webp","alt":"Frascos de vidrio ámbar cerrados en un armario protegido de la luz.","caption":"Frascos de vidrio ámbar cerrados en un armario protegido de la luz.","width":1200,"height":675}}};
+
+function readingPhoto(o,c){
+ const p=chapterPhotos[o.id]?.[c.id];if(!p)return '';
+ return `<figure class="reading-photo"><img src="${esc(p.path)}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async"><figcaption>${esc(p.caption)} · Recreación generada por IA.</figcaption></figure>`;
+}
+const readingGalleries={lavanda:{botanica:['lavanda','espliego','lavandin','cantueso'],olfato:['bergamota','cedro','romero','geranio','incienso','vetiver']}};
+function readingGallery(o,c){
+ const ids=readingGalleries[o.id]?.[c.id];if(!ids)return '';
+ return `<ul class="reading-gallery" aria-label="${c.id==='botanica'?'Especies de lavanda':'Afinidades aromáticas'}">${ids.map(id=>oils.find(x=>x.id===id)).filter(Boolean).map(x=>`<li><img src="photos/${esc(x.id)}.webp" alt="Recreación de ${esc(x.name)}" width="508" height="508" loading="lazy" decoding="async"><strong>${esc(x.name)}</strong></li>`).join('')}</ul><p class="reading-gallery-note">Recreaciones generadas por IA del catálogo. No utilizar para identificar especies.</p>`;
+}
 function longReadPanel(o){
  const chapters=deepChaptersFor(o);if(!chapters)return '';
  const words=chapters.flatMap(c=>c.paragraphs).join(' ').trim().split(/\s+/).length;
- return `<section class="panel section reader-section longread" id="longread"><h2>Lectura en profundidad</h2><p class="reading-deck">${chapters.length} capítulos · Aproximadamente ${Math.ceil(words/200)} min de lectura</p><details class="reading-toc"><summary>Índice de capítulos</summary><ol>${chapters.map(c=>`<li><button type="button" data-jump="reading-${esc(c.id)}">${esc(c.title)}</button></li>`).join('')}</ol></details>${chapters.map(c=>`<article class="editorial-block" id="reading-${esc(c.id)}" data-editorial-part="reading-${esc(c.id)}"><h3>${esc(c.title)}</h3>${c.paragraphs.map(p=>`<p class="editorial-copy">${esc(p)}</p>`).join('')}${readingMetrics(c)}<details class="editorial-citations"><summary>Fuentes de este capítulo (${c.sources.length})</summary><div class="editorial-reference-list">${refs(c.sources)}</div></details></article>`).join('')}</section>`;
+ return `<section class="panel section reader-section longread" id="longread"><h2>Lectura en profundidad</h2><p class="reading-deck">${chapters.length} capítulos · Aproximadamente ${Math.ceil(words/200)} min de lectura</p><details class="reading-toc"><summary>Índice de capítulos</summary><ol>${chapters.map(c=>`<li><button type="button" data-jump="reading-${esc(c.id)}">${esc(c.title)}</button></li>`).join('')}</ol></details>${chapters.map(c=>`<article class="editorial-block" id="reading-${esc(c.id)}" data-editorial-part="reading-${esc(c.id)}"><h3>${esc(c.title)}</h3>${readingPhoto(o,c)}${c.paragraphs.map(p=>`<p class="editorial-copy">${esc(p)}</p>`).join('')}${readingGallery(o,c)}${readingMetrics(c)}<details class="editorial-citations"><summary>Fuentes de este capítulo (${c.sources.length})</summary><div class="editorial-reference-list">${refs(c.sources)}</div></details></article>`).join('')}</section>`;
 }
 function monographFor(o){return o&&Object.hasOwn(expandedMonographs,o.id)?expandedMonographs[o.id]:null;}
 function monographReferenceKeys(o){const m=monographFor(o);return m?[...new Set([...m.sections,m.evidence,m.caution].flatMap(b=>b.sources))]:[];}

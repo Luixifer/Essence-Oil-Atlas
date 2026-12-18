@@ -1541,6 +1541,16 @@ const dest = path.resolve('build/ui-previews');
    await deepPage.locator('#readerSection').selectOption('longread');
    assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),8);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing editorial photo or alternative text: '+img.src);}
+   });
+   assert.ok(await deepPage.locator('#longread .reading-photo figcaption').allTextContents().then(captions=>captions.every(c=>c.includes('generada por IA'))));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'85-lavanda-fotografia-editorial.png')});
+
    await deepPage.locator('#longread .reading-toc summary').click();
    assert.equal(await deepPage.locator('#longread .reading-toc button').count(),12);
    await deepPage.screenshot({path:path.join(dest,'82-lavanda-indice-profundo.png')});
