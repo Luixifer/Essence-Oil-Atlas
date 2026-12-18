@@ -55,6 +55,10 @@
     "suaveolensFoods2023": [
       "Foods (2023) · artículo íntegro y tabla 4 de mentas del Atlas medio",
       "https://www.mdpi.com/2304-8158/12/4/760"
+    ],
+    "heyneanusPublisher2024": [
+      "Frontiers in Pharmacology (2024) · artículo original y resultados negativos de Pogostemon heyneanus",
+      "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1336878/full"
     ]
   },
   "profiles": {
@@ -195,7 +199,7 @@
         },
         {
           "title": "Mentona, estragol y pulegona",
-          "body": "En una caracterización de 2024, el aceite de A. foeniculum presentó áreas relativas de 31,58 % de mentona, 21,80 % de estragol y 21,44 % de pulegona. El perfil revela que no basta describir el destilado mediante su aroma anisado; también contiene sustancias relevantes para una evaluación toxicológica.",
+          "body": "En la tabla 2 del artículo de 2024, el destilado de A. foeniculum contiene áreas relativas de 31,58 % de mentona, 21,80 % de estragol y 21,44 % de pulegona. Para el cultivar Aromat de Buzău, la tabla 3 y el resumen indican 63,27 % de estragol, mientras que el texto de resultados dice 63,37 %. Se conserva la cifra de tabla y se declara esa discrepancia interna: no procede promediarla ni interpretarla como otra medición.",
           "sources": [
             "agastache2024"
           ]
@@ -253,7 +257,7 @@
       ],
       "evidence": {
         "title": "Antibacteriano experimental no es antibiótico",
-        "body": "El estudio de 2019 evaluó el efecto del aceite frente a aislados de Staphylococcus aureus y Escherichia coli resistentes a distintos antimicrobianos. Sus resultados se obtuvieron bajo condiciones de laboratorio. No indican que el destilado pueda sustituir un antibiótico prescrito, tratar una infección cutánea o aplicarse sobre una herida.",
+        "body": "La investigación de 2019 utilizó cuatro cepas de cada especie bacteriana; los aislados de S. aureus procedían de muestras clínicas y los de E. coli, de filetes de tilapia del comercio brasileño. En los ensayos de combinación con antibióticos se observó interacción aditiva, no una demostración clínica de sinergia terapéutica. El modelo de laboratorio y las biopelículas estudiadas no justifican tratar infecciones, sustituir un medicamento ni incorporar aceite esencial a un tratamiento prescrito.",
         "sources": [
           "ocimumGratissimum2019"
         ]
@@ -281,7 +285,7 @@
         },
         {
           "title": "El óxido de piperitenona como ejemplo",
-          "body": "Una investigación de 1996 comparó fracciones volátiles de M. longifolia de Lituania obtenidas con dos procedimientos. En ellas se comunicaron porcentajes de óxido de piperitenona del 44,2 % y 57,2 %, junto con otras moléculas. El método de obtención forma parte del contexto necesario para interpretar esas cifras.",
+          "body": "Venskutonis comparó en 1996 volátiles de M. longifolia de Lituania obtenidos mediante hidrodestilación y destilación-extracción simultánea con un equipo Likens-Nickerson. Comunicó 44,2 % y 57,2 % de óxido de piperitenona, junto con 15,14 % y 8,44 % de 1,8-cineol, respectivamente. De 70 constituyentes, ocho fueron identificados de forma tentativa. Las técnicas no producen necesariamente fracciones equivalentes; por ello no se interpreta esa pareja de cifras como intervalo obligatorio del aceite esencial.",
           "sources": [
             "longifoliaLithuania1996"
           ]
@@ -411,7 +415,7 @@
         },
         {
           "title": "Un aceite de plantas de Italia",
-          "body": "Un estudio de 2017 analizó partes aéreas floridas de plantas cultivadas en Italia central. El timol alcanzó un 59,3 % en la muestra y se identificaron p-cimeno y terpinoleno al 10,3 % y 9,2 %. Hay que interpretar los datos como caracterización del aceite experimental, no del producto vendido por cualquier proveedor.",
+          "body": "La tabla 1 del estudio de 2017 describe aceite de partes aéreas floridas de plantas cultivadas en Imola, Italia. Los 19 compuestos identificados representaron el 99,8 % de los volátiles; el timol alcanzó el 59,3 %, el p-cimeno el 10,3 % y el terpinoleno el 9,2 %. La fracción de monoterpenos oxigenados fue del 60,4 %. Los autores también mencionan perfiles publicados con predominio de cineol: este ejemplo no representa a toda la especie.",
           "sources": [
             "monardaDidyma2017"
           ]
@@ -454,7 +458,7 @@
         },
         {
           "title": "La muestra marroquí de 2022",
-          "body": "En el trabajo de 2022 se detectaron dieciséis constituyentes del destilado estudiado. El linalool representó el 45,06 %, el alcanfor el 15,62 % y el borneol el 8,28 %. El ejemplo aporta una referencia de un material concreto, y no convierte esas proporciones en una composición universal de lavanda dentada.",
+          "body": "El artículo marroquí de 2022 describe la hidrodestilación de partes aéreas secas y la caracterización mediante GC-FID y GC-MS. Detectó dieciséis constituyentes; el linalool alcanzó 45,06 %, el alcanfor 15,62 % y el borneol 8,28 %. El uso de material seco y la técnica analítica delimitan la comparación con otros estudios. No se debe trasladar ese perfil a lavanda verdadera, a una extracción diferente ni a todos los lotes de L. dentata.",
           "sources": [
             "lavandaDentata2022"
           ]
@@ -511,9 +515,10 @@
       ],
       "evidence": {
         "title": "Resultados preclínicos sobre dolor",
-        "body": "La publicación de 2024 exploró respuestas en modelos animales de nocicepción e inflamación. Estos modelos permiten formular preguntas de investigación pero no prueban una indicación analgésica en personas. Tampoco se pueden extrapolar las dosis experimentales ni deducir que incorporar el destilado a un masaje produzca una respuesta equivalente.",
+        "body": "Los ensayos animales publicados en 2024 hallaron escasa acción analgésica periférica y central. Los modelos de dolor neurogénico e inflamatorio no mostraron actividad atribuible al aceite; tampoco se redujo la migración de leucocitos en el ensayo de peritonitis. Estos resultados negativos son tan relevantes como las observaciones positivas al valorar la evidencia. No hay demostración clínica de que un masaje, la inhalación o el consumo de P. heyneanus alivien el dolor en personas. Además, el resumen del artículo atribuye al pogostol una correlación con temperatura de r = 0,73, mientras que la tabla 2 y los resultados indican r = −0,73. La discrepancia de signo debe permanecer visible.",
         "sources": [
-          "heyneanusStudy"
+          "heyneanusStudy",
+          "heyneanusPublisher2024"
         ]
       },
       "caution": {

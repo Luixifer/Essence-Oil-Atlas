@@ -1,0 +1,84 @@
+{
+  "edition": "0.1.114",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Anexo de precisión de la revisión 0.1.113: seis bloques adicionales de fichas ya auditadas. No se contabilizan como nuevos perfiles revisados.",
+  "profileIds": [
+    "hisopo-anisado",
+    "albahaca-africana",
+    "menta-silvestre",
+    "monarda-roja",
+    "lavanda-dentada",
+    "pachuli-heyneanus"
+  ],
+  "modifiedBlocks": 6,
+  "newReferences": [
+    "heyneanusPublisher2024"
+  ],
+  "sourceCorrections": [],
+  "wordCountBefore": 51766,
+  "wordCountAfter": 51945,
+  "changes": [
+    {
+      "id": "hisopo-anisado",
+      "part": "section-1",
+      "reason": "Contrastar el perfil ordinario con el cultivar y registrar discrepancia de la publicación.",
+      "oldWords": 48,
+      "newWords": 76,
+      "referenceKeys": [
+        "agastache2024"
+      ]
+    },
+    {
+      "id": "albahaca-africana",
+      "part": "evidence",
+      "reason": "Separar aislados clínicos de alimentarios y precisar interacción aditiva, no sinergia clínica.",
+      "oldWords": 49,
+      "newWords": 73,
+      "referenceKeys": [
+        "ocimumGratissimum2019"
+      ]
+    },
+    {
+      "id": "menta-silvestre",
+      "part": "section-1",
+      "reason": "Distinguir hidrodestilación de destilación-extracción simultánea y reflejar identificación tentativa.",
+      "oldWords": 48,
+      "newWords": 71,
+      "referenceKeys": [
+        "longifoliaLithuania1996"
+      ]
+    },
+    {
+      "id": "monarda-roja",
+      "part": "section-1",
+      "reason": "Ampliar la composición con cobertura, clase química y trazabilidad.",
+      "oldWords": 52,
+      "newWords": 74,
+      "referenceKeys": [
+        "monardaDidyma2017"
+      ]
+    },
+    {
+      "id": "lavanda-dentada",
+      "part": "section-1",
+      "reason": "Añadir materia prima, técnicas y diferenciar números de una muestra única.",
+      "oldWords": 50,
+      "newWords": 72,
+      "referenceKeys": [
+        "lavandaDentata2022"
+      ]
+    },
+    {
+      "id": "pachuli-heyneanus",
+      "part": "evidence",
+      "reason": "Registrar resultados negativos y escasa respuesta analgésica sin extrapolación humana.",
+      "oldWords": 48,
+      "newWords": 108,
+      "referenceKeys": [
+        "heyneanusStudy",
+        "heyneanusPublisher2024"
+      ]
+    }
+  ]
+}

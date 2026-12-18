@@ -205,3 +205,9 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Advertencia explícita sobre el ftalato de dietilo que figura en la tabla del estudio de tres mentas de 2026, sin presumir su origen; discrepancia decimal del mastranzo en Foods 2023; distinción entre predicciones de toxicidad y pruebas experimentales.
 - 156 fichas revisadas documentalmente de 180: 126 esenciales y 30 portadores; 351 bloques auditados acumulados, 900 bloques originales y 51.766 palabras originales. Catálogo inalterado.
 - Auditoría reproducible: `editorial/review-213.json`. Pendiente de revisión profesional independiente.
+
+### 0.1.114 · Anexo de precisión editorial
+
+- Seis bloques adicionales de fichas ya auditadas, sin contabilizar nuevos perfiles. Se precisan discrepancias del artículo de Agastache y el signo de la correlación en Pogostemon, cuyos resultados negativos animales se hacen explícitos.
+- Se distinguen aislados clínicos y alimentarios, interacción aditiva y diferentes técnicas de extracción, identificación cromatográfica y materia prima.
+- 156/180 fichas revisadas, 357 bloques auditados acumulados, 900 bloques originales y 51.945 palabras originales. Auditoría: `editorial/review-214-supplement.json`. Pendiente de revisión profesional independiente.
