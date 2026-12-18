@@ -15,6 +15,26 @@
     "balsamAgris1996": [
       "FAO AGRIS · registro bibliográfico del estudio de aceite de corteza de Abies balsamea (1996)",
       "https://agris.fao.org/search/en/providers/122535/records/65dfa4f44c5aef494fe3edd5"
+    ],
+    "ravintsaraAgris2000": [
+      "FAO AGRIS · Chalchat y Valade (2000), registro del estudio de aceites foliares de Cinnamomum de Madagascar",
+      "https://agris.fao.org/search/es/records/65de3b0f0f3e94b9e5cc2cbc"
+    ],
+    "texasTumenUSDA2013": [
+      "USDA ARS · Tumen et al. (2013), comparación preclínica de extractos de duramen obtenidos con CO₂ supercrítico",
+      "https://www.ars.usda.gov/research/publications/publication/?seqNo115=282311"
+    ],
+    "cedarChinaAdams2008": [
+      "Adams y Li (2008), Journal of Essential Oil Research 20, 235–242 · identidad de aceites comerciales de cedro chino",
+      "https://www.tandfonline.com/doi/abs/10.1080/10412905.2008.9700001"
+    ],
+    "hinokiRahaPubmed": [
+      "PubMed · Raha et al. (2019), estudio de fibroblastos y ratas",
+      "https://pubmed.ncbi.nlm.nih.gov/30387810/"
+    ],
+    "backhousiaPublisher2022": [
+      "Molecules (2022), artículo original de Lim y colaboradores, tablas analíticas y ensayos in vitro",
+      "https://www.mdpi.com/1420-3049/27/15/4895"
     ]
   },
   "profiles": {
@@ -22,22 +42,22 @@
       "sections": [
         {
           "title": "Dos nombres que no son equivalentes",
-          "body": "Ravintsara designa aquí el aceite de hojas de Cinnamomum camphora del quimiotipo rico en cineol, asociado a Madagascar. El parecido fonético con ravensara ha favorecido confusiones comerciales. La segunda denominación corresponde a otra especie botánica. Un nombre común en la etiqueta, sin identificación científica, no permite establecer qué materia prima contiene el envase.",
+          "body": "Health Canada identifica el ravintsara de Madagascar como aceite de hojas de Cinnamomum camphora del quimiotipo cineol. En su ficha distingue expresamente Cryptocarya agathophylla, comercializada también como ravensara aromática. La semejanza de los nombres no indica que sean aceites de la misma planta. La documentación del proveedor debe identificar tanto el nombre científico como la parte destilada y el perfil químico, especialmente si una etiqueta utiliza ambas denominaciones.",
           "sources": [
             "ravintsaraHealthCanada"
           ]
         },
         {
           "title": "El quimiotipo importa más que el apellido",
-          "body": "El alcanforero puede producir destilados con composiciones diferentes. En esta ficha, el marcador que orienta la identificación es el 1,8-cineol, no el alcanfor. La designación del quimiotipo debe estar respaldada por un análisis real. Un aroma fresco o penetrante por sí solo no demuestra que se trate del perfil declarado.",
+          "body": "Chalchat y Valade compararon en 2000 aceites foliares de cuatro especies de Cinnamomum de Madagascar. El registro bibliográfico de AGRIS comunica entre 58 y 63 % de 1,8-cineol para C. camphora; en C. fragrans comunicó 28 %. Estos datos muestran la importancia de identificar la especie además del quimiotipo. El intervalo de C. camphora no es un requisito universal ni demuestra ausencia de otros componentes en un lote comercial.",
           "sources": [
-            "ravintsaraHealthCanada",
-            "ravintsara2000"
+            "ravintsara2000",
+            "ravintsaraAgris2000"
           ]
         },
         {
           "title": "Qué pedir al proveedor",
-          "body": "La base de ingredientes de Health Canada especifica hojas del quimiotipo cineol y solicita documentación analítica sobre la ausencia de safrol y metileugenol para su ingrediente definido. Es una referencia útil para comprender por qué conviene revisar más que el compuesto principal, sin convertir un requisito canadiense en una autorización universal.",
+          "body": "La entrada canadiense, modificada en marzo de 2019, recoge la vía tópica y exige un certificado analítico que acredite la ausencia de safrol y metileugenol en el ingrediente, además de incorporar esa información en las especificaciones del producto acabado. La condición se refiere a aquella definición concreta; no permite deducir que cualquier ravintsara sea apto para la piel o para otras vías. Comprueba los resultados y el alcance del certificado del lote.",
           "sources": [
             "ravintsaraHealthCanada"
           ]
@@ -71,7 +91,7 @@
         },
         {
           "title": "Componentes de una madera aromática",
-          "body": "Cedrol, cedrenos y tujopseno figuran en las descripciones del aceite de esta madera. Son nombres que reaparecen en el cedro de Virginia y el de China. Precisamente por ese parecido, observar uno de ellos en un análisis aislado no basta para atribuir origen botánico ni asegurar equivalencia entre los tres destilados.",
+          "body": "La tabla 10 de la revisión de 2026 incluye cuatro muestras comerciales de la colección APRC con tujopseno cis entre 36,2 y 39,8 % y cedrol entre 23,1 y 30,3 %. Es un intervalo calculado exclusivamente sobre esas cuatro muestras, no sobre todo el cuadro. La columna del estudio de Tumen corresponde a extracción con CO₂ supercrítico; incorporarla al intervalo del aceite destilado ocultaría una diferencia esencial de proceso.",
           "sources": [
             "cedarReview"
           ]
@@ -86,9 +106,10 @@
       ],
       "evidence": {
         "title": "Resultados negativos también cuentan",
-        "body": "La revisión de aceites de madera publicada en 2026 recoge ensayos de actividad antibacteriana y cicatrización del destilado de J. ashei en los que no se observó actividad en las condiciones estudiadas. No es adecuado importar promesas de otros cedros ni transformar el interés perfumístico de la especie en una recomendación sanitaria.",
+        "body": "El estudio de Tumen de 2013 comparó preparados de duramen de J. ashei, J. virginiana y J. occidentalis obtenidos por extracción con CO₂ supercrítico. El resultado más favorable en los modelos animales correspondió a J. occidentalis, no al cedro de Texas. La revisión de 2026 también recoge resultados antibacterianos negativos para el aceite de Texas. No son pruebas de eficacia clínica ni debe tratarse el extracto supercrítico como si fuera el destilado de la ficha.",
         "sources": [
-          "cedarReview"
+          "cedarReview",
+          "texasTumenUSDA2013"
         ]
       },
       "caution": {
@@ -104,21 +125,22 @@
       "sections": [
         {
           "title": "Ciprés de origen distinto",
-          "body": "La denominación cedro de China se aplica en esta ficha a Cupressus funebris. Es un miembro de Cupressaceae, no un cedro verdadero de Pinaceae. Debe figurar la madera como órgano de origen; las hojas de un ciprés y los destilados de madera se estudian como materiales diferentes aunque compartan el árbol.",
+          "body": "El atlas utiliza Cupressus funebris como identidad botánica de referencia para el aceite de madera denominado cedro de China. Sin embargo, Adams y Li encontraron en 2008 señales compatibles con el empleo de otras cupresáceas, incluida Platycladus orientalis, en algunos aceites comerciales. No basta, por tanto, con leer Chinese cedarwood en el envase. Una declaración de especie, órgano, método y origen respaldada por documentación es especialmente importante en esta entrada.",
           "sources": [
-            "cedarReview"
+            "cedarReview",
+            "cedarChinaAdams2008"
           ]
         },
         {
           "title": "Una huella, no un compuesto único",
-          "body": "Los aceites de madera descritos para esta especie contienen sesquiterpenos como cedrol, cedrenos y tujopseno. El conjunto de señales analíticas y sus proporciones ofrece más información que un nombre químico aislado. Conviene conservar informes de lotes sucesivos para detectar cuándo un producto cambia de composición, sin juzgarlo solo por intensidad aromática.",
+          "body": "En el trabajo de 2008, los aceites comercializados bajo la denominación de cedro chino presentaron α-cedreno entre 3,6 y 44,2 %, tujopseno cis entre 1,9 y 37,4 % y cedrol entre 1,7 y 23,4 %. Estos intervalos son de productos comerciales cuya identidad botánica se discutía. No constituyen intervalos de referencia para árboles autenticados de C. funebris ni certifican por sí mismos pureza o adulteración de otro lote.",
           "sources": [
-            "cedarReview"
+            "cedarChinaAdams2008"
           ]
         },
         {
           "title": "Distinguir extracción y destilación",
-          "body": "La revisión comparativa de 2026 reúne datos de aceites comerciales y otros preparados de madera, como extractos obtenidos con pentano. Antes de comparar una cifra concreta con una ficha de destilación, revisa el método utilizado. Un extracto con disolvente y un aceite esencial no tienen por qué reunir los mismos componentes en iguales proporciones.",
+          "body": "En la tabla 9 de la revisión de 2026, cuatro extractos de madera preparados con pentano muestran cedrol entre 43,9 y 72,8 %. Las columnas de aceites esenciales comerciales del mismo cuadro presentan otros valores. No son resultados directamente intercambiables: el disolvente, la identidad de la madera y el procedimiento cambian lo que se recupera. No utilices ese intervalo de extractos para identificar un destilado comercial.",
           "sources": [
             "cedarReview"
           ]
@@ -151,14 +173,14 @@
         },
         {
           "title": "Una muestra singular rica en cedrol",
-          "body": "El trabajo de 1997 describe un aceite extraído por arrastre de vapor cuyo contenido de cedrol alcanzó el 79,10 % en una de las condiciones estudiadas. También identificó otros volátiles, entre ellos α-cedreno y alcanfor. Este dato pertenece al experimento citado; no constituye un valor que deba cumplir cualquier aceite de la especie.",
+          "body": "El resumen de Akeng’a y Chhabra de 1997 describe madera de los montes Aberdares analizada mediante cromatografía de gases y espectrometría de masas. En la condición que los autores consideraron óptima, el rendimiento de aceite fue de 0,48 % y el cedrol representó el 79,10 % del destilado. Son mediciones de naturaleza diferente: una se refiere a la madera procesada y la otra a la abundancia relativa en el aceite obtenido.",
           "sources": [
             "proceraAkenga1997"
           ]
         },
         {
           "title": "El tiempo de extracción cambia la lectura",
-          "body": "Los investigadores variaron la duración de la destilación y examinaron el aceite resultante. Esto muestra por qué la preparación de una muestra debe acompañar sus datos analíticos. Dos productores pueden obtener resultados diferentes a partir de madera identificada de la misma manera; interesa conocer su proceso, lote y cadena de procedencia.",
+          "body": "El estudio comparó distintas duraciones de extracción por vapor y situó su condición óptima en ocho horas. Ese resultado está ligado a la madera y al equipo utilizados en aquella investigación, no es una receta doméstica ni una condición industrial obligatoria. Los investigadores también identificaron α-cedreno, alcanfor, eugenol y α-terpineol, entre otros compuestos, sin que el resumen cuantifique cada uno de ellos.",
           "sources": [
             "proceraAkenga1997"
           ]
@@ -191,14 +213,14 @@
         },
         {
           "title": "Composición condicionada por el proceso",
-          "body": "En un estudio tunecino de 2025 se compararon condiciones de extracción utilizando hojas enteras y trituradas, frescas y secas. Los investigadores evaluaron, entre otros compuestos, α-pineno, cineol, limoneno y acetato de mirtenilo. La preparación de la materia vegetal puede alterar el perfil observado; no basta con conocer el país de origen.",
+          "body": "Zayani y colaboradores estudiaron 24 condiciones de hidrodestilación de hojas tunecinas en 2025. En la tabla 6 se cuantificaron cuatro volátiles principales; la mayor concentración de α-pineno (54,79 %) corresponde a H22, mientras que la de 1,8-cineol (37,23 %) pertenece a H14. El máximo de acetato de mirtenilo (23,43 %) se observó en H6. No deben sumarse máximos obtenidos en tratamientos distintos para describir un aceite inexistente.",
           "sources": [
             "myrtleStudy"
           ]
         },
         {
           "title": "Cómo leer una ficha del proveedor",
-          "body": "Un análisis que indique α-pineno y 1,8-cineol permite empezar a comparar el producto con referencias publicadas. Conviene revisar asimismo otros compuestos y no exigir que el más abundante sea siempre el mismo. La fecha, la parte destilada y el sistema de extracción aportan contexto al comparar dos aceites foliares de mirto.",
+          "body": "Como ejemplo de comparación, la muestra H1 de la tabla 6 contenía 30,66 % de α-pineno, 12,06 % de limoneno, 27,84 % de 1,8-cineol y 14,11 % de acetato de mirtenilo. Se obtuvo de hojas enteras frescas y tuvo un rendimiento de 0,42 %. Estos cuatro porcentajes pertenecen a la misma muestra; no agotan su composición ni definen un estándar comercial para el mirto.",
           "sources": [
             "myrtleStudy"
           ]
@@ -206,7 +228,7 @@
       ],
       "evidence": {
         "title": "Antioxidante en un ensayo no es un tratamiento",
-        "body": "El estudio tunecino empleó ensayos químicos de capacidad antioxidante y un diseño experimental para estudiar la extracción. Esos resultados ayudan a seleccionar materiales para nuevas investigaciones, pero no demuestran efectos sobre el envejecimiento, las infecciones o las vías respiratorias humanas. No deben convertirse en instrucciones de consumo ni en indicaciones terapéuticas.",
+        "body": "Los ensayos DPPH y ABTS del artículo de 2025 compararon la respuesta química de los aceites en sistemas distintos. En DPPH, la mayor respuesta se registró para H24 (7,477 mg equivalentes de Trolox por gramo de aceite); para ABTS, la mayor correspondió a H15 (14,053 mg equivalentes de Trolox por gramo). No se pueden trasladar directamente estos resultados al organismo ni emplearlos como prueba de efectos terapéuticos o antienvejecimiento.",
         "sources": [
           "myrtleStudy"
         ]
@@ -232,14 +254,14 @@
         },
         {
           "title": "Volátiles del material foliar",
-          "body": "En el análisis comparativo publicado en Plants en 2022 figuraron entre los compuestos representativos del oxicedro α-pineno, limoneno y β-pineno, además de otros volátiles. El mismo estudio evaluó también el enebro marino, cuyo perfil mostró diferencias. El aroma resinoso compartido no es una identificación botánica ni una garantía de composición.",
+          "body": "La tabla 1 del artículo de 2022 comunica para J. oxycedrus un 36,9 % de α-pineno, 6,3 % de limoneno y 5,5 % de β-pineno; también indica 6,5 % de (Z,E)-farnesol. El texto de resultados intercambia las cifras de limoneno y farnesol. Además, la tabla registra 0,7 % de sabineno, pese a que la explicación lo considera ausente en este aceite. Estas discrepancias impiden usar una cifra aislada como criterio taxonómico. Se priorizan los datos de tabla, sin ocultar la discordancia.",
           "sources": [
             "juniperLeaves"
           ]
         },
         {
           "title": "Comparar hojas con hojas",
-          "body": "El estudio incluye aceites volátiles y extractos obtenidos mediante otros procedimientos. Los resultados de compuestos fenólicos de un extracto no deben trasladarse sin más al aceite leído en el atlas. Para comparar con un lote comercial, comprueba que la muestra, la especie y el procedimiento coincidan con los descritos en el trabajo.",
+          "body": "Las hojas frescas de J. oxycedrus del estudio comparativo dieron un rendimiento de aceite esencial del 0,3 %. La maceración de hojas produjo extractos de metanol (10,8 %) y acetato de etilo (4,2 %). No son porcentajes de composición de un mismo producto, sino rendimientos de preparaciones distintas. Un resultado analítico de polifenoles de los extractos no identifica las moléculas contenidas en el destilado foliar.",
           "sources": [
             "juniperLeaves"
           ]
@@ -247,7 +269,7 @@
       ],
       "evidence": {
         "title": "Investigación celular de alcance limitado",
-        "body": "La investigación de 2022 incluyó pruebas antioxidantes y ensayos sobre líneas celulares. Son modelos experimentales y no permiten afirmar que el aceite prevenga o trate enfermedades en seres humanos. Es especialmente importante distinguir los resultados de aceites y extractos, pues diferentes preparaciones del mismo arbusto pueden responder de otras maneras.",
+        "body": "En los ensayos celulares de 2022, las cifras destacadas para la línea COR-L23 fueron concentraciones inhibitorias medias de 26,05 y 39,12 µg/mL para los extractos con metanol y acetato de etilo, respectivamente. No corresponden al aceite esencial, aunque el estudio evaluara también otros preparados. Los resultados de viabilidad celular no demuestran eficacia frente al cáncer pulmonar ni sustentan ninguna indicación terapéutica.",
         "sources": [
           "juniperLeaves"
         ]
@@ -272,14 +294,14 @@
         },
         {
           "title": "La comparación mediterránea",
-          "body": "En una investigación de 2022 destacaron α-pineno, sabineno, óxido de manoylo y germacreno D en el aceite de hojas analizado de J. macrocarpa. El conjunto de componentes difería del de J. oxycedrus. El atlas muestra compuestos documentados, no un rango obligatorio para las poblaciones costeras ni un certificado de origen.",
+          "body": "La tabla 1 del estudio de Calabria de 2022 indica 25,3 % de α-pineno, 8,2 % de sabineno y 4,5 % de germacreno D. Para p-cimeno, esa tabla comunica 3,2 %, mientras que el resumen comparativo de la tabla 5 muestra 13,2 % para el propio material italiano. Se conserva la discordancia sin convertir ambas cifras en un rango de población. El estudio identificó provisionalmente 47 constituyentes que sumaban el 90,2 %.",
           "sources": [
             "juniperLeaves"
           ]
         },
         {
           "title": "Una materia prima con procedencia",
-          "body": "El nombre marino hace referencia al entorno de la planta, no a la presencia de sal ni a un método de extracción con agua de mar. Solicita origen, nombre científico, parte vegetal y trazabilidad. Es preferible recurrir a material de procedencia legal documentada que promover la recolección de arbustos en espacios dunares sensibles.",
+          "body": "El análisis multivariante del mismo artículo encontró un solapamiento considerable entre aceites atribuidos a J. macrocarpa y J. oxycedrus, pese a que la muestra calabresa de enebro marino tenía una combinación característica de sabineno y óxido de manoylo. La separación de una muestra en un conjunto estadístico no garantiza la identificación de toda la especie mediante un cromatograma. La procedencia y la determinación botánica siguen siendo necesarias.",
           "sources": [
             "juniperLeaves"
           ]
@@ -287,7 +309,7 @@
       ],
       "evidence": {
         "title": "Límites de una comparación experimental",
-        "body": "La publicación que compara ambos enebros incluye estudios fitoquímicos, pruebas antioxidantes y ensayos celulares de aceites y extractos. Esos resultados pertenecen a los preparados examinados y no equivalen a evidencia de beneficio clínico. Tampoco permiten determinar que uno de los dos destilados sea más seguro para todos los usuarios que el otro.",
+        "body": "En la investigación de 2022, el extracto metanólico de J. macrocarpa presentó concentraciones inhibitorias medias de 39,1 y 29,3 µg/mL en las pruebas ABTS y DPPH, respectivamente. Los autores comunicaron para el destilado un resultado de reducción férrica FRAP en otra prueba. Las tres mediciones no describen un mismo preparado ni tienen equivalencia clínica. Una comparación entre aceites debe mantener constante el procedimiento experimental.",
         "sources": [
           "juniperLeaves"
         ]
@@ -313,16 +335,18 @@
         },
         {
           "title": "Cuatro señales de una muestra de corteza",
-          "body": "El trabajo de Ross y colaboradores recoge una composición caracterizada por β-pineno, α-pineno, β-felandreno y limoneno. La ficha representa estos componentes con los valores publicados para la muestra investigada. Cada cifra debe leerse junto al procedimiento descrito y nunca como porcentaje inherente a cualquier preparado comercial identificado como abeto balsámico.",
+          "body": "Ross y colaboradores comunicaron en 1996 cuatro constituyentes principales del destilado de corteza: β-pineno 27,3 %, α-pineno 25,8 %, β-felandreno 23,1 % y limoneno 9,2 %. Identificaron además otros 21 componentes minoritarios. Los cuatro porcentajes principales suman 85,4 %; el resto no puede asignarse a una sola molécula a partir del resumen. No se atribuyen estas proporciones a las acículas o a la oleorresina.",
           "sources": [
-            "balsamRoss1996"
+            "balsamRoss1996",
+            "balsamAgris1996"
           ]
         },
         {
           "title": "Rendimiento frente a composición",
-          "body": "El estudio informó del rendimiento obtenido respecto a corteza fresca, además de la distribución química del destilado. Son mediciones diferentes: la primera relaciona lo recuperado con el material procesado, mientras que la segunda caracteriza el aceite. Un compuesto abundante dentro de este no significa que se encuentre en idéntica proporción en toda la corteza.",
+          "body": "El registro de AGRIS especifica que el estudio empleó hidrodestilación durante tres horas y obtuvo entre 0,43 y 0,45 % de aceite en peso respecto a corteza fresca. El intervalo describe la cantidad de aceite recuperado del material vegetal, mientras los porcentajes de los volátiles se refieren a su composición. No son dos series independientes: AGRIS recoge el resumen bibliográfico del mismo artículo de Ross.",
           "sources": [
-            "balsamAgris1996"
+            "balsamAgris1996",
+            "balsamRoss1996"
           ]
         }
       ],
@@ -355,7 +379,7 @@
         },
         {
           "title": "Tres familias de compuestos",
-          "body": "El aceite analizado por Raha y colaboradores aportó sabineno, acetato de α-terpinilo y elemol entre sus constituyentes destacados. Se trata, respectivamente, de un monoterpeno, un derivado oxigenado y un alcohol sesquiterpénico. La coexistencia de estas familias ayuda a comprender por qué un perfil contiene información más rica que una sola molécula marcadora.",
+          "body": "Las tablas I y II del trabajo de Raha, publicado en línea en 2018, indican áreas cromatográficas del 18,89 % para acetato de α-terpinilo, 17,45 % para elemol y 10,42 % para sabineno. Los tres compuestos representan familias químicas diferentes y suman el 46,76 % de la señal consignada. La selección no equivale a una fórmula completa, a porcentajes certificados en masa ni a la composición de madera de hinoki.",
           "sources": [
             "hinokiRaha2018"
           ]
@@ -370,9 +394,10 @@
       ],
       "evidence": {
         "title": "Investigación sobre células",
-        "body": "El trabajo estudió químicamente el destilado y evaluó respuestas en modelos celulares experimentales. El diseño no demuestra que inspirar el aroma de hinoki ni aplicarlo sobre la piel cause un efecto beneficioso en pacientes. La monografía diferencia los datos analíticos reproducidos en el gráfico de las hipótesis biológicas que necesitan otras investigaciones.",
+        "body": "El trabajo de Raha investigó fibroblastos pulmonares humanos WI38 estimulados con lipopolisacárido y realizó también observaciones histológicas de pulmones de ratas Sprague-Dawley expuestas al destilado. Los autores relacionaron cambios celulares con la vía NF-κB. Son dos tipos de investigación preclínica de un único artículo, no ensayos en pacientes. El estudio no establece una pauta respiratoria segura o eficaz para personas.",
         "sources": [
-          "hinokiRaha2018"
+          "hinokiRaha2018",
+          "hinokiRahaPubmed"
         ]
       },
       "caution": {
@@ -395,9 +420,10 @@
         },
         {
           "title": "Dos isómeros que forman el citral",
-          "body": "Geranial y neral son los principales componentes del aceite foliar estudiado por Lim y colaboradores en 2022. Ambos aldehídos, considerados conjuntamente como citral, explican el perfil químico característico de aquella muestra. El linalool figuró en proporción mucho menor. La composición publicada se refiere a hojas de una plantación de Malasia.",
+          "body": "El destilado de hojas estudiado por Lim en 2022 presentó 52,13 % de geranial y 37,65 % de neral, cuya suma alcanza el 89,78 % de citral. Se identificaron 21 componentes que representaban el 98,50 % de la muestra. Estas cifras corresponden a un análisis de hojas de Malasia; no establecen una concentración universal de citral en todo aceite esencial de mirto limón.",
           "sources": [
-            "backhousiaLim2022"
+            "backhousiaLim2022",
+            "backhousiaPublisher2022"
           ]
         },
         {
@@ -411,9 +437,9 @@
       ],
       "evidence": {
         "title": "El laboratorio no es la piel humana",
-        "body": "El estudio de 2022 examinó actividad antioxidante, antibacteriana y frente a biopelículas bajo condiciones experimentales. Disponer de esos resultados no significa que el aceite pueda desinfectar tejidos humanos o sustituir un producto autorizado. Para trasladar los hallazgos a un uso concreto harían falta datos independientes de eficacia y seguridad.",
+        "body": "La prueba DPPH de 2022 obtuvo una concentración inhibitoria media de 42,57 µg/mL para el aceite frente a 7,23 µg/mL para el ácido ascórbico empleado como referencia. El estudio evaluó también cuatro cepas bacterianas y biopelículas en placas de laboratorio. Un halo de inhibición o un cambio en la biopelícula de una placa no significa eficacia contra una infección humana ni equivalencia terapéutica con un antibiótico.",
         "sources": [
-          "backhousiaLim2022"
+          "backhousiaPublisher2022"
         ]
       },
       "caution": {
@@ -436,14 +462,14 @@
         },
         {
           "title": "Una especie con diversidad química",
-          "body": "Douglas y colaboradores compararon aceites de numerosas plantas de Nueva Zelanda y localizaron perfiles particularmente ricos en tricetonas en la región de East Cape. También describieron composiciones de otros tipos en distintas zonas. Es incorrecto asumir que todo aceite vendido como mānuka posee el mismo contenido de compuestos marcadores; el lote decide.",
+          "body": "Douglas y colaboradores analizaron aceites de 261 plantas procedentes de 87 lugares de Nueva Zelanda en 2004. En East Cape, otro conjunto de 36 plantas presentó más del 20 % de tricetonas totales y poca variación estacional; los investigadores describieron asimismo perfiles ricos en otros compuestos en distintas regiones. El ámbito geográfico y la recogida de muestras importan: no se deduce el porcentaje de tricetonas de un producto a partir del nombre mānuka.",
           "sources": [
             "manukaDouglas2004"
           ]
         },
         {
           "title": "Una guía de ingrediente concreta",
-          "body": "La guía de TGA recoge leptospermona, isoleptospermona y flavesona dentro de los criterios de identificación de un ingrediente específico. Las especificaciones de aceptación de esa guía no son estadísticas de todos los aceites foliares de la especie. El atlas conserva estas moléculas como referencia cualitativa y distingue los posibles quimiotipos.",
+          "body": "La guía australiana TGA de 2022 exige, para el ingrediente que define, un contenido total de tricetonas de al menos 25 % en masa, sumando flavesona, isoleptospermona y leptospermona. No es el umbral del estudio territorial de 2004 ni una concentración segura de uso. La guía incluye otros ensayos de identificación y calidad; no se puede certificar conformidad con ella únicamente por el porcentaje de una de esas tres moléculas.",
           "sources": [
             "manukaTga2022",
             "manukaDouglas2004"
@@ -477,14 +503,14 @@
         },
         {
           "title": "Una investigación en cuatro entornos",
-          "body": "Arya y colaboradores analizaron aceites de rizomas recolectados en cuatro hábitats de Uttarakhand, India. Entre los componentes identificados figuran cineol, coronarina E y α-terpineol, con variación entre muestras. El interés del trabajo es observar la diversidad química en función de la procedencia, no definir una composición única del jengibre blanco.",
+          "body": "La tabla 2 de Arya de 2023 comunica para el 1,8-cineol valores de 18,27 %, 12,21 %, 16,20 % y 18,24 % en las muestras de Pantnagar, Bageshwar, Nainital y Pithoragarh, respectivamente. Las plantas procedían de cuatro hábitats de Uttarakhand con altitudes diferentes. El estudio no demuestra que la altitud por sí sola sea responsable de la variación, pues también podían diferir otros factores ambientales y biológicos.",
           "sources": [
             "hedychiumArya2023"
           ]
         },
         {
           "title": "La muestra que acompaña el gráfico",
-          "body": "Los valores centrales mostrados en el atlas pertenecen al material de Pantnagar identificado en la tabla del estudio. No deben combinarse valores máximos de localidades diferentes para inventar un perfil ideal de la especie. Cuando un proveedor ofrezca un aceite de Hedychium, comprueba el órgano, el origen y su cromatograma real.",
+          "body": "El material HCPNO de Pantnagar presentó en la tabla 2 coronarina E al 14,00 %, α-terpineol al 10,13 % y acetato de α-terpinilo al 9,15 %. En Pithoragarh, el α-pineno figura al 8,77 % en dicha tabla, pero el texto le asigna 5,66 %, cifra tabulada para Bageshwar. No se promedia esa discrepancia; los valores de la ficha deben conservar su localidad y referencia concreta.",
           "sources": [
             "hedychiumArya2023"
           ]
