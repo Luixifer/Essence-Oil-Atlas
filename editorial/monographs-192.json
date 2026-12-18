@@ -49,7 +49,7 @@
       "https://grasasyaceites.revistas.csic.es/index.php/grasasyaceites/article/download/1477/1517?inline=1"
     ],
     "sachaRoasting2014": [
-      "Food Chemistry (2014) · composición y estabilidad del aceite de semillas tostadas de sacha inchi",
+      "Journal of Agricultural and Food Chemistry (2014) · tostado, composición y estabilidad del aceite de sacha inchi",
       "https://pubmed.ncbi.nlm.nih.gov/24823227/"
     ],
     "nigellaVariability24": [
@@ -63,6 +63,18 @@
     "nigellaSafetyReview": [
       "Revisión · seguridad de Nigella sativa y distinción de componentes de la semilla",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373399/"
+    ],
+    "cedarAlopecia98": [
+      "Hay et al. (1998) · ensayo de una mezcla de aceites esenciales en alopecia areata",
+      "https://pubmed.ncbi.nlm.nih.gov/9828867/"
+    ],
+    "sandalCommercial21": [
+      "Molecules (2021) · comparación cromatográfica de seis aceites comercializados como sándalo",
+      "https://www.mdpi.com/1420-3049/26/8/2249"
+    ],
+    "waSandalwoodTransition26": [
+      "Gobierno de Australia Occidental (4 diciembre 2026) · transición del aprovechamiento comercial de sándalo silvestre",
+      "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/FPC-to-exit-wild-sandalwood-industry-to-support-Aboriginal-economic-opportunities-20261204"
     ]
   },
   "profiles": {
@@ -94,19 +106,20 @@
         }
       ],
       "evidence": {
-        "title": "Estudios de composición y actividad experimental",
-        "body": "El artículo de referencia caracteriza el aceite de madera y estudia actividades biológicas bajo condiciones de laboratorio. No demuestra una acción clínica contra infecciones, caída del cabello o molestias respiratorias en personas. Para interpretar cualquier resultado debe identificarse el órgano, la especie, la preparación y la exposición que emplearon los investigadores.",
+        "title": "Una mezcla estudiada no valida el cedro aislado",
+        "body": "El trabajo marroquí de 2023 caracterizó el destilado de madera y realizó pruebas antimicrobianas de laboratorio. Existe también un ensayo de 1998 en 86 personas con alopecia areata que comparó un preparado con varios aceites esenciales, incluido cedro, frente a los portadores empleados solos. Hubo diferencias a favor de la mezcla, pero no puede aislarse la contribución del cedro. Estos datos no establecen que el aceite de Cedrus atlantica por sí solo estimule el crecimiento del cabello.",
         "sources": [
-          "atlasWoodAilli2023"
+          "atlasWoodAilli2023",
+          "cedarAlopecia98"
         ]
       },
       "caution": {
-        "title": "Origen documentado y tolerancia",
-        "body": "Kew recoge el estado de conservación amenazado del cedro del Atlas: es una razón para exigir trazabilidad del aprovechamiento de su madera y no recolectar material silvestre. Un origen responsable tampoco valida automáticamente la seguridad de uso. Evita aplicar el destilado puro y consulta la documentación de la formulación final.",
+        "title": "Conservación: comprobar el origen de la madera",
+        "body": "Kew recoge para Cedrus atlantica la categoría En Peligro (EN) de la Lista Roja. Esta situación refuerza la importancia de conocer si la materia prima procede de un aprovechamiento autorizado, plantación o subproducto forestal trazable. Una certificación de origen y un informe analítico cumplen funciones diferentes: ninguno sustituye la evaluación de seguridad de una formulación. No recolectes material silvestre ni utilices el destilado directamente sobre la piel.",
         "sources": [
           "kewAtlasCedar",
-          "general",
-          "fragranceAllergy"
+          "cedarReview2026",
+          "general"
         ]
       }
     },
@@ -137,17 +150,18 @@
         }
       ],
       "evidence": {
-        "title": "Destilado frente a extracto de madera",
-        "body": "La investigación de 2009 compara materiales obtenidos mediante técnicas distintas a partir de madera. Esa separación es esencial para interpretar las sustancias detectadas. Un extracto con disolvente puede contener fracciones que no se recuperan por destilación; ninguna de las dos preparaciones queda clínicamente validada por el mero hecho de identificar su composición.",
+        "title": "El solvente recuperó una fracción diferente de la madera",
+        "body": "El artículo de 2009 identificó 34 compuestos en el destilado y 26 en el extracto obtenido mediante percolación. La fracción volátil del primero destacó por himachalenos; en el extracto tuvieron mayor protagonismo dos atlantonas. Esa diferencia experimental muestra por qué no es válido trasladar un análisis de extracto de madera a un aceite esencial. Se trata de caracterización química, no de una comparación clínica ni una demostración de eficacia terapéutica.",
         "sources": [
           "deodaraChaudhary2009"
         ]
       },
       "caution": {
-        "title": "La documentación del lote importa",
-        "body": "Exige una identificación precisa de la madera, el proceso de extracción y la procedencia comercial. El parecido de olor con el cedro del Atlas o Virginia no permite atribuirle el mismo perfil de tolerancia. No se debe ingerir el aceite esencial ni aplicarlo sin una evaluación específica del producto final.",
+        "title": "Aceite de madera frente a otros productos llamados cedro",
+        "body": "La identidad de Cedrus deodara importa al comprobar la composición: a diferencia de algunos enebros vendidos como cedro, los himachalenos suelen ser destacados en las verdaderas maderas de Cedrus. La presencia de un compuesto no certifica que un destilado sea puro ni describe su exposición segura. Revisa especie, madera, método y documentación del lote; no traslades precauciones de aceites de acículas u otras especies ni ingieras el producto.",
         "sources": [
           "cedarReview2026",
+          "deodaraChaudhary2009",
           "fragranceAllergy",
           "general"
         ]
@@ -180,19 +194,19 @@
         }
       ],
       "evidence": {
-        "title": "Qué estudia el artículo de 2007",
-        "body": "El trabajo fitoquímico de referencia estudia el aceite de madera y también extractos etanólicos de hojas y conos. Los ensayos de actividad realizados con productos concretos bajo condiciones controladas no demuestran eficacia clínica del aceite de madera. Su lectura exige distinguir órgano y método, especialmente antes de interpretar una actividad experimental.",
+        "title": "Investigación antiviral en condiciones in vitro",
+        "body": "En 2007 se analizaron por cromatografía el aceite esencial de madera y los extractos etanólicos de hojas y conos de Cedrus libani. El estudio investigó actividad frente al virus del herpes simple tipo 1 en condiciones de laboratorio. No estudió el tratamiento clínico de lesiones herpéticas en personas. Identificar qué órgano y preparación se ensayaron resulta imprescindible: los resultados de un extracto no avalan la aplicación del destilado sobre piel o mucosas.",
         "sources": [
           "libaniWood2007"
         ]
       },
       "caution": {
-        "title": "Un árbol cuya conservación debe respetarse",
-        "body": "La base botánica de Kew recoge la clasificación vulnerable de Cedrus libani. El valor cultural y aromático de su madera no justifica la recolección de poblaciones silvestres; conviene exigir procedencia documentada y autorizada. Mantén asimismo las precauciones de cualquier mezcla concentrada de fragancias, independientemente de su origen natural o cultivado.",
+        "title": "Vulnerabilidad de la especie y trazabilidad comercial",
+        "body": "La base de Kew recoge Cedrus libani como Vulnerable (VU). Se trata de una categoría de conservación de la especie, no de una prohibición comercial universal ni de una certificación de un lote. Para una compra responsable interesa comprobar identificación de la madera, procedencia autorizada y documentación del proveedor. El origen cultivado no demuestra tolerancia a la mezcla de volátiles: evita la aplicación concentrada y respeta las restricciones del fabricante.",
         "sources": [
           "kewLebanonCedar",
-          "general",
-          "fragranceAllergy"
+          "cedarReview2026",
+          "general"
         ]
       }
     },
@@ -206,8 +220,8 @@
           ]
         },
         {
-          "title": "Cedrenos, tujopseno y cedrol",
-          "body": "Una revisión de 2026 incluye los análisis de 56 aceites comerciales de madera de J. virginiana y otros trabajos sobre muestras individuales. Destacan alfa-cedreno, beta-cedreno, cis-tujopseno y cedrol, con variación en otros componentes como widdrol. El atlas conserva su identificación cualitativa y no convierte una media de muestras comerciales en especificación universal.",
+          "title": "Cincuenta y seis muestras comerciales frente a un nombre genérico",
+          "body": "La revisión de 2026 compara datos bibliográficos con el análisis de 56 aceites comerciales de madera de Juniperus virginiana. Los perfiles incluyen alfa y beta-cedreno, cis-tujopseno y cedrol, con variación en otros componentes. El contraste con los himachalenos y atlantonas habituales en Cedrus ayuda a diferenciar los materiales. La revisión describe muestras y no certifica una etiqueta comercial; un único constituyente tampoco basta para identificar el aceite.",
           "sources": [
             "cedarReview2026"
           ]
@@ -222,10 +236,11 @@
         }
       ],
       "evidence": {
-        "title": "Datos analíticos, no efectos terapéuticos",
-        "body": "La revisión citada reúne información de aceites de madera de numerosas especies denominadas cedro y permite comprender sus diferencias. No es una evaluación clínica de un tratamiento con aceite de Virginia. Las propiedades estudiadas para un cedro de Texas, del Atlas o incluso para un extracto de madera no se trasladan automáticamente.",
+        "title": "El nombre cedro no identifica el material de un ensayo",
+        "body": "La revisión de aceites de madera reúne árboles de varios géneros vendidos como cedro. Para valorar cualquier ensayo terapéutico es necesario verificar si realmente se usó Juniperus virginiana. Por ejemplo, el ensayo de alopecia areata de 1998 estudió una combinación de aceites esenciales en portadores, no el cedro de Virginia aislado. No permite atribuir individualmente un resultado al cedro ni justificar su utilización para la caída del cabello.",
         "sources": [
-          "cedarReview2026"
+          "cedarReview2026",
+          "cedarAlopecia98"
         ]
       },
       "caution": {
@@ -249,11 +264,11 @@
           ]
         },
         {
-          "title": "Los santaloles como rasgo químico",
-          "body": "La literatura sobre el aceite de duramen de S. album identifica alfa-santalol y beta-santalol entre los componentes de interés. Son alcoholes sesquiterpénicos, importantes en la descripción de este material aromático. El atlas mantiene la identificación cualitativa; no establece una proporción universal ni utiliza la presencia de santaloles como única prueba de autenticidad.",
+          "title": "La autenticidad del aceite requiere más que su aroma",
+          "body": "Un estudio de 2021 examinó por GC-MS seis aceites vendidos como sándalo y comparó sus perfiles con la especificación ISO 3518:2002 que utilizó como referencia. Ninguna muestra cumplió esa especificación y solo una contenía ambos santaloles característicos. No es una estimación de todo el mercado ni una valoración de la norma vigente; muestra por qué la etiqueta, el aroma y la presencia de una molécula no bastan para garantizar autenticidad.",
           "sources": [
-            "fragrance2021",
-            "sandalDerm2017"
+            "sandalCommercial21",
+            "fragrance2021"
           ]
         },
         {
@@ -266,15 +281,15 @@
         }
       ],
       "evidence": {
-        "title": "Investigación dermatológica y conflictos de interés",
-        "body": "Una revisión de 2017 describe investigaciones dermatológicas de preparados de aceite de S. album, incluidas formulaciones específicas en desarrollo. Uno de sus autores declara vinculación empresarial con productos de sándalo. Estos datos requieren evaluación crítica y no establecen que aplicar aceite esencial sin formular trate eccema, acné u otras alteraciones de la piel.",
+        "title": "Preparados dermatológicos y posibles conflictos de interés",
+        "body": "La revisión de 2017 describe estudios de formulaciones de aceite de Santalum album para distintas afecciones dermatológicas, con datos de desarrollo clínico y preclínico. Uno de sus autores era empleado de una empresa que desarrollaba productos farmacéuticos de sándalo. La declaración de ese vínculo no invalida automáticamente el estudio, pero aconseja examinar los diseños y buscar confirmación independiente. No acredita que cualquier aceite esencial comercial trate eccema, acné u otras lesiones.",
         "sources": [
           "sandalDerm2017"
         ]
       },
       "caution": {
-        "title": "La suavidad del aroma no evita alergias",
-        "body": "Un estudio retrospectivo de pacientes de dermatología recoge pruebas epicutáneas positivas a aceite de sándalo entre otras fragancias; esa población no representa a todos los consumidores. No utilices el aroma agradable como prueba de tolerancia. Comprueba el origen de la madera, los ingredientes y la formulación; no recolectes árboles silvestres.",
+        "title": "Alergia de contacto y procedencia del duramen",
+        "body": "En el análisis retrospectivo IVDK de 2010 a 2019, el aceite de sándalo produjo pruebas positivas en parte de los pacientes sometidos a evaluación dermatológica; el dato no representa la frecuencia de alergia en la población general. Kew recoge además Santalum album como Vulnerable. Estas son dos cuestiones distintas: una requiere evaluar tolerancia y formulación; la otra, asegurar un origen responsable. No pruebes un destilado puro sobre la piel ni recolectes madera silvestre.",
         "sources": [
           "essentialOilAllergy2022",
           "kewSandalAlbum",
@@ -294,11 +309,10 @@
           ]
         },
         {
-          "title": "Santaloles y farnesol",
-          "body": "Las investigaciones de biosíntesis de sesquiterpenos de S. spicatum identifican alfa-santalol, beta-santalol y (E,E)-farnesol como componentes relevantes en el duramen. Los perfiles naturales son variables. La ficha no traslada cifras de un estudio de destilación de 2021 donde la nomenclatura requiere aclaración, ni adopta los porcentajes típicos del sándalo de la India.",
+          "title": "La biosíntesis observada en un árbol rico en farnesol",
+          "body": "El estudio de 2015 obtuvo información del transcriptoma del xilema del duramen de un ejemplar de Santalum spicatum con abundante farnesol. Identificó secuencias relacionadas con la producción de sesquiterpenoides, entre ellas siete sintasas de terpenos. La composición del aceite puede variar entre árboles y no se deduce de la presencia de estos genes. El atlas mantiene la identificación cualitativa de santaloles y farnesol, sin asignar a toda la especie una proporción fija.",
           "sources": [
-            "sandalwoodMoniodis2015",
-            "sandalwoodSaxena2021"
+            "sandalwoodMoniodis2015"
           ]
         },
         {
@@ -319,10 +333,11 @@
         ]
       },
       "caution": {
-        "title": "Conservación y aprovechamiento trazable",
-        "body": "Australia Occidental dispone de sistemas de gestión del aprovechamiento y regeneración del sándalo, y Kew recoge su situación vulnerable. Exige origen documentado; no recolectes árboles silvestres. El farnesol y otros componentes de fragancia también merecen evaluación de sensibilización. Respeta las restricciones del producto y evita el uso de aceite esencial puro.",
+        "title": "Aprovechamiento trazable y transición anunciada en Australia Occidental",
+        "body": "Kew recoge Santalum spicatum como Vulnerable. El 4 de diciembre de 2026, el gobierno de Australia Occidental anunció la retirada progresiva de la Forest Products Commission del aprovechamiento comercial silvestre hasta junio de 2027, con el objetivo de facilitar oportunidades económicas aborígenes. Es una transición anunciada, no una prohibición universal de comercio. Comprueba procedencia autorizada y formulación; el farnesol también importa al evaluar sensibilización y un origen sostenible no garantiza tolerancia cutánea.",
         "sources": [
           "waSandalwood",
+          "waSandalwoodTransition26",
           "sandalwoodMoniodis2015Botany",
           "sccsFragrance2012",
           "general"
@@ -348,18 +363,17 @@
           ]
         },
         {
-          "title": "Interés cosmético y composición",
-          "body": "El predominio de oleico distingue este material de otros portadores más ricos en linoleico o alfa-linolénico. Los estudios geográficos examinan variaciones usando perfiles químicos detallados. Para evaluar el comportamiento de un cosmético, no basta con el reparto de dos ácidos grasos: la extracción, el refinado y el estado del aceite también influyen.",
+          "title": "La huella química ayuda a comprobar procedencia",
+          "body": "En 2023 se analizaron 44 aceites comerciales mediante resonancia magnética nuclear. Los investigadores observaron semejanzas del marula con oliva y macadamia, pero pudieron diferenciarlos por componentes minoritarios y proporciones de determinados glicéridos. También identificaron agrupaciones entre muestras procedentes de Namibia y Zimbabue. Un perfil anómalo puede motivar investigación de contaminación o adulteración, sin constituir por sí solo una prueba de fraude. El porcentaje de oleico no sustituye ese control.",
           "sources": [
             "marulaOrigin2023",
-            "lipidOxidation",
             "skinOils"
           ]
         }
       ],
       "evidence": {
-        "title": "Un estudio cutáneo con alcance limitado",
-        "body": "Un estudio de marula evaluó tolerancia y parámetros instrumentales de hidratación y función de barrera en pequeñas muestras de voluntarias adultas. Los resultados favorables corresponden al aceite probado y a sus condiciones experimentales. No acreditan una eficacia terapéutica frente a dermatitis ni garantizan tolerancia en niños, personas alérgicas o piel lesionada.",
+        "title": "Hidratación y función de barrera en voluntarias seleccionadas",
+        "body": "El estudio de 2015 reclutó 20 mujeres adultas sanas por evaluación de irritación, hidratación y propiedades oclusivas. Los investigadores observaron efectos hidratantes y una reducción moderada de pérdida de agua a través de la piel en las condiciones del ensayo. Los resultados se refieren a ese aceite y población, no demuestran una terapia para dermatitis ni garantizan resultados equivalentes en niños o piel lesionada. La evaluación del cosmético completo sigue siendo específica.",
         "sources": [
           "marulaClinical2015"
         ]
@@ -401,15 +415,15 @@
         }
       ],
       "evidence": {
-        "title": "Qué encontró el ensayo de psoriasis",
-        "body": "Un ensayo piloto aleatorizado de 2005 comparó kukui con aceite mineral en adultos con psoriasis leve estable. Entre los 24 participantes que completaron el estudio no encontró diferencias significativas entre grupos. La muestra era pequeña, pero sus resultados no justifican presentar el kukui como un tratamiento demostrado ni sustituir la atención médica.",
+        "title": "El ensayo controlado no confirmó superioridad frente a aceite mineral",
+        "body": "El ensayo piloto de 2005 reclutó 30 adultos con psoriasis en placas leve y estable, con distribución aleatoria y doble enmascaramiento durante 12 semanas. Entre los 24 participantes que completaron el trabajo, ambos grupos mejoraron, pero no se encontraron diferencias significativas entre kukui y aceite mineral. La muestra limitada no permite descartar todos los posibles efectos; tampoco respalda presentarlo como terapia demostrada ni recomendar sustituir el tratamiento dermatológico.",
         "sources": [
           "kukuiTrial2005"
         ]
       },
       "caution": {
-        "title": "Precaución especial con semillas crudas",
-        "body": "El centro toxicológico de Queensland advierte de que ingerir semillas crudas de Aleurites moluccanus puede provocar síntomas digestivos intensos. No utilices semillas o preparados caseros como sustitutos de un ingrediente cosmético. Tampoco ingieras el portador de destino cutáneo; consulta la identificación, restricciones y calidad del producto comercial antes de su empleo.",
+        "title": "La semilla cruda exige especial precaución",
+        "body": "El centro toxicológico de Queensland advierte que ingerir la parte interna de semillas crudas de Aleurites moluccanus puede causar cólicos, vómitos y diarrea intensa; recomienda atención médica urgente ante ingestión. La savia también puede provocar dermatitis. Estos riesgos del material vegetal no describen automáticamente la composición del aceite procesado. No utilices semillas ni extractos caseros como portadores ni ingieras productos etiquetados para cosmética.",
         "sources": [
           "kukuiPoisons",
           "plantOilAllergyUK"
@@ -435,8 +449,8 @@
           ]
         },
         {
-          "title": "El efecto del procesado",
-          "body": "Los trabajos de composición y oxidación de sacha inchi incluyen estudios con semillas tostadas y muestras de diferente procedencia. Los antioxidantes naturales y las condiciones de extracción influyen en la estabilidad de la grasa. El elevado contenido de poliinsaturados requiere considerar el almacenamiento; no garantiza una fecha de conservación determinada para todos los aceites.",
+          "title": "Tostado y estabilidad: el resultado depende de la etapa",
+          "body": "El estudio de 2014 observó que tostar las semillas de sacha inchi aumentó inicialmente algunos indicadores de oxidación, modificó la capacidad antioxidante y redujo ligeramente tocoferoles, sin cambiar apreciablemente el perfil inicial de ácidos grasos. Durante el almacenamiento acelerado, la oxidación aumentó en todos los aceites pero lo hizo más lentamente en los de semillas tostadas. No es una recomendación de tratamiento térmico casero ni una predicción de caducidad; distingue proceso, composición y estabilidad.",
           "sources": [
             "sachaRoasting2014",
             "sachaOxidation2014",
@@ -445,8 +459,8 @@
         }
       ],
       "evidence": {
-        "title": "No extrapolar estudios alimentarios a la piel",
-        "body": "La caracterización de ácidos grasos y las investigaciones de estabilidad aportan información sobre la calidad de la grasa. Los estudios nutricionales de sacha inchi o mezclas de aceites no acreditan por sí mismos que la aplicación cutánea trate una enfermedad. El uso cosmético requiere evaluar la formulación y sus condiciones particulares.",
+        "title": "La estabilidad analítica no demuestra un efecto clínico",
+        "body": "El estudio de Xishuangbanna midió la composición de una muestra rica en alfa-linolénico y linoleico, junto a características fisicoquímicas y evolución oxidativa. El trabajo comparativo de tostado evaluó además indicadores químicos como peróxidos, tocoferoles y capacidad de captar radicales. Estos datos permiten comparar el comportamiento del aceite en condiciones de ensayo. No miden hidratación o curación de tejidos humanos ni demuestran que un cosmético de sacha inchi trate una enfermedad dermatológica.",
         "sources": [
           "sachaOxidation2014",
           "sachaRoasting2014",
@@ -481,11 +495,10 @@
           ]
         },
         {
-          "title": "La timoquinona no es un ácido graso",
-          "body": "La literatura de Nigella estudia timoquinona y otros componentes junto con las grasas de la semilla. Una revisión de muestras comerciales destaca diferencias en composición y calidad. Eso impide deducir la concentración de componentes a partir del nombre del aceite o de su porcentaje de linoleico; interesa una documentación analítica más completa.",
+          "title": "Trece aceites con diferencias en sus componentes minoritarios",
+          "body": "El estudio de 2024 extrajo trece aceites de semillas cultivadas en India, Siria, Egipto y Polonia. Mientras su perfil de ácidos grasos y esteroles fue relativamente estable, se observaron diferencias en otros componentes como tocoles y sustancias volátiles, entre ellas timoquinona. Los autores utilizaron extracción con disolvente, de modo que no se debe identificar cualquier aceite prensado con sus muestras. El linoleico por sí solo no caracteriza la timoquinona.",
           "sources": [
-            "nigellaVariability24",
-            "nigellaSafetyReview"
+            "nigellaVariability24"
           ]
         }
       ],
@@ -498,8 +511,8 @@
         ]
       },
       "caution": {
-        "title": "Dermatitis de contacto descrita en personas",
-        "body": "Una publicación clínica de 2018 recoge tres casos de dermatitis aguda grave tras exposición cutánea a aceite de Nigella sativa. Una serie de casos no establece su frecuencia poblacional, pero evidencia un riesgo que no debe ignorarse. No experimentes con aplicaciones caseras; si aparece una reacción intensa, busca atención sanitaria.",
+        "title": "Reacciones cutáneas graves incluso tras tolerancia previa",
+        "body": "Una serie clínica de 2018 describió tres mujeres con dermatitis aguda grave tras aplicar aceite vegetal de Nigella sativa con finalidad cosmética. Dos habían utilizado anteriormente el aceite sin reacción. Una serie de casos no establece cuántos usuarios podrían verse afectados, pero demuestra que una exposición previa tolerada no excluye una reacción posterior. Suspende el uso si aparecen lesiones; ante ampollas, descamación extensa o síntomas intensos, busca atención médica urgente.",
         "sources": [
           "nigellaDermatitis18",
           "nigellaSafetyReview"
@@ -523,8 +536,8 @@
           ]
         },
         {
-          "title": "El papel de la fracción minoritaria",
-          "body": "El trabajo analizó también formas de triglicéridos y componentes minoritarios, incluidos escualeno y tocotrienoles relacionados con el perfil oxidativo. Los cultivares presentaron diferencias. Por eso el alto porcentaje de monoinsaturados no basta para comprender las propiedades del ingrediente o predecir su estabilidad cosmética, que también depende del proceso y la conservación.",
+          "title": "El escualeno y los tocoles varían entre cultivares",
+          "body": "El análisis de quince cultivares de 2021 comparó triglicéridos y componentes minoritarios, entre ellos polifenoles, escualeno y alfa-tocotrienol. La variedad Fuji 791 presentó mayor contenido de polifenoles y escualeno que las otras muestras. Se observaron asociaciones estadísticas con la capacidad antioxidante medida, no un efecto demostrado sobre la piel. La composición de los ácidos grasos no sustituye estas mediciones ni permite predecir la estabilidad de cualquier formulación.",
           "sources": [
             "macadamia2021",
             "lipidOxidation"
@@ -540,8 +553,8 @@
         ]
       },
       "caution": {
-        "title": "Alergia y proteínas residuales",
-        "body": "Los procesos de obtención y refinado de aceites de frutos secos pueden modificar la fracción proteica; su tolerancia no se deduce de los ácidos grasos. Si existe alergia a macadamia o a otros frutos secos, verifica los ingredientes con un especialista antes de usarlo. Los aceites cosméticos no se destinan al consumo.",
+        "title": "Refinado y alergia específica a macadamia",
+        "body": "Las organizaciones de alergia distinguen los aceites de frutos secos plenamente refinados de los prensados en frío o no refinados, que pueden conservar proteínas capaces de causar reacciones. La reducción de proteínas no constituye una garantía individual y no todos los aceites de frutos secos se han evaluado del mismo modo. Ante alergia a macadamia, evita productos no refinados de ese origen y consulta la composición de los demás con un especialista.",
         "sources": [
           "plantOilAllergyUK",
           "nutOilAllergy"
@@ -566,8 +579,8 @@
           ]
         },
         {
-          "title": "Qué modifica el refinado industrial",
-          "body": "El estudio compara aceite crudo con muestras de neutralización, blanqueado, winterización y desodorización. La fracción grasa mantiene predominio de oleico, mientras que otros parámetros fisicoquímicos y esteroles pueden variar a lo largo del proceso. Una medida de composición aislada no demuestra que un aceite sea refinado o que carezca de impurezas.",
+          "title": "El refinado modifica también el perfil de esteroles",
+          "body": "El estudio de 2020 muestra cambios en varios parámetros durante neutralización, blanqueado, winterización y desodorización del aceite de avellana. El beta-sitosterol fue el esterol predominante; dentro de las fracciones de esteroles analizadas representó 73,96 % en el aceite crudo y 54,98 % en el desodorizado. No son porcentajes del peso total del aceite. Un perfil lipídico similar a lo largo del proceso no implica que todos sus componentes minoritarios permanezcan sin cambios.",
           "sources": [
             "hazelnut2020"
           ]
@@ -582,9 +595,10 @@
         ]
       },
       "caution": {
-        "title": "Especial precaución ante alergia a avellanas",
-        "body": "Un aceite no refinado puede conservar proteínas responsables de reacciones alérgicas. Incluso con refinado, no se puede certificar la ausencia de alérgenos leyendo una tabla de ácidos grasos. Si tienes alergia conocida, consulta a un especialista y verifica los ingredientes del producto específico; no hagas una prueba doméstica de tolerancia.",
+        "title": "La tabla de ácidos grasos no evalúa los alérgenos",
+        "body": "El estudio de refinado de avellana cuantifica ácidos grasos y esteroles, no establece ausencia de proteínas alergénicas ni tolerancia clínica. Las organizaciones de alergia advierten de que los aceites no refinados de frutos secos pueden contener proteínas capaces de desencadenar reacciones. Ante alergia a avellanas, evita los productos no refinados de ese origen y consulta con un especialista antes de valorar otros preparados. No realices pruebas domésticas de tolerancia.",
         "sources": [
+          "hazelnut2020",
           "plantOilAllergyUK",
           "nutOilAllergy"
         ]
@@ -606,5 +620,6 @@
       "source": "hazelnut2020",
       "reason": "Tabla 2, columna Bleached: 83,76 %. El texto omite este valor en su intervalo. Se priorizan las medias tabuladas."
     }
-  ]
+  ],
+  "lastEditorialCheck": "2026-12-18"
 }
