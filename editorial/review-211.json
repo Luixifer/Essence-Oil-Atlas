@@ -1,0 +1,322 @@
+{
+  "edition": "0.1.111",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Undécima revisión de precisión editorial, centrada en eucaliptos y melaleucas: quimiotipos, ensayos negativos, toxicología y distinción entre destilados, medicamentos y repelentes. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "niaouli",
+    "cajeput",
+    "eucalipto-radiata",
+    "eucalipto-limon",
+    "eucalipto-smithii",
+    "eucalipto-polybractea",
+    "eucalipto-dives",
+    "eucalipto-leucoxylon",
+    "eucalipto-maidenii",
+    "melaleuca-ericifolia",
+    "melaleuca-leucadendra",
+    "eucalipto-rojo"
+  ],
+  "modifiedBlocks": 26,
+  "newReferences": [
+    "aempsHumanRepellents",
+    "kewCorymbiaCitriodora",
+    "kewEucalyptusMaidenii",
+    "emaEucalyptusMonograph2024",
+    "poisonFirstAid",
+    "sitSpain"
+  ],
+  "sourceCorrections": [
+    {
+      "key": "eucalyptusReview",
+      "before": "Revisión de composición de eucaliptos (2024)",
+      "after": "Inflammopharmacology (2025; publicación en línea 2024) · revisión de aceites esenciales de eucalipto",
+      "reason": "La revisión DOI 10.1007/s10787-024-01588-8 se publicó en línea en noviembre de 2024 y en volumen 33 de 2025."
+    }
+  ],
+  "wordCountBefore": 49515,
+  "wordCountAfter": 50050,
+  "changes": [
+    {
+      "id": "niaouli",
+      "part": "section-1",
+      "reason": "Distinguir frecuencias de quimiotipos y porcentajes de composición dentro de un cromatograma.",
+      "referenceKeys": [
+        "niaouliChemotypes2006"
+      ],
+      "oldWords": 53,
+      "newWords": 75
+    },
+    {
+      "id": "niaouli",
+      "part": "evidence",
+      "reason": "Identificar los modelos de ensayo y evitar convertir inhibición enzimática en eficacia terapéutica.",
+      "referenceKeys": [
+        "melaleuca2024"
+      ],
+      "oldWords": 48,
+      "newWords": 66
+    },
+    {
+      "id": "cajeput",
+      "part": "section-1",
+      "reason": "Aportar cifras de los constituyentes sesquiterpénicos de la tabla y su familia.",
+      "referenceKeys": [
+        "melaleuca2024"
+      ],
+      "oldWords": 47,
+      "newWords": 66
+    },
+    {
+      "id": "cajeput",
+      "part": "evidence",
+      "reason": "Precisar microorganismos y tipo de evidencia para impedir equivalencia con tratamientos clínicos.",
+      "referenceKeys": [
+        "melaleuca2024"
+      ],
+      "oldWords": 51,
+      "newWords": 65
+    },
+    {
+      "id": "eucalipto-radiata",
+      "part": "section-1",
+      "reason": "Conservar comparabilidad de muestras con los valores reales y rechazar la interpretación de potencia.",
+      "referenceKeys": [
+        "eucalyptusJuan2011",
+        "eucalyptusReview"
+      ],
+      "oldWords": 50,
+      "newWords": 71
+    },
+    {
+      "id": "eucalipto-radiata",
+      "part": "evidence",
+      "reason": "Precisar especie experimental y separar estudios de cineol aislado de efectos de radiata.",
+      "referenceKeys": [
+        "eucalyptusJuan2011",
+        "emaEucalyptus2024"
+      ],
+      "oldWords": 46,
+      "newWords": 74
+    },
+    {
+      "id": "eucalipto-limon",
+      "part": "section-0",
+      "reason": "Confirmar nomenclatura, área nativa y distinción del producto repelente.",
+      "referenceKeys": [
+        "kewCorymbiaCitriodora",
+        "corymbiaBehiry2020"
+      ],
+      "oldWords": 48,
+      "newWords": 66
+    },
+    {
+      "id": "eucalipto-limon",
+      "part": "section-2",
+      "reason": "Añadir referencia oficial española y distinguir los materiales ensayados y autorizados.",
+      "referenceKeys": [
+        "cdcRepellent",
+        "aempsHumanRepellents"
+      ],
+      "oldWords": 53,
+      "newWords": 70
+    },
+    {
+      "id": "eucalipto-limon",
+      "part": "section-1",
+      "reason": "Añadir composición del fruto inmaduro y distinguir los aceites de las fracciones acuosas.",
+      "referenceKeys": [
+        "corymbiaBehiry2020"
+      ],
+      "oldWords": 49,
+      "newWords": 68
+    },
+    {
+      "id": "eucalipto-smithii",
+      "part": "section-2",
+      "reason": "Especificar rectificación y distinguir materia prima farmacopéica de un medicamento final.",
+      "referenceKeys": [
+        "emaEucalyptus2024",
+        "emaEucalyptusMonograph2024"
+      ],
+      "oldWords": 51,
+      "newWords": 76
+    },
+    {
+      "id": "eucalipto-smithii",
+      "part": "evidence",
+      "reason": "Precisar conclusión y separar uso tradicional de eficacia clínica del aceite completo.",
+      "referenceKeys": [
+        "emaEucalyptus2024",
+        "emaEucalyptusMonograph2024",
+        "emaEucalyptusInfo"
+      ],
+      "oldWords": 47,
+      "newWords": 71
+    },
+    {
+      "id": "eucalipto-smithii",
+      "part": "caution",
+      "reason": "Reforzar prevención y actuación inmediata, con contacto oficial limitado geográficamente.",
+      "referenceKeys": [
+        "eucPoisonRCH",
+        "poisonFirstAid",
+        "sitSpain"
+      ],
+      "oldWords": 47,
+      "newWords": 75
+    },
+    {
+      "id": "eucalipto-polybractea",
+      "part": "section-2",
+      "reason": "Precisar requisitos farmacopéicos más allá de un marcador y no equiparar porcentaje con absorción.",
+      "referenceKeys": [
+        "emaEucalyptus2024",
+        "emaEucalyptusMonograph2024",
+        "eucalyptusJuan2011"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "eucalipto-polybractea",
+      "part": "caution",
+      "reason": "Precisar contraindicaciones de medicamentos, sin convertirlas en recomendaciones de exposición al aceite puro.",
+      "referenceKeys": [
+        "emaEucalyptus2024",
+        "emaEucalyptusInfo",
+        "emaEucalyptusMonograph2024",
+        "euc"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "eucalipto-dives",
+      "part": "section-1",
+      "reason": "Comparar tres muestras con sus valores y familias químicas sin alterar el perfil de dives.",
+      "referenceKeys": [
+        "eucalyptusDemeter2021"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "eucalipto-dives",
+      "part": "evidence",
+      "reason": "Precisar escala, receptor y distinción entre ensayo experimental y productos autorizados.",
+      "referenceKeys": [
+        "eucalyptusDemeter2021",
+        "aempsHumanRepellents"
+      ],
+      "oldWords": 49,
+      "newWords": 71
+    },
+    {
+      "id": "eucalipto-leucoxylon",
+      "part": "section-2",
+      "reason": "Aportar constituyentes comunes y contraste cuantitativo bajo una metodología compartida.",
+      "referenceKeys": [
+        "eucalyptusSebei2015"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "eucalipto-leucoxylon",
+      "part": "evidence",
+      "reason": "Identificar el panel microbiológico y los límites de extrapolación.",
+      "referenceKeys": [
+        "eucalyptusSebei2015"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    },
+    {
+      "id": "eucalipto-maidenii",
+      "part": "section-0",
+      "reason": "Confirmar la nomenclatura en fuente botánica y conservar trazabilidad de la grafía del artículo.",
+      "referenceKeys": [
+        "kewEucalyptusMaidenii",
+        "eucalyptusSebei2015"
+      ],
+      "oldWords": 52,
+      "newWords": 68
+    },
+    {
+      "id": "eucalipto-maidenii",
+      "part": "evidence",
+      "reason": "Especificar las bacterias y limitar la observación al ensayo correspondiente.",
+      "referenceKeys": [
+        "eucalyptusSebei2015",
+        "emaEucalyptus2024"
+      ],
+      "oldWords": 49,
+      "newWords": 71
+    },
+    {
+      "id": "melaleuca-ericifolia",
+      "part": "section-2",
+      "reason": "Precisar el valor del perfil de metileugenol y su diferencia con el cineólico.",
+      "referenceKeys": [
+        "ericifoliaFarag2004",
+        "ericifoliaStudy",
+        "emaMethyleugenol"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    },
+    {
+      "id": "melaleuca-ericifolia",
+      "part": "evidence",
+      "reason": "Incluir explícitamente el resultado negativo de microdilución, sin proporcionar concentraciones de uso.",
+      "referenceKeys": [
+        "ericifoliaStudy"
+      ],
+      "oldWords": 48,
+      "newWords": 68
+    },
+    {
+      "id": "melaleuca-leucadendra",
+      "part": "section-1",
+      "reason": "Cuantificar el contraste hoja/fruto con la fuente primaria.",
+      "referenceKeys": [
+        "leucadendraStudy"
+      ],
+      "oldWords": 49,
+      "newWords": 66
+    },
+    {
+      "id": "melaleuca-leucadendra",
+      "part": "section-2",
+      "reason": "Añadir datos de perfil no cineólico y distinguir no detección en la muestra de ausencia universal.",
+      "referenceKeys": [
+        "melaleuca2024",
+        "emaMethyleugenol"
+      ],
+      "oldWords": 48,
+      "newWords": 69
+    },
+    {
+      "id": "eucalipto-rojo",
+      "part": "section-2",
+      "reason": "Describir la comparación entre regiones y no atribuir causalidad a una única variable.",
+      "referenceKeys": [
+        "eucCamDogan2017",
+        "eucLimam2020"
+      ],
+      "oldWords": 50,
+      "newWords": 72
+    },
+    {
+      "id": "eucalipto-rojo",
+      "part": "evidence",
+      "reason": "Aportar el resultado comparativo y reconocer que la explicación química es una hipótesis.",
+      "referenceKeys": [
+        "eucCamDogan2017"
+      ],
+      "oldWords": 48,
+      "newWords": 70
+    }
+  ]
+}
