@@ -8,7 +8,27 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+
+const directory=d.sourceDirectoryRecords();
+assert.equal(directory.length,Object.keys(d.sources).length);
+assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);
+assert.ok(directory.every(x=>x.url.startsWith('https://')&&x.title&&Number.isInteger(x.profileCount)));
+assert.equal(d.sourceDirectoryMatches('   ').length,directory.length);
+assert.equal(d.sourceDirectoryMatches('zz-nada-1234').length,0);
+assert.ok(d.sourceDirectoryMatches('TOXICOLÓGICA').some(x=>x.key==='safetySitSpain'));
+assert.ok(d.sourceDirectoryMatches('lavanda').length>0);
+assert.equal(d.sourceDirectoryPage('',24).shown,24);
+assert.equal(d.sourceDirectoryPage('',48).shown,48);
+assert.equal(d.sourceDirectoryPage('zz-nada-1234',24).shown,0);
+assert.equal(d.sourceDirectoryPage('<script> oops',24).shown,0);
+assert.match(d.safetyScreen(),/91 562 04 20/);
+assert.match(d.safetyScreen(),/aria-label="112"/);
+assert.match(d.safetyScreen(),/No provoques el vómito/);
+assert.match(d.safetyScreen(),/revisión profesional independiente permanece pendiente/);
+for(const k of ['safetySitSpain','safety112EU','safetyFirstAid','safetyAnses','safetyAnsesAir'])assert.ok(d.sources[k]?.[1].startsWith('https://'));
+console.log('PASS: offline safety center, official emergency contacts, full bibliography index and bounded search.');
+
 assert.equal(d.readerTextSnippet('Ácido oleico y linoleico','acido'),'<mark>Ácido</mark> oleico y linoleico');
 assert.equal(d.readerTextSnippet('Ácido y <muestra>','<muestra>'),'Ácido y <mark>&lt;muestra&gt;</mark>');
 assert.equal(d.readerTextSnippet('Información sobre el aceite','no existe'),null);
