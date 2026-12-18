@@ -197,3 +197,11 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Diferencia entre medicamentos evaluados por EMA y destilados aromáticos; citotoxicidad experimental y advertencias infantiles documentadas por BfR.
 - 144 fichas revisadas documentalmente de 180: 114 esenciales y 30 portadores; 323 bloques auditados acumulados, 900 bloques originales y 50.908 palabras originales. Catálogo inalterado.
 - Auditoría reproducible: `editorial/review-212.json`. Pendiente de revisión profesional independiente.
+
+### 0.1.113 · Decimotercera revisión de precisión editorial
+
+- 12 monografías; 28 bloques auditados y 4 nuevas referencias.
+- Datos por muestra y cultivar, sinonimia botánica contrastada con Kew, diferencias entre perfiles de monardas y albahaca africana, y resultados negativos de correlación en pachulí de Heyne.
+- Advertencia explícita sobre el ftalato de dietilo que figura en la tabla del estudio de tres mentas de 2026, sin presumir su origen; discrepancia decimal del mastranzo en Foods 2023; distinción entre predicciones de toxicidad y pruebas experimentales.
+- 156 fichas revisadas documentalmente de 180: 126 esenciales y 30 portadores; 351 bloques auditados acumulados, 900 bloques originales y 51.766 palabras originales. Catálogo inalterado.
+- Auditoría reproducible: `editorial/review-213.json`. Pendiente de revisión profesional independiente.
