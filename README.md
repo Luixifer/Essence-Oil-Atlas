@@ -156,3 +156,11 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - 48.079 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
 - 3 referencias nuevas y una corrección bibliográfica. Autenticidad y conservación de maderas, ensayos de portadores, alergias y control de fabricación.
 - Auditoría reproducible: `editorial/review-207.json`. No equivale a validación sanitaria profesional.
+
+### 0.1.108 · Octava revisión de precisión editorial
+
+- 12 monografías de aceites esenciales de resinas, maderas y especias; 25 bloques auditados y tres referencias nuevas verificadas.
+- Diferenciación entre tinturas, oleorresinas, absolutos, extractos y aceites esenciales; precisiones en el análisis de mirra, comparación de palo santo y fases florales de davana.
+- Corrección de la atribución de los ensayos biológicos de cardamomo (extractos acuosos y etanólicos, no el aceite). Contextualización del estudio de pimienta y deseo de fumar con las directrices de la OMS.
+- 96 fichas revisadas documentalmente de 180: 66 esenciales y 30 portadores; 217 bloques auditados acumulados, 900 bloques originales y 48.507 palabras originales. Catálogo inalterado.
+- Auditoría reproducible: `editorial/review-208.json`. Pendiente de revisión profesional independiente.

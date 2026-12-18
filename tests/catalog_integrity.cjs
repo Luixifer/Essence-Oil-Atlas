@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),48079);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),48507);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -607,6 +607,33 @@ assert.match(d.expandedMonographs['carrier-marula'].sections[2].body,/44 aceites
 assert.match(d.expandedMonographs['carrier-kukui'].evidence.body,/24 participantes/);
 assert.match(d.expandedMonographs['carrier-comino-negro'].caution.body,/atención médica urgente/);
 console.log('PASS: 84 documentary review profiles, 192 revised blocks across seven audited batches.');
+// Eighth documentary review: resin, wood and spice oils.
+const review208=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-208.json'),'utf8'));
+assert.equal(review208.status,'editorial-documentary-review-not-professional');
+assert.equal(review208.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds,...review206.profileIds,...review207.profileIds,...review208.profileIds]).size,96);
+assert.equal(review208.modifiedBlocks,25);
+assert.equal(review208.changes.length,25);
+assert.equal(review208.wordCountBefore,review207.wordCountAfter);
+assert.equal(review208.wordCountAfter,48507);
+assert.equal(review208.wordCountAfter-review208.wordCountBefore,review208.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review208.changes){
+ assert.ok(review208.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review208.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+for(const c of review208.sourceCorrections)assert.equal(d.sources[c.key][0],c.after,c.key);
+assert.match(d.expandedMonographs.cardamomo.evidence.body,/extractos acuosos y etanólicos, no con ese aceite/);
+assert.match(d.expandedMonographs.mirra.sections[2].body,/durante la extracción/);
+assert.match(d.expandedMonographs['incienso-india'].caution.body,/5,96 % de área cromatográfica relativa no corregida/);
+assert.match(d.expandedMonographs.davana.sections[1].body,/66,36 %.*60,56 %.*40,54 %/);
+assert.match(d.expandedMonographs['palo-santo'].sections[2].body,/68,52 % de limoneno y 20,37 % de mentofurano/);
+assert.match(d.expandedMonographs['pimienta-negra'].evidence.body,/no equivale a abstinencia sostenida/);
+console.log('PASS: 96 documentary review profiles, 217 revised blocks across eight audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);

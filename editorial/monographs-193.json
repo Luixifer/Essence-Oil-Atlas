@@ -59,6 +59,18 @@
     "pepperAromaTrial1994": [
       "Drug and Alcohol Dependence (1994) · estudio breve experimental de sensaciones y deseo de fumar",
       "https://pubmed.ncbi.nlm.nih.gov/8033760/"
+    ],
+    "emaMyrrhSummary": [
+      "EMA · resumen público de medicamentos herbarios de mirra",
+      "https://www.ema.europa.eu/en/documents/herbal-summary/myrrh-summary-public_en.pdf"
+    ],
+    "paloSantoJipijapa2021": [
+      "BLACPMA · composición del aceite de madera de palo santo de Jipijapa",
+      "https://blacpma.ms-editions.cl/index.php/blacpma/article/download/297/305/591"
+    ],
+    "whoTobacco2024": [
+      "OMS (2024) · directrices clínicas para dejar de consumir tabaco en adultos",
+      "https://www.who.int/publications/i/item/9789240096431"
     ]
   },
   "profiles": {
@@ -80,27 +92,28 @@
           ]
         },
         {
-          "title": "Cómo cambia un resultado con el calor",
-          "body": "El isofuranodieno puede transformarse en curzereno durante el análisis por cromatografía de gases. Los investigadores recurrieron a HPLC para cuantificar los compuestos evitando esa transformación térmica. Es un ejemplo de por qué dos análisis aparentemente distintos pueden depender del método. La faceta cálida y balsámica tampoco permite identificar sus porcentajes de forma sensorial.",
+          "title": "El calor también modifica el resultado",
+          "body": "El isofuranodieno puede reorganizarse y dar curzereno cuando se somete a temperaturas elevadas. La cromatografía líquida del estudio permite cuantificarlos evitando el calentamiento característico del análisis por gases, pero no reconstruye la composición de una resina antes de destilarla: parte de esa transformación podría haber ocurrido durante la extracción. El curzereno detectado en el aceite mediante HPLC no puede atribuirse automáticamente a un artefacto instrumental.",
           "sources": [
-            "myrrhHplc2025",
-            "perfumeryEngineering"
+            "myrrhHplc2025"
           ]
         }
       ],
       "evidence": {
-        "title": "Estudios de resinas y destilados independientes",
-        "body": "El trabajo analítico exploró actividades de la mirra y fracciones específicas en modelos experimentales de mosquitos. Es diferente de la evaluación europea de medicamentos tradicionales preparados con goma-resina. Ni los ensayos de componentes aislados ni los usos tradicionales de la tintura permiten establecer una indicación clínica para el aceite esencial de esta ficha.",
+        "title": "Del laboratorio a los medicamentos de mirra",
+        "body": "En 2025 se investigó la actividad de la muestra y de furanosesquiterpenos frente a larvas de cuatro especies de mosquitos. Es un resultado entomológico de laboratorio, no una prueba de repelencia en la piel humana ni de prevención de infecciones transmitidas por mosquitos. Por separado, la EMA reconoce usos tradicionales de determinados preparados alcohólicos de goma-resina; la evaluación no corresponde a este destilado y señala que la evidencia clínica es insuficiente.",
         "sources": [
           "myrrhHplc2025",
-          "emaMyrrh"
+          "emaMyrrh",
+          "emaMyrrhSummary"
         ]
       },
       "caution": {
-        "title": "No trasladar los usos de medicamentos al aceite",
-        "body": "La documentación de la EMA sobre mirra se refiere a preparados específicos destinados a usos determinados en piel o mucosa oral. El destilado concentrado no equivale a ellos. No pruebes el aceite puro en la boca, sobre heridas o en preparaciones caseras; la seguridad depende de la composición y el producto formulado.",
+        "title": "La tintura medicinal no equivale al destilado",
+        "body": "La EMA distingue preparados de goma-resina para molestias inflamatorias menores de la boca y pequeñas lesiones cutáneas, sobre la base de su uso tradicional. Describe posibles reacciones alérgicas e irritación asociada al alcohol de determinadas preparaciones. Nada de ello establece la tolerancia del aceite esencial concentrado: no lo utilices directamente en la mucosa oral ni en heridas, ni improvises sustitutos de esos medicamentos.",
         "sources": [
           "emaMyrrh",
+          "emaMyrrhSummary",
           "general",
           "fragranceAllergy"
         ]
@@ -134,16 +147,17 @@
         }
       ],
       "evidence": {
-        "title": "La evidencia de extractos tiene otro alcance",
-        "body": "El NCCIH revisa estudios de Boswellia, incluidos preparados de extracto investigados para problemas articulares. La evidencia disponible presenta limitaciones, y sus resultados corresponden a materiales y vías de empleo concretos. No demuestran que un aceite esencial de incienso hindú inhalado o aplicado por cuenta propia trate inflamaciones ni sustituya un tratamiento médico.",
+        "title": "Extractos de Boswellia frente a su aceite esencial",
+        "body": "Algunos estudios pequeños de extractos orales de Boswellia sugieren beneficios sobre síntomas de artrosis, pero el NCCIH considera insuficiente la evidencia de calidad y reclama investigaciones más amplias y rigurosas. La destilación selecciona compuestos volátiles y no reproduce la composición de esos extractos, ricos en diferentes componentes resinosos. Ni esos resultados clínicos preliminares ni un análisis cromatográfico del aceite avalan utilizarlo contra dolores articulares o inflamaciones.",
         "sources": [
           "nccihBoswellia",
-          "boswelliaFractions"
+          "boswelliaFractions",
+          "boswelliaResin2021"
         ]
       },
       "caution": {
-        "title": "Estragol presente en la muestra",
-        "body": "La muestra del atlas contiene estragol, una sustancia sobre la que la EMA ha realizado evaluaciones toxicológicas específicas. La exposición y el producto final determinan la valoración; no cabe concluir que todos los inciensos de India contengan la misma proporción. No ingieras este concentrado ni deduzcas un límite de uso del cromatograma.",
+        "title": "Estragol: una señal que depende del lote",
+        "body": "En la muestra india número 18 del estudio comparativo, el metilchavicol, otro nombre del estragol, representaba un 5,96 % de área cromatográfica relativa no corregida. La EMA dispone de una evaluación toxicológica propia para esta sustancia; ese resultado no es un porcentaje en masa ni un límite de exposición seguro. No generalices la cifra a otros inciensos de India; comprueba el informe del lote y no ingieras el concentrado.",
         "sources": [
           "boswelliaResin2021",
           "emaEstragole",
@@ -169,8 +183,8 @@
           ]
         },
         {
-          "title": "El carácter fresco de los volátiles",
-          "body": "El equilibrio de monoterpenos contribuye a la faceta fresca y resinosa que puede presentar el destilado de frereana. Compararlo con aceites de Boswellia dominados por otros compuestos permite comprender sus diferencias olfativas. No debe confundirse alfa-tuyeno con tuyona por sus nombres parecidos: son sustancias distintas y no permiten inferir el mismo riesgo.",
+          "title": "Alfa-tuyeno no significa tuyona",
+          "body": "Al comparar el aceite somalí con otras especies, conviene reconocer la diferencia entre alfa-tuyeno y tuyona. El primero es un hidrocarburo monoterpénico, mientras que las tuyonas son cetonas monoterpénicas con una evaluación toxicológica propia. La semejanza de los nombres no permite aplicar la evaluación de una molécula a la otra. El perfil fresco de frereana está asociado al conjunto de volátiles y no identifica por sí solo sus proporciones.",
           "sources": [
             "boswelliaResin2021",
             "perfumeryEngineering",
@@ -179,8 +193,8 @@
         }
       ],
       "evidence": {
-        "title": "Una resina químicamente diferenciada",
-        "body": "La documentación de identificación de resinas de CITES recoge que, a diferencia de otras especies de Boswellia analizadas, B. frereana constituye una excepción respecto a los ácidos boswélicos detectados. Este dato corresponde a la resina, no al perfil volátil. No justifica equiparar la evidencia clínica de extractos de otras especies con este destilado.",
+        "title": "La firma química pertenece a la resina analizada",
+        "body": "Un documento técnico de CITES recoge el escaso contenido o ausencia de ácidos boswélicos en las resinas estudiadas de B. frereana, frente a otras resinas del mismo género. Esos compuestos poco volátiles ayudan a distinguir preparaciones, pero no son una medida de la actividad del aceite ni equivalen a su cromatograma. Una monografía de otra especie o un ensayo con extractos no demuestra utilidad clínica de este destilado somalí.",
         "sources": [
           "boswelliaFractions",
           "boswelliaResin2021",
@@ -215,8 +229,8 @@
           ]
         },
         {
-          "title": "Una alternativa olfativa dentro del género",
-          "body": "El acetato de octilo es un éster, mientras que el 1-octanol es un alcohol. Su abundancia en este destilado ofrece un contraste químico con inciensos ricos en alfa-pineno o mirceno. El carácter de un ingrediente de perfumería depende de su mezcla completa; no basta con clasificarlo en la familia resinosa para intercambiarlo.",
+          "title": "Un éster dominante cambia la identidad olfativa",
+          "body": "En la comparación de 2021, el perfil etíope destacó frente al resto de aceites por su elevado pico de acetato de octilo. El acetato es un éster y el octanol un alcohol, a diferencia de los hidrocarburos monoterpénicos que caracterizaban algunas otras muestras de incienso. Esta diferencia ilustra por qué la etiqueta Boswellia no basta para escoger ingredientes intercambiables en perfumería; hacen falta especie, parte de origen y análisis del lote.",
           "sources": [
             "boswelliaResin2021",
             "perfumeryEngineering"
@@ -232,8 +246,8 @@
         ]
       },
       "caution": {
-        "title": "La regeneración del bosque importa",
-        "body": "Un estudio demográfico publicado en 2019 documentó problemas graves de regeneración natural en numerosas poblaciones de B. papyrifera. Exige procedencia y aprovechamiento trazables; no extraigas resina de árboles silvestres. Una cadena de suministro responsable tampoco certifica la tolerancia cutánea, por lo que debe evaluarse el producto y evitarse el uso concentrado.",
+        "title": "Regeneración y trazabilidad del árbol",
+        "body": "Un estudio de 2019 examinó 21.786 árboles distribuidos en 23 poblaciones de B. papyrifera y detectó ausencia de árboles pequeños en más de tres cuartas partes de ellas. Sus proyecciones advertían de un posible fuerte descenso del suministro futuro si persistían las condiciones modelizadas; no equivalen a un censo actual ni a una fecha universal de desaparición. Solicita trazabilidad del aprovechamiento y documentación del lote, sin confundir sostenibilidad con seguridad cutánea.",
         "sources": [
           "frankincenseConservation19",
           "general",
@@ -259,8 +273,8 @@
           ]
         },
         {
-          "title": "Frescura cítrica sobre una base resinosa",
-          "body": "La abundancia de monoterpenos puede explicar la faceta fresca del elemí y su combinación con notas más persistentes de la fracción sesquiterpénica. Aunque puede recordar a ciertas cáscaras cítricas, procede de otra familia botánica y de una resina. La impresión sensorial no sustituye al análisis de la muestra ni a su identificación.",
+          "title": "Contraste entre dos familias de volátiles",
+          "body": "El limoneno y el alfa-felandreno pertenecen a los monoterpenos hidrocarbonados, mientras que el elemol es un alcohol de mayor tamaño molecular, de la familia de los sesquiterpenos. La coexistencia de estas fracciones explica que el destilado pueda ofrecer una salida fresca y un fondo resinoso, aunque su evaporación en una mezcla depende del conjunto. El parecido con una cáscara de cítrico no convierte al elemí en un aceite obtenido por expresión.",
           "sources": [
             "amyrisElemi2020",
             "perfumeryEngineering"
@@ -268,8 +282,8 @@
         }
       ],
       "evidence": {
-        "title": "Actividad antimicrobiana experimental",
-        "body": "La publicación de 2020 evaluó varios aceites esenciales en ensayos de laboratorio con cepas de estafilococos aisladas de muestras humanas. Que las bacterias tengan ese origen no convierte el experimento en un ensayo clínico de un tratamiento. Sus resultados no autorizan utilizar elemí casero contra infecciones ni aplicar el destilado sobre heridas.",
+        "title": "Qué prueba el ensayo frente a estafilococos",
+        "body": "El artículo de 2020 comparó aceites, incluido elemí, frente a estafilococos obtenidos de muestras de semen humano. Entre los procedimientos empleados se encontraba la difusión en disco: se observa el crecimiento bacteriano alrededor de la muestra bajo condiciones de laboratorio. El origen clínico de las cepas no significa que se tratara a pacientes. No se puede deducir una pauta, una eficacia en infecciones de personas ni una aplicación segura sobre heridas.",
         "sources": [
           "amyrisElemi2020"
         ]
@@ -303,18 +317,19 @@
           ]
         },
         {
-          "title": "Una nota amaderada con identidad propia",
-          "body": "La presencia de diferentes alcoholes sesquiterpénicos ayuda a contextualizar la faceta balsámica y amaderada de este material. Aunque se use como ingrediente de fondo, su composición difiere de los destilados dominados por santaloles o himachalenos. No conviene atribuirle automáticamente la función, persistencia o seguridad de cualquier otro aceite de madera.",
+          "title": "La madera de amyris no es sándalo",
+          "body": "Los alcoholes sesquiterpénicos, como valerianol, guaiol y eudesmoles, distinguen este destilado del sándalo de Santalum album, cuyo perfil característico es diferente. En perfumería, dos ingredientes con una faceta amaderada pueden cumplir funciones sensoriales próximas, pero no por ello poseen iguales componentes, persistencia o requisitos de evaluación. Comprueba el nombre botánico si un producto se vende como sándalo de las Indias Occidentales, una denominación comercial vinculada a amyris.",
           "sources": [
             "amyrisElemi2020",
-            "cedarReview2026",
+            "kewAmyris",
+            "kewSandalAlbum",
             "perfumeryEngineering"
           ]
         }
       ],
       "evidence": {
-        "title": "Qué revela una comparación experimental",
-        "body": "El estudio que respalda el perfil de amyris incluye pruebas antimicrobianas de varios aceites en condiciones controladas. Las diferencias entre líneas de bacterias y preparados no demuestran que un destilado de esta madera trate infecciones en personas. Una actividad medida experimentalmente no establece una indicación ni una formulación segura para uso doméstico.",
+        "title": "Comparar inhibición no equivale a tratar infecciones",
+        "body": "La publicación de 2020 identifica la composición del aceite de madera de amyris y lo incluye en un panel comparativo de ensayos frente a cepas de Staphylococcus. El tamaño de una zona de inhibición en un medio de cultivo depende también de cómo se dispersa la mezcla, no solo de la actividad química. No determina una dosis ni demuestra eficacia clínica; el estudio no establece un tratamiento de infecciones con amyris.",
         "sources": [
           "amyrisElemi2020"
         ]
@@ -341,8 +356,8 @@
           ]
         },
         {
-          "title": "Cariofileno en distintas formaciones vegetales",
-          "body": "El estudio brasileño examina resinas de individuos de tres formaciones: cerradão, carrasco y bosque húmedo. Entre los componentes compartidos de los destilados se encuentran beta-cariofileno, óxido de cariofileno y beta-bisaboleno. El beta-cariofileno predominó en los grupos estudiados, pero hubo variaciones entre individuos. El atlas no asigna porcentajes sin datos por muestra.",
+          "title": "Variación entre tres formaciones vegetales",
+          "body": "Santos y colaboradores compararon aceites de oleorresinas hidrodestiladas procedentes de cerradão, carrasco y bosque húmedo: identificaron 26 constituyentes en conjunto, con 12, 15 y 18 respectivamente en cada formación. El beta-cariofileno fue mayoritario en las áreas estudiadas y apareció en todos los individuos; no obstante, las composiciones variaron incluso dentro de una misma localidad. El atlas mantiene la identificación cualitativa, no una distribución porcentual universal.",
           "sources": [
             "copaibaSantos2023"
           ]
@@ -357,11 +372,12 @@
         }
       ],
       "evidence": {
-        "title": "Distinguir investigación y aplicación",
-        "body": "La literatura sobre copaiba reúne estudios de resinas, destilados y compuestos aislados de distintas especies. Incluye modelos experimentales y propuestas de mecanismos moleculares, que no demuestran por sí mismos una eficacia clínica frente a dolor o inflamación. No se debe trasladar un resultado de oleorresina sin destilar al aceite de esta ficha.",
+        "title": "Separar los sesquiterpenos de la oleorresina completa",
+        "body": "Las revisiones sobre Copaifera reúnen investigaciones de distintas especies, en las que se estudian tanto moléculas volátiles como diterpenoides de la oleorresina. El ácido copálico de una resina y el beta-cariofileno de su fracción destilada ejemplifican sustancias de familias diferentes. Una actividad antiinflamatoria experimental de una fracción o de un compuesto aislado no demuestra que otro material tenga el mismo efecto, ni autoriza a indicar el destilado como analgésico.",
         "sources": [
           "copaibaReview2018",
-          "copaibaTerpenoids2012"
+          "copaibaTerpenoids2012",
+          "copaibaSantos2023"
         ]
       },
       "caution": {
@@ -395,20 +411,21 @@
           ]
         },
         {
-          "title": "Entre lo cítrico y lo amaderado",
-          "body": "El carácter fresco que puede aportar limoneno se combina con otros volátiles del tallo, incluidos alcoholes como alfa-terpineol. La faceta amaderada resulta de la percepción del conjunto. Otros materiales que proceden de diferentes órganos del árbol pueden tener otro equilibrio químico; no se debe atribuir la composición solo a la especie.",
+          "title": "Dos destilados, dos perfiles de Manabí",
+          "body": "El estudio de tallos de 2019 identificó limoneno y alfa-terpineol como componentes principales. Otra investigación, publicada sobre madera de Jipijapa, también en Ecuador, informó de 68,52 % de limoneno y 20,37 % de mentofurano. La diferencia respecto a los valores del perfil del atlas muestra por qué la procedencia geográfica por sí sola no garantiza equivalencia: la materia prima, el lote y el proceso deben estar documentados.",
           "sources": [
             "paloSantoFonFay2019",
-            "paloSantoReview2021",
-            "perfumeryEngineering"
+            "paloSantoJipijapa2021",
+            "paloSantoReview2021"
           ]
         }
       ],
       "evidence": {
-        "title": "Ensayos de antioxidantes sin indicación clínica",
-        "body": "La investigación de Manabí estudiaba composición y actividad antioxidante experimental del aceite. Un resultado de ese tipo no establece que su inhalación trate ansiedad, afecciones respiratorias o cualquier enfermedad. Asimismo, quemar madera y liberar productos de combustión es una exposición distinta del análisis del destilado aromático, que no puede extrapolarse a ese humo.",
+        "title": "Antioxidantes y enzimas en modelos experimentales",
+        "body": "La investigación de 2019 examinó actividad antioxidante; el trabajo con aceite de madera de Jipijapa estudió la inhibición de acetilcolinesterasa y butirilcolinesterasa en ensayos experimentales. Inhibir una enzima en laboratorio no demuestra beneficios neurológicos en personas. Tampoco una medición antioxidante implica eficacia frente al estrés o enfermedades respiratorias. El humo de madera quemada constituye una exposición diferente al destilado que se caracterizó en esos trabajos.",
         "sources": [
           "paloSantoFonFay2019",
+          "paloSantoJipijapa2021",
           "paloSantoReview2021"
         ]
       },
@@ -440,8 +457,8 @@
           ]
         },
         {
-          "title": "Ládano y destilado no son intercambiables",
-          "body": "Los extractos de la resina pueden ofrecer un carácter balsámico y persistente debido a componentes que no se recuperan completamente por destilación. Un estudio realizado con material de Portugal describe la obtención de resina y absoluto de ládano. Interesan como materiales aromáticos propios, no como una denominación equivalente al aceite esencial.",
+          "title": "Qué permanece en el absoluto de ládano",
+          "body": "Un trabajo de 2022 con material de Portugal caracterizó un absoluto de ládano y fracciones separadas. Encontró diterpenoides de tipo labdano y flavonoides metilados, componentes distintos de los monoterpenos que suelen destacar en el aceite esencial de partes aéreas. Las diferentes técnicas de recuperación seleccionan conjuntos de sustancias distintos; no cabe utilizar el análisis de un absoluto para estimar la composición del destilado. Son materias aromáticas diferentes, aunque procedan del mismo arbusto.",
           "sources": [
             "labdanum2022",
             "cistusReview",
@@ -450,11 +467,11 @@
         }
       ],
       "evidence": {
-        "title": "Qué se estudió en cada preparación",
-        "body": "La revisión de la jara incluye aceites, hidrolatos y subproductos con actividades biológicas investigadas experimentalmente. Otro trabajo evalúa diferentes fracciones de resina. Es imprescindible distinguir los materiales ensayados: una actividad antioxidante o antimicrobiana de un extracto no demuestra que aplicar aceite esencial trate problemas cutáneos ni acredita una formulación cosmética completa.",
+        "title": "Una prueba de extracto no certifica un cosmético",
+        "body": "La publicación de 2022 evaluó absoluto y fracciones de resina, entre otros aspectos mediante ensayos antioxidantes y de inhibición enzimática. La revisión de 2025 reúne otros materiales, incluidos destilados e hidrolatos. Una actividad frente a microorganismos o enzimas no establece eficacia en la piel de una persona ni prueba que un producto proteja frente al sol. La evaluación debe referirse al ingrediente y a la formulación concreta, no al arbusto en general.",
         "sources": [
-          "cistusReview",
-          "labdanum2022"
+          "labdanum2022",
+          "cistusReview"
         ]
       },
       "caution": {
@@ -479,8 +496,8 @@
           ]
         },
         {
-          "title": "La fase de floración modifica el perfil",
-          "body": "La investigación de 2023 estudió el rendimiento y el contenido de cis-davanona en distintas fases del desarrollo reproductivo. Las muestras recogidas durante la formación de botones presentaron mayor proporción de cis-davanona que las de formación de semillas. El atlas conserva la identificación cualitativa, sin atribuir a toda la especie un porcentaje único.",
+          "title": "El momento floral modifica rendimiento y composición",
+          "body": "En el estudio de 2023 las inflorescencias en fase de botón dieron un 66,36 % de cis-davanona; durante la floración plena el valor fue del 60,56 % y en la formación de semillas bajó al 40,54 %. La floración plena ofreció el mayor rendimiento en el experimento, aunque no el mayor porcentaje de cis-davanona. El resultado depende del órgano y de la fase; por eso el perfil general del atlas se mantiene cualitativo.",
           "sources": [
             "davanaKumara2023"
           ]
@@ -495,8 +512,8 @@
         }
       ],
       "evidence": {
-        "title": "La biología floral no es un ensayo terapéutico",
-        "body": "La investigación de referencia se centra en el desarrollo floral, el rendimiento de aceite y su composición química, aspectos útiles para la producción de materias primas aromáticas. No demuestra que inhalar davana trate alteraciones emocionales, infecciones o cualquier enfermedad. Serían necesarios estudios del preparado concreto y de una vía de exposición pertinente.",
+        "title": "Un estudio agronómico no es una prueba de salud",
+        "body": "Kumara y colaboradores observaron cómo cambian los órganos florales y las glándulas oleíferas durante el desarrollo de la davana. En floración plena registraron el máximo rendimiento floral de aceite, 0,90 ml por 100 g de material en aquel ensayo. El interés es agronómico y químico: ayuda a entender por qué la recolección influye en el destilado. No evaluaron efectos terapéuticos de la inhalación, la administración oral o el contacto cutáneo.",
         "sources": [
           "davanaKumara2023"
         ]
@@ -523,8 +540,8 @@
           ]
         },
         {
-          "title": "Acetato de alfa-terpinilo y cineol",
-          "body": "La muestra de referencia de 2026 contiene 57,5 % de acetato de alfa-terpinilo y 14,63 % de 1,8-cineol según áreas cromatográficas de semillas hidrodestiladas. El estudio de semilla y pared del fruto publicado por separado encontró diferencias entre órganos. Ninguno de estos análisis constituye una composición mínima exigible a cualquier cardamomo comercial.",
+          "title": "Qué mide el análisis de las semillas",
+          "body": "El estudio de 2026 identificó mediante cromatografía de gases y espectrometría de masas acetato de alfa-terpinilo (57,50 %), 1,8-cineol (14,63 %) y alfa-terpineol (6,50 %) como componentes destacados del destilado de semillas. Son datos relativos de esa preparación. El trabajo comparativo sobre semilla y pared del fruto muestra además que la elección del órgano importa; el análisis de las semillas no representa automáticamente una cápsula completa.",
           "sources": [
             "cardamomSeeds2026",
             "cardamomOrgans2005"
@@ -540,8 +557,8 @@
         }
       ],
       "evidence": {
-        "title": "Preparados y ensayos diferentes",
-        "body": "El artículo de 2026 evalúa por separado un aceite esencial y otros preparados mediante pruebas in vitro. Los extractos de semillas pueden contener sustancias distintas de los volátiles destilados. La actividad medida con cualquiera de ellos no permite recomendar el aceite esencial para tratar una infección, problemas digestivos o alteraciones de salud.",
+        "title": "El aceite se analizó; los extractos se ensayaron",
+        "body": "En el artículo de 2026 se caracterizó químicamente el aceite esencial de las semillas, pero las pruebas de actividad biológica se realizaron con extractos acuosos y etanólicos, no con ese aceite. Se evaluaron, por ejemplo, ensayos de oxidación y de enzimas del metabolismo de carbohidratos; la actividad antimicrobiana se estudió con el extracto etanólico. No es evidencia de eficacia digestiva, metabólica o antimicrobiana del destilado en seres humanos.",
         "sources": [
           "cardamomSeeds2026",
           "cardamomReview2025"
@@ -575,8 +592,8 @@
           ]
         },
         {
-          "title": "La pungencia y el aroma son distintos",
-          "body": "La piperina contribuye al picor característico de la pimienta negra, mientras que monoterpenos y sesquiterpenos aportan facetas frescas, cálidas y especiadas al destilado. El carácter olfativo del aceite no permite estimar la concentración de piperina en un extracto. Tampoco un aceite rico en beta-cariofileno equivale a un preparado de piperina aislada.",
+          "title": "El picor de un extracto no describe el destilado",
+          "body": "La piperina, un alcaloide amídico asociado al picor de los frutos de Piper nigrum, pertenece a una fracción química diferente de los hidrocarburos volátiles que dominaban los aceites de los cultivares brasileños. El sabor de la especia, el aroma de la fracción destilada y el perfil de una oleorresina no son intercambiables. Las investigaciones con piperina aislada no permiten atribuir al destilado su actividad ni estimar su contenido mediante el olfato.",
           "sources": [
             "piperine2024",
             "pepperBrazil2019"
@@ -584,10 +601,11 @@
         }
       ],
       "evidence": {
-        "title": "Un estudio breve no demuestra abandono del tabaco",
-        "body": "Un estudio experimental de 1994 examinó sensaciones y deseo de fumar en 48 fumadores expuestos a diferentes condiciones durante una sesión breve. Los resultados subjetivos no demuestran una tasa de abandono sostenido. No justifican inhalar directamente aceite esencial de pimienta o incorporarlo a dispositivos respiratorios caseros como tratamiento para dejar de fumar.",
+        "title": "Deseo de fumar y abandono son resultados distintos",
+        "body": "En 1994 se compararon aleatoriamente tres condiciones experimentales en 48 fumadores: aroma de pimienta negra, menta o mentol, y control sin aroma. Durante una sesión breve se valoraron sensaciones y deseo de fumar. Una disminución subjetiva inmediata no equivale a abstinencia sostenida ni valida la inhalación de aceites como tratamiento. Las recomendaciones clínicas de la OMS se basan en intervenciones conductuales y tratamientos farmacológicos con evidencia, no en ese ensayo aromático aislado.",
         "sources": [
-          "pepperAromaTrial1994"
+          "pepperAromaTrial1994",
+          "whoTobacco2024"
         ]
       },
       "caution": {
@@ -600,5 +618,6 @@
         ]
       }
     }
-  }
+  },
+  "lastEditorialCheck": "2026-12-18"
 }
