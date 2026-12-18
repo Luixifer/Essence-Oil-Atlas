@@ -1,0 +1,347 @@
+{
+  "edition": "0.1.112",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Duodécima revisión documental: doce lamiáceas, precisión cuantitativa, taxonomía, evaluación de discrepancias internas, toxicología y distinción entre medicamentos y destilados. No implica aval sanitario profesional ni clínico.",
+  "profileIds": [
+    "cantueso",
+    "hierbabuena",
+    "menta-campo",
+    "hisopo",
+    "ajedrea-montana",
+    "ajedrea-jardin",
+    "tomillo-cabezudo",
+    "tomillo-aceitunero",
+    "oregano-turco",
+    "tomillo-blanco",
+    "serpol",
+    "tomillo-marroqui"
+  ],
+  "modifiedBlocks": 30,
+  "newReferences": [
+    "mentholReceptor2002",
+    "kewThymbraCapitata",
+    "bfrEssentialFAQ",
+    "savoryArticle2025"
+  ],
+  "sourceCorrections": [],
+  "wordCountBefore": 50050,
+  "wordCountAfter": 50908,
+  "changes": [
+    {
+      "id": "cantueso",
+      "part": "section-2",
+      "reason": "Precisar los tres intervalos cuantitativos publicados y el alcance de las técnicas analíticas.",
+      "oldWords": 54,
+      "newWords": 80,
+      "referenceKeys": [
+        "stoechasSpain2015"
+      ]
+    },
+    {
+      "id": "cantueso",
+      "part": "evidence",
+      "reason": "Conservar la calificación leve del resultado y diferenciar mecanismos de eficacia clínica.",
+      "oldWords": 49,
+      "newWords": 72,
+      "referenceKeys": [
+        "stoechasSpain2015"
+      ]
+    },
+    {
+      "id": "cantueso",
+      "part": "caution",
+      "reason": "Vincular la advertencia infantil a una edad y a un organismo de evaluación de riesgos.",
+      "oldWords": 49,
+      "newWords": 85,
+      "referenceKeys": [
+        "stoechasGreece2009",
+        "seizures1999",
+        "bfrEssentialFAQ"
+      ]
+    },
+    {
+      "id": "hierbabuena",
+      "part": "section-2",
+      "reason": "Añadir la comparación de volátiles secundarios de la misma serie de cultivares.",
+      "oldWords": 52,
+      "newWords": 78,
+      "referenceKeys": [
+        "menthaCultivars2013"
+      ]
+    },
+    {
+      "id": "hierbabuena",
+      "part": "evidence",
+      "reason": "Precisar los niveles de evidencia regulatoria y la identidad botánica excluida.",
+      "oldWords": 48,
+      "newWords": 75,
+      "referenceKeys": [
+        "menthaCultivars2013",
+        "emaPeppermint2020"
+      ]
+    },
+    {
+      "id": "menta-campo",
+      "part": "section-1",
+      "reason": "Diferenciar tres constituyentes cuantitativos y limitar el rango a aceites hidrodestilados.",
+      "oldWords": 51,
+      "newWords": 77,
+      "referenceKeys": [
+        "menthaCultivars2013"
+      ]
+    },
+    {
+      "id": "menta-campo",
+      "part": "section-2",
+      "reason": "Incluir una fuente de investigación primaria para el receptor sensorial TRPM8.",
+      "oldWords": 52,
+      "newWords": 78,
+      "referenceKeys": [
+        "mentholReceptor2002",
+        "menthaCultivars2013"
+      ]
+    },
+    {
+      "id": "menta-campo",
+      "part": "caution",
+      "reason": "Diferenciar advertencia toxicológica general y contraindicación regulatoria de otra especie.",
+      "oldWords": 51,
+      "newWords": 87,
+      "referenceKeys": [
+        "bfrEssentialFAQ",
+        "emaPeppermint2020",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "hisopo",
+      "part": "section-2",
+      "reason": "Documentar el intervalo de rendimiento y evitar confundir rendimiento con porcentaje químico.",
+      "oldWords": 52,
+      "newWords": 84,
+      "referenceKeys": [
+        "hyssopStudy",
+        "hyssopSpain2011"
+      ]
+    },
+    {
+      "id": "hisopo",
+      "part": "caution",
+      "reason": "Delimitar los informes clínicos y evitar atribuir los tres casos exclusivamente al hisopo.",
+      "oldWords": 52,
+      "newWords": 79,
+      "referenceKeys": [
+        "seizures1999",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "ajedrea-montana",
+      "part": "section-1",
+      "reason": "Concretar dos observaciones agrícolas y diferenciar biomasa, contenido y rendimiento.",
+      "oldWords": 54,
+      "newWords": 82,
+      "referenceKeys": [
+        "savoryStudy"
+      ]
+    },
+    {
+      "id": "ajedrea-montana",
+      "part": "section-2",
+      "reason": "Registrar la divergencia entre resumen, tabla y discusión sin resolverla arbitrariamente.",
+      "oldWords": 52,
+      "newWords": 78,
+      "referenceKeys": [
+        "savoryArticle2025"
+      ]
+    },
+    {
+      "id": "ajedrea-montana",
+      "part": "evidence",
+      "reason": "Separar matrices de extracción y limitar inferencias clínicas ante inconsistencias del trabajo.",
+      "oldWords": 51,
+      "newWords": 75,
+      "referenceKeys": [
+        "savoryArticle2025"
+      ]
+    },
+    {
+      "id": "ajedrea-jardin",
+      "part": "section-1",
+      "reason": "Advertir expresamente el desacuerdo cuantitativo de timol entre tabla y resumen.",
+      "oldWords": 48,
+      "newWords": 86,
+      "referenceKeys": [
+        "savoryArticle2025"
+      ]
+    },
+    {
+      "id": "ajedrea-jardin",
+      "part": "section-2",
+      "reason": "Separar rendimiento y concentración y mantener la advertencia de inconsistencia bibliográfica.",
+      "oldWords": 48,
+      "newWords": 76,
+      "referenceKeys": [
+        "savoryArticle2025"
+      ]
+    },
+    {
+      "id": "ajedrea-jardin",
+      "part": "evidence",
+      "reason": "Identificar específicamente las preparaciones no volátiles que sustentan el resultado.",
+      "oldWords": 49,
+      "newWords": 77,
+      "referenceKeys": [
+        "savoryArticle2025"
+      ]
+    },
+    {
+      "id": "tomillo-cabezudo",
+      "part": "section-0",
+      "reason": "Resolver sinonimia taxonómica con la base oficial de Kew.",
+      "oldWords": 50,
+      "newWords": 70,
+      "referenceKeys": [
+        "kewThymbraCapitata",
+        "thymbraSpain2016"
+      ]
+    },
+    {
+      "id": "tomillo-cabezudo",
+      "part": "section-2",
+      "reason": "Añadir tamaño y tipos de muestra y resultados sobre rendimiento y ausencia de correlación.",
+      "oldWords": 54,
+      "newWords": 78,
+      "referenceKeys": [
+        "thymbraRif2013"
+      ]
+    },
+    {
+      "id": "tomillo-cabezudo",
+      "part": "evidence",
+      "reason": "Precisar el ámbito fitopatológico, comparadores y composición de la muestra.",
+      "oldWords": 50,
+      "newWords": 79,
+      "referenceKeys": [
+        "thymbraOlive2025"
+      ]
+    },
+    {
+      "id": "tomillo-aceitunero",
+      "part": "section-0",
+      "reason": "Incorporar el alcance botánico y de elaboración de la evaluación EMA.",
+      "oldWords": 52,
+      "newWords": 78,
+      "referenceKeys": [
+        "zygisStudy",
+        "emaThymeOil"
+      ]
+    },
+    {
+      "id": "tomillo-aceitunero",
+      "part": "evidence",
+      "reason": "Incluir el resultado de citotoxicidad junto a la observación antibacteriana.",
+      "oldWords": 51,
+      "newWords": 81,
+      "referenceKeys": [
+        "zygisStudy"
+      ]
+    },
+    {
+      "id": "tomillo-aceitunero",
+      "part": "caution",
+      "reason": "Añadir nivel de evidencia y reacciones adversas descritas por la EMA.",
+      "oldWords": 48,
+      "newWords": 80,
+      "referenceKeys": [
+        "emaThymeOil",
+        "zygisStudy",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "oregano-turco",
+      "part": "section-1",
+      "reason": "Conservar ambos intervalos completos sin promediar quimiotipos.",
+      "oldWords": 49,
+      "newWords": 77,
+      "referenceKeys": [
+        "onitesChemotypes1993"
+      ]
+    },
+    {
+      "id": "oregano-turco",
+      "part": "section-2",
+      "reason": "Diferenciar técnicas de análisis de volátiles de infusión y destilado.",
+      "oldWords": 48,
+      "newWords": 74,
+      "referenceKeys": [
+        "onitesStudy",
+        "onitesChemotypes1993"
+      ]
+    },
+    {
+      "id": "tomillo-blanco",
+      "part": "section-1",
+      "reason": "Introducir dos entradas concretas de la tabla y reconocer factores de confusión.",
+      "oldWords": 50,
+      "newWords": 79,
+      "referenceKeys": [
+        "mastichinaReview"
+      ]
+    },
+    {
+      "id": "tomillo-blanco",
+      "part": "evidence",
+      "reason": "Prevenir atribuciones regulatorias indebidas entre especies del género.",
+      "oldWords": 47,
+      "newWords": 80,
+      "referenceKeys": [
+        "mastichinaReview",
+        "emaThymeOil"
+      ]
+    },
+    {
+      "id": "serpol",
+      "part": "section-1",
+      "reason": "Registrar datos de tabla sin sustituir arbitrariamente el isómero o-cimeno.",
+      "oldWords": 51,
+      "newWords": 80,
+      "referenceKeys": [
+        "serpyllumStudy"
+      ]
+    },
+    {
+      "id": "serpol",
+      "part": "evidence",
+      "reason": "Incluir diferencias de respuesta y delimitar el modelo de alimento controlado.",
+      "oldWords": 50,
+      "newWords": 81,
+      "referenceKeys": [
+        "serpyllumStudy",
+        "serpyllumFood2024"
+      ]
+    },
+    {
+      "id": "tomillo-marroqui",
+      "part": "section-1",
+      "reason": "Precisar tres perfiles geográficos reportados por una revisión con sus límites.",
+      "oldWords": 49,
+      "newWords": 74,
+      "referenceKeys": [
+        "satureioidesReview"
+      ]
+    },
+    {
+      "id": "tomillo-marroqui",
+      "part": "section-2",
+      "reason": "Cuantificar comparación de órganos sin deducir seguridad relativa de sus perfiles.",
+      "oldWords": 49,
+      "newWords": 88,
+      "referenceKeys": [
+        "satureioidesReview"
+      ]
+    }
+  ]
+}

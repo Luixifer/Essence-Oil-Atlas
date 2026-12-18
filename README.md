@@ -188,3 +188,12 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Distinción de destilados, medicamentos de eucalipto y repelentes OLE/PMD; fuentes EMA, AEMPS y asesoramiento toxicológico oficial español, sin pautas caseras de administración.
 - 132 fichas revisadas documentalmente de 180: 102 esenciales y 30 portadores; 293 bloques auditados acumulados, 900 bloques originales y 50.050 palabras originales. Catálogo inalterado.
 - Auditoría reproducible: `editorial/review-211.json`. Pendiente de revisión profesional independiente.
+
+### 0.1.112 · Duodécima revisión de precisión editorial
+
+- 12 monografías de lamiáceas; 30 bloques auditados y 4 nuevas referencias.
+- Contraste entre el resumen y la tabla 1 del artículo de PLOS ONE para Satureja montana y S. hortensis, sin armonizar cifras incompatibles ni presentarlas como dos estudios independientes.
+- Nuevos datos cuantitativos de cultivares, órganos, rendimientos y quimiotipos; sinónimos de Thymbra capitata contrastados con Kew; receptor sensorial de mentol sustentado por fuente primaria.
+- Diferencia entre medicamentos evaluados por EMA y destilados aromáticos; citotoxicidad experimental y advertencias infantiles documentadas por BfR.
+- 144 fichas revisadas documentalmente de 180: 114 esenciales y 30 portadores; 323 bloques auditados acumulados, 900 bloques originales y 50.908 palabras originales. Catálogo inalterado.
+- Auditoría reproducible: `editorial/review-212.json`. Pendiente de revisión profesional independiente.
