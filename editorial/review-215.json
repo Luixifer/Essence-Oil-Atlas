@@ -1,0 +1,342 @@
+{
+  "edition": "0.1.115",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Decimocuarta revisión documental: doce monografías, resultados de estudios por órgano vegetal, identificación bibliográfica, precisión de tablas y límites de la evidencia.",
+  "profileIds": [
+    "litsea",
+    "curcuma",
+    "galanga",
+    "pimienta-rosa-molle",
+    "pimienta-rosa-brasil",
+    "cubeba",
+    "tagetes-minuta",
+    "lima-dedo",
+    "citronela-ceilan",
+    "helicriso-madagascar",
+    "tanaceto-azul",
+    "pimienta-jamaica"
+  ],
+  "modifiedBlocks": 29,
+  "newReferences": [
+    "litseaPublisher2012",
+    "iarcPhenylSummary2024",
+    "cubebaPublisher2024",
+    "nardusEFSAAmended2025"
+  ],
+  "sourceCorrections": [
+    {
+      "key": "schinusStudy",
+      "before": "Molecules (2022) · comparación de frutos y hojas de Schinus",
+      "after": "Evidence-Based Complementary and Alternative Medicine (2022) · comparación de frutos y hojas de Schinus",
+      "reason": "El PMID 35677362 y DOI 10.1155/2022/4288890 identifican otra revista."
+    }
+  ],
+  "wordCountBefore": 51945,
+  "wordCountAfter": 52691,
+  "changes": [
+    {
+      "id": "litsea",
+      "part": "section-1",
+      "reason": "Precisar composición y discrepancia de rendimiento entre resumen y resultados.",
+      "oldWords": 52,
+      "newWords": 78,
+      "referenceKeys": [
+        "litseaStudy",
+        "litseaPublisher2012"
+      ]
+    },
+    {
+      "id": "litsea",
+      "part": "section-2",
+      "reason": "Distinguir cinco órganos y rendimientos expresados sobre materia seca.",
+      "oldWords": 49,
+      "newWords": 72,
+      "referenceKeys": [
+        "litseaTaiwan2016"
+      ]
+    },
+    {
+      "id": "curcuma",
+      "part": "section-1",
+      "reason": "Contrastar las cifras completas y la cobertura de identificación de rizoma y hoja.",
+      "oldWords": 50,
+      "newWords": 76,
+      "referenceKeys": [
+        "curcumaIndia2005"
+      ]
+    },
+    {
+      "id": "curcuma",
+      "part": "section-2",
+      "reason": "Conservar la comparación entre fracciones sin mezclar aceite y oleorresina.",
+      "oldWords": 51,
+      "newWords": 76,
+      "referenceKeys": [
+        "curcumaFreshDry2010"
+      ]
+    },
+    {
+      "id": "galanga",
+      "part": "section-1",
+      "reason": "Añadir datos analíticos y cobertura de identificación de rizomas de Bengala Occidental.",
+      "oldWords": 47,
+      "newWords": 64,
+      "referenceKeys": [
+        "galangaIndrayan2007"
+      ]
+    },
+    {
+      "id": "galanga",
+      "part": "section-2",
+      "reason": "Delimitar el registro de Manipur y precisar el metileugenol y el alcanfor.",
+      "oldWords": 51,
+      "newWords": 76,
+      "referenceKeys": [
+        "galangaManipurDB"
+      ]
+    },
+    {
+      "id": "galanga",
+      "part": "caution",
+      "reason": "Relacionar la señal de metileugenol con clasificación de peligro sin recomendar concentraciones.",
+      "oldWords": 51,
+      "newWords": 77,
+      "referenceKeys": [
+        "galangaManipurDB",
+        "iarcPhenylSummary2024",
+        "bfrSafety2026",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "pimienta-rosa-molle",
+      "part": "section-1",
+      "reason": "Añadir cuantificación por masa de materia seca y evitar mezclar unidades.",
+      "oldWords": 50,
+      "newWords": 74,
+      "referenceKeys": [
+        "schinusTunisia2010"
+      ]
+    },
+    {
+      "id": "pimienta-rosa-molle",
+      "part": "evidence",
+      "reason": "Identificar insecto, comparador y resultado antioxidante relativamente bajo.",
+      "oldWords": 50,
+      "newWords": 77,
+      "referenceKeys": [
+        "schinusStudy"
+      ]
+    },
+    {
+      "id": "pimienta-rosa-brasil",
+      "part": "section-1",
+      "reason": "Cuantificar el contraste de felandrenos y γ-cadineno entre especies.",
+      "oldWords": 51,
+      "newWords": 75,
+      "referenceKeys": [
+        "schinusTunisia2010"
+      ]
+    },
+    {
+      "id": "pimienta-rosa-brasil",
+      "part": "section-2",
+      "reason": "Comparar familias químicas entre órganos del material de Rabat.",
+      "oldWords": 48,
+      "newWords": 75,
+      "referenceKeys": [
+        "schinusStudy"
+      ]
+    },
+    {
+      "id": "pimienta-rosa-brasil",
+      "part": "caution",
+      "reason": "Precisar carácter del informe de anafilaxia y no inferir automáticamente reactividad cruzada del destilado.",
+      "oldWords": 53,
+      "newWords": 78,
+      "referenceKeys": [
+        "schinusAllergy2012",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "cubeba",
+      "part": "section-1",
+      "reason": "Añadir rendimientos y comparación de órganos sin confundir composición con cantidad de aceite.",
+      "oldWords": 51,
+      "newWords": 74,
+      "referenceKeys": [
+        "cubebaIndonesia2007"
+      ]
+    },
+    {
+      "id": "cubeba",
+      "part": "evidence",
+      "reason": "Conservar resultados modestos y discrepancia de interpretación entre texto y tabla 7.",
+      "oldWords": 49,
+      "newWords": 79,
+      "referenceKeys": [
+        "cubebStudy",
+        "cubebaPublisher2024"
+      ]
+    },
+    {
+      "id": "cubeba",
+      "part": "caution",
+      "reason": "Precisar grupo IARC e insuficiencia de evidencia humana, diferenciando sustancia y aceite.",
+      "oldWords": 52,
+      "newWords": 79,
+      "referenceKeys": [
+        "cubebStudy",
+        "iarcPhenyl2024",
+        "iarcPhenylSummary2024",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "tagetes-minuta",
+      "part": "section-2",
+      "reason": "Cuantificar fracción sin caracterizar y distinguir derivado tentativo de sustancia identificada.",
+      "oldWords": 50,
+      "newWords": 76,
+      "referenceKeys": [
+        "tagetesStudy"
+      ]
+    },
+    {
+      "id": "tagetes-minuta",
+      "part": "caution",
+      "reason": "Precisar objeto de la opinión SCCS y condición de composición, sin convertirlo en guía de formulación.",
+      "oldWords": 50,
+      "newWords": 75,
+      "referenceKeys": [
+        "tagetesSafety",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "lima-dedo",
+      "part": "section-1",
+      "reason": "Precisar comparación por variedad y limitación del método de extracción.",
+      "oldWords": 48,
+      "newWords": 78,
+      "referenceKeys": [
+        "fingerStudy"
+      ]
+    },
+    {
+      "id": "lima-dedo",
+      "part": "evidence",
+      "reason": "Identificar fibroblastos animales cultivados y separación de extractos polifenólicos.",
+      "oldWords": 50,
+      "newWords": 76,
+      "referenceKeys": [
+        "fingerStudy"
+      ]
+    },
+    {
+      "id": "citronela-ceilan",
+      "part": "section-2",
+      "reason": "Relacionar dos muestras ricas en citronelal con otro perfil de C. nardus y distinguir la clasificación.",
+      "oldWords": 48,
+      "newWords": 73,
+      "referenceKeys": [
+        "cymbopogonProfiles2021"
+      ]
+    },
+    {
+      "id": "citronela-ceilan",
+      "part": "evidence",
+      "reason": "Delimitar el modelo animal y la formulación experimental, no promover uso mucoso.",
+      "oldWords": 49,
+      "newWords": 75,
+      "referenceKeys": [
+        "nardusMicroemulsion2020"
+      ]
+    },
+    {
+      "id": "citronela-ceilan",
+      "part": "caution",
+      "reason": "Citar dictamen actualizado y delimitar su alcance para aditivos animales y usuarios.",
+      "oldWords": 51,
+      "newWords": 76,
+      "referenceKeys": [
+        "nardusEFSA",
+        "nardusEFSAAmended2025",
+        "poisonEssential"
+      ]
+    },
+    {
+      "id": "helicriso-madagascar",
+      "part": "section-1",
+      "reason": "Registrar discordancias de la discusión frente a la tabla primaria de resultados.",
+      "oldWords": 49,
+      "newWords": 76,
+      "referenceKeys": [
+        "helicrisoGymno2011"
+      ]
+    },
+    {
+      "id": "helicriso-madagascar",
+      "part": "evidence",
+      "reason": "Explicar correlaciones y limitar inferencias causales de compuestos concretos.",
+      "oldWords": 50,
+      "newWords": 76,
+      "referenceKeys": [
+        "helicrisoGymno2011"
+      ]
+    },
+    {
+      "id": "tanaceto-azul",
+      "part": "section-1",
+      "reason": "Añadir procedencia, rendimiento y limitación del color como indicador químico.",
+      "oldWords": 50,
+      "newWords": 73,
+      "referenceKeys": [
+        "tanacetumEttakifi2023"
+      ]
+    },
+    {
+      "id": "tanaceto-azul",
+      "part": "evidence",
+      "reason": "Precisar patógeno vegetal y separar ensayos antioxidantes de extractos no volátiles.",
+      "oldWords": 50,
+      "newWords": 77,
+      "referenceKeys": [
+        "tanacetumEttakifi2023"
+      ]
+    },
+    {
+      "id": "pimienta-jamaica",
+      "part": "section-1",
+      "reason": "Incluir rendimiento por peso y cifras secundarias pareadas.",
+      "oldWords": 48,
+      "newWords": 76,
+      "referenceKeys": [
+        "pimentaOliva2020"
+      ]
+    },
+    {
+      "id": "pimienta-jamaica",
+      "part": "section-2",
+      "reason": "Precisar límite de cuantificación comunicado y no presentar señal minoritaria como medida exacta.",
+      "oldWords": 49,
+      "newWords": 77,
+      "referenceKeys": [
+        "pimentaOliva2020",
+        "pimentaIARC2024"
+      ]
+    },
+    {
+      "id": "pimienta-jamaica",
+      "part": "evidence",
+      "reason": "Corregir la atribución: la actividad antibacteriana se ensayó únicamente con aceite de hoja.",
+      "oldWords": 51,
+      "newWords": 80,
+      "referenceKeys": [
+        "pimentaOliva2020"
+      ]
+    }
+  ]
+}
