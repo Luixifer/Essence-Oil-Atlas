@@ -6,8 +6,8 @@ android {
         applicationId = "com.lusanstudios.essenceoilatlas"
         minSdk = 26
         targetSdk = 36
-        versionCode = 118
-        versionName = "0.1.118"
+        versionCode = 119
+        versionName = "0.1.119"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }

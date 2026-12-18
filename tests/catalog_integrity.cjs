@@ -14,7 +14,7 @@ const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:bota
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
 assert.equal(deep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(deep.profileId,'lavanda');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.lavanda)),deep.chapters);
 assert.equal(deep.chapters.length,12);
 assert.equal(new Set(deep.chapters.map(c=>c.id)).size,12);
 assert.equal(deep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2197);
@@ -63,6 +63,56 @@ assert.match(deepPanel,/No se recomienda ingerir/);
 assert.equal(d.longReadPanel(d.oils.find(o=>o.id==='lavandin')),'');
 assert.equal(d.readerSectionsFor(d.oils.find(o=>o.id==='lavandin')).some(x=>x[0]==='longread'),false);
 console.log('PASS: 12 long-form lavender chapters, 2197 words, nine new sources, linked directory and chapter navigation.');
+// Second independent deep monograph: ensure no profile-specific chart or source is copied.
+const teaDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-119-arbol-te.json'),'utf8'));
+const teaArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/arbol-te-image-provenance.json'),'utf8'));
+assert.equal(teaDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(teaDeep.profileId,'arbol-te');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters});
+assert.equal(teaDeep.chapters.length,12);
+assert.equal(new Set(teaDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(teaDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2315);
+assert.equal(Object.keys(teaDeep.sources).length,8);
+const teaOil=d.oils.find(o=>o.id==='arbol-te'),teaPanel=d.longReadPanel(teaOil);
+assert.equal((teaPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((teaPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(teaOil).filter(x=>x[0]==='longread').length,1);
+for(const c of teaDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(teaPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(teaOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(teaDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('árbol del té').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(teaArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(teaArt.images).length,7);
+assert.equal((teaPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((teaPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((teaPanel.match(/class="reading-metrics"/g)||[]).length,3);
+for(const [chapter,a] of Object.entries(teaArt.images)){
+ assert.ok(teaDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/arbol-te/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos['arbol-te'][chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(teaPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(teaArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries['arbol-te'])),{botanica:['arbol-te','niaouli','cajeput','manuka'],olfato:['lavanda','limon','cipres','romero','cedro']});
+assert.match(teaPanel,/46 artículos de ensayos analizados/);
+assert.match(teaPanel,/37,41 %/);assert.match(teaPanel,/88/);assert.match(teaPanel,/91 562 04 20/);
+assert.doesNotMatch(teaPanel,/51 productos etiquetados|Acetato de linalilo/);
+assert.doesNotMatch(deepPanel,/Muestras auténticas conocidas|46 artículos de ensayos analizados/);
+console.log('PASS: independent tea-tree chapters, 2315 words, eight sources, seven WebP images, profile-specific data and preserved lavender edition.');
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
 assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);

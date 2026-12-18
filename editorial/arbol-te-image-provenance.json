@@ -1,0 +1,91 @@
+{
+  "profile": "arbol-te",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/arbol-te/arbol-te-paisaje.webp",
+      "alt": "Vista recreada del hábitat subtropical australiano, junto a cursos de agua.",
+      "caption": "Vista recreada del hábitat subtropical australiano, junto a cursos de agua.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 305000,
+      "sha256": "f85637a41ea1f166c44d1b9e397e84774d40c872639f68e39f9fe2b9a0ac7f98",
+      "prompt": "Fotografía editorial de naturaleza hiperrealista para enciclopedia botánica móvil. Entorno natural de Melaleuca alternifolia en tierras bajas húmedas del noreste de Nueva Gales del Sur, Australia: arroyo tranquilo, bosquecillo de arbustos altos y árboles de corteza papirácea clara, hojas muy finas verdes como agujas suaves, vegetación subtropical australiana, luz natural matinal, suelo húmedo, sin paisaje tropical exótico genérico ni eucaliptos dominantes. Composición horizontal 16:9, colores naturales, foto documental de paisaje, sin texto ni personas."
+    },
+    "botanica": {
+      "path": "photos/editorial/arbol-te/arbol-te-botanica.webp",
+      "alt": "Recreación del detalle de follaje fino y espigas blancas de Melaleuca alternifolia.",
+      "caption": "Recreación del detalle de follaje fino y espigas blancas de Melaleuca alternifolia.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 119354,
+      "sha256": "c16c21ec246bbe16b4d6992d4c4a1f26b9fcd1eae11551a6ee5847769f4beee5",
+      "prompt": "Fotografía macro editorial botánica realista de Melaleuca alternifolia, verdadero árbol del té australiano, ramita viva con las hojas lineares extremadamente estrechas (10–35 mm de largo y aprox 1 mm de ancho) irregularmente dispuestas y enteras, espigas florales terminales de 3–5 cm con abundantes estambres blancos finos estilo cepillo suave, no flores grandes ni hojas de Camellia, no botones de manuka. Fondo natural verde desenfocado, luz natural, enfoque en morfología, horizontal 16:9, sin texto ni manos. No confundir con romero."
+    },
+    "historia": {
+      "path": "photos/editorial/arbol-te/arbol-te-historia.webp",
+      "alt": "Recreación de una mesa de estudio de aceites australianos de comienzos del siglo XX.",
+      "caption": "Recreación de una mesa de estudio de aceites australianos de comienzos del siglo XX.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 124022,
+      "sha256": "620f8d586a968509d3cee398735e239e666f3d98a5720e1ab80262d0de67a357",
+      "prompt": "Fotografía editorial realista que recrea una mesa de laboratorio rural australiano de los años 1920: ramitas frescas de Melaleuca alternifolia con hojas estrechas, pequeños viales de cristal antiguo con tapones, cuaderno cerrado sin texto visible, instrumental de vidrio simple de época y mesa de madera envejecida junto a ventana de un taller. Nada de ceremonias indígenas inventadas ni retratos de personas, no anacronismos, sin texto ni logos, sobrio, auténtico, luz natural cálida lateral, 16:9."
+    },
+    "cultivo": {
+      "path": "photos/editorial/arbol-te/arbol-te-cultivo.webp",
+      "alt": "Recreación de hileras de un cultivo comercial de árbol del té.",
+      "caption": "Recreación de hileras de un cultivo comercial de árbol del té.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 294182,
+      "sha256": "71a186992c7b56ae3b06925aea719221135a223c55cc584a6785a0e6ac53b375",
+      "prompt": "Fotografía documental agrícola realista en una plantación comercial australiana de Melaleuca alternifolia: hileras densas estrechas de arbustos de follaje fino verde brillante (no lavanda, no Camellia, no flor morada), camino de tierra y terreno subtropical llano, setos cortados uniformemente con otras filas en crecimiento, cielo natural ligeramente nuboso, campo verosímil, aspecto sobrio profesional. Encuadre horizontal 16:9, sin personas, texto, logos ni marcas."
+    },
+    "destilacion": {
+      "path": "photos/editorial/arbol-te/arbol-te-destilacion.webp",
+      "alt": "Recreación de un equipo moderno de extracción por vapor en una explotación.",
+      "caption": "Recreación de un equipo moderno de extracción por vapor en una explotación.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 181102,
+      "sha256": "94fcd7ec8165205b0b67603a37bd23297ea3ca832ee2b4488b5402bba628b308",
+      "prompt": "Fotografía documental editorial realista de destilería comercial de aceite de árbol del té en una granja australiana: depósito industrial de acero inoxidable con tapa cerrada y conductos metálicos de vapor plausibles hacia condensación, en nave semiabierta limpia, un pequeño contenedor lateral con restos de ramas finas verdes recién cosechadas de Melaleuca alternifolia. Luz natural, detalle de acero y mangueras sobrias, sin que parezca una receta o instrucciones de construcción. Horizontal 16:9, sin personas ni marcas ni texto."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/arbol-te/arbol-te-autenticidad.webp",
+      "alt": "Recreación de un control analítico de muestras de aceite esencial.",
+      "caption": "Recreación de un control analítico de muestras de aceite esencial.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 50814,
+      "sha256": "2678b9605f57e51691513ffdd323d90934f32a47cd5582c47559fab35da66af4",
+      "prompt": "Fotografía profesional de laboratorio realista para capítulo de autenticación de aceite de árbol del té: enfoque principal en una fila pequeña de viales de muestreo cromatográfico sellados sobre bandeja blanca, un cromatógrafo de gases al fondo parcialmente desenfocado, pequeño ramo de follaje finísimo de Melaleuca alternifolia aparte, iluminación de laboratorio neutra, sensación de precisión, sin datos o etiquetas legibles, sin logos, sin manos, composición horizontal 16:9, no collage."
+    },
+    "conservacion": {
+      "path": "photos/editorial/arbol-te/arbol-te-conservacion.webp",
+      "alt": "Recreación de un frasco cerrado, protegido de la luz, con hojas de árbol del té.",
+      "caption": "Recreación de un frasco cerrado, protegido de la luz, con hojas de árbol del té.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 62060,
+      "sha256": "2c88ab88450eb637ffec4ddedb25f7fefcc99e5ac9b944b0d7cff6be89216f77",
+      "prompt": "Fotografía editorial sobria y realista de aceite de árbol del té almacenado: un frasco ámbar pequeño con tapón negro enroscado, colocado dentro de armario de madera oscuro abierto, estante seco y despejado, una ramita discreta de Melaleuca alternifolia con hojas lineares finísimas en la parte inferior, luz lateral indirecta tenue, texturas naturales, sin texto ni marca, no velas ni aceites derramados, sin manos, formato horizontal 16:9."
+    }
+  }
+}
