@@ -1,0 +1,314 @@
+{
+  "edition": "0.1.108",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Octava revisión de precisión editorial, centrada en aceites de resinas, maderas, davana y especias. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "mirra",
+    "incienso-india",
+    "incienso-frereana",
+    "incienso-papyrifera",
+    "elemi",
+    "amyris",
+    "copaiba-langsdorffii",
+    "palo-santo",
+    "jara",
+    "davana",
+    "cardamomo",
+    "pimienta-negra"
+  ],
+  "modifiedBlocks": 25,
+  "newReferences": [
+    "emaMyrrhSummary",
+    "paloSantoJipijapa2021",
+    "whoTobacco2024"
+  ],
+  "sourceCorrections": [],
+  "wordCountBefore": 48079,
+  "wordCountAfter": 48507,
+  "changes": [
+    {
+      "id": "mirra",
+      "part": "section-2",
+      "reason": "Distinguir la transformación durante la extracción de la producida durante la medición.",
+      "referenceKeys": [
+        "myrrhHplc2025"
+      ],
+      "oldWords": 53,
+      "newWords": 65
+    },
+    {
+      "id": "mirra",
+      "part": "evidence",
+      "reason": "Especificar organismo experimental, alcance de los ensayos y naturaleza del uso tradicional europeo.",
+      "referenceKeys": [
+        "myrrhHplc2025",
+        "emaMyrrh",
+        "emaMyrrhSummary"
+      ],
+      "oldWords": 53,
+      "newWords": 71
+    },
+    {
+      "id": "mirra",
+      "part": "caution",
+      "reason": "Precisar la preparación evaluada y separar su seguridad de la del aceite esencial.",
+      "referenceKeys": [
+        "emaMyrrh",
+        "emaMyrrhSummary",
+        "general",
+        "fragranceAllergy"
+      ],
+      "oldWords": 52,
+      "newWords": 63
+    },
+    {
+      "id": "incienso-india",
+      "part": "evidence",
+      "reason": "Identificar la preparación oral y el grado de certeza comunicado por NCCIH.",
+      "referenceKeys": [
+        "nccihBoswellia",
+        "boswelliaFractions",
+        "boswelliaResin2021"
+      ],
+      "oldWords": 52,
+      "newWords": 66
+    },
+    {
+      "id": "incienso-india",
+      "part": "caution",
+      "reason": "Precisar sinónimos, cifra y unidad analítica sin derivar un límite de exposición.",
+      "referenceKeys": [
+        "boswelliaResin2021",
+        "emaEstragole",
+        "general"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "incienso-frereana",
+      "part": "section-2",
+      "reason": "Explicar diferencia estructural relevante para evitar confusión toxicológica.",
+      "referenceKeys": [
+        "boswelliaResin2021",
+        "perfumeryEngineering",
+        "emaThujone"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "incienso-frereana",
+      "part": "evidence",
+      "reason": "Delimitar el marcador de resina y la evidencia médica de otros materiales.",
+      "referenceKeys": [
+        "boswelliaFractions",
+        "boswelliaResin2021",
+        "nccihBoswellia"
+      ],
+      "oldWords": 53,
+      "newWords": 69
+    },
+    {
+      "id": "incienso-papyrifera",
+      "part": "section-2",
+      "reason": "Interpretar a escala de familia química y no de nombre comercial.",
+      "referenceKeys": [
+        "boswelliaResin2021",
+        "perfumeryEngineering"
+      ],
+      "oldWords": 52,
+      "newWords": 71
+    },
+    {
+      "id": "incienso-papyrifera",
+      "part": "caution",
+      "reason": "Añadir escala del estudio y delimitar sus proyecciones.",
+      "referenceKeys": [
+        "frankincenseConservation19",
+        "general",
+        "fragranceAllergy"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    },
+    {
+      "id": "elemi",
+      "part": "evidence",
+      "reason": "Precisar material experimental y significado del método, sin extrapolación clínica.",
+      "referenceKeys": [
+        "amyrisElemi2020"
+      ],
+      "oldWords": 52,
+      "newWords": 71
+    },
+    {
+      "id": "elemi",
+      "part": "section-2",
+      "reason": "Ampliar explicación sobre las familias moleculares y el método de obtención.",
+      "referenceKeys": [
+        "amyrisElemi2020",
+        "perfumeryEngineering"
+      ],
+      "oldWords": 52,
+      "newWords": 71
+    },
+    {
+      "id": "amyris",
+      "part": "section-2",
+      "reason": "Diferenciar explícitamente identidad, familias aromáticas y sustituciones comerciales.",
+      "referenceKeys": [
+        "amyrisElemi2020",
+        "kewAmyris",
+        "kewSandalAlbum",
+        "perfumeryEngineering"
+      ],
+      "oldWords": 50,
+      "newWords": 67
+    },
+    {
+      "id": "amyris",
+      "part": "evidence",
+      "reason": "Explicar la naturaleza comparativa de los ensayos y sus límites.",
+      "referenceKeys": [
+        "amyrisElemi2020"
+      ],
+      "oldWords": 52,
+      "newWords": 71
+    },
+    {
+      "id": "copaiba-langsdorffii",
+      "part": "section-1",
+      "reason": "Incluir resultados de identificación y variación intralocal sin inventar perfiles cuantitativos.",
+      "referenceKeys": [
+        "copaibaSantos2023"
+      ],
+      "oldWords": 51,
+      "newWords": 65
+    },
+    {
+      "id": "copaiba-langsdorffii",
+      "part": "evidence",
+      "reason": "Conectar la diferencia de fracción química con el alcance farmacológico.",
+      "referenceKeys": [
+        "copaibaReview2018",
+        "copaibaTerpenoids2012",
+        "copaibaSantos2023"
+      ],
+      "oldWords": 52,
+      "newWords": 69
+    },
+    {
+      "id": "palo-santo",
+      "part": "section-2",
+      "reason": "Contrastar dos muestras de la misma región sin mezclar valores.",
+      "referenceKeys": [
+        "paloSantoFonFay2019",
+        "paloSantoJipijapa2021",
+        "paloSantoReview2021"
+      ],
+      "oldWords": 51,
+      "newWords": 67
+    },
+    {
+      "id": "palo-santo",
+      "part": "evidence",
+      "reason": "Distinguir actividades enzimáticas y antioxidantes de resultados clínicos.",
+      "referenceKeys": [
+        "paloSantoFonFay2019",
+        "paloSantoJipijapa2021",
+        "paloSantoReview2021"
+      ],
+      "oldWords": 53,
+      "newWords": 65
+    },
+    {
+      "id": "jara",
+      "part": "section-2",
+      "reason": "Precisar componentes de las fracciones no volátiles del ládano.",
+      "referenceKeys": [
+        "labdanum2022",
+        "cistusReview",
+        "perfumeryEngineering"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "jara",
+      "part": "evidence",
+      "reason": "Aclarar la diferencia entre ensayos de fracciones y eficacia de productos terminados.",
+      "referenceKeys": [
+        "labdanum2022",
+        "cistusReview"
+      ],
+      "oldWords": 51,
+      "newWords": 72
+    },
+    {
+      "id": "davana",
+      "part": "section-1",
+      "reason": "Mostrar cifras separadas por fase, distinguiendo porcentaje de composición y rendimiento.",
+      "referenceKeys": [
+        "davanaKumara2023"
+      ],
+      "oldWords": 52,
+      "newWords": 73
+    },
+    {
+      "id": "davana",
+      "part": "evidence",
+      "reason": "Separar rendimiento y objetivo agronómico de la eficacia terapéutica.",
+      "referenceKeys": [
+        "davanaKumara2023"
+      ],
+      "oldWords": 52,
+      "newWords": 70
+    },
+    {
+      "id": "cardamomo",
+      "part": "section-1",
+      "reason": "Aportar tercer componente y especificar la técnica y órgano analizado.",
+      "referenceKeys": [
+        "cardamomSeeds2026",
+        "cardamomOrgans2005"
+      ],
+      "oldWords": 52,
+      "newWords": 66
+    },
+    {
+      "id": "cardamomo",
+      "part": "evidence",
+      "reason": "Corregir atribución previa: los ensayos biológicos correspondían a los extractos, no al destilado.",
+      "referenceKeys": [
+        "cardamomSeeds2026",
+        "cardamomReview2025"
+      ],
+      "oldWords": 52,
+      "newWords": 68
+    },
+    {
+      "id": "pimienta-negra",
+      "part": "evidence",
+      "reason": "Incluir diseño experimental y separar resultado inmediato de abandono sostenido.",
+      "referenceKeys": [
+        "pepperAromaTrial1994",
+        "whoTobacco2024"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "pimienta-negra",
+      "part": "section-2",
+      "reason": "Distinguir químicamente piperina, aceite esencial y oleorresina.",
+      "referenceKeys": [
+        "piperine2024",
+        "pepperBrazil2019"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    }
+  ]
+}
