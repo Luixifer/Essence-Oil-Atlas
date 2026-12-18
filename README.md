@@ -164,3 +164,11 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Corrección de la atribución de los ensayos biológicos de cardamomo (extractos acuosos y etanólicos, no el aceite). Contextualización del estudio de pimienta y deseo de fumar con las directrices de la OMS.
 - 96 fichas revisadas documentalmente de 180: 66 esenciales y 30 portadores; 217 bloques auditados acumulados, 900 bloques originales y 48.507 palabras originales. Catálogo inalterado.
 - Auditoría reproducible: `editorial/review-208.json`. Pendiente de revisión profesional independiente.
+
+### 0.1.109 · Novena revisión de precisión editorial
+
+- 12 monografías de apiáceas, nuez moscada y macis; 25 bloques auditados, tres referencias nuevas y una corrección bibliográfica.
+- Precisión de contraindicaciones de medicamentos de anís y evaluación europea del hinojo amargo; alergia alimentaria al apio y precaución biliar de alcaravea, sin trasladar instrucciones al aceite concentrado.
+- Comparaciones de composición y órganos en zanahoria, eneldo, cilantro, comino, angélica y Myristica fragrans; distinción de perfiles lipídicos, rendimientos de extracción y señales conjuntas de cromatografía.
+- 108 fichas revisadas documentalmente de 180: 78 esenciales y 30 portadores; 242 bloques auditados acumulados, 900 bloques originales y 49.009 palabras originales. Catálogo inalterado.
+- Auditoría reproducible: `editorial/review-209.json`. Pendiente de revisión profesional independiente.

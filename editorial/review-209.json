@@ -1,0 +1,321 @@
+{
+  "edition": "0.1.109",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Novena revisión de precisión editorial, centrada en apiáceas y especias de Myristica fragrans. No supone aval profesional, clínico ni comercial.",
+  "profileIds": [
+    "anis",
+    "hinojo",
+    "zanahoria",
+    "apio",
+    "eneldo",
+    "cilantro",
+    "cilantro-hoja",
+    "comino",
+    "alcaravea",
+    "angelica-raiz",
+    "nuez-moscada",
+    "macis"
+  ],
+  "modifiedBlocks": 25,
+  "newReferences": [
+    "emaAniseSummaryEs",
+    "euCeleryAllergen",
+    "poisonEssentialOils"
+  ],
+  "sourceCorrections": [
+    {
+      "key": "nutmegReview",
+      "before": "Food Science & Nutrition (2022) · composición de nuez moscada y macis",
+      "after": "Phytotherapy Research (2022) · revisión del aceite esencial de nuez moscada y sus órganos",
+      "reason": "PubMed PMID 35567294 y DOI 10.1002/ptr.7491 identifican Phytotherapy Research como revista correcta."
+    }
+  ],
+  "wordCountBefore": 48507,
+  "wordCountAfter": 49009,
+  "changes": [
+    {
+      "id": "anis",
+      "part": "section-1",
+      "reason": "Cuantificar una familia química sin atribuir su porcentaje total a una molécula.",
+      "referenceKeys": [
+        "apiaceae2024",
+        "apiaceaeCorrection2024"
+      ],
+      "oldWords": 50,
+      "newWords": 75
+    },
+    {
+      "id": "anis",
+      "part": "caution",
+      "reason": "Reemplazar la precaución genérica por la contraindicación de edad y alérgenos de los medicamentos concretos.",
+      "referenceKeys": [
+        "emaAniseAssessment",
+        "emaAniseSummaryEs",
+        "emaEstragole",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 74
+    },
+    {
+      "id": "hinojo",
+      "part": "section-1",
+      "reason": "Añadir el dato corregido de familia química y distinguirlo de los marcadores de variedad.",
+      "referenceKeys": [
+        "apiaceae2024",
+        "apiaceaeCorrection2024",
+        "emaFennelAssessment"
+      ],
+      "oldWords": 52,
+      "newWords": 72
+    },
+    {
+      "id": "hinojo",
+      "part": "evidence",
+      "reason": "Precisar resultado de la evaluación y limitar su alcance al aceite de fruto amargo.",
+      "referenceKeys": [
+        "emaFennelOil",
+        "emaFennelAssessment",
+        "emaEstragole"
+      ],
+      "oldWords": 53,
+      "newWords": 74
+    },
+    {
+      "id": "zanahoria",
+      "part": "section-1",
+      "reason": "Aportar los datos del destilado sin confundirlos con el análisis del aceite graso.",
+      "referenceKeys": [
+        "carrotOzcan2007",
+        "carrotPoland2005"
+      ],
+      "oldWords": 48,
+      "newWords": 70
+    },
+    {
+      "id": "zanahoria",
+      "part": "section-2",
+      "reason": "Explicar diferencia entre rendimiento y composición, así como entre fracción grasa y volátil.",
+      "referenceKeys": [
+        "carrotOzcan2007"
+      ],
+      "oldWords": 51,
+      "newWords": 68
+    },
+    {
+      "id": "apio",
+      "part": "section-1",
+      "reason": "Identificar ejemplos de ftálidas y explicar por qué su importancia olfativa no coincide con abundancia.",
+      "referenceKeys": [
+        "celeryReview2014",
+        "apiaceae2024",
+        "apiaceaeCorrection2024"
+      ],
+      "oldWords": 53,
+      "newWords": 68
+    },
+    {
+      "id": "apio",
+      "part": "caution",
+      "reason": "Incluir fuente regulatoria alimentaria y precisar que no certifica seguridad del destilado.",
+      "referenceKeys": [
+        "euCeleryAllergen",
+        "emaCarawayAddendum",
+        "celeryReview2014",
+        "general"
+      ],
+      "oldWords": 56,
+      "newWords": 72
+    },
+    {
+      "id": "eneldo",
+      "part": "section-1",
+      "reason": "Comparar las cifras de las dos condiciones sin convertirlas en especificación general.",
+      "referenceKeys": [
+        "dillShade2024"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "eneldo",
+      "part": "evidence",
+      "reason": "Separar los objetivos agrícolas de los ensayos biológicos y de su interpretación clínica.",
+      "referenceKeys": [
+        "dillShade2024"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "cilantro",
+      "part": "section-1",
+      "reason": "Añadir el intervalo de maduración y separar familia química, especie y órgano.",
+      "referenceKeys": [
+        "corianderMature2009",
+        "apiaceae2024",
+        "apiaceaeCorrection2024"
+      ],
+      "oldWords": 48,
+      "newWords": 71
+    },
+    {
+      "id": "cilantro",
+      "part": "caution",
+      "reason": "Explicar la importancia de los productos de oxidación y del estado del lote.",
+      "referenceKeys": [
+        "sccsFragrance2012",
+        "emaCarawayAddendum",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 70
+    },
+    {
+      "id": "cilantro-hoja",
+      "part": "section-1",
+      "reason": "Incorporar valores de una preparación real y distinguir el perfil de la hoja de los frutos.",
+      "referenceKeys": [
+        "corianderLeafTurkey2016",
+        "corianderMature2009"
+      ],
+      "oldWords": 46,
+      "newWords": 65
+    },
+    {
+      "id": "cilantro-hoja",
+      "part": "evidence",
+      "reason": "Vincular la técnica de extracción a la interpretación de ensayos y evitar extrapolaciones.",
+      "referenceKeys": [
+        "corianderLeafTurkey2016"
+      ],
+      "oldWords": 50,
+      "newWords": 70
+    },
+    {
+      "id": "comino",
+      "part": "section-2",
+      "reason": "Presentar datos de perfil lipídico con denominador explícito, sin atribuirlos al aceite esencial.",
+      "referenceKeys": [
+        "cuminOrigins2011",
+        "perfumeryEngineering"
+      ],
+      "oldWords": 51,
+      "newWords": 66
+    },
+    {
+      "id": "comino",
+      "part": "evidence",
+      "reason": "Identificar las técnicas y separar capacidad antioxidante química de beneficios humanos.",
+      "referenceKeys": [
+        "apiaceae2024",
+        "apiaceaeCorrection2024"
+      ],
+      "oldWords": 48,
+      "newWords": 68
+    },
+    {
+      "id": "alcaravea",
+      "part": "evidence",
+      "reason": "Precisar indicación tradicional y límite de la evidencia sin incluir instrucciones de administración.",
+      "referenceKeys": [
+        "emaCaraway",
+        "emaCarawayReport2015"
+      ],
+      "oldWords": 50,
+      "newWords": 70
+    },
+    {
+      "id": "alcaravea",
+      "part": "caution",
+      "reason": "Explicar la base de las advertencias biliares sin recomendar un uso medicinal.",
+      "referenceKeys": [
+        "emaCarawayReport2015",
+        "emaCarawayAddendum",
+        "emaCaraway",
+        "general"
+      ],
+      "oldWords": 49,
+      "newWords": 70
+    },
+    {
+      "id": "angelica-raiz",
+      "part": "section-1",
+      "reason": "Conservar cifra conjunta y rendimiento sin inventar distribución individual de compuestos.",
+      "referenceKeys": [
+        "angelicaAcimovic2017"
+      ],
+      "oldWords": 47,
+      "newWords": 68
+    },
+    {
+      "id": "angelica-raiz",
+      "part": "caution",
+      "reason": "Explicar el alcance de la restricción y evitar convertir un estándar en pauta de dilución.",
+      "referenceKeys": [
+        "ifraAngelicaRoot",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 71
+    },
+    {
+      "id": "nuez-moscada",
+      "part": "section-1",
+      "reason": "Contextualizar la comparación de órganos sin intercambiar perfiles.",
+      "referenceKeys": [
+        "nutmegOrgans2022",
+        "nutmegReview"
+      ],
+      "oldWords": 48,
+      "newWords": 70
+    },
+    {
+      "id": "nuez-moscada",
+      "part": "caution",
+      "reason": "Reforzar la prevención y orientar ante exposición accidental sin aportar cantidades de riesgo.",
+      "referenceKeys": [
+        "nutmegPoison",
+        "poisonEssentialOils",
+        "nutmegReview",
+        "general"
+      ],
+      "oldWords": 50,
+      "newWords": 75
+    },
+    {
+      "id": "macis",
+      "part": "section-1",
+      "reason": "Añadir valores específico del arilo sin deducir los constituyentes minoritarios.",
+      "referenceKeys": [
+        "nutmegOrgans2022",
+        "nutmegReview"
+      ],
+      "oldWords": 52,
+      "newWords": 68
+    },
+    {
+      "id": "macis",
+      "part": "section-2",
+      "reason": "Comparar rendimientos de cuatro órganos con su denominador conceptual.",
+      "referenceKeys": [
+        "nutmegOrgans2022"
+      ],
+      "oldWords": 50,
+      "newWords": 69
+    },
+    {
+      "id": "macis",
+      "part": "caution",
+      "reason": "Delimitar sustancias añadidas y componentes naturales dentro del estándar de fragancia.",
+      "referenceKeys": [
+        "ifraSafrole",
+        "nutmegReview",
+        "general"
+      ],
+      "oldWords": 51,
+      "newWords": 74
+    }
+  ]
+}
