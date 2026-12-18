@@ -55,6 +55,22 @@
     "serpyllumFood2024": [
       "Estudio (2024) · aceite de Thymus serpyllum en conservación alimentaria experimental",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11476099/"
+    ],
+    "mentholReceptor2002": [
+      "Nature (2002) · identificación de un receptor sensible al frío y al mentol",
+      "https://pubmed.ncbi.nlm.nih.gov/11882888/"
+    ],
+    "kewThymbraCapitata": [
+      "Kew · nombre aceptado y sinónimos de Thymbra capitata",
+      "https://powo.science.kew.org/taxon/460817-1"
+    ],
+    "bfrEssentialFAQ": [
+      "BfR · preguntas y respuestas sobre seguridad de aceites esenciales en menores",
+      "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/frequently-asked-questions-about-the-use-of-essential-oils/"
+    ],
+    "savoryArticle2025": [
+      "PLOS ONE (2025) · artículo íntegro y tabla 1 de Satureja, e0332178",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0332178"
     ]
   },
   "profiles": {
@@ -76,27 +92,27 @@
           ]
         },
         {
-          "title": "Un ejemplo del sureste español",
-          "body": "Los destilados investigados en 2015 en el sureste de España también mostraron abundancia de fenchona, alcanfor y eucaliptol. La relación entre estas moléculas diferencia el cantueso de perfiles de otras lavandas. Comprueba en la etiqueta la especie, la parte destilada y el informe químico del lote, sin inferir su composición a partir del aroma.",
+          "title": "El perfil de cantueso del sureste español",
+          "body": "Carrasco y colaboradores midieron en 2015 la composición relativa y la concentración absoluta de aceites del sureste español. En la serie publicada figuraron fenchona (33–37 %), alcanfor (16–24 %) y 1,8-cineol (17–18 %) entre los principales volátiles. También se estudió la distribución de enantiómeros, es decir, variantes moleculares con distinta geometría espacial. La cromatografía convencional y la enantioselectiva aportan información diferente; el olor alcanforado no sustituye ninguna de estas mediciones ni permite evaluar por sí solo la autenticidad del lote.",
           "sources": [
             "stoechasSpain2015"
           ]
         }
       ],
       "evidence": {
-        "title": "Qué midió la investigación",
-        "body": "En el trabajo español se midieron respuestas antioxidantes mediante distintos ensayos químicos y se exploró la inhibición de una enzima, la lipoxigenasa. Estos resultados no equivalen a evidencia de alivio del dolor ni de eficacia para problemas cutáneos en personas. Tampoco establecen una concentración segura para aplicar el destilado.",
+        "title": "La actividad enzimática fue moderada",
+        "body": "Los autores de 2015 midieron la capacidad antioxidante mediante varios procedimientos químicos y describieron una inhibición leve de la lipoxigenasa. Un ensayo con radicales o una enzima aislada evalúa una respuesta experimental; no demuestra que el aceite reduzca la inflamación de una persona. El artículo propone investigar posibles ingredientes, no aporta un ensayo clínico de eficacia y seguridad para lesiones cutáneas. Sería incorrecto presentar la inhibición de esa enzima como tratamiento establecido.",
         "sources": [
           "stoechasSpain2015"
         ]
       },
       "caution": {
-        "title": "Especial prudencia por el alcanfor",
-        "body": "La presencia de alcanfor y fenchona exige una evaluación conservadora, por su relevancia toxicológica. No utilices cantueso como sustituto casero de la lavanda verdadera, ni lo ingieras ni lo apliques puro. Evita la exposición de niños pequeños; ante epilepsia, embarazo o lactancia no lo utilices sin valoración profesional específica.",
+        "title": "Alcanfor: el nombre lavanda no garantiza suavidad",
+        "body": "El alcanfor y la fenchona de estos destilados merecen especial atención por su relevancia neurológica. El BfR advierte que los niños menores de tres años son particularmente sensibles al alcanfor y que el contacto de aceites esenciales con boca o nariz puede provocar reacciones respiratorias graves en los más pequeños. No sustituyas la lavanda verdadera por cantueso en preparados infantiles. Evita la ingestión, la aplicación pura y la exposición doméstica de menores; en embarazo, lactancia o antecedentes de convulsiones, no lo utilices sin valoración sanitaria.",
         "sources": [
           "stoechasGreece2009",
           "seizures1999",
-          "bfrSafety2026"
+          "bfrEssentialFAQ"
         ]
       }
     },
@@ -117,16 +133,16 @@
           ]
         },
         {
-          "title": "Identidad antes que intensidad",
-          "body": "En los perfiles ricos en carvona de aquel estudio también apareció limoneno en proporciones importantes. Una fragancia más fresca o más dulce no permite estimar esos porcentajes; tampoco un nombre comercial informará necesariamente del cultivar. Conserva la denominación científica, el origen y la documentación analítica del material cuando compares aceites de menta.",
+          "title": "Por qué dos hierbabuenas huelen distinto",
+          "body": "En los cinco cultivares ricos en carvona analizados en India, el limoneno representó 15,1–25,2 %; en Ganga, un cultivar de la misma especie dominado por óxido de piperitenona, el limoneno fue del 4,7 % y el α-terpineol del 4,9 %. Estos co-constituyentes ayudan a caracterizar el perfil, no a deducir una fórmula estándar para todos los aceites de hierbabuena. Un certificado con la identidad del cultivar resulta más informativo que una descripción comercial del tipo «dulce y fresca».",
           "sources": [
             "menthaCultivars2013"
           ]
         }
       ],
       "evidence": {
-        "title": "Qué se puede concluir",
-        "body": "El análisis cromatográfico de dieciséis cultivares de tres mentas permite identificar y comparar constituyentes volátiles. Es un resultado de caracterización, no un ensayo clínico de hierbabuena para molestias digestivas, cefalea o estrés. No permite trasladar a este aceite las indicaciones que pudieran tener medicamentos autorizados de otras especies.",
+        "title": "Hierbabuena y menta piperita: evidencia separada",
+        "body": "La EMA distingue, para medicamentos concretos de Mentha × piperita, indicaciones con uso bien establecido de otras basadas en uso tradicional. La hierbabuena de esta ficha es Mentha spicata y no queda incluida por compartir género. El trabajo comparativo de 2013 caracteriza cultivares por cromatografía, sin evaluar resultados clínicos sobre digestión, cefalea o estrés en personas. No atribuyas a un concentrado de hierbabuena las indicaciones ni las restricciones farmacéuticas de los medicamentos de menta piperita.",
         "sources": [
           "menthaCultivars2013",
           "emaPeppermint2020"
@@ -151,17 +167,17 @@
           ]
         },
         {
-          "title": "Nueve cultivares analizados",
-          "body": "Padalia y sus colaboradores compararon aceites de nueve cultivares de M. arvensis mediante cromatografía en su estudio de 2013. En esos aceites la proporción de mentol estuvo entre el 73,7 y el 85,8 %, y se identificaron también mentona y otros volátiles. El intervalo no constituye una especificación universal del mercado.",
+          "title": "Mentol y otros componentes de la menta de campo",
+          "body": "Los nueve cultivares de Mentha arvensis comparados por Padalia en 2013 contenían mentol en el intervalo 73,7–85,8 %, pero la mentona se situó entre 1,5 y 11,0 % y el acetato de mentilo entre 0,5 y 5,3 %. El conjunto permite comprender por qué no basta con identificar el mentol para describir un aceite. Los intervalos pertenecen a los aceites hidrodestilados de esa colección india, no a materias primas comerciales de las que se haya retirado mentol.",
           "sources": [
             "menthaCultivars2013"
           ]
         },
         {
-          "title": "El frío como percepción sensorial",
-          "body": "El mentol puede activar receptores sensibles al frío, generando una sensación de frescor sin demostrar que el tejido haya experimentado el mismo descenso de temperatura. Esta distinción ayuda a interpretar el carácter aromático de una menta rica en mentol: una sensación intensa no mide por sí sola el beneficio ni la seguridad.",
+          "title": "Sensación de frío frente a temperatura",
+          "body": "Un estudio de Nature de 2002 identificó en neuronas sensoriales un canal sensible al mentol y a estímulos térmicos fríos, actualmente conocido como TRPM8. El mentol puede activar la percepción de frescor por ese mecanismo. La intensidad de esa sensación no equivale a una medición de la temperatura, a una prueba de tratamiento de una lesión ni a una estimación de la seguridad del destilado. Una experiencia aromática muy potente tampoco prueba que un producto sea más puro.",
           "sources": [
-            "bfrSafety2026",
+            "mentholReceptor2002",
             "menthaCultivars2013"
           ]
         }
@@ -174,10 +190,11 @@
         ]
       },
       "caution": {
-        "title": "Mentol y menores de corta edad",
-        "body": "Los lactantes y niños pequeños son especialmente vulnerables a componentes potentes como el mentol; el instituto alemán BfR advierte de reacciones respiratorias graves. No expongas a menores a preparados caseros de este aceite ni lo acerques a su rostro. No ingieras el destilado ni lo apliques puro sobre piel o mucosas.",
+        "title": "Mentol y aparato respiratorio en la primera infancia",
+        "body": "El instituto alemán BfR señala una sensibilidad especial a aceites con mentol en menores de tres años y advierte del peligro de espasmo laríngeo y parada respiratoria cuando estos concentrados alcanzan boca o nariz de bebés y niños pequeños. La monografía EMA de menta piperita también contraindica ciertas preparaciones medicinales en menores de dos años por el riesgo respiratorio del mentol; no es una pauta de uso de menta de campo. No prepares remedios domésticos con este destilado para menores, ni lo ingieras ni lo apliques puro.",
         "sources": [
-          "bfrSafety2026",
+          "bfrEssentialFAQ",
+          "emaPeppermint2020",
           "poisonEssential"
         ]
       }
@@ -200,10 +217,11 @@
           ]
         },
         {
-          "title": "La fase de desarrollo importa",
-          "body": "Una revisión de 2026 examina cambios en el rendimiento y el perfil de volátiles a medida que se desarrolla la planta. También considera variaciones genéticas y ambientales. Cuando el proveedor no especifica la parte vegetal ni el análisis, no es razonable atribuir al frasco las proporciones de cetonas de un estudio publicado.",
+          "title": "Rendimiento, desarrollo y cosecha",
+          "body": "La revisión de 2026 recopila rendimientos de aceite del 0,22 al 4,4 % en distintas partes de la planta, y sitúa los mayores contenidos en estudios de plantas en plena floración. El trabajo español de 2011, por su parte, comparó lotes de regadío y secano recogidos en fechas diferentes. La cantidad de aceite obtenida de la planta no es el porcentaje de pinocanfona en el aceite terminado. Tanto el órgano vegetal como cosecha, cultivo y composición del lote deben constar para interpretar el material.",
           "sources": [
-            "hyssopStudy"
+            "hyssopStudy",
+            "hyssopSpain2011"
           ]
         }
       ],
@@ -216,8 +234,8 @@
         ]
       },
       "caution": {
-        "title": "Una ficha de riesgo neurológico",
-        "body": "La bibliografía sobre convulsiones relacionadas con aceites esenciales identifica el hisopo entre los materiales preocupantes y vincula el riesgo a determinados compuestos. Evita su utilización doméstica, especialmente en menores y personas con epilepsia o antecedentes convulsivos; solicita valoración profesional antes de cualquier exposición. No ingieras el aceite ni lo uses sin diluir.",
+        "title": "Antecedentes clínicos de convulsiones",
+        "body": "Una publicación de neurología de 1999 describe tres casos de convulsiones relacionadas con exposiciones a aceites esenciales y recoge específicamente el hisopo en su revisión de materiales con potencial convulsivante. No significa que los tres casos correspondieran al mismo aceite ni permite calcular una frecuencia de intoxicación. Evita su utilización doméstica, especialmente en menores y personas con epilepsia o antecedentes convulsivos; no lo ingieras ni improvises diluciones. Si tras una exposición aparecen convulsiones o dificultad respiratoria, solicita asistencia urgente.",
         "sources": [
           "seizures1999",
           "poisonEssential"
@@ -235,25 +253,25 @@
           ]
         },
         {
-          "title": "Variabilidad bajo cultivo",
-          "body": "En el estudio publicado en Biology en 2024, el carvacrol fue el constituyente más abundante de los aceites de ajedrea de montaña analizados. El experimento comparó fechas de siembra y fertilización; las proporciones variaron según el tratamiento. Por ello una cifra de un cultivo experimental no es una declaración de composición del producto adquirido.",
+          "title": "Qué cambió en el cultivo egipcio",
+          "body": "El estudio de Biology de 2024 siguió dos fechas de siembra y tratamientos de fertilización de Satureja montana en Egipto. En los tratamientos de mayor fertilización, se registró carvacrol al 76,67 % para la siembra otoñal y al 77,37 % para la primaveral. El trabajo distingue la biomasa de la planta, el contenido de aceite y el rendimiento por planta: maximizar una variable no implica maximizar las demás. Los porcentajes de carvacrol no constituyen una garantía para los lotes de otros países.",
           "sources": [
             "savoryStudy"
           ]
         },
         {
-          "title": "Perfil fenólico y documentación",
-          "body": "Junto al carvacrol pueden encontrarse timol, γ-terpineno y otros compuestos aromáticos. Los perfiles de distintas procedencias no son idénticos. Un documento GC-MS vinculado al lote ayuda a comprobar si el material realmente pertenece al perfil descrito, mientras que el color o un olor picante no bastan para estimar la fracción de fenoles.",
+          "title": "Una discrepancia dentro de la bibliografía",
+          "body": "En el artículo de PLOS ONE de 2025, la tabla 1 y la discusión atribuyen a S. montana un 54,4 % de carvacrol, mientras que el resumen indica un 43,72 %. El propio texto publicado contiene, por tanto, valores discordantes. Esta ficha conserva explícitamente ambas cifras con su ubicación y no las combina ni elige una como composición universal. Para conocer la fracción de fenoles de un aceite comercial se necesita un análisis independiente de su propio lote.",
           "sources": [
-            "savoryStudy"
+            "savoryArticle2025"
           ]
         }
       ],
       "evidence": {
-        "title": "Diferencias entre ensayos y consumo",
-        "body": "El trabajo comparativo de 2025 de las dos ajedreas incluyó pruebas de actividad biológica y estudió tanto componentes del aceite esencial como otras preparaciones vegetales. Los resultados dependen del tipo de muestra y del método experimental. No justifican utilizar el destilado para controlar la glucosa ni como tratamiento de una enfermedad.",
+        "title": "Aceites y extractos en ensayos distintos",
+        "body": "La investigación de 2025 incluye pruebas químicas e inhibición de enzimas con aceites y extractos acuosos o metanólicos. El resumen atribuye parte de la respuesta sobre α-glucosidasa a extractos de ajedrea de jardín, no al destilado de montaña. Además, existen discrepancias internas en las cifras de composición publicadas. Una respuesta enzimática medida in vitro no demuestra control efectivo de la glucosa ni beneficio clínico neurológico; ningún tratamiento farmacológico debe modificarse a partir de este artículo.",
         "sources": [
-          "savoryCompare"
+          "savoryArticle2025"
         ]
       },
       "caution": {
@@ -276,25 +294,25 @@
           ]
         },
         {
-          "title": "Dos volátiles destacados",
-          "body": "En un estudio de 2025 de aceites aislados de partes aéreas floridas, la muestra de S. hortensis mostró carvacrol al 49,0 % y γ-terpineno al 34,3 %. Los investigadores caracterizaron cuarenta compuestos en este aceite. Estos resultados son un ejemplo analítico de una muestra preparada bajo condiciones concretas.",
+          "title": "Dos descripciones incompatibles en un trabajo",
+          "body": "La tabla 1 de Coban y colaboradores, publicada en 2025, registra en el destilado de Satureja hortensis carvacrol al 49,0 % y γ-terpineno al 34,3 %, y describe cuarenta compuestos. Sin embargo, el resumen del mismo artículo señala timol al 39,84 % como componente dominante, frente al 0,1 % de timol de la tabla. No se trata de dos estudios independientes. La discrepancia impide utilizar el trabajo como especificación única del perfil, por lo que ambos datos quedan diferenciados y deben contrastarse antes de extraer conclusiones.",
           "sources": [
-            "savoryCompare"
+            "savoryArticle2025"
           ]
         },
         {
-          "title": "Qué aporta comparar las dos ajedreas",
-          "body": "El mismo ensayo halló una proporción distinta de grupos de volátiles en S. montana. La diferencia no convierte al aceite de jardín en una versión automáticamente suave o más segura. Para una comparación útil conviene separar identidad botánica, método de elaboración y porcentaje de los compuestos del lote.",
+          "title": "Comparación de rendimientos y composición",
+          "body": "La sección de resultados del estudio de 2025 comunica rendimientos de destilación de 0,20 % (volumen/peso) para S. hortensis y 0,16 % para S. montana. Ese cociente corresponde a aceite recuperado frente a masa vegetal, no a la pureza del destilado ni a la concentración de carvacrol. Aunque el estudio identifica diferencias visuales de color, esas observaciones no resuelven la discordancia de los porcentajes entre su resumen y su tabla. Evalúa cada certificado analítico por separado.",
           "sources": [
-            "savoryCompare"
+            "savoryArticle2025"
           ]
         }
       ],
       "evidence": {
-        "title": "Actividad medida fuera del organismo",
-        "body": "El trabajo de 2025 estudió propiedades antioxidantes e inhibición de enzimas mediante ensayos experimentales. El término inhibición designa un efecto bajo condiciones del ensayo y no una indicación medicinal. El estudio no establece que añadir aceite esencial de ajedrea a una preparación doméstica sea eficaz ni seguro para personas.",
+        "title": "De la inhibición enzimática a la clínica",
+        "body": "En el resumen del artículo de PLOS ONE se atribuyen respuestas de inhibición de α-glucosidasa a un extracto metanólico de raíz y a un extracto acuoso de partes herbáceas de S. hortensis. No son resultados de ingestión del aceite esencial en pacientes. El conjunto experimental permite plantear hipótesis sobre distintas preparaciones, pero no demuestra seguridad o efectividad para diabetes, deterioro cognitivo u otras enfermedades. Tampoco resuelve por sí solo las diferencias de composición que presenta la publicación.",
         "sources": [
-          "savoryCompare"
+          "savoryArticle2025"
         ]
       },
       "caution": {
@@ -310,11 +328,11 @@
     "tomillo-cabezudo": {
       "sections": [
         {
-          "title": "Nombres que cruzan géneros",
-          "body": "Thymbra capitata, el tomillo cabezudo, es una lamiácea que también se encuentra en publicaciones y productos asociados al nombre orégano. Esa coincidencia comercial no significa que pertenezca a Origanum vulgare. Al examinar el aceite verifica la identificación botánica, porque dos destilados de olor herbal intenso pueden proceder de plantas diferentes.",
+          "title": "Sinónimos botánicos para reconocer el material",
+          "body": "Plants of the World Online (Kew) reconoce Thymbra capitata como nombre aceptado, y recoge Coridothymus capitatus, Thymus capitatus y Origanum capitatum entre sus sinónimos. Encontrar cualquiera de esas denominaciones históricas en una etiqueta o publicación no obliga a suponer cuatro especies distintas. En cambio, Origanum vulgare es una identidad diferente. Comprueba el nombre taxonómico y el análisis del lote incluso si se anuncia el aceite como orégano o tomillo mediterráneo.",
           "sources": [
-            "thymbraSpain2016",
-            "thymbraRif2013"
+            "kewThymbraCapitata",
+            "thymbraSpain2016"
           ]
         },
         {
@@ -325,16 +343,16 @@
           ]
         },
         {
-          "title": "Composición frente a rendimiento",
-          "body": "En ese mismo estudio se observó una amplia variación en el rendimiento del aceite, aun cuando el carvacrol predominaba en las muestras. El rendimiento expresa cuánto aceite se obtiene de la materia vegetal; no es lo mismo que la fracción de un compuesto en ese aceite. Esta diferencia importa al interpretar datos de productores.",
+          "title": "Homogeneidad química, rendimiento desigual",
+          "body": "Bakhy y colaboradores analizaron 15 muestras colectivas y 47 individuales del Rif occidental. Aunque carvacrol fue el constituyente mayoritario en la serie, el rendimiento del aceite osciló entre 0,5 y 3,7 %. El timol representó solo 0,1–0,3 %. Los autores no encontraron una correlación del rendimiento con altitud ni con las características del suelo examinadas. Se trata de un contraste entre composición relativa y cantidad obtenida, no de una garantía de que cualquier cultivo produzca el mismo aceite.",
           "sources": [
             "thymbraRif2013"
           ]
         }
       ],
       "evidence": {
-        "title": "Ensayos sobre hongos de plantas",
-        "body": "En 2025 se evaluó experimentalmente un destilado de T. capitata frente a hongos patógenos del olivo. La investigación pertenece al ámbito de la sanidad vegetal: no constituye evidencia de tratamiento antifúngico en personas ni autoriza a utilizar el material como plaguicida doméstico. La muestra estudiada tampoco representa cualquier lote comercial.",
+        "title": "Investigación agrícola, no antifúngico clínico",
+        "body": "El estudio de Microorganisms de 2025 comparó el destilado de Thymbra capitata (76,1 % de carvacrol en la muestra) con aceites de eucalipto y menta en pruebas de crecimiento de seis hongos patógenos del olivo. En las condiciones ensayadas, Thymbra mostró mayor inhibición. Los investigadores exploraron además la comparación con carvacrol aislado. El resultado describe actividad en un modelo de sanidad vegetal; no autoriza aplicar el concentrado a cultivos ni establece una indicación de tratamiento de hongos en personas.",
         "sources": [
           "thymbraOlive2025"
         ]
@@ -352,10 +370,11 @@
     "tomillo-aceitunero": {
       "sections": [
         {
-          "title": "Identidad del tomillo aceitunero",
-          "body": "Thymus zygis es una especie diferenciada que comparte el género con otros tomillos del catálogo. Es importante conservar su nombre científico en la identificación del aceite de partes aéreas. Las semejanzas de aroma no permiten intercambiar sus análisis con los de Thymus vulgaris, ni trasladar directamente las condiciones recomendadas para otro producto.",
+          "title": "Tomillo aceitunero y monografía medicinal europea",
+          "body": "Thymus zygis no es un sinónimo de Thymus vulgaris, aunque ambas especies figuran en la evaluación europea del aceite de tomillo. La EMA delimita esa preparación medicinal a la destilación con vapor de las partes aéreas frescas en flor, de una u otra especie o su mezcla. Este alcance no convierte cualquier producto del catálogo ni un frasco de aromaterapia en un medicamento. Además del nombre botánico hay que verificar el método, el órgano y la finalidad declarada.",
           "sources": [
-            "zygisStudy"
+            "zygisStudy",
+            "emaThymeOil"
           ]
         },
         {
@@ -374,18 +393,18 @@
         }
       ],
       "evidence": {
-        "title": "Investigación sobre bacterias resistentes",
-        "body": "El estudio de 2022 examinó interacciones del aceite con antibióticos frente a cepas de Staphylococcus aureus en condiciones experimentales. Estos ensayos no proporcionan un régimen de tratamiento para pacientes. No combines aceite esencial con medicación por tu cuenta ni sustituyas la valoración sanitaria de una infección por resultados obtenidos en laboratorio.",
+        "title": "Actividad bacteriana y límite de biocompatibilidad",
+        "body": "El ensayo publicado en Antibiotics en 2022 evaluó combinaciones del aceite con antibióticos frente a Staphylococcus aureus. Los investigadores también observaron que la exposición al destilado reducía la viabilidad de fibroblastos dérmicos humanos cultivados de forma dependiente de la concentración. Los resultados favorables contra bacterias no equivalen a una sustancia inocua para tejido humano. El modelo celular no determina una dilución segura para la piel ni demuestra beneficio en pacientes; no combines aceites y medicamentos para tratar infecciones por tu cuenta.",
         "sources": [
           "zygisStudy"
         ]
       },
       "caution": {
-        "title": "No utilizar el aceite para heridas",
-        "body": "La presencia destacada de fenoles y las observaciones microbiológicas no convierten al destilado en un antiséptico autorizado para aplicar sobre heridas. Evita la ingestión, la aplicación pura y el contacto con mucosas. Comprueba las restricciones del fabricante para el producto concreto y no improvises concentraciones destinadas a niños.",
+        "title": "Preparaciones medicinales y concentrado aromático",
+        "body": "La EMA considera los usos de medicamentos de aceite de tomillo para síntomas del resfriado dentro de la categoría de uso tradicional, con evidencia clínica insuficiente. Además reconoce notificaciones de irritación cutánea y reacciones alérgicas. Sus conclusiones se refieren a preparados farmacéuticos evaluados, no al uso de cualquier destilado. No emplees este aceite puro, sobre heridas ni en mucosas; no improvises administración oral. Consulta los límites del producto terminado y no extrapoles los ensayos de laboratorio a cuidados de lesiones.",
         "sources": [
+          "emaThymeOil",
           "zygisStudy",
-          "bfrSafety2026",
           "poisonEssential"
         ]
       }
@@ -401,15 +420,15 @@
           ]
         },
         {
-          "title": "Perfiles opuestos dentro de la especie",
-          "body": "Una investigación publicada en 1993 distinguió aceites de O. onites dominados por carvacrol de otros dominados por linalool. En estos últimos se comunicaron valores de linalool superiores al 90 %. El hallazgo muestra por qué no debe deducirse automáticamente un perfil fenólico a partir del origen turco del material.",
+          "title": "Dos quimiotipos documentados, no una media",
+          "body": "Başer y colaboradores publicaron en 1993 dos perfiles de Origanum onites: uno con carvacrol entre 66,5 y 80,4 %, y otro con linalool entre 90,0 y 91,9 %. Los valores proceden de tipos químicos diferentes, no de una sola composición; calcular un promedio que mezcle ambos ocultaría la variación relevante. El origen turco y el nombre orégano no permiten anticipar el quimiotipo. El análisis del lote ayuda a evitar sustituciones entre destilados con composiciones y restricciones distintas.",
           "sources": [
             "onitesChemotypes1993"
           ]
         },
         {
-          "title": "La preparación modifica los resultados",
-          "body": "En un estudio de 2022 se compararon infusiones y destilados de partes aéreas bajo varias condiciones y tiempos de extracción. Los destilados analizados presentaron carvacrol entre 65,5 y 91 %. Este intervalo caracteriza la serie experimental descrita; no contradice la existencia de perfiles diferentes en otros materiales vegetales.",
+          "title": "Infusión y destilado no se analizan de la misma manera",
+          "body": "En 2022 se prepararon destilados con distintos tiempos de extracción y se caracterizaron por GC-FID y GC-MS. En esos aceites se comunicaron carvacrol al 65,5–91 %, linalool al 0,3–17,9 % y timol al 0,5–1,5 %. Las infusiones se evaluaron mediante una técnica de espacio de cabeza que recoge sus volátiles; sus señales no son una medida equivalente de la composición del aceite esencial. Evita comparar directamente porcentajes obtenidos de matrices y procedimientos analíticos diferentes.",
           "sources": [
             "onitesStudy",
             "onitesChemotypes1993"
@@ -443,8 +462,8 @@
           ]
         },
         {
-          "title": "Cineol y linalool como referencias",
-          "body": "Una revisión de 2020 reúne datos de aceites esenciales de T. mastichina procedentes de diversos estudios y destaca el 1,8-cineol y el linalool entre los constituyentes principales. La contribución relativa de cada uno merece comprobarse en el análisis del lote, pues un nombre tradicional no permite determinar qué fracción domina.",
+          "title": "Cineol y procedencias ibéricas",
+          "body": "La tabla 1 de la revisión de 2020 recopila, entre otros ejemplos, aceite de ramas floridas de varias regiones de Portugal con 53,3 % de 1,8-cineol y 5,5 % de linalool, y un aceite de hojas de Vadofresno (Córdoba) con 24,81 % de cineol. Los materiales difieren tanto en origen como en el órgano vegetal, por lo que no se puede atribuir la diferencia exclusivamente a la geografía. Exige análisis del lote antes de clasificarlo por su componente principal.",
           "sources": [
             "mastichinaReview"
           ]
@@ -458,10 +477,11 @@
         }
       ],
       "evidence": {
-        "title": "Un campo abierto de investigación",
-        "body": "La revisión examina experimentos frente a bacterias y hongos, realizados con el aceite y con otros extractos de la planta. No todos esos resultados corresponden al mismo material. Tampoco una colección de resultados preclínicos demuestra eficacia como tratamiento en personas o permite fijar una concentración doméstica segura.",
+        "title": "No todo tomillo pertenece a la monografía EMA",
+        "body": "La revisión de Thymus mastichina recoge estudios experimentales con aceites esenciales y extractos enriquecidos en otras sustancias. La evaluación de aceite de tomillo de la EMA, en cambio, identifica Thymus vulgaris y Thymus zygis y un proceso de obtención concreto. No incluye T. mastichina bajo la denominación genérica tomillo. No se puede transferir al tomillo blanco la categoría regulatoria, las indicaciones o las condiciones de uso de aquellas preparaciones medicinales. Los experimentos antimicrobianos de esta especie tampoco establecen eficacia clínica.",
         "sources": [
-          "mastichinaReview"
+          "mastichinaReview",
+          "emaThymeOil"
         ]
       },
       "caution": {
@@ -484,11 +504,10 @@
           ]
         },
         {
-          "title": "Un perfil con varios protagonistas",
-          "body": "Una investigación publicada en Plants en 2021 caracterizó un aceite de T. serpyllum con timol y carvacrol entre sus constituyentes más abundantes; el geraniol alcanzó un 10,7 %. En ese ejemplo no existe un único compuesto que describa todo el destilado, de ahí el interés por la lectura del perfil completo.",
+          "title": "Cuatro constituyentes relevantes en la tabla de 2021",
+          "body": "La tabla 1 de Plants describe un aceite de Thymus serpyllum con timol al 18,8 %, carvacrol al 17,4 %, o-cimeno al 15,4 % y geraniol al 10,7 %. La identificación de o-cimeno, no p-cimeno, se conserva tal como figura en la tabla original. Las cifras caracterizan un material estudiado y no permiten afirmar que toda población silvestre comparta esas proporciones. Una ficha de lote debe identificar su composición sin copiar los porcentajes de esta muestra como si fueran propios.",
           "sources": [
-            "serpyllumStudy",
-            "serpyllumFood2024"
+            "serpyllumStudy"
           ]
         },
         {
@@ -500,8 +519,8 @@
         }
       ],
       "evidence": {
-        "title": "Investigación en conservación alimentaria",
-        "body": "Los experimentos publicados con serpol exploran su papel potencial en sistemas de conservación alimentaria, bajo condiciones controladas. No se pueden extrapolar esas condiciones a una botella de aceite doméstico, ni concluir que sea seguro ingerirlo o usarlo para conservar comida en casa. Es una cuestión de investigación y validación específica.",
+        "title": "Comparación de microorganismos y conservación de alimentos",
+        "body": "El trabajo de 2021 registró distinta respuesta microbiológica según la cepa; en la tabla de inhibición, Pseudomonas aeruginosa respondió más que Yersinia enterocolitica en las condiciones del ensayo. En 2024 se investigó un sistema de conservación de carne de ciervo cocinada al vacío, citando el perfil químico publicado previamente. Ni la actividad en placas ni un modelo alimentario que controla condiciones de conservación permiten formular un conservante doméstico o tratar una infección. No ingieras aceite esencial por extrapolación de estos estudios.",
         "sources": [
           "serpyllumStudy",
           "serpyllumFood2024"
@@ -527,15 +546,15 @@
           ]
         },
         {
-          "title": "Borneol y fenoles en distintos perfiles",
-          "body": "La revisión de 2021 cita materiales procedentes de distintas zonas marroquíes con predominio de borneol, o con combinaciones destacadas de borneol con carvacrol o con timol. El borneol es un alcohol monoterpénico; los otros dos son fenoles. No es adecuado resumir todos estos perfiles en un único porcentaje típico.",
+          "title": "Perfiles regionales de borneol y fenoles",
+          "body": "La revisión de 2021 cita una investigación que distinguió tres perfiles de Thymus satureioides: en Tiznit, borneol al 59,37 %; en Asni-My Brahim, carvacrol al 35,90 % y borneol al 30 %; y en Bin El Widane, borneol al 51,98 % y timol al 26,81 %. Estos ejemplos no representan una distribución estadística de todos los aceites marroquíes. La presencia de un alcohol monoterpénico destacado no excluye una fracción fenólica considerable en otros lotes.",
           "sources": [
             "satureioidesReview"
           ]
         },
         {
-          "title": "Las hojas y las flores pueden diferir",
-          "body": "La revisión recoge también un análisis comparativo según el órgano vegetal. En uno de los trabajos citados, el aceite de flores contenía más borneol relativo entre sus principales constituyentes, mientras que en el de hojas destacaba el carvacrol. La información sobre la parte recogida complementa al nombre de especie.",
+          "title": "El órgano vegetal cambia el perfil",
+          "body": "Un estudio comparativo resumido en la revisión de 2021 describió en el aceite de flores borneol al 19,3 %, carvacrol al 10,0 % y timol al 3,8 %. En el aceite de hojas destacaron carvacrol al 37 % y timol al 13,7 %, entre otros volátiles. El órgano de extracción es así una información esencial para interpretar las muestras de ese trabajo. No debe inferirse que cualquier destilado de flores sea más seguro ni atribuir automáticamente los porcentajes de hojas a un aceite de toda la parte aérea.",
           "sources": [
             "satureioidesReview"
           ]
