@@ -172,3 +172,11 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - Comparaciones de composición y órganos en zanahoria, eneldo, cilantro, comino, angélica y Myristica fragrans; distinción de perfiles lipídicos, rendimientos de extracción y señales conjuntas de cromatografía.
 - 108 fichas revisadas documentalmente de 180: 78 esenciales y 30 portadores; 242 bloques auditados acumulados, 900 bloques originales y 49.009 palabras originales. Catálogo inalterado.
 - Auditoría reproducible: `editorial/review-209.json`. Pendiente de revisión profesional independiente.
+
+### 0.1.110 · Décima revisión de precisión editorial
+
+- 12 monografías de coníferas; 25 bloques auditados, cuatro referencias nuevas y una corrección bibliográfica.
+- Precisión de la evaluación medicinal europea de enebro; separación de ensayos celulares, microbiológicos y agronómicos de la eficacia clínica.
+- Comparaciones de tejidos, extracción, preparaciones, fase líquida y vapor; identificación botánica y distribución de Douglas y pino cembro.
+- 120 fichas revisadas documentalmente de 180: 90 esenciales y 30 portadores; 267 bloques auditados acumulados, 900 bloques originales y 49.515 palabras originales. Catálogo inalterado.
+- Auditoría reproducible: `editorial/review-210.json`. Pendiente de revisión profesional independiente.
