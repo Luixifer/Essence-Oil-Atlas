@@ -1,0 +1,138 @@
+{
+  "edition": "0.1.120",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "menta",
+  "sources": {
+    "mintKew": ["Kew · Plants of the World Online: Mentha × piperita", "https://powo.science.kew.org/taxon/450969-1"],
+    "mintFlora": ["Kew · Descripción botánica de Mentha × piperita", "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A450969-1/general-information"],
+    "mintTrichomes": ["Turner, Gershenzon y Croteau (2000) · Desarrollo de tricomas glandulares de la menta", "https://doi.org/10.1104/pp.124.2.665"],
+    "mintOregon": ["Oregon State University · Cultivo y producción de menta piperita", "https://agsci.oregonstate.edu/coarec/peppermint-0"],
+    "mintWsu": ["Washington State University · Menta piperita como modelo de metabolismo vegetal", "https://lcme.wsu.edu/research-organisms/peppermint/"],
+    "mintTRPM8": ["McKemy, Neuhausser y Julius (2002) · Identificación de un receptor sensible al frío y al mentol", "https://doi.org/10.1038/nature719"],
+    "mintWeerts2020": ["Weerts et al. (2020) · Ensayo doble ciego de dos formulaciones de aceite de menta en SII", "https://pubmed.ncbi.nlm.nih.gov/31470006/"],
+    "mintIso": ["ISO 856:2006 · Aceite de menta piperita (ficha pública, norma confirmada en 2022)", "https://www.iso.org/standard/32041.html"],
+    "mintAuth2024": ["Wang et al. (2024) · Control de calidad mediante cromatografía convencional, quiral y quimiometría", "https://pubmed.ncbi.nlm.nih.gov/38101286/"]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "Una planta que parece contener el invierno",
+      "paragraphs": [
+        "A la orilla de un arroyo, en un jardín húmedo o en medio de un cultivo de hojas oscuras, la menta piperita parece poco extraordinaria hasta que conocemos el secreto de su perfume. Su aroma es penetrante y vegetal, con una impresión de aire fresco que persiste después de la primera nota. Esa sensación, que forma parte de nuestra memoria cotidiana desde la higiene dental hasta la perfumería, tiene una explicación molecular fascinante.",
+        "No todas las plantas llamadas menta producen el mismo aceite. La menta piperita es Mentha × piperita, un híbrido de la menta acuática y la hierbabuena. El pequeño signo de multiplicación en su nombre científico cuenta parte de su historia: detrás de una apariencia familiar existe una identidad botánica concreta, fruto del cruce de dos linajes.",
+        "Comprender este aceite exige separar tres mundos estrechamente relacionados: la planta aromática que se cultiva, la esencia concentrada que se destila y las preparaciones que se han evaluado en medicina. Un frasco de aceite no es equivalente a una hoja fresca ni a una cápsula farmacéutica. Esta distinción recorre toda la ficha y permite apreciar la riqueza de la menta sin atribuir a cualquier producto los efectos investigados en condiciones específicas."
+      ],
+      "sources": ["mintKew", "mintWsu", "mint", "mintTRPM8"]
+    },
+    {
+      "id": "historia",
+      "title": "Del gusto por las mentas a una esencia industrial",
+      "paragraphs": [
+        "Las mentas acompañan desde hace siglos a las culturas que buscaban plantas aromáticas para cocinar y preparar remedios. Existen testimonios de su empleo digestivo en las sociedades del Mediterráneo antiguo. Sin embargo, aplicar retrospectivamente el nombre menta piperita a cualquier mención antigua sería equivocado: los pueblos históricos no empleaban nuestra clasificación botánica actual y el género Mentha reúne muchas especies e híbridos.",
+        "La publicación del nombre de la menta piperita por Linneo en 1753 marca un punto verificable en la historia de su clasificación. La posibilidad de reproducir plantas vegetativamente permitió conservar características de ejemplares seleccionados, algo de gran importancia cuando el producto comercial depende de un perfume reconocible. La historia de esta menta es, por tanto, también la historia de la agricultura y de la selección de plantas.",
+        "Con el tiempo el destilado se convirtió en una materia prima para productos tan distintos como dentífricos, confitería y preparaciones aromáticas. Cada industria plantea una pregunta diferente: el fabricante de un aroma busca una impresión sensorial determinada, mientras que la elaboración farmacéutica exige especificaciones y documentación propias. La presencia de menta en ambas actividades no elimina las diferencias entre un ingrediente alimentario, una esencia de perfumería y un medicamento."
+      ],
+      "sources": ["mint", "mintKew", "mintWsu", "emaMint"]
+    },
+    {
+      "id": "botanica",
+      "title": "Reconocer un híbrido entre sus parientes",
+      "paragraphs": [
+        "La menta piperita pertenece a las lamiáceas, la misma familia que reúne al romero, la lavanda y muchas otras aromáticas. Es una herbácea perenne con tallos ascendentes; sus hojas suelen disponerse por parejas enfrentadas, presentan bordes dentados y una forma que se estrecha hacia la punta. Las tonalidades del follaje y los tallos pueden variar, y las flores pequeñas se agrupan en inflorescencias. Ningún rasgo aislado basta para identificar con certeza todos los ejemplares.",
+        "Las poblaciones de Mentha se cruzan y la clasificación de sus híbridos es compleja. La hierbabuena, Mentha spicata, comparte algunos caracteres visibles con la menta piperita, pero no es su sinónimo. La menta acuática, Mentha aquatica, es el otro progenitor reconocido. La semejanza de hojas, el olor al frotarlas o un nombre vernáculo pueden conducir a identificaciones equivocadas incluso cuando parecen convincentes.",
+        "La verdadera fábrica del aroma está en partes diminutas de la superficie vegetal. Los tricomas glandulares peltados parecen minúsculas estructuras con forma de disco; las células secretoras producen compuestos volátiles que se acumulan bajo la cutícula. Los investigadores Turner, Gershenzon y Croteau estudiaron su desarrollo y describieron ocho células secretoras en estas glándulas. Una fotografía de la hoja nos aproxima a la planta, pero la estructura microscópica requiere instrumentos y técnicas que van más allá de la imagen editorial."
+      ],
+      "sources": ["mintFlora", "mintKew", "mintTrichomes", "mintWsu"]
+    },
+    {
+      "id": "cultivo",
+      "title": "El cultivo que se multiplica bajo el suelo",
+      "paragraphs": [
+        "Cuando una explotación desea mantener un material vegetal seleccionado, la menta piperita ofrece un rasgo decisivo: su propagación habitual se realiza mediante estructuras vegetativas, en especial rizomas y estolones. En lugar de partir de una mezcla de semillas con comportamiento impredecible, los productores establecen nuevos cultivos a partir de material de plantas conocidas. La escasa fertilidad de este híbrido explica por qué ese sistema ocupa un lugar central en la producción.",
+        "La experiencia agrícola de Oregón ilustra cómo la preparación del terreno, el manejo de las plantas y la cosecha se coordinan para obtener el aceite. Una vez alcanzado el momento de recolección, la parte aérea se corta y se dispone en hileras para acondicionarla antes de llevarla a destilación. La elección del momento no depende únicamente de cuántas hojas se hayan formado: también importa cómo se desarrolla el perfil de los compuestos aromáticos.",
+        "Un cultivo uniforme a la vista no garantiza que todos los lotes tengan composición idéntica. Las condiciones del terreno, el estado del cultivo, su desarrollo y la gestión de la cosecha forman parte de la trazabilidad. Es más informativo conocer estos datos que atribuir automáticamente una calidad superior a un país de origen. Cuando el aceite llega al consumidor, buena parte de esta historia solo se conserva si el productor y el distribuidor mantienen registros vinculados al lote."
+      ],
+      "sources": ["mintOregon", "mintWsu", "mintTrichomes"]
+    },
+    {
+      "id": "destilacion",
+      "title": "De muchas hojas a un pequeño volumen de aceite",
+      "paragraphs": [
+        "El arrastre por vapor transforma un material vegetal voluminoso en dos productos líquidos distintos. En una instalación de destilación, el vapor atraviesa la carga y transporta sustancias capaces de volatilizarse en estas condiciones. El enfriamiento posterior devuelve la corriente a fase líquida; el destilado contiene una fracción acuosa y una fracción rica en compuestos aromáticos que se separa mediante equipos adecuados.",
+        "La industria agrícola emplea recipientes y sistemas diseñados para manejar grandes cantidades de biomasa. El aspecto del aceite recogido no permite saber por sí solo si la destilación fue adecuada. El rendimiento expresa cuánto aceite se recuperó de una cantidad determinada de planta, pero no mide necesariamente el equilibrio aromático ni la conformidad de la composición. Dos cosechas con rendimientos parecidos pueden producir perfiles químicos distintos.",
+        "Es importante distinguir ese destilado de otras presentaciones comerciales. Un extracto obtenido mediante otro procedimiento puede contener sustancias que la destilación deja atrás; una infusión incorpora compuestos solubles en agua; una mezcla perfumada puede contener solo una parte de aceite esencial auténtico. Por esta razón, al consultar una ficha científica hay que comprobar exactamente qué preparación describe. Una bonita fotografía del proceso ayuda a imaginar el origen del producto, pero jamás sustituye a su documentación."
+      ],
+      "sources": ["mintOregon", "mintWsu", "emaMint", "mintIso"]
+    },
+    {
+      "id": "quimica",
+      "title": "Mentol, mentona y una familia de moléculas",
+      "paragraphs": [
+        "El mentol suele ocupar el centro de las explicaciones sobre la menta piperita, pero la esencia es una mezcla compleja. El mentol es un alcohol monoterpénico; la mentona, pese a la semejanza de sus nombres, pertenece al grupo funcional de las cetonas. Sus estructuras presentan diferencias que influyen en las propiedades físicas y en la interacción con los sistemas biológicos. Aprender a distinguir ambos nombres resulta más útil que memorizar una lista sin contexto.",
+        "La investigación bioquímica de la menta ha permitido seguir varias etapas que conducen desde precursores vegetales hasta moléculas características de su esencia. El limoneno participa como intermediario en esa ruta; la formación de los productos finales requiere transformaciones enzimáticas sucesivas. El análisis del tejido secretor muestra que estas etapas no ocurren todas en el mismo compartimento celular. La hoja es una pequeña fábrica organizada, no un simple depósito de perfume.",
+        "Una tabla de cromatografía debe leerse atendiendo a su procedencia y a lo que se ha medido. La tabla de referencia de esta ficha recoge una muestra publicada en 2026 con mentol, mentona y 1,8-cineol entre sus constituyentes principales. Esos porcentajes no describen todas las mentas piperitas ni garantizan que un frasco tenga la misma composición. Tampoco indican la cantidad que se debe emplear sobre la piel o en ninguna otra vía de exposición."
+      ],
+      "sources": ["mintTrichomes", "mintWsu", "chem2026a", "mintIso"]
+    },
+    {
+      "id": "olfato",
+      "title": "El frescor que percibimos sin que baje la temperatura",
+      "paragraphs": [
+        "La menta tiene una cualidad sensorial que la diferencia claramente de un aceite floral. El olor se acompaña de una percepción de frescor, relacionada con señales procedentes de terminaciones nerviosas sensibles a estímulos químicos y térmicos. En perfumería esta dimensión táctil puede incluso parecer más importante que la descripción del aroma en términos de salida, corazón y fondo.",
+        "En 2002, McKemy y sus colaboradores identificaron un canal iónico que se activaba tanto con mentol como con temperaturas frías. Ese trabajo ayudó a comprender un mecanismo celular de la percepción térmica, hoy asociado al canal TRPM8. La impresión de frescor provocada por el mentol puede aparecer sin que se haya producido un descenso equivalente de temperatura. Percibir algo como frío no equivale a enfriar un tejido ni constituye una prueba de tratamiento eficaz.",
+        "Dentro del lenguaje de las fragancias, la menta suele aportar una salida brillante, medicinal y verde capaz de modificar la percepción de un acorde. Se puede comparar conceptualmente con otras familias frescas, como las notas cítricas o coníferas, sin confundirlas químicamente. La comparación sensorial es un ejercicio de vocabulario, no una recomendación de inhalación directa. Un producto muy intenso puede resultar desagradable o irritante, por lo que la fuerza de su olor no es medida de su calidad ni de su eficacia."
+      ],
+      "sources": ["mintTRPM8", "mintWsu", "mint"]
+    },
+    {
+      "id": "mecanismos",
+      "title": "Cómo se construye una hipótesis científica",
+      "paragraphs": [
+        "El canal TRPM8 es un ejemplo de cómo se investiga una molécula: primero se identifica una estructura que responde al estímulo y después se analizan las condiciones en las que lo hace. Este tipo de experimento no pretende demostrar por sí mismo que el aceite esencial completo cure una enfermedad. Revela un mecanismo que da sentido a otras preguntas y que puede estudiarse con técnicas más específicas.",
+        "En el ámbito digestivo, el interés por ciertas preparaciones de aceite de menta piperita se relaciona con su actividad sobre el músculo liso y con la experiencia de las investigaciones clínicas. Sin embargo, el recorrido desde una preparación experimental hasta un producto útil es largo. Importa qué sustancias llegan al lugar de interés, en qué forma y durante cuánto tiempo. La composición del aceite es solo una parte del problema.",
+        "Una preparación con recubrimiento gastrorresistente ilustra esa diferencia: se diseña para cambiar las condiciones de liberación del contenido a lo largo del aparato digestivo. No es equivalente a aceite libre ni a una infusión. Incluso cuando dos preparaciones declaran la misma cantidad de aceite, sus resultados pueden no coincidir si su liberación es diferente. Este principio explica por qué evaluar la formulación concreta es imprescindible y por qué las pruebas de laboratorio nunca autorizan a improvisar un tratamiento."
+      ],
+      "sources": ["mintTRPM8", "mintMeta2022", "mintWeerts2020", "emaMint"]
+    },
+    {
+      "id": "investigacion",
+      "title": "Lo que realmente descubrieron los ensayos digestivos",
+      "paragraphs": [
+        "El síndrome del intestino irritable es una de las áreas más estudiadas para preparados medicinales específicos de menta. La revisión sistemática de Ingrosso y colaboradores, publicada en 2022, reunió diez ensayos aleatorizados con 1.030 participantes. En conjunto encontró resultados favorables frente al placebo para los síntomas generales y el dolor abdominal, pero también observó una mayor frecuencia de acontecimientos adversos. Los autores calificaron la calidad de la evidencia como muy baja.",
+        "Un ensayo neerlandés publicado por Weerts y colaboradores en 2020 ayuda a entender esa cautela. De los 190 participantes aleatorizados, 189 formaron parte del análisis por intención de tratar. Comparó dos formulaciones con diferentes lugares de liberación y un placebo. Aunque aparecieron mejoras en algunos resultados secundarios para una de las formulaciones, ninguna consiguió una diferencia estadísticamente significativa en los resultados principales de respuesta al dolor y alivio global.",
+        "Estas investigaciones no se contradicen necesariamente: un análisis agregado integra varios estudios con características diferentes, mientras que un ensayo individual responde una pregunta delimitada. El lector debe observar qué se consideró una mejora, cuántas personas participaron y qué incertidumbre acompaña al resultado. Tampoco ha de confundir el posible alivio de determinados síntomas con la curación de una enfermedad. La investigación es sobre productos medicinales evaluados; esta ficha no ofrece pautas de consumo ni recomienda sustituir la atención médica."
+      ],
+      "sources": ["mintMeta2022", "mintWeerts2020", "mint", "emaMint"]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Cuando el mentol no basta para demostrar la pureza",
+      "paragraphs": [
+        "El precio de una esencia y la posibilidad de reproducir parte de su aroma mediante otros ingredientes crean incentivos para la adulteración. En el caso de la menta piperita, encontrar mentol en el análisis no demuestra que todo el contenido proceda de Mentha × piperita. La norma ISO 856:2006 reúne características de calidad de este aceite para distintos orígenes comerciales; su ficha pública confirma que la norma fue revisada en 2022 y sigue vigente. La norma completa no se reproduce aquí.",
+        "Wang y colaboradores analizaron 22 aceites auténticos y 36 productos comerciales en un estudio publicado en 2024. Examinaron 36 terpenoides y encontraron que el 53 % de los productos comerciales seleccionados no cumplía las especificaciones ISO. La relación entre mentona e isomentona mostró utilidad para diferenciar muestras. Además, analizaron la distribución enantiomérica de ocho sustancias: veintisiete productos presentaron desviaciones respecto a las muestras auténticas, ocho de ellos pese a ajustarse a la norma.",
+        "La quimiometría emplea herramientas estadísticas para interpretar múltiples medidas químicas simultáneamente. En este estudio permitió señalar incluso un caso atípico que había superado otras evaluaciones. El resultado demuestra el valor de combinar métodos, no que todos los productos del mercado sean fraudulentos: las cifras se refieren exclusivamente a las muestras elegidas. Lo que un comprador puede pedir es información trazable de su lote; comprobar el origen con certeza exige técnicas analíticas y referencias adecuadas, no pruebas caseras del olor."
+      ],
+      "sources": ["mintIso", "mintAuth2024"]
+    },
+    {
+      "id": "conservacion",
+      "title": "El frasco como último eslabón de la trazabilidad",
+      "paragraphs": [
+        "Después de recorrer un cultivo, una destilería y un laboratorio, podemos entender mejor lo que debería permanecer asociado al frasco: el nombre científico, el procedimiento de extracción y un lote que permita localizar información específica de producción. Una denominación como menta natural resulta insuficiente para decidir cuál de las numerosas especies o preparaciones contiene el envase. El nombre botánico es el principio de la búsqueda, no toda la respuesta.",
+        "La información de calidad debe distinguir una especificación general de los valores medidos en un lote. Un documento sin identificación del envase o sin relación con una muestra concreta aporta menos certeza que un informe trazable. Los estudios dedicados a la autenticación muestran también que una lista de componentes principales puede no revelar ciertas diferencias; un cromatograma aislado exige información sobre metodología e interpretación.",
+        "Conviene respetar las indicaciones del fabricante sobre conservación, mantener el cierre original y evitar dejar el producto cerca de fuentes intensas de luz y calor. Registrar cuándo se abrió permite seguir la vida del frasco, aunque no determina por sí solo la calidad actual. Si existen cambios anómalos o falta información sobre una presentación, no es razonable intentar recuperarla o aprobar su uso mediante una prueba improvisada. Conservación y autenticación son decisiones distintas que necesitan datos distintos."
+      ],
+      "sources": ["mintIso", "mintAuth2024", "emaMint"]
+    },
+    {
+      "id": "seguridad",
+      "title": "Potencia aromática no significa inocuidad",
+      "paragraphs": [
+        "El mismo mentol que proporciona una sensación tan característica requiere especial prudencia. La información del NCCIH señala riesgos importantes si los lactantes o niños pequeños inhalan mentol procedente de aceite de menta o si se aplica cerca de su cara. No se debe usar el atractivo aroma como argumento de seguridad para menores. Un aceite esencial concentrado es una materia prima que puede provocar exposiciones no previstas.",
+        "Los efectos adversos publicados dependen de la vía y del producto estudiado. Se han descrito irritación y erupciones con aplicaciones cutáneas, así como molestias digestivas y reflujo en personas que recibieron determinadas preparaciones orales. También existen incertidumbres acerca de la seguridad de usos medicinales durante el embarazo y la lactancia. Una recomendación general en una ficha aromática nunca sustituye a una valoración de la edad, el estado de salud y las características del producto.",
+        "No se recomienda ingerir el aceite esencial del frasco ni convertirlo en una preparación medicinal doméstica. No aplicar concentrado sobre mucosas, ojos o rostro de menores. Los medicamentos comercializados con una formulación concreta poseen sus propias indicaciones y contraindicaciones; si se plantea su uso, corresponde consultar a un profesional de la salud. Ante una posible intoxicación, en España está disponible el Servicio de Información Toxicológica, 91 562 04 20; ante dificultad respiratoria u otra emergencia, llamar al 112."
+      ],
+      "sources": ["mint", "emaMint", "mintMeta2022", "safetySitSpain"]
+    }
+  ]
+}

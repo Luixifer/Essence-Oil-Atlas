@@ -1,0 +1,79 @@
+{
+  "profile": "menta",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/menta/menta-paisaje.webp",
+      "alt": "Recreación de menta piperita en un entorno templado y húmedo.",
+      "caption": "Recreación de menta piperita en un entorno templado y húmedo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 201072,
+      "sha256": "4159737623e153a797ba913ff31cdddb2e0b8ca29d4d60b9ab05fba5a9b95682",
+      "prompt": "Fotografía editorial fotorrealista horizontal 16:9 para una enciclopedia botánica móvil de alta calidad, iluminación natural, textura real, sin texto, sin logos, sin collage ni montaje, sin aspecto de dibujo. Pradera templada de menta piperita (Mentha × piperita), margen húmedo de un arroyo pequeño y entorno natural europeo, follaje denso verde oscuro serrado en primer plano, pequeñas espigas lilas discretas, luz de mañana, profundidad de campo natural. No campo de lavanda."
+    },
+    "botanica": {
+      "path": "photos/editorial/menta/menta-botanica.webp",
+      "alt": "Detalle recreado de hojas dentadas opuestas y flores de menta piperita.",
+      "caption": "Detalle recreado de hojas dentadas opuestas y flores de menta piperita.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 85336,
+      "sha256": "740d681cef86305945a061c9775b121e250b9500f7c299d3cc551159d5851045",
+      "prompt": "Fotografía editorial fotorrealista horizontal 16:9 para una enciclopedia botánica móvil de alta calidad, iluminación natural, textura real, sin texto, sin logos, sin collage ni montaje, sin aspecto de dibujo. Macro botánica de una rama viva de Mentha × piperita auténtica: pares opuestos de hojas ovado-lanceoladas, bordes aserrados, hojas verde oscuro ligeramente brillantes, tallo cuadrangular rojizo y una espiga terminal de flores pequeñas rosadas-lilas agrupadas en verticilos, no flores individuales grandes. Fondo verde suave, morfología plausible."
+    },
+    "historia": {
+      "path": "photos/editorial/menta/menta-historia.webp",
+      "alt": "Recreación de una botica de finales del siglo XIX.",
+      "caption": "Recreación de una botica de finales del siglo XIX.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 144502,
+      "sha256": "275d52cf38be3f977af498e1d66091996ac325872eada48b2bc37f66bb2e81b1",
+      "prompt": "Fotografía editorial fotorrealista horizontal 16:9 para una enciclopedia botánica móvil de alta calidad, iluminación natural, textura real, sin texto, sin logos, sin collage ni montaje, sin aspecto de dibujo. Recreación histórica de una mesa de boticario inglés de fines del siglo XIX, ramitas secas de menta piperita, frasco de vidrio oscuro sin etiqueta, mortero, balanza pequeña de latón y cuaderno cerrado, luz lateral, objetos modestos y usados, fotografía con colores discretos. No texto visible."
+    },
+    "cultivo": {
+      "path": "photos/editorial/menta/menta-cultivo.webp",
+      "alt": "Recreación de cultivo comercial de menta y cosecha en hileras.",
+      "caption": "Recreación de cultivo comercial de menta y cosecha en hileras.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 299728,
+      "sha256": "d4f9c2e165d4308a8739d92506fbfeee24ac96beb2c7b7d368a4ff73d4c985d7",
+      "prompt": "Fotografía editorial fotorrealista horizontal 16:9 para una enciclopedia botánica móvil de alta calidad, iluminación natural, textura real, sin texto, sin logos, sin collage ni montaje, sin aspecto de dibujo. Cultivo comercial de menta piperita bien establecido en Oregon, verdes hileras bajas, un tractor agrícola lejano y realista dejando una hilera de material vegetal cortado y oreándose antes de destilar, paisaje rural templado, cielo parcialmente nuboso, detalles naturales, sin personas visibles."
+    },
+    "destilacion": {
+      "path": "photos/editorial/menta/menta-destilacion.webp",
+      "alt": "Recreación editorial de una instalación agrícola de arrastre por vapor.",
+      "caption": "Recreación editorial de una instalación agrícola de arrastre por vapor.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 154764,
+      "sha256": "a9f9aa3343dcb53914bf3476fe1f336ec6630d16f510167b17f0585858181534",
+      "prompt": "Fotografía editorial fotorrealista horizontal 16:9 para una enciclopedia botánica móvil de alta calidad, iluminación natural, textura real, sin texto, sin logos, sin collage ni montaje, sin aspecto de dibujo. Interior de una destilería agrícola realista en una nave limpia, depósito de acero inoxidable con tapa industrial y tuberías de vapor conectadas a sistema condensador, al fondo un remolque de cosecha, en primer plano un pequeño recipiente de vidrio con aceite esencial pálido y algunas ramas de menta piperita. No falsa destilación de laboratorio, no vapor espectacular."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/menta/menta-autenticidad.webp",
+      "alt": "Recreación de un laboratorio de cromatografía; no documenta el estudio citado.",
+      "caption": "Recreación de un laboratorio de cromatografía; no documenta el estudio citado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 59456,
+      "sha256": "4b40d779e7586dc80f6ca2d550127aca50cd9971fe9734ff8802896ea7a3703d",
+      "prompt": "Fotografía editorial fotorrealista horizontal 16:9 para una enciclopedia botánica móvil de alta calidad, iluminación natural, textura real, sin texto, sin logos, sin collage ni montaje, sin aspecto de dibujo. Fotografía de laboratorio analítico contemporáneo: equipo realista de cromatografía de gases con espectrometría de masas, bandeja de viales pequeños transparentes con tapas, sencillo frasco ámbar sellado y una ramita de menta piperita separada, luz suave, no pantallas con texto ni gráficas inventadas."
+    }
+  }
+}

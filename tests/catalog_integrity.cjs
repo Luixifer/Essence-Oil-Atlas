@@ -68,7 +68,7 @@ const teaDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const teaArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/arbol-te-image-provenance.json'),'utf8'));
 assert.equal(teaDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(teaDeep.profileId,'arbol-te');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs['arbol-te'])),teaDeep.chapters);
 assert.equal(teaDeep.chapters.length,12);
 assert.equal(new Set(teaDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(teaDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2315);
@@ -113,6 +113,59 @@ assert.match(teaPanel,/37,41 %/);assert.match(teaPanel,/88/);assert.match(teaPan
 assert.doesNotMatch(teaPanel,/51 productos etiquetados|Acetato de linalilo/);
 assert.doesNotMatch(deepPanel,/Muestras auténticas conocidas|46 artículos de ensayos analizados/);
 console.log('PASS: independent tea-tree chapters, 2315 words, eight sources, seven WebP images, profile-specific data and preserved lavender edition.');
+
+// Third independent deep monograph and all editorial assets.
+const mintDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-120-menta.json'),'utf8'));
+const mintArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/menta-image-provenance.json'),'utf8'));
+assert.equal(mintDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(mintDeep.profileId,'menta');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters});
+assert.equal(mintDeep.chapters.length,12);
+assert.equal(new Set(mintDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(mintDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2564);
+assert.equal(Object.keys(mintDeep.sources).length,9);
+const mintOil=d.oils.find(o=>o.id==='menta'),mintPanel=d.longReadPanel(mintOil);
+assert.equal((mintPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((mintPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(mintOil).filter(x=>x[0]==='longread').length,1);
+for(const c of mintDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(mintPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(mintOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(mintDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('menta piperita').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(mintArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(mintArt.images).length,6);
+assert.equal((mintPanel.match(/class="reading-photo"/g)||[]).length,6);
+assert.equal((mintPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((mintPanel.match(/class="reading-metrics"/g)||[]).length,3);
+assert.equal((mintPanel.match(/Recreación generada por IA/g)||[]).length,6);
+for(const [chapter,a] of Object.entries(mintArt.images)){
+ assert.ok(mintDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/menta/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.menta[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(mintPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(mintArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.menta)),{botanica:['menta','hierbabuena','menta-acuatica','menta-campo','menta-silvestre'],olfato:['eucalipto','limon','bergamota','romero','cipres']});
+assert.match(mintPanel,/29\/62 \(46,8 %\)/);
+assert.match(mintPanel,/43,0 %/);assert.match(mintPanel,/53 %/);assert.match(mintPanel,/91 562 04 20/);
+assert.match(mintPanel,/No se recomienda ingerir el aceite esencial del frasco/);
+assert.doesNotMatch(mintPanel,/51 productos etiquetados|Muestras auténticas conocidas|46 artículos de ensayos analizados/);
+for(const panel of [deepPanel,teaPanel])assert.doesNotMatch(panel,/Respuesta al dolor abdominal en el ensayo de Weerts|Muestras analizadas por Wang/);
+console.log('PASS: independent peppermint chapters, 2564 words, nine sources, six WebP images, profile-specific data and preserved prior editions.');
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
 assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);
