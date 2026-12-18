@@ -8,8 +8,40 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
 
+// Independently validated long-form edition; the earlier review audit remains intact.
+const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
+assert.equal(deep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(deep.profileId,'lavanda');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters});
+assert.equal(deep.chapters.length,12);
+assert.equal(new Set(deep.chapters.map(c=>c.id)).size,12);
+assert.equal(deep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2197);
+assert.equal(Object.keys(deep.sources).length,9);
+const lavender=d.oils.find(o=>o.id==='lavanda'),deepPanel=d.longReadPanel(lavender);
+assert.equal((deepPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((deepPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(lavender).filter(x=>x[0]==='longread').length,1);
+for(const c of deep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(deepPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(lavender).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(deep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('lavanda').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.match(deepPanel,/51 productos etiquetados/);
+assert.match(deepPanel,/91 562 04 20/);
+assert.match(deepPanel,/No se recomienda ingerir/);
+assert.equal(d.longReadPanel(d.oils.find(o=>o.id==='lavandin')),'');
+assert.equal(d.readerSectionsFor(d.oils.find(o=>o.id==='lavandin')).some(x=>x[0]==='longread'),false);
+console.log('PASS: 12 long-form lavender chapters, 2197 words, nine new sources, linked directory and chapter navigation.');
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
 assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);

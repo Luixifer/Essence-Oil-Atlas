@@ -1255,7 +1255,7 @@ const dest = path.resolve('build/ui-previews');
        assert.ok(await page.locator('#evidence > p, #evidence .editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
        await page.waitForFunction(()=>document.querySelector('.detail-photo').complete&&document.querySelector('.detail-photo').naturalWidth>0);
      }
-     if(name==='seguridad')assert.ok(await contrast('.warn p','.warn')>=4.5);
+     if(name==='seguridad'){assert.ok(await contrast('.safety-emergency p','.safety-emergency')>=4.5);assert.ok(await contrast('.safety-emergency .muted','.safety-emergency')>=4.5);}
      await capture('71-oscuro-grande-'+name);
    }
    await appearanceOpen();
@@ -1531,6 +1531,50 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
    console.log('PASS: 180 extended monographs, 900 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
+   // Long-form chapter index, search in later paragraphs, linked sources and small screens.
+   const deepPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const deepErrors=[];deepPage.on('pageerror',e=>deepErrors.push(String(e)));
+   await deepPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await deepPage.goto('http://127.0.0.1:'+server.address().port);
+   await deepPage.evaluate(()=>detail('lavanda'));
+   const deep=JSON.parse(await fs.readFile('editorial/premium-118-lavanda.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
+   await deepPage.locator('#longread .reading-toc summary').click();
+   assert.equal(await deepPage.locator('#longread .reading-toc button').count(),12);
+   await deepPage.screenshot({path:path.join(dest,'82-lavanda-indice-profundo.png')});
+   await deepPage.locator('[data-jump="reading-autenticidad"]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-autenticidad');
+   for(const c of deep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('especulares');
+   assert.equal(await deepPage.locator('#readerSearchResults [data-reader-search-result]').count(),1);
+   await deepPage.locator('#readerSearchResults [data-reader-search-result]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-autenticidad');
+   await deepPage.screenshot({path:path.join(dest,'83-lavanda-investigacion-fraude.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Long read overflow '+width);
+   }
+   await deepPage.setViewportSize({width:393,height:852});
+   await deepPage.evaluate(()=>{changeAppearance('theme','dark');changeAppearance('text','large')});
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.ok(await deepPage.locator('#reading-descubrir .editorial-copy').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=21));
+   assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
+   await deepPage.screenshot({path:path.join(dest,'84-lavanda-lectura-oscura.png')});
+   await deepPage.evaluate(()=>detail('lavandin'));
+   assert.equal(await deepPage.locator('#longread').count(),0);
+   assert.deepEqual(deepErrors,[]);
+   await deepPage.close();
+   console.log('PASS: lavender long-form layout, chapter jumps, all paragraph search, citations, accessible text and mobile widths.');
    // Offline safety center and responsive indexed bibliography.
    const safetyPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
    const safetyErrors=[];safetyPage.on('pageerror',e=>safetyErrors.push(String(e)));
