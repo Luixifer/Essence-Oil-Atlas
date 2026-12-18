@@ -59,6 +59,22 @@
     "pimentaIARC2024": [
       "IARC (2024) · datos bibliográficos de metileugenol en aceites de frutos y hojas de Pimenta dioica",
       "https://www.ncbi.nlm.nih.gov/books/NBK609280/table/T001.002___1/"
+    ],
+    "litseaPublisher2012": [
+      "Molecules (2012) · artículo original sobre Litsea cubeba de ocho regiones",
+      "https://www.mdpi.com/1420-3049/17/6/7057"
+    ],
+    "iarcPhenylSummary2024": [
+      "IARC (2024) · resumen de evaluaciones de metileugenol e isoeugenol",
+      "https://www.ncbi.nlm.nih.gov/books/NBK609289/"
+    ],
+    "cubebaPublisher2024": [
+      "Frontiers in Nutrition (2024) · artículo original, tablas y discrepancias de Piper cubeba",
+      "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1352548/full"
+    ],
+    "nardusEFSAAmended2025": [
+      "EFSA · dictamen sobre citronela para alimentación animal, enmienda de abril de 2025",
+      "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8790?af=R"
     ]
   },
   "profiles": {
@@ -74,14 +90,15 @@
         },
         {
           "title": "Ocho regiones de producción",
-          "body": "En 2012 se analizaron destilados de frutos recogidos en ocho regiones de China. El neral y el geranial, considerados conjuntamente como citral, representaron entre el 78,7 y el 87,4 % de la composición en las muestras estudiadas. Es un intervalo observado en aquella serie, no una especificación de toda la producción comercial.",
+          "body": "Los aceites de los frutos procedentes de ocho regiones chinas, analizados en 2012, contenían entre 78,7 y 87,4 % de neral y geranial conjuntamente; el limoneno solo alcanzó 0,7–5,3 %. Los autores identificaron 59 compuestos en el conjunto de muestras. El resumen sitúa el rendimiento mínimo de hidrodestilación en 3,04 %, mientras que los resultados indican 3,14 %; ambos coinciden en el máximo de 4,56 %. No se resuelve arbitrariamente esa discrepancia ni se confunde rendimiento con composición.",
           "sources": [
-            "litseaStudy"
+            "litseaStudy",
+            "litseaPublisher2012"
           ]
         },
         {
           "title": "Las hojas tienen otro perfil",
-          "body": "Una investigación de Taiwán de 2016 comparó destilados de cinco partes vegetales de L. cubeba. El citral predominó en el aceite de fruto, mientras que el 1,8-cineol destacó en los destilados de hojas, flores y ramitas. Estos materiales no son intercambiables aunque todos lleven el mismo nombre de especie.",
+          "body": "El estudio taiwanés de 2016 hidrodestiló hojas, frutos, flores, tallos y ramitas. Los rendimientos comunicados fueron, respectivamente, 13,9; 4,0; 10,4; 0,09 y 0,4 mL por 100 g de material secado en estufa. El aceite de fruto destacaba por citral; en hojas, flores y ramitas predominaba cineol, mientras que en tallos destacaban limoneno, citronelal y citronelol. Esos rendimientos en volumen por masa de planta no son porcentajes de citral ni permiten intercambiar órganos.",
           "sources": [
             "litseaTaiwan2016"
           ]
@@ -116,14 +133,14 @@
         },
         {
           "title": "Las turmeronas del rizoma",
-          "body": "Un análisis de 2005 de material del norte de India identificó α-turmerona al 44,1 %, β-turmerona al 18,5 % y ar-turmerona al 5,4 % en el aceite de rizoma. El aceite de las hojas mostró una composición diferente, con predominio de α-felandreno. Las cifras se refieren a los materiales caracterizados.",
+          "body": "En el material del Himalaya septentrional publicado en 2005, se identificaron 52 constituyentes de aceite de rizoma (98,6 % del perfil) y 61 de hoja (99,8 %). El rizoma contenía α-turmerona al 44,1 %, β-turmerona al 18,5 % y ar-turmerona al 5,4 %; la hoja, α-felandreno al 53,4 %, terpinoleno al 11,5 % y cineol al 10,5 %. Ambos aceites se hidrodestilaron, pero sus composiciones no son equivalentes. El órgano debe acompañar siempre a la cifra.",
           "sources": [
             "curcumaIndia2005"
           ]
         },
         {
           "title": "Influencia del material fresco y seco",
-          "body": "Una investigación de 2010 comparó aceites de rizomas frescos y secos, además de oleorresinas. La contribución relativa de turmeronas y otros volátiles difirió entre materiales. Esta diferencia recuerda que la palabra cúrcuma no define por sí sola el producto: hay que conservar la información de procesamiento y la clase de extracto.",
+          "body": "En el estudio de 2010 el aceite de rizoma fresco contenía ar-turmerona al 24,4 %, α-turmerona al 20,5 % y β-turmerona al 11,1 %. En el aceite de rizoma seco destacaron ar-turmerona (21,4 %), α-santaleno (7,2 %) y ar-curcumeno (6,6 %). El estudio también analizó oleorresinas de extracción etanólica: la α-turmerona de la oleorresina fresca alcanzó el 53,4 %. No debe leerse esa última cifra como composición del destilado fresco ni como especificación general de cúrcuma.",
           "sources": [
             "curcumaFreshDry2010"
           ]
@@ -156,14 +173,14 @@
         },
         {
           "title": "Una muestra de Bengala Occidental",
-          "body": "En una investigación de 2007 se caracterizó el aceite de rizomas de A. officinarum obtenidos en la India. El 1,8-cineol alcanzó un 55,39 % y también destacaron el Δ³-careno y el β-pineno. Tales porcentajes describen el material analizado y no determinan la composición de una compra concreta.",
+          "body": "Indrayan y colaboradores caracterizaron en 2007 el aceite hidrodestilado de rizomas de Bengala Occidental mediante cromatografía en columnas de distinta polaridad. Identificaron 49 componentes, que representaban el 99,21 % del aceite examinado. Destacaron 1,8-cineol (55,39 %), Δ³-careno (8,96 %) y β-pineno (4,29 %). El estudio no proporciona una distribución estadística de todos los rizomas cultivados en India; sus porcentajes solo describen el material investigado.",
           "sources": [
             "galangaIndrayan2007"
           ]
         },
         {
           "title": "Un ejemplo de Manipur",
-          "body": "La base de datos de perfiles químicos de plantas medicinales sCentInDB recoge una muestra de rizoma de A. officinarum de Manipur con eucaliptol al 44,2 %, junto con acetato de fenchilo y otras moléculas. Este ejemplo ilustra que ni siquiera los aceites ricos en cineol tienen por qué mostrar idénticos porcentajes.",
+          "body": "El registro ESO0039 de sCentInDB corresponde a un aceite hidrodestilado de rizoma de Manipur. Incluye eucaliptol al 44,2 %, acetato de α-fenchilo al 8,9 %, α-terpineol al 6,3 %, alcanfor al 4 % y metileugenol al 2,9 %. Es una ficha analítica de una muestra recopilada en una base de datos, no un promedio de producción ni un análisis del producto que el lector posee. Conocer el cineol no exime de comprobar los demás compuestos relevantes.",
           "sources": [
             "galangaManipurDB"
           ]
@@ -178,11 +195,11 @@
       },
       "caution": {
         "title": "Cineol y otros constituyentes",
-        "body": "En esta especie conviene revisar tanto el cineol como otros componentes de posible interés toxicológico, incluido el metileugenol cuando aparezca en el lote. Evita la exposición de niños pequeños, la ingestión y la aplicación pura. Una fórmula segura requiere una evaluación específica del material y no se obtiene del nombre comercial.",
+        "body": "El registro de Manipur comunica metileugenol, una sustancia que la IARC clasifica en el grupo 2A de peligro carcinogénico. La evidencia epidemiológica humana fue insuficiente para establecer su carcinogenicidad en personas, pero existen datos experimentales relevantes. La clasificación de la sustancia no cuantifica por sí sola el riesgo de un frasco de galanga. No ingieras ni apliques puro este aceite; evita exponer a niños pequeños y exige una evaluación específica del perfil, la formulación y la exposición.",
         "sources": [
           "galangaManipurDB",
+          "iarcPhenylSummary2024",
           "bfrSafety2026",
-          "emaMethyleugenol",
           "poisonEssential"
         ]
       }
@@ -199,7 +216,7 @@
         },
         {
           "title": "Frutos de procedencia tunecina",
-          "body": "En 2010 se investigaron aceites de frutos de dos especies de Schinus de Túnez. En el material identificado como S. molle se observaron valores de α-felandreno del 46,52 % y β-felandreno del 20,81 %. Ambas cifras describen ese destilado y aportan un ejemplo de un perfil rico en hidrocarburos monoterpénicos.",
+          "body": "El aceite de frutos del sur de Túnez, obtenido por destilación con vapor en 2010, contenía α-felandreno al 46,52 %, β-felandreno al 20,81 % y α-terpineol al 8,38 %. Los autores también comunicaron cantidades referidas a 100 g de materia seca: 1.256,15 mg de α-felandreno y 561,74 mg de β-felandreno. Esas cantidades se refieren a la planta de origen, no a 100 g de aceite; conviene conservar la unidad cuando se comparan dos análisis.",
           "sources": [
             "schinusTunisia2010"
           ]
@@ -215,7 +232,7 @@
       ],
       "evidence": {
         "title": "Ensayos sobre insectos y oxidación",
-        "body": "El trabajo de 2022 exploró propiedades antioxidantes e insecticidas bajo condiciones experimentales con los aceites estudiados. Estas observaciones no proporcionan una demostración de eficacia como repelente corporal ni establecen que el material pueda utilizarse en personas o animales. Para esos usos haría falta una evaluación del producto y su finalidad.",
+        "body": "El trabajo de 2022 evaluó los destilados de frutos y hojas de dos Schinus frente al gorgojo del arroz, Sitophilus oryzae, insecto asociado a granos almacenados. Los aceites mostraron una actividad antioxidante relativamente baja frente al ácido ascórbico en las condiciones del ensayo químico. No se trató de una prueba de repelencia corporal frente a mosquitos ni de una evaluación clínica. La mortalidad de insectos no demuestra que la exposición sea segura para personas o animales domésticos.",
         "sources": [
           "schinusStudy"
         ]
@@ -241,14 +258,14 @@
         },
         {
           "title": "El caso del γ-cadineno",
-          "body": "En el estudio de frutos de Túnez de 2010 se encontró γ-cadineno al 18,04 % en el aceite de S. terebinthifolia, frente a una proporción muy pequeña en el aceite de S. molle analizado. También destacaban los felandrenos. Ese contraste muestra cómo el perfil completo ayuda a diferenciar los materiales estudiados.",
+          "body": "En el análisis de Túnez de 2010, el aceite de S. terebinthifolia contenía 34,38 % de α-felandreno, 10,61 % de β-felandreno y 18,04 % de γ-cadineno. En S. molle los valores de los dos felandrenos fueron superiores, mientras que el γ-cadineno quedó en 0,07 %. Los autores identificaron 62 componentes en el primero y 57 en el segundo. La comparación documenta dos destilados de frutos de una procedencia, no una prueba diagnóstica universal de especie.",
           "sources": [
             "schinusTunisia2010"
           ]
         },
         {
           "title": "Otro perfil de frutos",
-          "body": "En el análisis comparativo de 2022, el destilado de los frutos de S. terebinthifolia mostró una fracción importante de sesquiterpenos, incluidos germacreno D y γ-elemeno. Los aceites foliares presentaban una distribución distinta. No se deben combinar porcentajes de artículos y órganos diferentes para fabricar una supuesta composición estándar.",
+          "body": "En las muestras de Rabat publicadas en 2022, los hidrocarburos sesquiterpénicos representaron el 40,57 % del aceite de frutos de S. terebinthifolia, mientras que los hidrocarburos monoterpénicos alcanzaron el 55,69 % en el aceite de hojas. Estos son porcentajes de familias químicas, no de moléculas individuales. No pueden sumarse a los datos del γ-cadineno de Túnez como si ambos artículos analizaran la misma cosecha. El informe del lote debe confirmar la identidad y el órgano.",
           "sources": [
             "schinusStudy"
           ]
@@ -263,7 +280,7 @@
       },
       "caution": {
         "title": "Alergia alimentaria y aceite",
-        "body": "Se ha descrito anafilaxia tras consumir pimienta rosa de S. terebinthifolia. Es un caso relacionado con el alimento, no una medición del riesgo de su destilado, pero justifica prudencia ante alergias conocidas a la planta. No ingieras ni uses puro el aceite y consulta a un especialista antes de exponerte si tienes alergias.",
+        "body": "El informe de 2012 describe a una persona con antecedentes de alergia a anacardos que sufrió una reacción grave tras ingerir un condimento con pimienta rosa. Los autores plantearon la posible reactividad cruzada entre plantas de las anacardiáceas, sin caracterizar los alérgenos responsables. Un caso alimentario no mide la frecuencia de reacciones ni la composición alergénica del aceite destilado. Ante alergias conocidas, evita experimentar con el concentrado y solicita valoración especializada; no lo ingieras ni lo apliques puro.",
         "sources": [
           "schinusAllergy2012",
           "poisonEssential"
@@ -282,7 +299,7 @@
         },
         {
           "title": "Un aceite de Indonesia",
-          "body": "En 2007 se caracterizaron destilados de bayas maduras y hojas de P. cubeba de Indonesia. En el aceite de bayas se destacaron sabineno, β-elemeno y cubebol, entre otros compuestos. El aceite de hojas mostró otras proporciones relativas. Es un ejemplo del perfil de esos materiales, no una especificación universal de cubeba.",
+          "body": "En el estudio indonesio de 2007, los autores informaron rendimientos en volumen por peso del 11,8 % para bayas maduras y del 0,9 % para hojas. En el aceite de bayas destacaron sabineno (9,1 %), β-elemeno (9,4 %) y cubebol (5,6 %); en el foliar destacó γ-cadineno (16,6 %). Los rendimientos muestran cuánta fracción volátil se obtuvo de cada material, mientras que los otros porcentajes describen el destilado. No se deben trasladar entre órganos.",
           "sources": [
             "cubebaIndonesia2007"
           ]
@@ -298,17 +315,19 @@
       ],
       "evidence": {
         "title": "Qué significa dermocosmecéutico experimental",
-        "body": "El trabajo de 2024 investigó la composición de distintas preparaciones de cubeba y posibles propiedades dermocosmecéuticas. El concepto describe un área de desarrollo de productos, no la eficacia demostrada de un destilado puro sobre la piel. Tampoco establece que los resultados de distintos extractos vegetales sean equivalentes entre sí.",
+        "body": "El estudio de 2024 mostró una actividad antioxidante del destilado menor que la del extracto acuoso. También investigó dos enzimas relacionadas con procesos cutáneos: en la tabla 7, la concentración inhibitoria media frente a tirosinasa es mayor para el aceite (340,56 µg/mL) que para el extracto (259,6 µg/mL), aunque el texto describe al aceite como superior para ambas enzimas. Esa discordancia no sustenta una alegación cosmética. Ni estos ensayos ni las simulaciones moleculares prueban efectos clínicos sobre la piel.",
         "sources": [
-          "cubebStudy"
+          "cubebStudy",
+          "cubebaPublisher2024"
         ]
       },
       "caution": {
         "title": "Atención especial al isoeugenol",
-        "body": "El isoeugenol ha sido evaluado por la Agencia Internacional para la Investigación del Cáncer como un peligro potencial. La clasificación de una sustancia no cuantifica automáticamente el riesgo de un producto; hace imprescindible conocer su concentración y exposición. Evita el uso doméstico de un perfil desconocido, la ingestión y la aplicación pura.",
+        "body": "La evaluación IARC del isoeugenol sitúa esta sustancia en el grupo 2B, correspondiente a un peligro posiblemente carcinogénico para seres humanos, con evidencia suficiente en animales experimentales e insuficiente en personas. No equivale al grupo 2A del metileugenol. Un perfil de cubeba con mucho isoeugenol requiere atención toxicológica, pero no permite calcular el riesgo real sin conocer el producto y la exposición. Evita la ingestión y el contacto puro; ninguna cifra de composición constituye un límite de uso seguro.",
         "sources": [
           "cubebStudy",
           "iarcPhenyl2024",
+          "iarcPhenylSummary2024",
           "poisonEssential"
         ]
       }
@@ -332,7 +351,7 @@
         },
         {
           "title": "Componentes que precisan identificación",
-          "body": "En ese mismo análisis se informó de un derivado de dimetilvinilcetona sin identificación completa en una proporción relevante del aceite. La existencia de componentes no caracterizados es una limitación importante: la suma de unos pocos compuestos nombrados en una etiqueta no equivale al análisis químico o toxicológico íntegro del material.",
+          "body": "La investigación de Yemen de 2014 comunicó 28 compuestos identificados que representaban el 74,2 % de la composición del aceite. Además describió un derivado de dimetilvinilcetona sin identificación completa al 20,6 %. Este último dato no debe interpretarse como una molécula confirmada ni como una parte toxicológicamente evaluada. Una identificación incompleta de magnitud relevante limita las conclusiones de seguridad y hace especialmente importante disponer de una caracterización más exhaustiva del lote antes de valorar su uso.",
           "sources": [
             "tagetesStudy"
           ]
@@ -347,7 +366,7 @@
       },
       "caution": {
         "title": "Fototoxicidad: no improvisar formulaciones",
-        "body": "El comité científico europeo ha evaluado específicamente la fototoxicidad de aceites y extractos de T. minuta y T. patula, con condiciones estrictas para productos cosméticos. No utilices el destilado puro ni prepares protectores solares caseros con él. Evita la aplicación cutánea doméstica; requiere información analítica y evaluación profesional de seguridad.",
+        "body": "La opinión SCCS/1551/15 de 2015 se centró exclusivamente en la fototoxicidad de extractos y aceites de Tagetes minuta y T. patula. Su evaluación de cosméticos de permanencia en piel dependía también del contenido de α-tertienilo (terthienyl), y excluyó los protectores solares. No valida por sí sola otros riesgos, un lote de composición desconocida ni una mezcla preparada en casa. Evita aplicar el destilado puro o improvisar formulaciones cutáneas y solicita una evaluación profesional del producto.",
         "sources": [
           "tagetesSafety",
           "poisonEssential"
@@ -365,7 +384,7 @@
         },
         {
           "title": "La variedad cambia el destilado",
-          "body": "Una investigación de 2022 examinó las variedades Red, Collette, Pink Ice y Yellow Sunshine, además del híbrido Faustrime. En el aceite de cáscara de Red se comunicó limoneno al 73,6 %, mientras que en Pink Ice destacó el terpinen-4-ol. Los perfiles no deben resumirse en una composición universal.",
+          "body": "Los resultados de 2022 sitúan el limoneno de cáscara Red en 73,6 %, con una abundancia relativa de hidrocarburos monoterpénicos del 77,7 %. En la cáscara Pink Ice los monoterpenos oxigenados sumaron el 48,0 %. Los autores hidrodestilaron por triplicado y capturaron la fracción volátil en n-hexano; no pudieron evaluar los rendimientos debido a la escasez de material. Las cifras no describen necesariamente un aceite de cáscara obtenido por expresión ni permiten evaluar el rendimiento de las variedades.",
           "sources": [
             "fingerStudy"
           ]
@@ -380,7 +399,7 @@
       ],
       "evidence": {
         "title": "Los extractos no son el aceite esencial",
-        "body": "Los autores evaluaron las respuestas antioxidantes de extractos de cáscara y pulpa en un modelo celular. La caracterización de volátiles de los aceites fue otro componente de la investigación. No se deben atribuir al destilado los resultados del extracto ni interpretarlos como evidencia de protección frente a enfermedades en personas.",
+        "body": "La evaluación del daño oxidativo del artículo de 2022 se realizó con fibroblastos Balb/3T3 cultivados en laboratorio y expuestos a peróxido de hidrógeno. Se estudiaron extractos de pulpa y cáscara normalizados por su contenido de polifenoles, no los destilados utilizados para caracterizar los volátiles. La viabilidad de esas células es una medida experimental, no una prueba de eficacia antienvejecimiento o de protección clínica. No atribuyas el resultado a un aceite comercial solo por compartir origen botánico.",
         "sources": [
           "fingerStudy"
         ]
@@ -414,7 +433,7 @@
         },
         {
           "title": "Comparar lotes de citronela",
-          "body": "El análisis comparativo de varias especies de Cymbopogon de 2021 describió muestras de C. nardus y C. winterianus con citronelal destacado, pero también una muestra de C. nardus con mayor protagonismo de geraniol y acetato de geranilo. El nombre citronela no basta para atribuir un perfil químico determinado.",
+          "body": "Piasecki y colaboradores estudiaron 19 aceites de siete especies de Cymbopogon en 2021. Dos muestras de C. nardus y cuatro de C. winterianus se agruparon por abundancia de citronelal, con valores de 24–37 % en ese grupo. Otra muestra de C. nardus, procedente de Sudáfrica, quedó en un grupo distinto con geraniol al 26,3 % y acetato de geranilo al 11,5 %. Los grupos describen materiales estudiados, no especificaciones universales de las especies.",
           "sources": [
             "cymbopogonProfiles2021"
           ]
@@ -422,16 +441,17 @@
       ],
       "evidence": {
         "title": "Qué investigó la microemulsión",
-        "body": "La publicación de 2020 exploró un sistema formulado específicamente con aceite de C. nardus frente a Candida albicans, con experimentos preclínicos. Una microemulsión investigada no equivale a gotas de aceite puro ni a mezclas domésticas. No acredita su eficacia contra infecciones de personas y no constituye una indicación medicinal.",
+        "body": "En el trabajo de 2020 se investigó un sistema de microemulsión formulado específicamente, comparándolo con aceite no incorporado a ese sistema en ensayos celulares y en un modelo de candidiasis vaginal en ratones. La formulación presentó mayor reducción de la infección en ese modelo que el aceite no incorporado. No se estudió la eficacia en pacientes. No debe interpretarse como recomendación de aplicar citronela en mucosas, elaborar preparaciones íntimas o sustituir un tratamiento antifúngico prescrito.",
         "sources": [
           "nardusMicroemulsion2020"
         ]
       },
       "caution": {
         "title": "Sensibilización y finalidad del producto",
-        "body": "La evaluación de EFSA de un aceite destinado a alimentación animal identificó preocupaciones por irritación, sensibilización y posible exposición al metileugenol durante su manipulación. No es una autorización de uso casero en animales o personas. Evita ingerir o aplicar puro el destilado; un repelente requiere un producto autorizado para ese uso.",
+        "body": "El dictamen FEEDAP de EFSA de 2024, modificado en abril de 2025, evalúa un aditivo sensorial para alimentación animal con una composición delimitada. Señala que el aceite evaluado puede irritar piel y ojos y sensibilizar por contacto, además de exponer al manipulador a metileugenol. La actualización precisó el lenguaje del margen de exposición sin cambiar materialmente el resultado. No es una autorización para administrar aceites a mascotas ni una evaluación general de repelencia o seguridad humana.",
         "sources": [
           "nardusEFSA",
+          "nardusEFSAAmended2025",
           "poisonEssential"
         ]
       }
@@ -448,7 +468,7 @@
         },
         {
           "title": "Una muestra de exclusivamente hojas",
-          "body": "En 2011 se estudió el aceite obtenido por hidrodestilación de las hojas de H. gymnocephalum. El 1,8-cineol alcanzó un 47,4 %, junto con compuestos como γ-curcumeno y α-amorfeno. Los porcentajes de esta muestra no son una medida de todas las cosechas ni de los aceites obtenidos de otros órganos.",
+          "body": "El aceite de hojas hidrodestilado en 2011 fue caracterizado mediante GC-MS y cuantificado mediante GC-FID. La tabla 1 comunica 47,4 % de cineol, 5,6 % de biciclosesquifelandreno, 5,6 % de γ-curcumeno y 5,1 % de α-amorfeno. La discusión menciona 47,7 % de cineol al referirse al propio trabajo, cifra diferente de la tabla y del resumen. Se conserva el dato de tabla con su discrepancia, sin fabricar una media o tratar ambas cifras como muestras independientes.",
           "sources": [
             "helicrisoGymno2011"
           ]
@@ -463,7 +483,7 @@
       ],
       "evidence": {
         "title": "La actividad experimental no es una indicación",
-        "body": "El estudio de 2011 incluyó pruebas in vitro frente a células cultivadas y al parásito Plasmodium falciparum. Describe observaciones de investigación, no una eficacia demostrada contra el cáncer, la malaria u otras enfermedades humanas. No permite recomendar el destilado para prevenir, tratar o sustituir la atención médica de esas enfermedades.",
+        "body": "El estudio de 2011 comparó resultados experimentales con composiciones de aceites y exploró asociaciones estadísticas con respuestas de células MCF-7 y del parásito Plasmodium falciparum. Observó correlaciones con determinados volátiles, entre ellos calameneno para el ensayo antiparasitario. Tales asociaciones no establecen que esas moléculas sean responsables únicas del resultado; los autores plantearon comprobaciones adicionales de componentes e interacciones. No existe aquí confirmación clínica de eficacia contra cáncer o malaria ni fundamento para sustituir su atención médica.",
         "sources": [
           "helicrisoGymno2011"
         ]
@@ -490,7 +510,7 @@
         },
         {
           "title": "Un color no es el componente principal",
-          "body": "En 2023 se publicó un análisis del destilado de partes aéreas con alcanfor al 16,69 %, α-pineno al 12,37 %, acetato de bornilo al 11,97 % y camazuleno al 3,49 %. La presencia de camazuleno no implica que sea el constituyente mayoritario ni que el color permita cuantificarlo con fiabilidad.",
+          "body": "El estudio de 2023 hidrodestiló partes aéreas recolectadas en el noroeste de Marruecos y comunicó un rendimiento medio de 0,7 % sobre materia seca. Identificó 39 constituyentes; la tabla 3 incluye alcanfor (16,69 %), α-pineno (12,37 %), acetato de bornilo (11,97 %), limoneno (11,10 %) y camazuleno (3,49 %). El aspecto azul oscuro de la muestra no permite deducir una concentración concreta de camazuleno ni descartar cantidades relevantes de alcanfor en el producto.",
           "sources": [
             "tanacetumEttakifi2023"
           ]
@@ -505,7 +525,7 @@
       ],
       "evidence": {
         "title": "Investigación sobre la palmera datilera",
-        "body": "La investigación de 2023 estudió el efecto experimental del aceite y otros extractos frente a un hongo causante de una enfermedad de la palmera datilera. El objetivo fue fitopatológico, no clínico. No permite deducir que usar este aceite en personas trate infecciones fúngicas, afecciones cutáneas u otros problemas de salud.",
+        "body": "El artículo de 2023 comparó aceite esencial y extractos metanólico e hidrometanólico frente a Fusarium oxysporum f. sp. albedinis, responsable de la enfermedad de Bayoud de la palmera datilera. Los resultados antioxidantes destacados en el resumen corresponden a los extractos obtenidos con disolventes, no necesariamente al destilado. Se investigaron materiales y sistemas experimentales distintos; las observaciones no prueban una utilidad clínica antifúngica ni permiten emplear el concentrado sobre la piel, en heridas o en cultivos sin evaluación.",
         "sources": [
           "tanacetumEttakifi2023"
         ]
@@ -531,14 +551,14 @@
         },
         {
           "title": "Dos aceites de Guatemala",
-          "body": "En una publicación de 2020 se compararon los aceites de frutos y hojas de P. dioica de Guatemala. El eugenol alcanzó un 65,9 % en el aceite de frutos y un 71,4 % en el de hojas. Las dos muestras también mostraron β-mirceno y (E)-cariofileno en proporciones diferenciadas.",
+          "body": "En la serie de Izabal (Guatemala) publicada en 2020, hojas y frutos secos se hidrodestilaron con rendimientos del 1,02 ± 0,11 % y del 1,51 ± 0,26 % en peso, respectivamente. El eugenol alcanzó 71,4 % en hojas y 65,9 % en frutos; el β-mirceno, 10,0 % y 10,1 %, y el (E)-cariofileno, 5,2 % y 9,1 %. Se conservan las parejas de valores por órgano para evitar atribuir la composición foliar al destilado del fruto.",
           "sources": [
             "pimentaOliva2020"
           ]
         },
         {
           "title": "Un constituyente que merece atención",
-          "body": "En ese análisis, el aceite de frutos contenía metileugenol al 1,9 %, frente al 0,1 % del aceite de hojas. La cantidad de metileugenol puede variar entre materiales de P. dioica, y conviene verificarla expresamente en los informes del proveedor. Eugenol y metileugenol son sustancias distintas, no nombres equivalentes.",
+          "body": "En la tabla 1 del artículo de 2020 figura metileugenol al 1,9 % para frutos y al 0,1 % para hojas. Los autores indican que cuantificaron componentes por encima del 0,5 %, por lo que la cifra foliar de 0,1 % debe leerse como dato de tabla de baja abundancia, no como una determinación de igual precisión que la de frutos. Eugenol y metileugenol son sustancias diferentes y la evaluación exige conocer la composición específica del lote.",
           "sources": [
             "pimentaOliva2020",
             "pimentaIARC2024"
@@ -547,7 +567,7 @@
       ],
       "evidence": {
         "title": "La actividad contra bacterias en el laboratorio",
-        "body": "Los investigadores de Guatemala evaluaron propiedades antibacterianas de los aceites de los dos órganos y examinaron la relación con sus componentes. Este diseño no demuestra eficacia terapéutica contra enfermedades infecciosas ni valida su uso en heridas. El aceite de la especia no es por sí mismo un antiséptico autorizado para personas.",
+        "body": "El artículo guatemalteco de 2020 analizó químicamente tanto el aceite de frutos como el de hojas, pero la tabla 2 recoge ensayos antibacterianos solo del aceite de hojas. Se probaron cuatro cepas bacterianas mediante medición de zonas de inhibición; entre ellas B. subtilis y E. coli mostraron respuestas distintas. No debe atribuirse ese resultado directamente al aceite de fruto de esta ficha. Ni el ensayo en medios de laboratorio ni la presencia de eugenol acredita un antiséptico para uso humano.",
         "sources": [
           "pimentaOliva2020"
         ]

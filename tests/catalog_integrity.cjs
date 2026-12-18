@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),51945);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),52691);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -799,6 +799,33 @@ assert.match(d.expandedMonographs['pachuli-heyneanus'].evidence.body,/r = 0,73.*
 assert.match(d.expandedMonographs['albahaca-africana'].evidence.body,/filetes de tilapia.*interacción aditiva/);
 assert.match(d.expandedMonographs['menta-silvestre'].sections[1].body,/hidrodestilación y destilación-extracción simultánea/);
 console.log('PASS: 156 documentary review profiles, 357 revised blocks including six supplementary blocks.');
+// Fourteenth documentary review: organ-specific data, corrected source and conflicting primary-study tables.
+const review215=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-215.json'),'utf8'));
+assert.equal(review215.status,'editorial-documentary-review-not-professional');
+assert.equal(review215.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds,...review206.profileIds,...review207.profileIds,...review208.profileIds,...review209.profileIds,...review210.profileIds,...review211.profileIds,...review212.profileIds,...review213.profileIds,...review215.profileIds]).size,168);
+assert.equal(review215.modifiedBlocks,29);
+assert.equal(review215.changes.length,29);
+assert.equal(review215.wordCountBefore,supplement214.wordCountAfter);
+assert.equal(review215.wordCountAfter,52691);
+assert.equal(review215.wordCountAfter-review215.wordCountBefore,review215.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review215.changes){
+ assert.ok(review215.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review215.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+for(const c of review215.sourceCorrections)assert.equal(d.sources[c.key][0],c.after,c.key);
+assert.match(d.expandedMonographs.litsea.sections[1].body,/3,04 %.*3,14 %.*discrepancia/);
+assert.match(d.expandedMonographs['pimienta-jamaica'].evidence.body,/solo del aceite de hojas/);
+assert.match(d.expandedMonographs.cubeba.evidence.body,/340,56.*259,6.*discordancia/);
+assert.match(d.expandedMonographs['helicriso-madagascar'].sections[1].body,/47,4 %.*47,7 %.*discrepancia/);
+assert.match(d.expandedMonographs['citronela-ceilan'].caution.body,/abril de 2025/);
+assert.equal(reviewedParts.size,386);
+console.log('PASS: 168 documentary review profiles, 386 revised blocks including supplemental audit.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
