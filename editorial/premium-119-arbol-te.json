@@ -1,0 +1,140 @@
+{
+  "edition": "0.1.119",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "arbol-te",
+  "sources": {
+    "teaKew": ["Kew · Plants of the World Online: Melaleuca alternifolia", "https://powo.science.kew.org/taxon/597833-1"],
+    "teaNswFlora": ["Royal Botanic Gardens Sydney · Flora of New South Wales: Melaleuca alternifolia", "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Melaleuca~alternifolia&page=nswfl"],
+    "teaIso2025": ["ISO 4730:2025 · aceite esencial de Melaleuca, tipo terpinen-4-ol (ficha pública de la norma)", "https://www.iso.org/standard/88587.html"],
+    "teaSystematic23": ["Kairey et al. (2023) · revisión sistemática de ensayos aleatorizados en seres humanos", "https://doi.org/10.3389/fphar.2023.1116077"],
+    "teaAcne1990": ["Bassett, Pannowitz y Barnetson (1990) · ensayo comparativo en acné", "https://pubmed.ncbi.nlm.nih.gov/2145499/"],
+    "teaFoot2002": ["Satchell et al. (2002) · ensayo controlado en tiña interdigital del pie", "https://pubmed.ncbi.nlm.nih.gov/12121393/"],
+    "teaChiral24": ["Linge, Cooper y Downey (2024) · autenticación por cromatografía quiral y análisis de componentes", "https://doi.org/10.1021/acs.jafc.3c08140"],
+    "teaAllergy16": ["De Groot y Schmidt (2016) · revisión de alergia de contacto y composición química", "https://doi.org/10.1111/cod.12591"]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El aroma que llega desde los humedales australianos",
+      "paragraphs": [
+        "Si la lavanda recuerda a un verano mediterráneo, el árbol del té evoca un paisaje completamente distinto: las tierras húmedas del este de Australia, con pequeños cursos de agua, arbustos de follaje fino y cortezas que parecen papel desprendiéndose del tronco. Sus diminutas hojas esconden un perfume vigoroso, verde y resinoso, capaz de sorprender a quien espera una nota delicada.",
+        "Melaleuca alternifolia es una de las plantas que mejor ilustran la diferencia entre un nombre popular y una identidad química. Su aceite suele aparecer asociado a la cosmética y a la higiene, pero estas asociaciones no bastan para describir sus propiedades ni establecer qué productos son apropiados para una persona.",
+        "Detrás de cada frasco hay un recorrido singular: el conocimiento tradicional de las comunidades australianas, la investigación del siglo XX, la transformación del cultivo en una industria y los modernos métodos de análisis. El objetivo de esta ficha es aprender a reconocer esa historia sin confundir el uso tradicional, la experimentación científica y los resultados clínicos."
+      ],
+      "sources": ["teaKew", "teaNswFlora", "teaTreeReview06"]
+    },
+    {
+      "id": "historia",
+      "title": "De los conocimientos tradicionales a la industria",
+      "paragraphs": [
+        "Las comunidades de los pueblos originarios de Australia conocían las melaleucas mucho antes de que su aceite entrara en el comercio internacional. La literatura describe usos tradicionales de hojas de árbol del té en distintas afecciones cutáneas. Es un patrimonio de conocimiento local que no debe confundirse con la utilización de un concentrado destilado moderno: hoja y esencia no tienen la misma composición ni exposición.",
+        "La industria nació a partir de estudios realizados en la década de 1920 por el investigador Arthur Penfold y otros trabajos sobre aceites australianos. En sus primeros tiempos se aprovechaban poblaciones naturales, se cortaba el material vegetal a mano y se realizaba la extracción en instalaciones rurales. El aceite era una materia prima especializada, muy lejos de las actuales cadenas de producción y control de calidad.",
+        "Se suele contar que formó parte de los equipos de los soldados australianos durante la Segunda Guerra Mundial. La revisión de Carson, Hammer y Riley de 2006 advierte que no encontró confirmación documental suficiente de esa historia. Conviene conservarla como una anécdota no corroborada, no como un hecho probado. Décadas después, el interés renovado por productos naturales impulsó las plantaciones comerciales y la mecanización de la cosecha."
+      ],
+      "sources": ["teaTreeReview06", "nccihTeaTree"]
+    },
+    {
+      "id": "botanica",
+      "title": "Corteza de papel, hojas finas y flores blancas",
+      "paragraphs": [
+        "Kew reconoce Melaleuca alternifolia (Maiden & Betche) Cheel como especie de la familia de las mirtáceas. Su denominación se publicó en 1924 y su distribución nativa comprende Queensland y el nordeste de Nueva Gales del Sur. La flora australiana describe un arbusto alto que puede alcanzar aproximadamente siete metros, con corteza de aspecto papiráceo.",
+        "Las hojas son lineares, de unos 10–35 mm de longitud y aproximadamente un milímetro de anchura, con el extremo agudo. Las inflorescencias son espigas de flores blancas, cuyos numerosos estambres producen un aspecto parecido al de un pequeño cepillo. El hábitat habitual incluye zonas bajas húmedas y márgenes de cursos de agua; no se trata de una planta propia de los suelos mediterráneos secos.",
+        "El nombre común árbol del té puede inducir a error. No se refiere al arbusto Camellia sinensis del que se elaboran las infusiones de té, ni al aceite vegetal de sus semillas. El niaouli (Melaleuca quinquenervia), el cajeput (Melaleuca cajuputi) y el mānuka (Leptospermum scoparium) tampoco son equivalentes a Melaleuca alternifolia. Su pertenencia a familias o géneros relacionados no autoriza a intercambiar destilados ni sus evaluaciones."
+      ],
+      "sources": ["teaKew", "teaNswFlora", "teaTreeReview06"]
+    },
+    {
+      "id": "cultivo",
+      "title": "El árbol que se cultiva como una cosecha renovable",
+      "paragraphs": [
+        "Resulta curioso que un vegetal capaz de alcanzar varios metros se explote comercialmente mediante cosechas de rebrotes. En las plantaciones se utilizan plantas seleccionadas por su comportamiento agrícola y composición aromática. La densidad y el manejo permiten recoger gran cantidad de ramas y hojas sin depender de un bosque natural adulto.",
+        "Según la revisión agrícola y química de 2006, las plantaciones comerciales establecidas durante los años setenta y ochenta facilitaron la mecanización. La primera cosecha podía tardar entre uno y tres años, de acuerdo con condiciones de crecimiento, y el corte se hacía cerca del suelo para aprovechar el rebrote posterior. Son datos históricos de producción, no una pauta universal para jardinería contemporánea.",
+        "La elección del material vegetal es decisiva: variedades de una misma especie pueden generar perfiles de volátiles diferentes. Una planta que crece vigorosamente no produce necesariamente el aceite más adecuado para una especificación química. Australia conserva una fuerte vinculación histórica con la materia prima, aunque también se produce comercialmente en otros países. Por tanto, nombre botánico, lugar de cultivo y origen de envasado son datos distintos."
+      ],
+      "sources": ["teaTreeReview06", "nccihTeaTree"]
+    },
+    {
+      "id": "destilacion",
+      "title": "De un follaje verde a una esencia casi transparente",
+      "paragraphs": [
+        "La materia prima habitual está constituida por hojas y extremos de ramas. Tras la cosecha, el material se introduce en equipos de extracción por arrastre de vapor; los componentes volátiles pasan al vapor, se enfrían y se recuperan como un destilado del que se separa la fracción oleosa. Un macerado de hojas en un aceite vegetal es otro tipo de preparado, no el mismo producto.",
+        "En la revisión de 2006 se describe un rendimiento usual de aproximadamente el 1–2 % respecto al peso húmedo de la planta procesada. A modo de interpretación agrícola, cien kilogramos de ese material podrían aportar alrededor de uno o dos kilogramos de aceite bajo aquellas condiciones. No es una promesa de rendimiento ni una medida del valor terapéutico de la esencia.",
+        "El aspecto del aceite recién obtenido puede ser transparente o de color amarillo muy tenue. El color no basta para decidir qué contiene ni si está bien conservado. El lote, la especie elegida, el proceso de extracción y el resultado del análisis forman una cadena de información mucho más útil que una fotografía de un líquido aparentemente puro."
+      ],
+      "sources": ["teaTreeReview06", "nccihTeaTree"]
+    },
+    {
+      "id": "quimica",
+      "title": "Mucho más que terpinen-4-ol",
+      "paragraphs": [
+        "El terpinen-4-ol es uno de los grandes protagonistas del aceite comercial de árbol del té. Es un alcohol monoterpénico, es decir, pertenece a una familia de pequeñas moléculas aromáticas en la que también encontramos otros componentes frecuentes de aceites esenciales. Se ha estudiado su participación en la actividad biológica observada en laboratorio, pero el destilado es una mezcla compleja.",
+        "En el perfil también son característicos el gamma-terpineno, el alfa-terpineno, el 1,8-cineol, el alfa-terpineol, el p-cimeno y otros monoterpenos. Cada lote puede presentar un equilibrio diferente. El aceite de tipo terpinen-4-ol se distingue de otros perfiles de melaleucas; por eso una etiqueta precisa es más útil que una lista de propiedades genéricas atribuida a todo el género.",
+        "La muestra comercial publicada en Applied Sciences en 2026 que recoge la ficha técnica de este atlas indica un 37,41 % de terpinen-4-ol. Es el porcentaje de un componente de la muestra estudiada, no el contenido obligatorio de todos los frascos. Tampoco es un porcentaje de uso sobre la piel.",
+        "La referencia vigente ISO 4730:2025, publicada en junio de 2025, establece características para evaluar la calidad del aceite de Melaleuca de tipo terpinen-4-ol. Es una nueva edición respecto a la de 2017, utilizada en numerosos artículos anteriores. No se deben copiar límites de una versión antigua y presentarlos como requisitos actuales sin consultar el texto íntegro de la norma. Una especificación analítica tampoco acredita por sí sola eficacia clínica."
+      ],
+      "sources": ["teaTreeReview06", "teaAllergy16", "chem2026b", "teaIso2025"]
+    },
+    {
+      "id": "olfato",
+      "title": "Una nota verde, limpia y de carácter propio",
+      "paragraphs": [
+        "La impresión aromática habitual del árbol del té es penetrante y herbácea: una salida fresca, con matices verdes y alcanforados, que deja sensaciones secas, resinosas o ligeramente terrosas. La palabra medicinal describe una asociación olfativa aprendida, no una indicación sanitaria. El aroma depende del material analizado y de la percepción de cada persona.",
+        "Desde la perspectiva de la perfumería, su carácter puede dialogar con notas contrastantes. La lavanda aporta suavidad floral; el limón propone luminosidad cítrica; el ciprés añade una faceta verde y seca; el romero refuerza el carácter herbáceo; el cedro ofrece una base amaderada. Son afinidades conceptuales, no fórmulas caseras, proporciones ni recomendaciones para difundir o aplicar mezclas.",
+        "Un ejercicio de observación útil consiste en describir fragancias de productos que ya usas según su etiquetado. Distingue la primera impresión del aroma que recuerdas después, y registra el producto concreto y el lote si lo conoces. No hace falta abrir un concentrado, inhalarlo directamente ni exponerte a una sustancia que ya te ha provocado molestias para aprender a describir su perfil."
+      ],
+      "sources": ["teaTreeReview06", "teaAllergy16", "nccihTeaTree"]
+    },
+    {
+      "id": "laboratorio",
+      "title": "Qué significa actividad antimicrobiana en el laboratorio",
+      "paragraphs": [
+        "Buena parte de la reputación del árbol del té procede de investigaciones microbiológicas. En ellas se estudia el comportamiento de bacterias u hongos frente a un aceite o sus componentes en un medio de ensayo controlado. Entre los mecanismos investigados figura la alteración de la integridad y las funciones de las membranas microbianas.",
+        "Un resultado in vitro es una pieza de conocimiento importante, pero responde a condiciones específicas: organismo, medio, tiempo de exposición, disolvente y composición del aceite. La piel, una uña y una herida presentan entornos muy distintos a un cultivo de laboratorio. Un efecto medido en una placa de ensayo no demuestra que la sustancia sea un tratamiento tolerable y eficaz en una persona.",
+        "También es importante separar la investigación sobre el terpinen-4-ol aislado de la realizada con el destilado entero y de la realizada con productos cosméticos o medicinales formulados. No son materiales intercambiables. Así, la expresión natural no demuestra inocuidad, y la actividad de laboratorio no convierte el aceite doméstico en sustituto de antibióticos, antifúngicos o desinfectantes autorizados."
+      ],
+      "sources": ["teaTreeReview06", "teaSystematic23"]
+    },
+    {
+      "id": "investigacion",
+      "title": "Qué han observado los ensayos en personas",
+      "paragraphs": [
+        "La investigación clínica incluye estudios dermatológicos, odontológicos, oculares y de otras áreas. En 1990 Bassett y colaboradores compararon dos preparados para el acné leve o moderado en un ensayo aleatorizado con 124 participantes. Se investigó un gel formulado, no la aplicación de aceite puro. El tamaño y el diseño de un ensayo antiguo limitan su capacidad para fundamentar recomendaciones generales.",
+        "En 2002 Satchell y colaboradores estudiaron preparados de aceite frente a placebo en la tiña interdigital del pie. Hubo señales de actividad, pero se registraron también reacciones cutáneas. El NCCIH concluye que los datos disponibles son limitados y que los tratamientos habituales para el pie de atleta pueden funcionar mejor. Para la infección fúngica de las uñas, la evidencia continúa siendo insuficiente.",
+        "En 2023, una revisión sistemática de Kairey y colaboradores reunió 46 artículos de ensayos aleatorizados. La distribución de los trabajos ilustra la amplitud del interés: 18 en odontología, nueve en dermatología, nueve en enfermedades infecciosas, seis en oftalmología, tres en podología y uno de otro ámbito. Esto no significa que se hayan demostrado 46 aplicaciones. La valoración global de la calidad metodológica fue de pobre a moderada.",
+        "La EMA dispone de una monografía europea de uso tradicional de determinados preparados medicinales de Melaleuca. Esa categoría se apoya en el historial de uso y contempla presentaciones e indicaciones concretas; no equivale a una autorización general del aceite concentrado. Si hay infección, lesión, problemas oculares o una afección persistente, el atlas no sustituye la evaluación sanitaria. No ingieras ni improvises tratamientos con aceites domésticos."
+      ],
+      "sources": ["teaAcne1990", "teaFoot2002", "teaSystematic23", "nccihTeaTree", "emaTeaTree"]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Cuando una molécula tiene una imagen especular",
+      "paragraphs": [
+        "La autenticidad del árbol del té plantea un reto interesante. Dos sustancias pueden compartir fórmula química y presentar una estructura que sea la imagen especular de la otra, del mismo modo que una mano izquierda y una derecha. Estas formas se denominan enantiómeros. Su proporción en un aceite puede ayudar a distinguir composiciones naturales características de determinadas incorporaciones externas.",
+        "En 2024 Linge, Cooper y Downey analizaron 88 muestras australianas auténticas y 12 muestras oxidadas de procedencia conocida. Después compararon nueve muestras comerciales. El ajuste a la norma ISO 4730:2017 de entonces no permitió detectar por sí solo todos los productos sospechosos: el análisis de las proporciones enantioméricas de tres terpenos aportó una señal más clara de adulteración en dos muestras comerciales.",
+        "El estudio también identificó el p-cimeno como marcador importante de oxidación. Así, un resultado fuera de un perfil tiene varias explicaciones posibles y exige contexto: no todo cambio químico es fraude. Los investigadores utilizaron análisis especializados, no una prueba casera del olor, de la mancha en papel o del color.",
+        "Al comparar dos frascos pide la información del lote: especie, parte destilada, origen, fabricante, fecha e informe analítico disponible. Un cromatograma debe referirse al mismo lote. La norma vigente debe identificarse por año. La expresión grado terapéutico no reemplaza estas evidencias y un precio elevado no demuestra autenticidad."
+      ],
+      "sources": ["teaChiral24", "teaIso2025", "teaAllergy16"]
+    },
+    {
+      "id": "conservacion",
+      "title": "El aire puede transformar la esencia",
+      "paragraphs": [
+        "El árbol del té es un ejemplo especialmente instructivo de cómo cambia un aceite con el almacenamiento. Los monoterpenos reaccionan con el oxígeno y pueden formar otras sustancias. Una revisión de 2016 de De Groot y Schmidt concluye que la oxidación aumenta la capacidad sensibilizante del aceite; entre los posibles alérgenos relacionados se encuentra el ascaridol.",
+        "El estudio de Linge de 2024 aporta otro detalle: el p-cimeno resultó un marcador relevante de oxidación en las muestras examinadas. No se puede utilizar su olor como una medida cuantitativa doméstica. Una botella que huela bien o conserve el color con el que fue comprada puede haber experimentado cambios.",
+        "Guarda los frascos cerrados, en su envase original protegido de la luz y el calor, fuera de la vista y alcance de los niños y animales. Sigue las instrucciones y fechas del fabricante. En Mi colección puedes registrar la apertura, el lote y la información de conservación para distinguir frascos de diferentes compras. Si no puedes verificar su estado, evita improvisar aplicaciones sobre el cuerpo."
+      ],
+      "sources": ["teaAllergy16", "teaTreeToxicity06", "teaChiral24", "tea"]
+    },
+    {
+      "id": "uso-responsable",
+      "title": "Lo más importante de tener un frasco en casa",
+      "paragraphs": [
+        "El aceite esencial de árbol del té es tóxico si se ingiere. El NCCIH recoge posibles síntomas graves, entre ellos confusión, alteración de la coordinación e incluso coma. No lo utilices para beber, cocinar, enjuagar la boca con el concentrado ni preparar medicamentos domésticos. Mantén su envase distinto de productos de consumo y de frascos de medicamentos.",
+        "El contacto cutáneo puede causar irritación y dermatitis alérgica, particularmente si el producto está oxidado. No apliques el aceite puro sobre la piel, ojos, mucosas o lesiones. Los productos comerciales formulados para aplicaciones específicas deben utilizarse conforme a su etiqueta; las dudas deben valorarse por un profesional. No improvises usos con niños, durante embarazo o lactancia ni en animales.",
+        "Ante una posible ingestión accidental, pide ayuda sin esperar a los síntomas y no provoques el vómito. En España, el Servicio de Información Toxicológica está disponible en el 91 562 04 20; ante dificultad respiratoria, convulsiones, pérdida de consciencia u otros síntomas graves, llama al 112. Conserva el envase para que pueda identificarse la sustancia. Si un animal ha estado expuesto, contacta con un veterinario."
+      ],
+      "sources": ["nccihTeaTree", "tea", "teaAllergy16", "safetyAnses", "safetyFirstAid", "safetySitSpain", "safety112EU"]
+    }
+  ]
+}

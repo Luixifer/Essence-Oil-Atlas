@@ -1580,6 +1580,41 @@ const dest = path.resolve('build/ui-previews');
    assert.ok(await deepPage.locator('#reading-descubrir .editorial-copy').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=21));
    assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
    await deepPage.screenshot({path:path.join(dest,'84-lavanda-lectura-oscura.png')});
+   // Second edition uses the same accessible reader without leaking lavender-specific data.
+   await deepPage.evaluate(()=>detail('arbol-te'));
+   const teaDeep=JSON.parse(await fs.readFile('editorial/premium-119-arbol-te.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),9);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),3);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing tea-tree photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'86-arbol-te-lectura.png')});
+   for(const c of teaDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-autenticidad .reading-metrics').innerText(),/Muestras auténticas conocidas/);
+   assert.doesNotMatch(await deepPage.locator('#longread').innerText(),/51 productos etiquetados/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('enantioméricas');
+   assert.ok(await deepPage.locator('#readerSearchResults [data-reader-search-result]').count()>=1);
+   await deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'Cuando una molécula tiene una imagen especular'}).click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-autenticidad');
+   await deepPage.screenshot({path:path.join(dest,'87-arbol-te-autenticidad.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Tea tree read overflow '+width);
+   }
+   console.log('PASS: second illustrated monograph, chapter isolation, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);
