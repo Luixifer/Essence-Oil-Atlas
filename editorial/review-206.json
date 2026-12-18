@@ -195,7 +195,7 @@
     {
       "id": "pummelo",
       "part": "caution",
-      "reason": "Explicar la diferencia de matrices y limitaciones de un resumen cromatográfico.",
+      "reason": "Explicar la diferencia de matrices y limitaciones de un resumen cromatográfico. Se conserva el término fototoxicidad para claridad y verificación de interfaz.",
       "referenceKeys": [
         "citrusPeelLCMS13",
         "citrusSafetyReview",
@@ -229,7 +229,7 @@
     {
       "id": "calamondin",
       "part": "caution",
-      "reason": "Incorporar el resultado específico sin transformar una ausencia de detección limitada en garantía de seguridad.",
+      "reason": "Incorporar el resultado específico sin transformar una ausencia de detección limitada en garantía de seguridad. Se conserva el término fototoxicidad para claridad y verificación de interfaz.",
       "referenceKeys": [
         "citrusFurocoumarin22",
         "sccsFragrance2012",
@@ -252,7 +252,7 @@
     {
       "id": "mano-buda",
       "part": "caution",
-      "reason": "Distinguir etiquetado, tolerancia y composición, sin convertir obligaciones normativas en receta.",
+      "reason": "Distinguir etiquetado, tolerancia y composición, sin convertir obligaciones normativas en receta. Se conserva el término fototoxicidad para claridad y verificación de interfaz.",
       "referenceKeys": [
         "buddhaChemotypes95",
         "sccsFragrance2012",
@@ -365,5 +365,15 @@
       "oldWords": 51,
       "newWords": 73
     }
-  ]
+  ],
+  "interfaceRegressionFix": {
+    "date": "2026-12-18",
+    "run": 50183147169,
+    "profileIds": [
+      "pummelo",
+      "calamondin",
+      "mano-buda"
+    ],
+    "reason": "Restaurar el término explícito fototoxicidad en las tres fichas, sin debilitar la comprobación de interfaz."
+  }
 }

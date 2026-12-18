@@ -147,3 +147,5 @@ Revisión documental de 27 apartados de 12 fichas adicionales: geranio, palmaros
 - 47.609 palabras originales en los 900 bloques; 150 aceites esenciales y 30 portadores sin cambios de catálogo.
 - 6 nuevas referencias: furocumarinas y expresión, normas IFRA, ensayos de yuzu, alergia de contacto y etiquetado europeo, más caracterización de aceites de semillas.
 - Auditoría reproducible: `editorial/review-206.json`. No equivale a validación sanitaria profesional.
+
+- Corrección de la prueba visual: se explicita la fototoxicidad en pummelo, calamondín y mano de Buda, conservando el criterio de interfaz.

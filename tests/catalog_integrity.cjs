@@ -577,6 +577,7 @@ assert.match(d.expandedMonographs.yuzu.evidence.body,/20 mujeres sanas/);
 assert.match(d.expandedMonographs.calamondin.caution.body,/374 aceites/);
 assert.match(d.expandedMonographs['mano-buda'].evidence.body,/alfa-glucosidasa/);
 assert.match(d.expandedMonographs['carrier-ciruela'].caution.body,/amigdalina/);
+for(const id of ['naranja-amarga','pummelo','calamondin','mano-buda'])assert.match(d.expandedMonographs[id].caution.title+' '+d.expandedMonographs[id].caution.body,/fototoxicidad/i,id);
 console.log('PASS: 72 documentary review profiles, 167 revised blocks across six audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);

@@ -350,8 +350,8 @@
         ]
       },
       "caution": {
-        "title": "Separar la capa de cáscara y las moléculas que pasan al aceite",
-        "body": "La investigación de 2013 distingue el flavedo coloreado y el albedo interno para medir varias cumarinas y furocumarinas de cítricos, incluido Citrus maxima. Un extracto de esas capas no equivale al aceite terminado, y la destilación puede modificar mucho su presencia. La falta de estos compuestos en un listado de volátiles no demuestra ausencia analítica. Evita deducir tolerancia al sol por parentesco botánico con otros cítricos.",
+        "title": "Fototoxicidad: de la cáscara al aceite",
+        "body": "La investigación de 2013 distingue el flavedo coloreado y el albedo interno para medir varias cumarinas y furocumarinas de cítricos, incluido Citrus maxima. Un extracto de esas capas no equivale al aceite terminado, y la destilación puede modificar mucho su presencia. La falta de estos compuestos en un listado de volátiles no demuestra ausencia analítica. No deduzcas ausencia de fototoxicidad por parentesco botánico con otros cítricos.",
         "sources": [
           "citrusPeelLCMS13",
           "citrusSafetyReview",
@@ -395,8 +395,8 @@
         ]
       },
       "caution": {
-        "title": "La muestra de expresión no es una garantía universal",
-        "body": "El análisis de 374 aceites cítricos expresados de 2022 encontró cantidades muy reducidas de las cumarinas objetivo en la muestra de calamansi y no detectó las furocumarinas incluidas en su método. El resultado depende del material analizado y de las sustancias buscadas; no acredita todos los lotes. La oxidación del limoneno sigue siendo otra consideración de seguridad. Identifica el método de extracción y conserva el producto conforme a sus instrucciones.",
+        "title": "Fototoxicidad: los resultados de una muestra no son garantía universal",
+        "body": "El análisis de 374 aceites cítricos expresados de 2022 encontró cantidades muy reducidas de las cumarinas objetivo en la muestra de calamansi y no detectó las furocumarinas incluidas en su método. El resultado depende del material y de las sustancias buscadas; no descarta fototoxicidad en otros lotes. La oxidación del limoneno sigue siendo otra consideración de seguridad. Identifica el método de extracción y conserva el producto conforme a sus instrucciones.",
         "sources": [
           "citrusFurocoumarin22",
           "sccsFragrance2012",
@@ -441,8 +441,8 @@
         ]
       },
       "caution": {
-        "title": "Composición cambiante y evaluación del cosmético completo",
-        "body": "Las muestras de cidra pueden diferir en sus compuestos mayoritarios y las distintas técnicas de extracción modifican las fracciones recuperadas. A ello se suma que moléculas aromáticas como el limoneno pueden oxidarse y generar alérgenos. La normativa cosmética europea incluye requisitos de declaración de alérgenos de fragancias; esa información no convierte un aceite puro en cosmético evaluado ni demuestra tolerancia en una persona sensibilizada. Verifica identidad y destino del producto.",
+        "title": "Fototoxicidad, oxidación y evaluación del cosmético completo",
+        "body": "Las muestras de cidra pueden diferir en composición y extracción; por eso no se debe dar por descartada la fototoxicidad. A ello se suma que moléculas aromáticas como el limoneno pueden oxidarse y generar alérgenos. La normativa cosmética europea incluye requisitos de declaración de alérgenos de fragancias; esa información no convierte un aceite puro en cosmético evaluado ni demuestra tolerancia en una persona sensibilizada. Verifica identidad y destino del producto.",
         "sources": [
           "buddhaChemotypes95",
           "sccsFragrance2012",
