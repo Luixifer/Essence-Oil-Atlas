@@ -1,0 +1,331 @@
+{
+  "edition": "0.1.116",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Decimoquinta y última revisión de la primera ronda documental del atlas. Doce perfiles esenciales restantes; distinguir preparaciones, tablas discrepantes, identidad de productos y límites de investigación preclínica.",
+  "profileIds": [
+    "ravintsara",
+    "cedro-texas",
+    "cedro-china",
+    "cedro-africa",
+    "mirto",
+    "enebro-oxicedro",
+    "enebro-marino",
+    "abeto-balsamico-corteza",
+    "hinoki-hojas",
+    "mirto-limon",
+    "manuka",
+    "jengibre-blanco-rizoma"
+  ],
+  "modifiedBlocks": 29,
+  "newReferences": [
+    "ravintsaraAgris2000",
+    "texasTumenUSDA2013",
+    "cedarChinaAdams2008",
+    "hinokiRahaPubmed",
+    "backhousiaPublisher2022"
+  ],
+  "sourceCorrections": [],
+  "wordCountBefore": 52691,
+  "wordCountAfter": 53167,
+  "changes": [
+    {
+      "id": "ravintsara",
+      "part": "section-0",
+      "reason": "Identificar explícitamente la especie con la que se confunde según la autoridad canadiense.",
+      "oldWords": 53,
+      "newWords": 68,
+      "referenceKeys": [
+        "ravintsaraHealthCanada"
+      ]
+    },
+    {
+      "id": "ravintsara",
+      "part": "section-1",
+      "reason": "Recuperar los valores del estudio original a través de AGRIS, evitando extrapolar entre especies.",
+      "oldWords": 50,
+      "newWords": 69,
+      "referenceKeys": [
+        "ravintsara2000",
+        "ravintsaraAgris2000"
+      ]
+    },
+    {
+      "id": "ravintsara",
+      "part": "section-2",
+      "reason": "Precisar que la ficha canadiense se refiere a uso tópico y a especificaciones del producto final.",
+      "oldWords": 51,
+      "newWords": 72,
+      "referenceKeys": [
+        "ravintsaraHealthCanada"
+      ]
+    },
+    {
+      "id": "cedro-texas",
+      "part": "section-1",
+      "reason": "Aportar cifras de series comparables de aceites comerciales, sin integrar extractos en el intervalo.",
+      "oldWords": 51,
+      "newWords": 69,
+      "referenceKeys": [
+        "cedarReview"
+      ]
+    },
+    {
+      "id": "cedro-texas",
+      "part": "evidence",
+      "reason": "Corregir la atribución de resultados de cicatrización a un destilado cuando el estudio original utilizó extracción supercrítica.",
+      "oldWords": 52,
+      "newWords": 75,
+      "referenceKeys": [
+        "cedarReview",
+        "texasTumenUSDA2013"
+      ]
+    },
+    {
+      "id": "cedro-china",
+      "part": "section-0",
+      "reason": "Explicitar la incertidumbre documentada sobre la identidad de lotes comerciales de cedro de China.",
+      "oldWords": 51,
+      "newWords": 70,
+      "referenceKeys": [
+        "cedarReview",
+        "cedarChinaAdams2008"
+      ]
+    },
+    {
+      "id": "cedro-china",
+      "part": "section-1",
+      "reason": "Distinguir rangos de lotes comerciales de composición atribuible a ejemplares identificados.",
+      "oldWords": 51,
+      "newWords": 68,
+      "referenceKeys": [
+        "cedarChinaAdams2008"
+      ]
+    },
+    {
+      "id": "cedro-china",
+      "part": "section-2",
+      "reason": "Usar la nota de tabla para separar los extractos con disolvente de aceites comerciales.",
+      "oldWords": 54,
+      "newWords": 66,
+      "referenceKeys": [
+        "cedarReview"
+      ]
+    },
+    {
+      "id": "cedro-africa",
+      "part": "section-1",
+      "reason": "Contextualizar el porcentaje de cedrol y el rendimiento en la misma condición experimental.",
+      "oldWords": 53,
+      "newWords": 71,
+      "referenceKeys": [
+        "proceraAkenga1997"
+      ]
+    },
+    {
+      "id": "cedro-africa",
+      "part": "section-2",
+      "reason": "Identificar la duración analítica reportada sin convertirla en recomendación práctica.",
+      "oldWords": 51,
+      "newWords": 62,
+      "referenceKeys": [
+        "proceraAkenga1997"
+      ]
+    },
+    {
+      "id": "mirto",
+      "part": "section-1",
+      "reason": "Separar los máximos experimentales de diferentes tratamientos y añadir el tamaño de la serie.",
+      "oldWords": 51,
+      "newWords": 67,
+      "referenceKeys": [
+        "myrtleStudy"
+      ]
+    },
+    {
+      "id": "mirto",
+      "part": "section-2",
+      "reason": "Ofrecer un ejemplo completo y trazable de una sola condición medida en lugar de máximos mezclados.",
+      "oldWords": 51,
+      "newWords": 64,
+      "referenceKeys": [
+        "myrtleStudy"
+      ]
+    },
+    {
+      "id": "mirto",
+      "part": "evidence",
+      "reason": "Diferenciar resultados de dos ensayos químicos cuyas muestras óptimas no coinciden.",
+      "oldWords": 51,
+      "newWords": 69,
+      "referenceKeys": [
+        "myrtleStudy"
+      ]
+    },
+    {
+      "id": "enebro-oxicedro",
+      "part": "section-1",
+      "reason": "Resolver la inversión de porcentajes y la presencia de sabineno con remisión explícita a tabla.",
+      "oldWords": 50,
+      "newWords": 81,
+      "referenceKeys": [
+        "juniperLeaves"
+      ]
+    },
+    {
+      "id": "enebro-oxicedro",
+      "part": "section-2",
+      "reason": "Mantener separados el rendimiento de destilación y los extractos polares.",
+      "oldWords": 52,
+      "newWords": 65,
+      "referenceKeys": [
+        "juniperLeaves"
+      ]
+    },
+    {
+      "id": "enebro-oxicedro",
+      "part": "evidence",
+      "reason": "Atribuir los resultados destacados de inhibición celular a extractos, no al aceite foliar.",
+      "oldWords": 50,
+      "newWords": 61,
+      "referenceKeys": [
+        "juniperLeaves"
+      ]
+    },
+    {
+      "id": "enebro-marino",
+      "part": "section-1",
+      "reason": "Aclarar el dato de p-cimeno discordante y documentar los valores propios de la muestra calabresa.",
+      "oldWords": 50,
+      "newWords": 72,
+      "referenceKeys": [
+        "juniperLeaves"
+      ]
+    },
+    {
+      "id": "enebro-marino",
+      "part": "section-2",
+      "reason": "Corregir la expectativa de poder separar taxones por una huella química universal.",
+      "oldWords": 53,
+      "newWords": 67,
+      "referenceKeys": [
+        "juniperLeaves"
+      ]
+    },
+    {
+      "id": "enebro-marino",
+      "part": "evidence",
+      "reason": "Separar los mejores resultados antioxidantes de extractos y aceite en condiciones ensayadas.",
+      "oldWords": 52,
+      "newWords": 64,
+      "referenceKeys": [
+        "juniperLeaves"
+      ]
+    },
+    {
+      "id": "abeto-balsamico-corteza",
+      "part": "section-1",
+      "reason": "Añadir la composición exacta del resumen del artículo indexado por AGRIS.",
+      "oldWords": 50,
+      "newWords": 64,
+      "referenceKeys": [
+        "balsamRoss1996",
+        "balsamAgris1996"
+      ]
+    },
+    {
+      "id": "abeto-balsamico-corteza",
+      "part": "section-2",
+      "reason": "Incorporar el rendimiento documentado como masa de producto respecto a corteza fresca.",
+      "oldWords": 54,
+      "newWords": 65,
+      "referenceKeys": [
+        "balsamAgris1996",
+        "balsamRoss1996"
+      ]
+    },
+    {
+      "id": "hinoki-hojas",
+      "part": "section-1",
+      "reason": "Reproducir tres valores de área de la tabla analítica con contexto de muestra.",
+      "oldWords": 52,
+      "newWords": 70,
+      "referenceKeys": [
+        "hinokiRaha2018"
+      ]
+    },
+    {
+      "id": "hinoki-hojas",
+      "part": "evidence",
+      "reason": "Completar la descripción del estudio indicando los modelos de células y animales, no pacientes.",
+      "oldWords": 52,
+      "newWords": 60,
+      "referenceKeys": [
+        "hinokiRaha2018",
+        "hinokiRahaPubmed"
+      ]
+    },
+    {
+      "id": "mirto-limon",
+      "part": "section-1",
+      "reason": "Cuantificar el citral y su contexto experimental sin tratar sus isómeros como dos aceites.",
+      "oldWords": 50,
+      "newWords": 63,
+      "referenceKeys": [
+        "backhousiaLim2022",
+        "backhousiaPublisher2022"
+      ]
+    },
+    {
+      "id": "mirto-limon",
+      "part": "evidence",
+      "reason": "Contrastar el resultado antioxidante con el control positivo y limitar la evidencia sobre biopelículas al modelo.",
+      "oldWords": 49,
+      "newWords": 66,
+      "referenceKeys": [
+        "backhousiaPublisher2022"
+      ]
+    },
+    {
+      "id": "manuka",
+      "part": "section-1",
+      "reason": "Precisar el tamaño del estudio de quimiotipos y su distribución, diferenciando conjuntos de muestras.",
+      "oldWords": 52,
+      "newWords": 73,
+      "referenceKeys": [
+        "manukaDouglas2004"
+      ]
+    },
+    {
+      "id": "manuka",
+      "part": "section-2",
+      "reason": "Precisar el umbral de especificación del ingrediente australiano, sin confundirlo con valores de seguridad.",
+      "oldWords": 50,
+      "newWords": 70,
+      "referenceKeys": [
+        "manukaTga2022",
+        "manukaDouglas2004"
+      ]
+    },
+    {
+      "id": "jengibre-blanco-rizoma",
+      "part": "section-1",
+      "reason": "Diferenciar de manera verificable las cuatro localidades y sus resultados cromatográficos.",
+      "oldWords": 50,
+      "newWords": 67,
+      "referenceKeys": [
+        "hedychiumArya2023"
+      ]
+    },
+    {
+      "id": "jengibre-blanco-rizoma",
+      "part": "section-2",
+      "reason": "Identificar los valores exactos de Pantnagar y la discrepancia del α-pineno de Pithoragarh.",
+      "oldWords": 51,
+      "newWords": 65,
+      "referenceKeys": [
+        "hedychiumArya2023"
+      ]
+    }
+  ]
+}
