@@ -424,7 +424,7 @@ for(const o of all){
  assert.ok(d.precautionExpansion(o).includes('data-editorial-part="caution"'));
 }
 assert.equal(editorialBodies.size,900);
-assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),47015);
+assert.equal([...editorialBodies].reduce((n,body)=>n+body.trim().split(/\s+/).length,0),47609);
 // Documentary review: audit trail must correspond to the real, deployed text and sources.
 const review201=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-201.json'),'utf8'));
 assert.equal(review201.status,'editorial-documentary-review-not-professional');
@@ -551,6 +551,34 @@ assert.match(d.expandedMonographs['canela-corteza'].evidence.body,/no a eficacia
 assert.match(d.expandedMonographs['canela-hoja'].sections[1].body,/93,6 % de eugenol/);
 assert.match(d.expandedMonographs['carrier-canamo'].sections[1].body,/Futura y Codimono/);
 console.log('PASS: 60 documentary review profiles, 138 revised blocks across five audited batches.');
+// Sixth review: extraction-dependent phototoxicity and evidence specific to the tested ingredient.
+const review206=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/review-206.json'),'utf8'));
+assert.equal(review206.status,'editorial-documentary-review-not-professional');
+assert.equal(review206.profileIds.length,12);
+assert.equal(new Set([...review201.profileIds,...review202.profileIds,...review203.profileIds,...review204.profileIds,...review205.profileIds,...review206.profileIds]).size,72);
+assert.equal(review206.modifiedBlocks,29);
+assert.equal(review206.changes.length,29);
+assert.equal(review206.wordCountBefore,review205.wordCountAfter);
+assert.equal(review206.wordCountAfter,47609);
+assert.equal(review206.wordCountAfter-review206.wordCountBefore,review206.changes.reduce((n,c)=>n+c.newWords-c.oldWords,0));
+for(const c of review206.changes){
+ assert.ok(review206.profileIds.includes(c.id)&&c.reason.length>20);
+ const key=c.id+':'+c.part;assert.ok(!reviewedParts.has(key));reviewedParts.add(key);
+ const m=d.expandedMonographs[c.id];assert.ok(m);
+ const block=c.part.startsWith('section-')?m.sections[Number(c.part.slice(8))]:m[c.part];
+ assert.ok(block,key);assert.deepEqual(JSON.parse(JSON.stringify(block.sources)),c.referenceKeys,key);
+ assert.equal(block.body.trim().split(/\s+/).length,c.newWords,key);
+}
+for(const k of review206.newReferences)assert.ok(d.sources[k]?.[1].startsWith('https://'),k);
+assert.match(d.expandedMonographs.mandarina.caution.body,/hidroperóxidos/);
+assert.match(d.expandedMonographs.pomelo.evidence.body,/CYP3A4/);
+assert.match(d.expandedMonographs.lima.caution.body,/lima destilada/);
+assert.match(d.expandedMonographs.yuzu.evidence.body,/20 mujeres sanas/);
+assert.match(d.expandedMonographs.calamondin.caution.body,/374 aceites/);
+assert.match(d.expandedMonographs['mano-buda'].evidence.body,/alfa-glucosidasa/);
+assert.match(d.expandedMonographs['carrier-ciruela'].caution.body,/amigdalina/);
+for(const id of ['naranja-amarga','pummelo','calamondin','mano-buda'])assert.match(d.expandedMonographs[id].caution.title+' '+d.expandedMonographs[id].caution.body,/fototoxicidad/i,id);
+console.log('PASS: 72 documentary review profiles, 167 revised blocks across six audited batches.');
 // Hazelnut: the published table includes the bleached sample omitted in the narrative.
 assert.deepEqual(JSON.parse(JSON.stringify(d.carrierLipids['carrier-avellana'].acids)),[['Oleico',83.76,84.68],['Linoleico',6.79,8.56]]);
 assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/);
