@@ -1,0 +1,326 @@
+{
+  "edition": "0.1.113",
+  "date": "2026-12-18",
+  "status": "editorial-documentary-review-not-professional",
+  "scope": "Decimotercera revisión documental: doce perfiles aromáticos, taxonomía, datos por muestra, discrepancias internas, señales cromatográficas de procedencia no aclarada y evaluación de evidencia experimental. No constituye aval sanitario profesional ni clínico.",
+  "profileIds": [
+    "salvia-griega",
+    "oregano-compacto",
+    "monarda-silvestre",
+    "hisopo-anisado",
+    "albahaca-africana",
+    "menta-silvestre",
+    "menta-acuatica",
+    "mastranzo",
+    "monarda-roja",
+    "lavanda-dentada",
+    "pachuli-heyneanus",
+    "lippia-alba"
+  ],
+  "modifiedBlocks": 28,
+  "newReferences": [
+    "kewSalviaFruticosa",
+    "kewMenthaTimija",
+    "lippiaUfs2015",
+    "suaveolensFoods2023"
+  ],
+  "sourceCorrections": [],
+  "wordCountBefore": 50908,
+  "wordCountAfter": 51766,
+  "changes": [
+    {
+      "id": "salvia-griega",
+      "part": "section-0",
+      "reason": "Verificar sinonimia y distribución en registro taxonómico autorizado.",
+      "oldWords": 52,
+      "newWords": 83,
+      "referenceKeys": [
+        "kewSalviaFruticosa",
+        "greekSageStudy"
+      ]
+    },
+    {
+      "id": "salvia-griega",
+      "part": "section-1",
+      "reason": "Concretar procedencia, método, ejemplar de referencia, rendimiento y cuatro constituyentes.",
+      "oldWords": 52,
+      "newWords": 78,
+      "referenceKeys": [
+        "greekSageStudy"
+      ]
+    },
+    {
+      "id": "salvia-griega",
+      "part": "evidence",
+      "reason": "Precisar la naturaleza vegetal de los indicadores y evitar extrapolación a desintoxicación.",
+      "oldWords": 49,
+      "newWords": 83,
+      "referenceKeys": [
+        "greekSageStudy"
+      ]
+    },
+    {
+      "id": "salvia-griega",
+      "part": "caution",
+      "reason": "Relacionar la precaución con la evaluación oficial de tuyona y distinguir producto medicinal.",
+      "oldWords": 46,
+      "newWords": 88,
+      "referenceKeys": [
+        "emaThujone",
+        "greekSageStudy",
+        "seizures1999",
+        "bfrEssentialFAQ"
+      ]
+    },
+    {
+      "id": "oregano-compacto",
+      "part": "section-2",
+      "reason": "Precisar cobertura cromatográfica y distinguir porcentaje de área de certificación de pureza.",
+      "oldWords": 51,
+      "newWords": 75,
+      "referenceKeys": [
+        "oreganoCompact2021"
+      ]
+    },
+    {
+      "id": "oregano-compacto",
+      "part": "evidence",
+      "reason": "Delimitar la interacción experimental y evitar traducir la optimización en receta.",
+      "oldWords": 49,
+      "newWords": 81,
+      "referenceKeys": [
+        "oreganoCompact2021"
+      ]
+    },
+    {
+      "id": "monarda-silvestre",
+      "part": "section-1",
+      "reason": "Mantener la correspondencia de tres constituyentes para las tres muestras de tabla 2.",
+      "oldWords": 49,
+      "newWords": 82,
+      "referenceKeys": [
+        "monardaFistulosa2021"
+      ]
+    },
+    {
+      "id": "monarda-silvestre",
+      "part": "evidence",
+      "reason": "Explicar el significado de las columnas de enantiómeros sin atribuirles eficacia clínica.",
+      "oldWords": 50,
+      "newWords": 79,
+      "referenceKeys": [
+        "monardaFistulosa2021"
+      ]
+    },
+    {
+      "id": "hisopo-anisado",
+      "part": "section-2",
+      "reason": "Distinguir cultivar frente a muestra de especie con porcentaje de estragol documentado.",
+      "oldWords": 50,
+      "newWords": 78,
+      "referenceKeys": [
+        "agastache2024",
+        "agastacheReview2023"
+      ]
+    },
+    {
+      "id": "hisopo-anisado",
+      "part": "evidence",
+      "reason": "Identificar los materiales que sustentan el resultado celular y evitar alegaciones oncológicas.",
+      "oldWords": 51,
+      "newWords": 78,
+      "referenceKeys": [
+        "agastache2024"
+      ]
+    },
+    {
+      "id": "hisopo-anisado",
+      "part": "caution",
+      "reason": "Explicitar motivo toxicológico y mantener el alcance de las evaluaciones regulatorias.",
+      "oldWords": 49,
+      "newWords": 83,
+      "referenceKeys": [
+        "emaEstragole",
+        "emaPulegone",
+        "agastache2024"
+      ]
+    },
+    {
+      "id": "albahaca-africana",
+      "part": "section-1",
+      "reason": "Precisar muestra, órgano seco, rendimiento y clasificación de los dos constituyentes.",
+      "oldWords": 48,
+      "newWords": 83,
+      "referenceKeys": [
+        "ocimumGratissimum2019"
+      ]
+    },
+    {
+      "id": "albahaca-africana",
+      "part": "section-2",
+      "reason": "Añadir comparación emparejada de porcentajes y procedencia de las semillas.",
+      "oldWords": 49,
+      "newWords": 86,
+      "referenceKeys": [
+        "ocimumRwanda1987"
+      ]
+    },
+    {
+      "id": "menta-silvestre",
+      "part": "section-2",
+      "reason": "Advertir sobre la divergencia entre descripción y áreas de tabla, sin atribuir origen al ftalato.",
+      "oldWords": 52,
+      "newWords": 89,
+      "referenceKeys": [
+        "menthaTourabi2026",
+        "longifoliaLithuania1996"
+      ]
+    },
+    {
+      "id": "menta-silvestre",
+      "part": "evidence",
+      "reason": "Distinguir predicción de mutagenicidad y sensibilización de resultados experimentales.",
+      "oldWords": 49,
+      "newWords": 84,
+      "referenceKeys": [
+        "menthaTourabi2026"
+      ]
+    },
+    {
+      "id": "menta-acuatica",
+      "part": "section-1",
+      "reason": "Concretar número de muestras individuales y naturaleza de la variabilidad observada.",
+      "oldWords": 47,
+      "newWords": 74,
+      "referenceKeys": [
+        "aquaticaCorsica2011"
+      ]
+    },
+    {
+      "id": "menta-acuatica",
+      "part": "section-2",
+      "reason": "Evitar convertir un perfil con una señal de posible origen no esclarecido en referencia típica.",
+      "oldWords": 51,
+      "newWords": 84,
+      "referenceKeys": [
+        "menthaTourabi2026",
+        "aquaticaCorsica2011"
+      ]
+    },
+    {
+      "id": "mastranzo",
+      "part": "section-1",
+      "reason": "Identificar discrepancia decimal entre secciones y documentar pulegona de ambas procedencias.",
+      "oldWords": 50,
+      "newWords": 79,
+      "referenceKeys": [
+        "suaveolensFoods2023"
+      ]
+    },
+    {
+      "id": "mastranzo",
+      "part": "section-2",
+      "reason": "Aportar taxón y distribución verificados junto a tres intervalos de poblaciones.",
+      "oldWords": 50,
+      "newWords": 73,
+      "referenceKeys": [
+        "kewMenthaTimija",
+        "suaveolensTimija2015"
+      ]
+    },
+    {
+      "id": "mastranzo",
+      "part": "evidence",
+      "reason": "Completar el contexto de la tercera muestra del estudio con ftalato y separar ensayo químico de eficacia.",
+      "oldWords": 49,
+      "newWords": 85,
+      "referenceKeys": [
+        "suaveolensFoods2023",
+        "menthaTourabi2026"
+      ]
+    },
+    {
+      "id": "monarda-roja",
+      "part": "section-2",
+      "reason": "Incluir tres volátiles secundarios y distinguir perfiles de especies hermanas.",
+      "oldWords": 48,
+      "newWords": 78,
+      "referenceKeys": [
+        "monardaDidyma2017",
+        "monardaFistulosa2021"
+      ]
+    },
+    {
+      "id": "monarda-roja",
+      "part": "evidence",
+      "reason": "Precisar especies y naturaleza del efecto fitotóxico sin trasladarlo a tratamientos humanos.",
+      "oldWords": 53,
+      "newWords": 75,
+      "referenceKeys": [
+        "monardaDidyma2017"
+      ]
+    },
+    {
+      "id": "lavanda-dentada",
+      "part": "section-2",
+      "reason": "Precisar intervalos, perfiles diferenciados y alcance del seguimiento del desarrollo.",
+      "oldWords": 46,
+      "newWords": 72,
+      "referenceKeys": [
+        "dentataAlgeria2005"
+      ]
+    },
+    {
+      "id": "lavanda-dentada",
+      "part": "evidence",
+      "reason": "Diferenciar resultados de inhibición vegetal y repelencia moderada en un insecto específico.",
+      "oldWords": 49,
+      "newWords": 82,
+      "referenceKeys": [
+        "lavandaDentata2022"
+      ]
+    },
+    {
+      "id": "pachuli-heyneanus",
+      "part": "section-2",
+      "reason": "Incluir resultado negativo estadístico y distinguir asociación de causalidad.",
+      "oldWords": 50,
+      "newWords": 81,
+      "referenceKeys": [
+        "heyneanusStudy"
+      ]
+    },
+    {
+      "id": "pachuli-heyneanus",
+      "part": "section-1",
+      "reason": "Añadir intervalos de tres constituyentes y evitar construir una composición ficticia.",
+      "oldWords": 48,
+      "newWords": 73,
+      "referenceKeys": [
+        "heyneanusStudy"
+      ]
+    },
+    {
+      "id": "lippia-alba",
+      "part": "section-1",
+      "reason": "Explicar la naturaleza de las agrupaciones y contrastar el registro universitario.",
+      "oldWords": 50,
+      "newWords": 78,
+      "referenceKeys": [
+        "lippiaBlank2015",
+        "lippiaUfs2015"
+      ]
+    },
+    {
+      "id": "lippia-alba",
+      "part": "evidence",
+      "reason": "Precisar diseño agronómico y significado de accesión sin confundirlo con ensayo clínico.",
+      "oldWords": 50,
+      "newWords": 81,
+      "referenceKeys": [
+        "lippiaBlank2015",
+        "lippiaUfs2015"
+      ]
+    }
+  ]
+}
