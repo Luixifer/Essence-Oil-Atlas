@@ -1,0 +1,91 @@
+{
+  "profile": "rosa-damasco",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-paisaje.webp",
+      "alt": "Recreación de hileras de rosa de Damasco en un paisaje agrícola inspirado en el Valle de las Rosas.",
+      "caption": "Recreación de hileras de rosa de Damasco en un paisaje agrícola inspirado en el Valle de las Rosas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 164024,
+      "sha256": "47c1802d7859bd95c2ff1b98f59753fa2a3aab69550338831fb1a364a70c6c49",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Wide rows of flowering pink damask rose bushes in the central Bulgarian Rose Valley, low early morning sun, softly hazy distant Balkan hills, natural agricultural field, no people, realistic sparse blooming clusters."
+    },
+    "botanica": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-botanica.webp",
+      "alt": "Detalle recreado de flor rosada, capullo y hojas; no es una muestra botánica autenticada.",
+      "caption": "Detalle recreado de flor rosada, capullo y hojas; no es una muestra botánica autenticada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 77300,
+      "sha256": "7d58e5d6a5ce11edbfec93c26a300460f608c1f232f31d1093c89d820f1d7666",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Botanical close-up of a single mature open pink damask rose with layered loose petals and a few yellow stamens visible in the center, one bud, connected serrated leaflets on compound leaf and thorny stem in soft focus, subtle greenery."
+    },
+    "cultivo": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-cosecha.webp",
+      "alt": "Recreación de una cesta de flores recién recogidas al amanecer.",
+      "caption": "Recreación de una cesta de flores recién recogidas al amanecer.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 207596,
+      "sha256": "9d9b820fb02564b862598cd72a8cecbc104e946f04456ee1265b561939eae87f",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Honest documentary photograph of shallow wicker harvest basket filled with freshly picked whole pink damask rose blossoms, alongside rows of rose shrubs at dawn, dew on foliage, no hands."
+    },
+    "rendimiento": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-rendimiento.webp",
+      "alt": "Recreación conceptual de flores recolectadas y un vial de esencia; no representa la proporción real de rendimiento.",
+      "caption": "Recreación conceptual de flores recolectadas y un vial de esencia; no representa la proporción real de rendimiento.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 209420,
+      "sha256": "56f416549be6da490ee0a940ad12adfdca61a861bbc7b2f1e4d3dadaee7150ed",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. A modest pile of many freshly harvested pink rose blossoms in several plain wicker crates at an agricultural collection shed, one tiny closed vial of pale yellow oil on a table in foreground for conceptual scale, no scales or numerical implication, realistic proportions."
+    },
+    "destilacion": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-destilacion.webp",
+      "alt": "Recreación de instalación de destilación de flores; no es una guía técnica.",
+      "caption": "Recreación de instalación de destilación de flores; no es una guía técnica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 166718,
+      "sha256": "c16b6697cd3a5cda31323d0377a983e039ee116eafdf7261f10a30f80e67ff91",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Authentic clean rose distillation workshop with a stainless steel vessel and condenser in background, basket of pink damask blossoms beside the vessel, natural light, not a technical blueprint or instructions, closed vessel."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-preparaciones.webp",
+      "alt": "Recreación conceptual de aceite, hidrolato, concreto y absoluto; su apariencia no acredita identidad.",
+      "caption": "Recreación conceptual de aceite, hidrolato, concreto y absoluto; su apariencia no acredita identidad.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 126944,
+      "sha256": "ce76c8350f2ad8cd64da6729ab599e37e98c38256cb2ab9a944e3d9346bb3e8e",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. One continuous neutral tabletop scene with four distinct sample materials in small realistic unlabeled clear glass containers: small pale golden rose essential oil vial, clear watery hydrosol bottle, waxy ochre concrete in a tiny jar, deep amber viscous absolute in sealed vial. Pink damask blossom nearby. Distinct not visually misleading, no text."
+    },
+    "quimica": {
+      "path": "photos/editorial/rosa-damasco/rosa-damasco-quimica.webp",
+      "alt": "Recreación conceptual de estados físicos distintos de aceite de rosa, con una muestra parcialmente cristalizada; no es una prueba de calidad.",
+      "caption": "Recreación conceptual de estados físicos distintos de aceite de rosa, con una muestra parcialmente cristalizada; no es una prueba de calidad.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 107798,
+      "sha256": "59d6e7daf505ffe3f25982321992544d59674fa2750908e2259dbcfa53e38e6a",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic Rosa × damascena: old-fashioned soft to medium pink fragrant loosely cupped semi-double or double ruffled blossoms on leafy thorny shrub, natural serrated compound green leaves, not modern red long-stem florist roses. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Two small clear sealed glass laboratory vials containing rose essential oil, one fluid pale straw and the other with subtle natural wax-like crystalline cloudiness, a pink Damask rose bloom on bench, close documentary photo, no artificial color, no text. Illustration of physical state, not an authenticity test."
+    }
+  }
+}
