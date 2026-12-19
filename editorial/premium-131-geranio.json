@@ -1,0 +1,266 @@
+{
+  "edition": "0.1.131",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "geranio",
+  "sources": {
+    "geraniumKew": [
+      "Royal Botanic Gardens, Kew · Pelargonium graveolens L’Hér., nombre aceptado y distribución",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376259-1"
+    ],
+    "geraniumFlora": [
+      "Kew · Flora Zambesiaca, descripción botánica de P. graveolens",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376259-1/general-information"
+    ],
+    "geraniumSanbi": [
+      "SANBI · Pelargonium graveolens, Kirstenbosch",
+      "https://pza.sanbi.org/pelargonium-graveolens"
+    ],
+    "geraniumRadens": [
+      "SANBI · Pelargonium radens y origen del cultivar Rose",
+      "https://pza.sanbi.org/pelargonium-radens"
+    ],
+    "geraniumCapitatum": [
+      "SANBI · Pelargonium capitatum, morfología y litoral austral",
+      "https://pza.sanbi.org/pelargonium-capitatum"
+    ],
+    "geraniumProta": [
+      "PROTA · Pelargonium Rosat Group, historia comercial y taxonomía de cultivares",
+      "https://prota.prota4u.org/protav8.asp?h=M4&p=Pelargonium+Rosat+Group&t=Pelargonium"
+    ],
+    "geraniumBiosynthesis": [
+      "Plant Physiology (2024) · mecanismo de biosíntesis de citronelol en pelargonios",
+      "https://academic.oup.com/plphys/article/194/2/1006/7311043"
+    ],
+    "geraniumClones": [
+      "Ravindra y Kulkarni (2015) · variación entre clones y órganos",
+      "https://doi.org/10.1016/j.scienta.2014.12.023"
+    ],
+    "geraniumSeason": [
+      "Verma et al. (2013) · composición de tres cultivares en distintas estaciones, AGRIS",
+      "https://agris.fao.org/search/en/records/65df5c8ab766d82b18017c86"
+    ],
+    "geraniumMoisture": [
+      "Kholiya et al. (2025) · humedad del suelo y rendimiento, NIScPR-CSIR",
+      "https://nopr.niscpr.res.in/handle/123456789/65547"
+    ],
+    "geraniumHydrosol": [
+      "Rajeswara Rao et al. (2002) · fracción recuperada del hidrolato",
+      "https://pubmed.ncbi.nlm.nih.gov/12118700/"
+    ],
+    "geraniumVegetative": [
+      "Kulkarni et al. (1997) · variación intraclónica en plantas de esqueje foliar",
+      "https://doi.org/10.1016/S0926-6690(96)00169-0"
+    ],
+    "geraniumClinical": [
+      "Rashidi Fakari et al. (2015) · estudio aleatorizado durante el parto, texto completo",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4484988/"
+    ],
+    "geraniumIso": [
+      "ISO 4731:2012 · aceite esencial de geranio, ficha pública confirmada en 2023",
+      "https://www.iso.org/standard/52144.html"
+    ],
+    "geraniumQuality": [
+      "Vibrational Spectroscopy (2011) · control de calidad mediante espectroscopía y quimiometría",
+      "https://doi.org/10.1016/j.vibspec.2011.08.002"
+    ],
+    "geraniumAllergens": [
+      "Comité Científico de Seguridad de los Consumidores · alérgenos de fragancia SCCS/1459/11",
+      "https://health.ec.europa.eu/system/files/2016-11/sccs_o_073_0.pdf"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "Una rosa que nace de una hoja: especies, híbridos y nombres",
+      "paragraphs": [
+        "En un jardín de pelargonios fragantes, una planta de hojas profundamente recortadas puede sorprender mucho antes de que aparezca su primera flor. La impresión de rosa procede sobre todo del follaje de las variedades cultivadas para perfumería. Basta observar la arquitectura de la planta para comprender lo singular de esta materia prima: pequeños racimos de flores pálidas tienen un papel visual discreto frente a una extensa superficie de hojas verdes. En la rosa de Damasco, en cambio, la industria destila principalmente pétalos. Son dos caminos vegetales distintos hacia un territorio olfativo parcialmente compartido.",
+        "El geranio aromático ilustra una cuestión que atraviesa toda la historia de los ingredientes naturales: el nombre conocido por el consumidor puede ser mucho más amplio que un nombre científico. La expresión geranio de rosa suele identificar un estilo aromático y una materia comercial; no garantiza que el aceite proceda de una población silvestre de Pelargonium graveolens. En muchos casos su origen está en plantas seleccionadas o cruzadas a lo largo de generaciones de cultivo.",
+        "Pelargonium graveolens L’Hér. es un nombre de especie aceptado por Plants of the World Online, de Kew. Pelargonium y Geranium pertenecen a Geraniaceae, pero no son el mismo género. Entre los caracteres botánicos que permiten estudiarlos se encuentra la simetría floral: los pelargonios presentan generalmente flores asimétricas y un espolón nectarífero, frente a las flores regulares de los verdaderos geranios. No conviene determinar el género de una planta exclusivamente por el nombre que figura en una maceta.",
+        "PROTA emplea Pelargonium Rosat Group para reunir los cultivares destinados a producir esencia de geranio de olor rosado. Entre los progenitores relevantes se encuentran P. capitatum, P. radens y P. graveolens. El cultivar Rosé típico de Reunión ha sido descrito como resultado de un cruce entre las dos primeras especies; otros materiales cultivados pueden tener una genealogía diferente. Por tanto, ni Rosat ni Bourbon designan una especie silvestre independiente, y tampoco se puede asignar sin pruebas a todo el aceite comercial una única combinación parental.",
+        "Las etiquetas de proveedores pueden conservar nombres tradicionales como Pelargonium graveolens, P. roseum o P. asperum. Su uso histórico no siempre coincide con la interpretación taxonómica moderna. Incluso la norma ISO para esta esencia contempla materias procedentes de distintos pelargonios conocidos comercialmente con el nombre P. graveolens. La descripción de un producto necesita especificar, si se conoce, la especie o grupo cultivado, el cultivar, el órgano y la procedencia. Cuando falta alguna de esas precisiones, es mejor reconocer la incertidumbre que completarla por intuición."
+      ],
+      "sources": [
+        "geraniumKew",
+        "geraniumProta",
+        "geraniumRadens",
+        "geraniumCapitatum",
+        "geraniumIso"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De las plantas del Cabo a los destiladores de Grasse",
+      "paragraphs": [
+        "La distribución natural de P. graveolens recogida por Kew abarca una región del África austral que va desde el este de Zimbabue hasta las provincias orientales del Cabo. Ese es el origen de la especie, no necesariamente el de cada geranio aromático de cultivo. Sus parientes también proceden de paisajes diferentes: laderas, enclaves húmedos o dunas del litoral. La diversidad de estos pelargonios despertó interés ornamental y permitió reunir plantas que originalmente no habían crecido juntas en una misma explotación.",
+        "Según la síntesis histórica de PROTA, la producción comercial europea de los geranios destinados a perfumería se desarrolló en Grasse a comienzos del siglo XIX. Allí se cultivaron descendientes de pelargonios sudafricanos cruzados en Europa. Más adelante se establecieron cultivos en Argelia, Marruecos y Reunión. La producción y las preferencias de la industria fueron cambiando con la economía de cada región. La materia prima se convirtió en un ingrediente de gran utilidad para construir olores rosados en perfumes y jabones sin que ello significara que procediese de una rosa.",
+        "El nombre Bourbon recuerda precisamente una tradición vinculada a la isla de Reunión. Egipto, China y otras zonas de cultivo también han dado identidad comercial a sus aceites. Sin embargo, las variedades vegetales viajan igual que los ingredientes de perfumería: es posible encontrar un cultivar de determinado tipo cultivado fuera del territorio al que alude su nombre. Las referencias históricas permiten reconstruir esa circulación, pero no certifican el origen geográfico de una botella contemporánea ni indican qué país domina actualmente el mercado."
+      ],
+      "sources": [
+        "geraniumKew",
+        "geraniumProta",
+        "geraniumSanbi"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "El dibujo recortado de una hoja y el secreto de su textura",
+      "paragraphs": [
+        "En la descripción de Flora Zambesiaca, P. graveolens puede alcanzar aproximadamente 1,3 metros como arbusto bajo o subarbusto. Sus tallos jóvenes y hojas tienen abundante pubescencia, y el limbo presenta profundas divisiones que llegan a subdividirse en segmentos con dientes irregulares. El aspecto del conjunto es más abierto y recortado que el de los geranios ornamentales de flores rojas que suelen llenar los balcones. Esa diferencia visual ayuda a orientar la mirada sin sustituir el examen de un especialista.",
+        "Las flores tienen cinco pétalos, dos superiores relativamente anchos y tres inferiores más estrechos. Los tonos rosados y las nervaduras oscuras en los pétalos superiores contribuyen a la apariencia asimétrica de la corola. Los tallos pueden adquirir consistencia leñosa con la edad. El fruto presenta el alargamiento que inspiró el nombre Pelargonium, relacionado con el pico de una cigüeña. Son caracteres que conviene observar conjuntamente, considerando siempre la variación individual y las diferencias entre especies y cultivares.",
+        "Los progenitores de los geranios rosados ofrecen un contraste especialmente instructivo. SANBI describe P. radens por sus hojas extremadamente divididas y su tacto áspero, y P. capitatum por su crecimiento más bajo o extendido y su follaje suave. P. graveolens posee una apariencia aterciopelada que resulta llamativa cuando la luz incide sobre los pelos. Las formas intermedias de los híbridos no pueden identificarse con seguridad mediante una sola imagen; las recreaciones de esta ficha muestran rasgos orientativos, no una clave taxonómica."
+      ],
+      "sources": [
+        "geraniumFlora",
+        "geraniumSanbi",
+        "geraniumRadens",
+        "geraniumCapitatum"
+      ]
+    },
+    {
+      "id": "hoja",
+      "title": "Las pequeñas fábricas químicas de la superficie vegetal",
+      "paragraphs": [
+        "La apariencia sedosa de una hoja de pelargonio tiene relación con la presencia de numerosos pelos. Algunos son tricomas glandulares: estructuras especializadas que participan en la producción y acumulación de sustancias volátiles. Al estudiar una hoja con el aumento adecuado se observa que su superficie no es lisa como una lámina de vidrio. Es una compleja interfaz entre la planta y su entorno. La fotografía de esta sección destaca la textura externa; no pretende mostrar una micrografía exacta de las células secretoras.",
+        "Una investigación publicada en Plant Physiology siguió la pista de las enzimas involucradas en la formación del citronelol. Sus autores estudiaron genes de pelargonios cultivados y encontraron una expresión preferente de transcritos de enzimas PhCIR en tricomas glandulares del material Grasse. Sus experimentos respaldaron una vía de varias transformaciones a partir del geraniol, con participación de citral y citronelal. La identidad de las moléculas que olemos depende, en parte, de actividades bioquímicas de las células vegetales.",
+        "Este hallazgo ofrece una manera nueva de contemplar la planta. Las diferencias entre aceites no son necesariamente resultado de una manipulación en el destilador: pueden originarse antes de la recolección. Estudiar enzimas permite explicar mecanismos de síntesis, pero la concentración de una sustancia en un lote real depende asimismo del material, los órganos, las condiciones de cultivo y la recuperación industrial. La investigación de la biosíntesis vegetal no prueba ningún efecto clínico del citronelol ni de la mezcla aromática."
+      ],
+      "sources": [
+        "geraniumBiosynthesis",
+        "geraniumSanbi",
+        "geraniumClones"
+      ]
+    },
+    {
+      "id": "esquejes",
+      "title": "Cuando el productor quiere conservar el aroma de una planta",
+      "paragraphs": [
+        "En una planta ornamental, conseguir nuevas formas de follaje o de flor puede ser un objetivo deseable. En una explotación de esencia, el agricultor suele querer conservar el comportamiento de un material vegetal seleccionado. La propagación vegetativa permite multiplicar una planta mediante partes de ella, en lugar de recombinar características a través de semillas. Los geranios aromáticos comerciales se han mantenido durante generaciones con este tipo de multiplicación, que ayuda a conservar un conjunto de caracteres de particular interés.",
+        "El trabajo de Kulkarni y colaboradores de 1997 muestra que ese mantenimiento tampoco equivale a una garantía de invariabilidad absoluta. Examinaron un grupo pequeño de 75 plantas originadas mediante esquejes foliares de Bourbon y observaron cambios en la composición del aceite que no iban acompañados de diferencias morfológicas evidentes. Entre los materiales variantes llegó a aparecer un perfil dominado por isomentona, con una abundancia del 66 %, en vez del predominio esperado de citronelol y geraniol.",
+        "Ese dato corresponde a una investigación deliberada sobre variaciones intraclónicas, no a una estimación de cuántas plantas comerciales presentan ese comportamiento. Su interés está en demostrar por qué la selección de plantas madre y la documentación analítica son complementarias. Un vivero puede garantizar la procedencia de un esqueje, pero para caracterizar el aceite que se obtenga después será necesario analizar la cosecha. La imagen representa la práctica general de multiplicar las plantas, no las variantes concretas del estudio."
+      ],
+      "sources": [
+        "geraniumProta",
+        "geraniumVegetative",
+        "geraniumClones"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "Una plantación cambia de carácter con el suelo y la estación",
+      "paragraphs": [
+        "En un cultivo de geranio rosado las plantas forman matas de ramas tiernas y follaje abundante. La producción de aceite no depende únicamente de cuántos kilogramos de ramas se puedan transportar al destilador. Interesa también la cantidad de esencia recuperable de aquella vegetación y el perfil aromático que resulte. Aumentar el crecimiento de todos los órganos no equivale automáticamente a aumentar los compuestos que busca un perfumista.",
+        "Un experimento de Kholiya y colaboradores publicado en 2025 evaluó el efecto de distintas condiciones de humedad del suelo en una zona subtropical del norte de India. El tratamiento T4, con humedad moderada, produjo 1,40 mL de aceite por planta, frente a 1,11 mL por planta del tratamiento T2, más húmedo. Entre los diferentes tratamientos, la relación citronelol/geraniol se movió entre 0,54 y 0,88. El resultado ilustra que un cambio en el entorno de cultivo puede modificar el rendimiento y el carácter químico incluso dentro de una investigación sobre la misma materia prima.",
+        "La tabla del atlas recoge los rendimientos tal como aparecen en el resumen institucional del estudio: volumen de aceite por planta, no porcentaje en masa ni rendimiento de una hectárea. Tampoco convertimos los resultados en instrucciones de riego. Sería necesario conocer el material vegetal, las características del suelo y las condiciones completas del ensayo para trasladar esas observaciones a otra parcela. Una plantación de Reunión y otra del Himalaya occidental no están sujetas a un calendario agrícola idéntico."
+      ],
+      "sources": [
+        "geraniumProta",
+        "geraniumMoisture",
+        "geraniumSeason"
+      ]
+    },
+    {
+      "id": "cosecha",
+      "title": "La hoja no es el tallo: lo que pesa una cesta",
+      "paragraphs": [
+        "Un haz de geranio recolectado para la destilación contiene una combinación física de tejidos. Las hojas pueden aportar la mayor parte del aceite mientras que los tallos aumentan la masa de materia vegetal transportada. Por eso las publicaciones que estudian hojas separadas merecen una descripción diferente de las que procesan la totalidad de la vegetación aérea. El nombre del aceite no cuenta por sí solo esa parte de la historia.",
+        "Ravindra y Kulkarni compararon en 2015 Bourbon y dos materiales derivados de él, Narmada y LTC-2, analizando hojas por separado y mezclas de hojas y tallos. La composición del destilado se modificó según el clon y según los órganos procesados. En particular, el conjunto de componentes que los autores denominaron rodinol libre y total aumentaba en la mezcla de hojas y tallos de Bourbon frente a sus hojas, pero el comportamiento era distinto en LTC-2. Narmada mostraba valores muy próximos para ambas clases de materia vegetal.",
+        "Este ejemplo resulta más útil que una afirmación genérica de que los tallos reducen la calidad. El trabajo sí encuentra un contenido de aceite muy pequeño en tallos aislados, pero no permite convertir el porcentaje de una familia aromática en una regla universal sobre la cosecha. Al leer un análisis conviene preguntar si se trata de hojas, brotes completos o una mezcla de órganos y en qué estado se pesaron. El peso fresco tampoco puede compararse directamente con el peso de material seco."
+      ],
+      "sources": [
+        "geraniumClones",
+        "geraniumSeason",
+        "geraniumProta"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "De la biomasa verde al aceite y al agua aromática",
+      "paragraphs": [
+        "En términos generales, el aceite de geranio se obtiene destilando vegetación aromática con agua o vapor. Los compuestos suficientemente volátiles llegan al condensado junto al agua y, tras la separación, se recupera una fase oleosa. La instalación de la fotografía recrea una etapa industrial del proceso. No muestra un equipo de laboratorio del estudio ni constituye una guía para construir un destilador doméstico.",
+        "El agua condensada merece atención porque retiene una parte de los compuestos aromáticos. En 2002, Rajeswara Rao y colaboradores estudiaron las fracciones recuperables del hidrolato de un geranio Bourbon cultivado en Hyderabad. El aceite separado directamente representó el 93 % del volumen recuperado total; una recuperación posterior mediante disolvente aportó el 7 % restante. Los autores comunicaron un total de 100,2 mL de aceite por 100 kg de brotes verdes. No se trata de una proporción universal ni de una medición de lo que contiene cada botella de hidrolato.",
+        "La fracción secundaria tenía un perfil químico diferente al aceite separado inicialmente, con una contribución mayor de ciertos compuestos oxigenados. Esta observación permite diferenciar tres cosas que pueden aparecer asociadas en el comercio: aceite destilado, agua aromática y una fracción industrial recuperada del agua. Un absoluto o un concreto obtenido mediante extracción constituye otra preparación distinta. Las palabras geranio natural no bastan para identificar el método de elaboración; hay que verificar qué clase de producto se ofrece."
+      ],
+      "sources": [
+        "geraniumHydrosol",
+        "geraniumClones",
+        "geraniumProta",
+        "geraniumHsouna2012"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Dos alcoholes protagonistas y un perfil que no permanece inmóvil",
+      "paragraphs": [
+        "La ficha breve del atlas conserva una muestra tunecina publicada por Hsouna y Hamdi en 2012. En la tabla de cromatografía de gases y espectrometría de masas se identificaron 42 compuestos del aceite de hojas hidrodestiladas. El citronelol alcanzó un 27,53 % de abundancia, el geraniol un 25,85 %, el formiato de citronelilo un 8,75 % y el linalool un 6,54 %. Estas cifras pertenecen a la columna publicada para ese destilado, no a una fórmula media de la especie.",
+        "Una comparación de cultivares y épocas de cosecha llevada a cabo en el Himalaya occidental ofrece otra perspectiva. En el material identificado como tipo Bourbon, el geraniol osciló entre 14,1 y 34,6 % y el citronelol entre 15,2 y 31,3 %. En Kelkar, por el contrario, el citronelol alcanzó un intervalo de 51,0 a 63,4 % y la isomentona de 9,8 a 17,8 %. Los extremos de cada intervalo no tienen por qué haber coincidido en la misma muestra: combinarlos para reconstruir una composición hipotética sería incorrecto.",
+        "El cociente citronelol/geraniol es uno de los indicadores que se examinan en la industria. Si se calcula a partir de las dos abundancias de la publicación tunecina se obtiene aproximadamente 1,06. Este resultado es una operación sobre aquella muestra, no un valor obligatorio de autenticidad. La química incluye otras sustancias de interés olfativo y analítico, entre ellas ésteres, cetonas y sesquiterpenos. Una descripción equilibrada necesita observar el perfil completo con su método y su procedencia antes de formular conclusiones sobre una partida."
+      ],
+      "sources": [
+        "geraniumHsouna2012",
+        "geraniumSeason",
+        "geraniumBiosynthesis",
+        "geraniumClones"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Frescura verde, matices rosados y el lenguaje del perfumista",
+      "paragraphs": [
+        "El atractivo de esta esencia reside en la convivencia de dos impresiones que podrían parecer contradictorias: la redondez floral asociada a un perfume de rosa y un fondo que trae a la memoria hojas y tallos recién cortados. Algunos perfiles presentan además facetas mentoladas o herbáceas. El interés de estas palabras no se encuentra en asignar una cualidad médica a cada olor, sino en ayudar al lector a reconocer aquello que distingue una materia de otra.",
+        "Los alcoholes citronelol y geraniol se encuentran en aceites diferentes y no son exclusivos de los pelargonios. La rosa de Damasco aporta una materia floral extraída de pétalos; la palmarosa pertenece a las gramíneas y puede proporcionar un aceite rico en geraniol. El geranio procede de un tercer linaje vegetal. Compartir moléculas no impone que las tres esencias huelan igual, pues su conjunto de componentes es diferente y las sustancias menos abundantes pueden modificar considerablemente la percepción.",
+        "En la documentación de perfumería aparece también el nombre rodinol, asociado a fracciones aromáticas enriquecidas en determinados alcoholes. No se debe confundir una fracción seleccionada con la esencia completa de los brotes. De hecho, distintos trabajos emplean términos operativos para medir conjuntos concretos de compuestos. El fabricante debería definir qué significa en su producto. La galería de esta sección relaciona el geranio con otras materias por afinidad sensorial y no propone sustituir unas por otras en aplicaciones cutáneas o sanitarias."
+      ],
+      "sources": [
+        "geraniumProta",
+        "geraniumHsouna2012",
+        "geraniumQuality",
+        "geraniumClones"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Del cultivo de microorganismos a una investigación en un hospital",
+      "paragraphs": [
+        "Los resultados antimicrobianos de laboratorio pueden despertar expectativas desproporcionadas. El estudio tunecino de Hsouna y Hamdi evaluó tanto el aceite de hojas como distintos extractos vegetales frente a microorganismos. Los autores también examinaron sustancias fenólicas en los extractos. No es correcto trasladar al destilado el contenido de un extracto preparado con disolventes, ni interpretar las concentraciones del ensayo como una pauta de tratamiento de infecciones en seres humanos.",
+        "En 2015, un ensayo hospitalario realizado en Irán examinó ansiedad de estado y variables fisiológicas durante la primera fase del parto de mujeres primerizas. Se analizaron 97 participantes después de tres abandonos. En el grupo experimental la puntuación media de ansiedad pasó de 56,75 a 52,73; en el control, de 53,45 a 52,31. Los autores comunicaron significación estadística antes y después dentro de ambos grupos. La tabla distingue esas comparaciones intragrupo; comparar ambos valores P no demuestra por sí solo superioridad clínica entre grupos.",
+        "Las participantes y el equipo podían reconocer el olor, por lo que el cegamiento no fue posible. Además, el seguimiento fue inmediato y la población estuvo seleccionada en un entorno asistencial. Estos aspectos restringen la interpretación de un cambio de puntuación y no establecen seguridad en embarazo o parto fuera del contexto del estudio. No recomendamos reproducir su exposición ni se ofrecen cantidades. El objetivo editorial es mostrar cómo se interpreta un resultado concreto, sin sustituir el acompañamiento sanitario ni presentar el aceite como tratamiento de ansiedad, dolor o hipertensión."
+      ],
+      "sources": [
+        "geraniumHsouna2012",
+        "geraniumClinical",
+        "geraniumAllergens"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La autenticidad del aceite se documenta, no se adivina",
+      "paragraphs": [
+        "La composición variable del geranio supone un reto para los laboratorios. Un aceite auténtico no tiene por qué reproducir exactamente las proporciones de un artículo, mientras que una mezcla formulada podría acercarse a una cifra concreta sin proceder de la cosecha que se anuncia. El color y la impresión olfativa son útiles para valorar un ingrediente, pero insuficientes para demostrar su identidad o descartar sustituciones y adiciones.",
+        "La ficha pública de ISO 4731:2012, confirmada en 2023, sitúa la norma en el control de características del aceite de geranio comercial. El estudio de espectroscopía y quimiometría de 2011 examina, entre otros marcadores, geraniol, citronelol, formiatos y guaia-6,9-dieno. Son enfoques relacionados con la caracterización del producto. No se ha consultado aquí el texto completo de la norma; no atribuimos a ISO los intervalos observados en un ensayo agrícola ni declaramos que un lote concreto cumpla todos sus requisitos.",
+        "Para estudiar la trazabilidad, resulta más útil un certificado de análisis que mencione un lote determinado que una ficha genérica que repita la composición típica. También conviene diferenciar un ingrediente natural de una reconstrucción aromática, un aceite diluido o una fracción comercial. Esas categorías no son necesariamente productos defectuosos si se anuncian con claridad, pero no equivalen a una misma materia. La documentación de la procedencia vegetal, el método y el estado del aceite debe mantenerse vinculada durante la compra y el almacenamiento."
+      ],
+      "sources": [
+        "geraniumIso",
+        "geraniumQuality",
+        "geraniumSeason",
+        "geraniumProta"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "El olor floral no elimina el riesgo de sensibilización",
+      "paragraphs": [
+        "El carácter familiar que recuerda a las rosas puede hacer olvidar que un aceite esencial concentra sustancias volátiles. Geraniol, citronelol y linalool se encuentran entre los ingredientes de fragancia estudiados por su capacidad de producir alergia de contacto. El dictamen del Comité Científico de Seguridad de los Consumidores también examina cómo la oxidación de algunos terpenos altera su capacidad sensibilizante. La agradable sensación olfativa y la tolerancia cutánea son cuestiones distintas.",
+        "No es recomendable ingerir el aceite esencial ni aplicarlo puro. Evita las mucosas, la piel lesionada y el acceso de menores y animales al frasco. Respeta las instrucciones del producto concreto; la agencia francesa ANSES desaconseja los aceites esenciales en niños y embarazadas y pide consultar a un profesional de salud antes de utilizarlos. Un ensayo hospitalario breve no invalida esas precauciones. En lactancia, enfermedades respiratorias, antecedentes de alergia o tratamientos farmacológicos, la evaluación individual es especialmente importante.",
+        "Conserva el producto identificado y bien cerrado conforme a sus instrucciones, evitando exposición innecesaria al calor, la luz y el aire. Si aparece una reacción adversa, interrumpe la exposición y solicita orientación profesional. Si ocurre una ingestión accidental, consulta urgentemente al servicio toxicológico; en España atiende durante todo el día en el 91 562 04 20. Si hay síntomas graves, llama al 112. El contenido del atlas es educativo y requiere revisión sanitaria independiente antes de su publicación comercial; no prescribe dosis, aplicaciones ni tratamientos."
+      ],
+      "sources": [
+        "geraniumAllergens",
+        "geraniumHsouna2012",
+        "safetyAnses",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}

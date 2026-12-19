@@ -700,7 +700,7 @@ const nerDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const nerArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/neroli-image-provenance.json'),'utf8'));
 assert.equal(nerDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(nerDeep.profileId,'neroli');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.neroli)),nerDeep.chapters);
 assert.equal(nerDeep.chapters.length,13);
 assert.equal(new Set(nerDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(nerDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3192);
@@ -754,6 +754,54 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(nerOil))),nerDeep.c
 assert.doesNotMatch(nerPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam|Cuatro ésteres de la muestra eslovaca|Denominaciones habituales de ylang-ylang|Intervalos de aceites Noorjahan/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel])assert.doesNotMatch(panel,/Sarrou et al\. \(2013\) · cuatro órganos, dos componentes|Rendimientos de hidrodestilación en el estudio griego/);
 console.log('PASS: independent neroli chapters, 3192 words, eleven sources, seven WebP images, distinct organs and preserved prior editions.');
+
+// Fourteenth long-form edition: rose geranium identity, cultivation, chemistry and evidence.
+const gerDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-131-geranio.json'),'utf8'));
+const gerArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/geranio-image-provenance.json'),'utf8'));
+assert.equal(gerDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(gerDeep.profileId,'geranio');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters});
+assert.equal(gerDeep.chapters.length,13);
+assert.equal(new Set(gerDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(gerDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3265);
+assert.equal(Object.keys(gerDeep.sources).length,16);
+const gerOil=d.oils.find(o=>o.id==='geranio'),gerPanel=d.longReadPanel(gerOil);
+assert.equal((gerPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((gerPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(gerOil).filter(x=>x[0]==='longread').length,1);
+for(const c of gerDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(gerPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(gerOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(gerDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('geranio').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(gerArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(gerArt.images).length,7);
+assert.equal((gerPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((gerPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((gerPanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((gerPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(gerArt.images)){
+ assert.ok(gerDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/geranio/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.geranio[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(gerPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(gerArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.geranio)),{"botanica":["geranio","rosa-damasco","palmarosa","neroli","ylang-ylang"],"olfato":["rosa-damasco","palmarosa","neroli","lavanda","ylang-ylang"]});
+for(const term of ['Pelargonium Rosat Group','1,40 mL/planta','100,2 mL/100 kg','27,53 %','51,0–63,4 %','56,75 → 52,73','ISO 4731:2012','91 562 04 20','No fue posible'])assert.ok(gerPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(gerOil))),gerDeep.chapters);
+assert.doesNotMatch(gerPanel,/Sarrou et al\. \(2013\) · cuatro órganos, dos componentes|Intervalos de aceites Noorjahan/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel])assert.doesNotMatch(panel,/Kholiya et al\. \(2025\) · humedad del suelo y rendimiento|Rashidi Fakari et al\. \(2015\) · puntuaciones de ansiedad de estado/);
+console.log('PASS: independent geranium chapters, 3265 words, 16 sources, seven WebP images, distinct cultivars and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
