@@ -1,0 +1,91 @@
+{
+  "profile": "manzanilla",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/manzanilla/manzanilla-paisaje.webp",
+      "alt": "Recreación de manzanilla romana en un jardín aromático, con crecimiento extendido junto a un sendero.",
+      "caption": "Recreación de manzanilla romana en un jardín aromático, con crecimiento extendido junto a un sendero.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 294244,
+      "sha256": "eed1a33347a65299c0d51929a5f026a98b754f738af74ac54aa87645ca304ac8",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. A low sprawling mat of Roman chamomile flowering in a sunny European herb garden beside a weathered stone path, ground-level wide view, morning light, coherent natural botanical morphology."
+    },
+    "botanica": {
+      "path": "photos/editorial/manzanilla/manzanilla-botanica.webp",
+      "alt": "Detalle recreado de capítulo floral y hojas finamente divididas; no es una muestra botánica autenticada.",
+      "caption": "Detalle recreado de capítulo floral y hojas finamente divididas; no es una muestra botánica autenticada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 101868,
+      "sha256": "18ef9a3f3aaa662d112ab8eee1baf7d8f3abe0bfbb9d59472b111993c864d67e",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. Macro of one small single flower head and several buds attached to low leafy stems with finely divided leaves, realistic yellow convex central disc and white rays, muted green background."
+    },
+    "diferencias": {
+      "path": "photos/editorial/manzanilla/manzanilla-diferencias.webp",
+      "alt": "Recreación de un tapiz bajo de manzanilla romana; el porte no basta para identificar la especie.",
+      "caption": "Recreación de un tapiz bajo de manzanilla romana; el porte no basta para identificar la especie.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 258816,
+      "sha256": "78bc397255647fc2bd25a85da1621ca1a172970fe91fc64999512154fc86662b",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. Photograph of a continuous creeping mat of chamomile in a garden bed, side view showing spreading low leafy stems and short ascending flower stems, stone edge for scale, not a cut specimen."
+    },
+    "cultivo": {
+      "path": "photos/editorial/manzanilla/manzanilla-cultivo.webp",
+      "alt": "Recreación del cultivar de flor doble Flore Pleno en un jardín.",
+      "caption": "Recreación del cultivar de flor doble Flore Pleno en un jardín.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 232686,
+      "sha256": "5d637251b45599c5b956a187cca0ce4a5fa690a59caf06a140993cc0c65ae611",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. Cultivated bed of the double-flowered Roman chamomile cultivar Flore Pleno, small compact cream-white double flower heads, fine feathery green foliage, natural European herb garden in daylight."
+    },
+    "destilacion": {
+      "path": "photos/editorial/manzanilla/manzanilla-destilacion.webp",
+      "alt": "Recreación conceptual de instalación de destilación y capítulos florales; no es una guía técnica.",
+      "caption": "Recreación conceptual de instalación de destilación y capítulos florales; no es una guía técnica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 198288,
+      "sha256": "539b07c8eceee2239bb352da2c2e0629f58fd95cd01f6bdc53ecc5ef58aebf76",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. Small professional stainless steel hydrodistillation installation in an artisanal botanical distillery, clean real-world context, tray of harvested Roman chamomile flowerheads, closed small glass vial of very pale yellow oil, no elaborate fantasy apparatus."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/manzanilla/manzanilla-preparaciones.webp",
+      "alt": "Recreación de flor seca, infusión preparada y frasco cerrado de esencia como categorías separadas.",
+      "caption": "Recreación de flor seca, infusión preparada y frasco cerrado de esencia como categorías separadas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 177382,
+      "sha256": "d315939dec36b665ed0c2eba244ddd4bd199ced775e75e17aa0dd48f32f6112d",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. A simple wood tabletop with three distinct botanical materials: dried Roman chamomile flowerheads in a ceramic dish, a cup of pale herbal infusion already steeped, and a tiny sealed amber glass essential oil vial. Natural soft light, no hands."
+    },
+    "quimica": {
+      "path": "photos/editorial/manzanilla/manzanilla-quimica.webp",
+      "alt": "Recreación de muestra clara junto a capítulos de manzanilla romana; no es una muestra analizada.",
+      "caption": "Recreación de muestra clara junto a capítulos de manzanilla romana; no es una muestra analizada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 106642,
+      "sha256": "e5a6eceda440cd87ab3a847b7f3ad4e1eab7e61d6c227edb1a8dd03e4bf8733b",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. Species Chamaemelum nobile (Roman chamomile), low-growing perennial, fine feathery foliage, small white ray florets and yellow disc florets on short stems, not tall German chamomile. No text, labels, collage, frames, or drawings. A small sealed clear laboratory sample vial containing pale straw-colored essential oil next to flowering Roman chamomile sprigs, neutral laboratory tabletop, natural window light, no numbers or labels. No blue oil."
+    }
+  }
+}
