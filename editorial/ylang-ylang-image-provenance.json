@@ -1,0 +1,91 @@
+{
+  "profile": "ylang-ylang",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-paisaje.webp",
+      "alt": "Recreación de una plantación tropical de ylang-ylang, con copas bajas y flores colgantes.",
+      "caption": "Recreación de una plantación tropical de ylang-ylang, con copas bajas y flores colgantes.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 275194,
+      "sha256": "e48ab8966321b060e4b9af50f1554371e7b5a7ea4562c96877a36dcf6c1081f3",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. Wide view of tropical ylang-ylang orchard with low pruned trees, spreading branches carrying sparse yellow hanging blossoms on a humid green hillside in the western Indian Ocean, distant tropical landscape, authentic agricultural setting not exotic fantasy."
+    },
+    "botanica": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-botanica.webp",
+      "alt": "Detalle recreado de flor amarilla y hojas ovaladas; no es una muestra botánica autenticada.",
+      "caption": "Detalle recreado de flor amarilla y hojas ovaladas; no es una muestra botánica autenticada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 67210,
+      "sha256": "de4902a7122afb0d1e9051174df26fddd66c614404e15e2323d54947b0b1b42d",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. True botanical macro photo of one mature pendant ylang-ylang flower on a slender twig, six elongated slightly twisted yellow petals hanging naturally, several glossy ovate leaves around, subtle green bokeh."
+    },
+    "maduracion": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-maduracion.webp",
+      "alt": "Recreación de dos flores en diferentes fases de desarrollo.",
+      "caption": "Recreación de dos flores en diferentes fases de desarrollo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 89378,
+      "sha256": "42642ad9fcec3873129029caab36dd47e8582646b1b799e546da9aedc0ae7acc",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. Close-up of the same living ylang-ylang branch with a mature yellow drooping flower and a younger pale greenish-yellow flower, both six ribbon petals, naturally attached, no other plant species."
+    },
+    "cultivo": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-cosecha.webp",
+      "alt": "Recreación de una cesta de flores maduras recolectadas junto al árbol.",
+      "caption": "Recreación de una cesta de flores maduras recolectadas junto al árbol.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 153828,
+      "sha256": "83c5ca2018d0933da724128490aa34b2263a8691a5d7746da95ef21b5629fd80",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. Shallow woven basket with freshly harvested ripe yellow ylang-ylang flowers, each with long narrow ribbon-like petals, near a low branch of the tree and simple outdoor farm worktable, realistic harvest scene, no human hands."
+    },
+    "destilacion": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-destilacion.webp",
+      "alt": "Recreación de una instalación artesanal de destilación; no es una guía técnica.",
+      "caption": "Recreación de una instalación artesanal de destilación; no es una guía técnica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 177834,
+      "sha256": "68c148f13af7b7a9dab03a02bc22e8a0fe334d330bd093384b4b293cc06478b6",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. Documentary photo of modest functional artisanal stainless steel distillation vessel in a rustic but clean tropical workshop, basket of yellow ylang-ylang flowers nearby, realistic physical apparatus not an instruction diagram."
+    },
+    "fracciones": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-fracciones.webp",
+      "alt": "Recreación conceptual de cuatro frascos separados; el color no acredita la fracción ni el grado.",
+      "caption": "Recreación conceptual de cuatro frascos separados; el color no acredita la fracción ni el grado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 88270,
+      "sha256": "26dea91d5b97551159e105012a58ee71ecfa5283404620cb04fdeac4bfcf9275",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. Four distinct identical small clear sealed glass laboratory sample vials with very pale yellow oil, arranged in a simple line on a clean bench beside a few ylang-ylang flowers; all vials have similar colors, no labels; visual metaphor of four separately collected oil fractions, no implication of specific color grading."
+    },
+    "quimica": {
+      "path": "photos/editorial/ylang-ylang/ylang-ylang-quimica.webp",
+      "alt": "Recreación de muestra y equipo cromatográfico; no es un análisis auténtico.",
+      "caption": "Recreación de muestra y equipo cromatográfico; no es un análisis auténtico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 81002,
+      "sha256": "660e8f9b9aeeb45b9348c1b3f232b21f7f10d68fe3ced678fe1ba96051005aca",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph, premium botanical atlas, natural colors, realistic photographic lighting, accurate Cananga odorata (ylang-ylang, Annonaceae) morphology: pendulous flowers with six long narrow drooping twisted greenish-yellow to golden-yellow ribbonlike petals, simple alternate ovate glossy green leaves with wavy edges and prominent veins. No text, labels, collage, frame or illustration. Photorealistic analytical chemistry laboratory workbench with small sample vial, yellow ylang-ylang flower beside it, modern gas chromatography apparatus softly out of focus, no readable instrument screen or generated charts, natural neutral light."
+    }
+  }
+}

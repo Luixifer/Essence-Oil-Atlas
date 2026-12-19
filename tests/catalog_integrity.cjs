@@ -518,7 +518,7 @@ const romChamDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/p
 const romChamArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/manzanilla-image-provenance.json'),'utf8'));
 assert.equal(romChamDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(romChamDeep.profileId,'manzanilla');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.manzanilla)),romChamDeep.chapters);
 assert.equal(romChamDeep.chapters.length,12);
 assert.equal(new Set(romChamDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(romChamDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2897);
@@ -538,7 +538,7 @@ for(const c of romChamDeep.chapters){
 }
 for(const [key,value] of Object.entries(romChamDeep.sources)){
  assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
- assert.ok(d.sourceDirectoryMatches('manzanilla romana').some(x=>x.key===key&&x.profileCount===1),key);
+ assert.ok(d.sourceDirectoryMatches('manzanilla romana').some(x=>x.key===key&&x.profileCount===(key==='romPoison'?2:1)),key);
 }
 assert.equal(romChamArt.status,'ai-generated-editorial-recreations');
 assert.equal(Object.keys(romChamArt.images).length,7);
@@ -573,6 +573,67 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(romChamOil))),romCh
 assert.doesNotMatch(romChamPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel])assert.doesNotMatch(panel,/Cuatro ésteres de la muestra eslovaca|Rendimiento de aceite según la fase de crecimiento/);
 console.log('PASS: independent Roman chamomile chapters, 2897 words, ten sources, seven WebP images, distinct German chamomile profile and preserved prior editions.');
+
+// Eleventh long-form edition: ylang-ylang, fractions, chemistry and evidence.
+const ylangDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-128-ylang-ylang.json'),'utf8'));
+const ylangArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/ylang-ylang-image-provenance.json'),'utf8'));
+assert.equal(ylangDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(ylangDeep.profileId,'ylang-ylang');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters});
+assert.equal(ylangDeep.chapters.length,12);
+assert.equal(new Set(ylangDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(ylangDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2901);
+assert.equal(Object.keys(ylangDeep.sources).length,11);
+const ylangOil=d.oils.find(o=>o.id==='ylang-ylang'),ylangPanel=d.longReadPanel(ylangOil);
+assert.equal((ylangPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((ylangPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(ylangOil).filter(x=>x[0]==='longread').length,1);
+for(const c of ylangDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(ylangPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(ylangOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(ylangDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('ylang-ylang').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(ylangArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(ylangArt.images).length,7);
+assert.equal((ylangPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((ylangPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((ylangPanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((ylangPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(ylangArt.images.fracciones);
+for(const [chapter,a] of Object.entries(ylangArt.images)){
+ assert.ok(ylangDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/ylang-ylang/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos['ylang-ylang'][chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(ylangPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(ylangArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries['ylang-ylang'])),{botanica:['ylang-ylang','neroli','rosa-damasco','geranio','palmarosa'],olfato:['neroli','rosa-damasco','palmarosa','lavanda','geranio']});
+assert.match(ylangPanel,/27,48 %/);
+assert.match(ylangPanel,/0,07 %/);
+assert.match(ylangPanel,/8,95 %/);
+assert.match(ylangPanel,/ISO 3063:2004/);
+assert.match(ylangPanel,/ISO 3523:2002/);
+assert.match(ylangPanel,/24 participantes/);
+assert.match(ylangPanel,/40 participantes/);
+assert.match(ylangPanel,/91 562 04 20/);
+assert.match(ylangPanel,/no se recomienda ingerirlo ni aplicarlo sin diluir/);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(ylangOil))),ylangDeep.chapters);
+assert.doesNotMatch(ylangPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam|Cuatro ésteres de la muestra eslovaca/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel])assert.doesNotMatch(panel,/Brokl et al\. \(2013\) · fracción 1 frente a fracción 4|Denominaciones habituales de ylang-ylang/);
+console.log('PASS: independent ylang-ylang chapters, 2901 words, eleven sources, seven WebP images, fractions and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
