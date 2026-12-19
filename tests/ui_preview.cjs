@@ -231,7 +231,8 @@ const dest = path.resolve('build/ui-previews');
      await page.setViewportSize({width:393,height:852});
      await capture('60-ficha-'+id);
      const sections=await page.locator('#readerSection option').evaluateAll(nodes=>nodes.map(n=>n.value).filter(Boolean));
-     assert.deepEqual(sections,carrier?['monograph','identity','precautions','lipids','physical','evidence','storage','references','my-note']:['aroma','monograph','identity','chemistry','evidence','precautions','storage','references','my-note']);
+     const expectedReaderSections=carrier?['monograph','identity','precautions','lipids','physical','evidence','storage','references','my-note']:['aroma',...(['rosa-damasco','manzanilla'].includes(id)?['longread']:[]),'monograph','identity','chemistry','evidence','precautions','storage','references','my-note'];
+     assert.deepEqual(sections,expectedReaderSections,id+' reader sections');
      for(const section of sections){
        await page.locator('#readerSection').selectOption(section);
        assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
