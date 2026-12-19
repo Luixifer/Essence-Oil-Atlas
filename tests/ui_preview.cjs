@@ -1615,6 +1615,42 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Tea tree read overflow '+width);
    }
    console.log('PASS: second illustrated monograph, chapter isolation, search, images, citations and mobile layout.');
+   // Third edition: verify all sources and paragraphs, images, search and responsive layout.
+   await deepPage.evaluate(()=>detail('menta'));
+   const mintDeep=JSON.parse(await fs.readFile('editorial/premium-120-menta.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),6);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),3);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing peppermint photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'88-menta-lectura.png')});
+   for(const c of mintDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-investigacion .reading-metrics').innerText(),/29\/62 \(46,8 %\)/);
+   assert.match(await deepPage.locator('#reading-autenticidad .reading-metrics').innerText(),/53 %/);
+   assert.doesNotMatch(await deepPage.locator('#longread').innerText(),/51 productos etiquetados|Muestras auténticas conocidas/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('quimiometría');
+   assert.ok(await deepPage.locator('#readerSearchResults [data-reader-search-result]').count()>=1);
+   await deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'La quimiometría emplea herramientas estadísticas'}).click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-autenticidad');
+   await deepPage.screenshot({path:path.join(dest,'89-menta-autenticidad.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Peppermint read overflow '+width);
+   }
+   console.log('PASS: third illustrated monograph, chapter isolation, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);
