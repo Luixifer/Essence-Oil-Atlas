@@ -1,0 +1,98 @@
+{
+  "profile": "geranio",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "botanica": {
+      "path": "photos/editorial/geranio/geranio-botanica.webp",
+      "alt": "Porte arbustivo y pequeñas flores rosadas de un pelargonio aromático en un entorno rocoso recreado.",
+      "caption": "Porte arbustivo y pequeñas flores rosadas de un pelargonio aromático en un entorno rocoso recreado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 275414,
+      "sha256": "4cd122d0c9c1095a16b9f149bbf823c9c364e19e18638c12346fd778a041b419",
+      "promptSummary": "Recreación fotorrealista de Pelargonium graveolens silvestre en ambiente subtropical austral rocoso; arbusto ramificado, hojas profundamente recortadas y aterciopeladas, flores pálidas de cinco pétalos con venación púrpura.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    },
+    "hoja": {
+      "path": "photos/editorial/geranio/geranio-hoja.webp",
+      "alt": "Detalle recreado de una hoja recortada con pubescencia; no es una micrografía de tricomas.",
+      "caption": "Detalle recreado de una hoja recortada con pubescencia; no es una micrografía de tricomas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 136574,
+      "sha256": "0d05d04886247f41a55dbaca8fc930cf042e01d8d53ddc6983cc13546e4587ad",
+      "promptSummary": "Recreación macro de hoja verde de pelargonio, lóbulos, dientes y pelos finos visibles con luz natural oblicua.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    },
+    "cultivo": {
+      "path": "photos/editorial/geranio/geranio-cultivo.webp",
+      "alt": "Recreación de hileras de pelargonios destinados a perfumería en un paisaje subtropical.",
+      "caption": "Recreación de hileras de pelargonios destinados a perfumería en un paisaje subtropical.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 234630,
+      "sha256": "e09f358b74ea8f63267065e4835f447e2c2bf1d3d5a822497ef091996d683202",
+      "promptSummary": "Fotografía documental recreada de explotación de híbridos rosat con hileras de arbustos de follaje verde y flores rosadas pequeñas, suelo rojizo y paisaje subtropical.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    },
+    "esquejes": {
+      "path": "photos/editorial/geranio/geranio-esquejes.webp",
+      "alt": "Recreación de plantas jóvenes de pelargonio en macetas de propagación.",
+      "caption": "Recreación de plantas jóvenes de pelargonio en macetas de propagación.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 182142,
+      "sha256": "054581f7763a421dedee4eeb1f259b15937bbe26f04041713224cb0377c04a8d",
+      "promptSummary": "Fotografía recreada de vivero hortícola, pelargonios jóvenes en macetas de propagación y luz natural de invernadero.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    },
+    "cosecha": {
+      "path": "photos/editorial/geranio/geranio-cosecha.webp",
+      "alt": "Recreación de brotes y hojas recién recolectados para su transformación.",
+      "caption": "Recreación de brotes y hojas recién recolectados para su transformación.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 250092,
+      "sha256": "c3ec4528ef312fe14babaec385e1f389d70db2524b7ab8c1c680fbe1ca3487c5",
+      "promptSummary": "Recreación de cosecha de ramillas frescas de pelargonio en cesta de mimbre junto a plantas cultivadas.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    },
+    "destilacion": {
+      "path": "photos/editorial/geranio/geranio-destilacion.webp",
+      "alt": "Recreación de una destilería de biomasa de pelargonio; no es un plano ni una instalación certificada.",
+      "caption": "Recreación de una destilería de biomasa de pelargonio; no es un plano ni una instalación certificada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 135590,
+      "sha256": "dfedaa8b722806ce82fa18281902e20c3a02ac32b287b4f2094d323f9a9b8329",
+      "promptSummary": "Fotografía recreada de pequeño taller industrial de destilación, equipo de acero inoxidable con condensador y brotes frescos de pelargonio.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    },
+    "olfato": {
+      "path": "photos/editorial/geranio/geranio-olfato.webp",
+      "alt": "Recreación de un brote aromático y un frasco cerrado, sin identificación de lote.",
+      "caption": "Recreación de un brote aromático y un frasco cerrado, sin identificación de lote.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 99760,
+      "sha256": "788aa6aaaa79100324a880afd2b75b01cf74d8c3e256658c6383c819191bb003",
+      "promptSummary": "Fotografía recreada de frasco de vidrio ámbar sin etiqueta junto a brote de pelargonio de hojas recortadas y flor rosa pálida, sobre piedra mate.",
+      "visualReview": "Revisada visualmente en conjunto con las demás recreaciones; no identifica un ejemplar ni un cultivar autenticado."
+    }
+  }
+}
