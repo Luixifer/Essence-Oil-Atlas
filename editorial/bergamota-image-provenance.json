@@ -1,0 +1,91 @@
+{
+  "profile": "bergamota",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/bergamota/bergamota-paisaje.webp",
+      "alt": "Recreación de un huerto de bergamotas junto a la costa de Calabria.",
+      "caption": "Recreación de un huerto de bergamotas junto a la costa de Calabria.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 192368,
+      "sha256": "c0dd4b397b50efb04807b7fcf0b299d81642e0f1787d16af9ee41306b06584be",
+      "prompt": "Photorealistic editorial photography for a premium Spanish botanical mobile encyclopedia, landscape 16:9, truthful natural textures and understated documentary composition. No words, writing, labels, brand marks, collage, frames, or drawings. Natural coastal bergamot orchard in southern Calabria near the Ionian sea, mature citrus bergamia trees with small round slightly pear-necked yellow-green bergamot fruits, gently sloping terrain, sea far in the background, soft late winter light, real agricultural grove, not a tourist postcard."
+    },
+    "botanica": {
+      "path": "photos/editorial/bergamota/bergamota-botanica.webp",
+      "alt": "Detalle recreado del fruto, flores y hojas de bergamota.",
+      "caption": "Detalle recreado del fruto, flores y hojas de bergamota.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 109736,
+      "sha256": "d4eda54431dd2f146421ea34e1f28bf9dda2a94544ab37d6e82185d96579f8bc",
+      "prompt": "Photorealistic editorial photography for a premium Spanish botanical mobile encyclopedia, landscape 16:9, truthful natural textures and understated documentary composition. No words, writing, labels, brand marks, collage, frames, or drawings. Macro botanical portrait of true Citrus bergamia (not lemon and not Monarda): a richly textured mature round to obovoid yellow-green citrus fruit with short neck, broad glossy ovate leaves and a small cluster of delicate white five-petal flowers on living branch, no elongated lemons."
+    },
+    "historia": {
+      "path": "photos/editorial/bergamota/bergamota-historia.webp",
+      "alt": "Recreación de un taller europeo de perfumería de época; no es una fotografía histórica.",
+      "caption": "Recreación de un taller europeo de perfumería de época; no es una fotografía histórica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 95836,
+      "sha256": "a1db79135f261e4fde4206d1d8df9b20285fcd5a251a256e510e0d3a445f66ed",
+      "prompt": "Photorealistic documentary reconstruction of an eighteenth-century European perfume workshop, landscape 16:9. Antique simple glass stoppered flasks, copper still in background and a single uniformly yellow-green bergamot citrus fruit on a wooden table, softly lit by a window. The fruit is nearly spherical, subtly pear-shaped, with a mostly smooth finely pebbled rind, resembling a round yellow orange, not bumpy, no lime, no kaffir lime. No writing or brands, quiet restrained historical composition."
+    },
+    "cultivo": {
+      "path": "photos/editorial/bergamota/bergamota-cultivo.webp",
+      "alt": "Recreación de frutos recolectados en una plantación mediterránea.",
+      "caption": "Recreación de frutos recolectados en una plantación mediterránea.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 203806,
+      "sha256": "a06d4e6c9d7a2cd4df9207be85f2020644f1b0e255fe8794a1c219fd825d05e1",
+      "prompt": "Photorealistic editorial photography for a premium Spanish botanical mobile encyclopedia, landscape 16:9, truthful natural textures and understated documentary composition. No words, writing, labels, brand marks, collage, frames, or drawings. Real Calabrian bergamot harvest scene, wooden shallow orchard crate containing yellow-green rounded obovoid bergamot fruits, mottled peels and leafy twigs beside grove trees, winter daylight, no people, no lemons."
+    },
+    "extraccion": {
+      "path": "photos/editorial/bergamota/bergamota-extraccion.webp",
+      "alt": "Recreación conceptual de materiales vinculados a la extracción histórica con esponjas; no es una guía práctica.",
+      "caption": "Recreación conceptual de materiales vinculados a la extracción histórica con esponjas; no es una guía práctica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 131540,
+      "sha256": "6c548bf8fa4fb4ca3b927fbf78bef8be05b209552f5dcbe4f9e608fd596808fc",
+      "prompt": "Photorealistic editorial photography for a premium Spanish botanical mobile encyclopedia, landscape 16:9, truthful natural textures and understated documentary composition. No words, writing, labels, brand marks, collage, frames, or drawings. Recreation of a historical Calabrian bergamot oil collection still life: opened empty citrus bergamot rind halves, natural soft sea sponges and plain glazed ceramic bowl on a modest wooden workbench, no instruction, no human hands, historical agricultural craft objects, realistic documentary photography."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/bergamota/bergamota-preparaciones.webp",
+      "alt": "Recreación de dos productos diferentes: frasco cerrado de esencia y té ya elaborado. No propone incorporarlos entre sí.",
+      "caption": "Recreación de dos productos diferentes: frasco cerrado de esencia y té ya elaborado. No propone incorporarlos entre sí.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 101652,
+      "sha256": "7126d5573689fa3463b9383b444e6b90710899199096796181fe0d42a5f43b09",
+      "prompt": "Photorealistic editorial still life, landscape 16:9. Small sealed amber glass essential oil vial on its own clean stone coaster at the left, separate loose black tea leaves and a ceramic cup of brewed tea on the far right, clear space between, no oil being added to tea. Background has one almost round yellow bergamot fruit, smooth finely pebbled peel like a subtly pear-shaped yellow orange, NOT a wrinkled green kaffir lime, not elongated lemon. Natural daylight, premium restrained real photography, no labels, hands or text."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/bergamota/bergamota-autenticidad.webp",
+      "alt": "Recreación de un laboratorio con instrumental analítico; no documenta los estudios citados.",
+      "caption": "Recreación de un laboratorio con instrumental analítico; no documenta los estudios citados.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 74594,
+      "sha256": "37ebbb976505e8c1e476fcc37723d67516b9375ebcbc66d878db6815ea1feab6",
+      "prompt": "Photorealistic editorial photography for a premium Spanish botanical mobile encyclopedia, landscape 16:9, truthful natural textures and understated documentary composition. No words, writing, labels, brand marks, collage, frames, or drawings. Professional analytical chemistry laboratory, clean sample tray with capped transparent vials, HPLC laboratory instrument to the rear, a single yellow green round bergamot fruit and closed amber sample on a separate bench, no people, photorealistic equipment, soft neutral light."
+    }
+  }
+}
