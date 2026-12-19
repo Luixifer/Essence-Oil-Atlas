@@ -2120,6 +2120,44 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Palmarosa read overflow '+width);
    }
    console.log('PASS: fifteenth illustrated monograph, harvest, organ chemistry, search, images, citations and mobile layout.');
+   // Sixteenth edition: patchouli, internal glands, drying, organ chemistry and mobile layout.
+   await deepPage.evaluate(()=>detail('pachuli'));
+   const patDeep=JSON.parse(await fs.readFile('editorial/premium-133-pachuli.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),5);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing pachuli photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'114-pachuli-lectura.png')});
+   for(const c of patDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-secado .reading-metrics').innerText(),/135–150 días/);
+   assert.match(await deepPage.locator('#reading-organos .reading-metrics').innerText(),/17,08 \/ 0,85 %/);
+   assert.match(await deepPage.locator('#reading-quimica .reading-metrics').innerText(),/33,52–34,53 %/);
+   assert.match(await deepPage.locator('#reading-investigacion .reading-metrics').innerText(),/Sin diferencias significativas/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('células especializadas');
+   const patSearch=deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'La reserva de esencia que no se ve desde fuera'});
+   assert.equal(await patSearch.count(),1);
+   await patSearch.click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-glandulas');
+   await deepPage.screenshot({path:path.join(dest,'115-pachuli-glandulas.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Patchouli read overflow '+width);
+   }
+   console.log('PASS: sixteenth illustrated monograph, drying, organ chemistry, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);

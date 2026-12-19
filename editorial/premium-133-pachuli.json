@@ -1,0 +1,281 @@
+{
+  "edition": "0.1.133",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "pachuli",
+  "sources": {
+    "patchKew": [
+      "Royal Botanic Gardens, Kew · Pogostemon cablin, nombre aceptado y distribución",
+      "https://powo.science.kew.org/taxon/454827-1"
+    ],
+    "patchKewNames": [
+      "Kew · Medicinal Plant Names Services, identidades asociadas a patchouli",
+      "https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=patchouli"
+    ],
+    "patchFlora": [
+      "Flora of China · Pogostemon cablin, descripción botánica",
+      "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200020033"
+    ],
+    "patchProsea": [
+      "PROSEA · Pogostemon, historia, cultivo y producción",
+      "https://prosea.prota4u.org/view.aspx?id=672"
+    ],
+    "patchFao": [
+      "FAO · Minor oil crops, monografía agrícola sobre pachulí",
+      "https://www.fao.org/4/x5043e/x5043e0i.htm"
+    ],
+    "patchReview": [
+      "Van Beek y Joulain (2018) · revisión especializada de aceite esencial de pachulí",
+      "https://doi.org/10.1002/ffj.3418"
+    ],
+    "patchHenderson": [
+      "Henderson et al. (1970) · sitios de acumulación de sesquiterpenos en la planta",
+      "https://doi.org/10.1016/S0031-9422(00)85312-1"
+    ],
+    "patchGuo": [
+      "Guo et al. (2013) · glándulas internas y tricomas glandulares externos",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3813755/"
+    ],
+    "patchTripathi": [
+      "Tripathi y Hazarika (2014) · cosecha, secado y almacenamiento en el noreste de India",
+      "https://doi.org/10.1080/0972060X.2014.1001189"
+    ],
+    "patchHussin": [
+      "Hussin et al. (2012) · análisis cuantitativo de aceites de distintos tratamientos",
+      "https://pubmed.ncbi.nlm.nih.gov/22908584/"
+    ],
+    "patchLuo1999": [
+      "Luo et al. (1999) · comparación de tallos y hojas de Gaoyao",
+      "https://pubmed.ncbi.nlm.nih.gov/12575058/"
+    ],
+    "patchLuo2002": [
+      "Luo et al. (2002) · composición de órganos y épocas de cosecha en Hainan",
+      "https://pubmed.ncbi.nlm.nih.gov/12583236/"
+    ],
+    "patchLuo2003": [
+      "Luo et al. (2003) · grupos químicos de pogostona y patchoulol",
+      "https://pubmed.ncbi.nlm.nih.gov/12889135/"
+    ],
+    "patchVerma": [
+      "Verma et al. (2019) · composición por órganos, aceite de raíz y partes aéreas",
+      "https://doi.org/10.1080/10412905.2019.1566100"
+    ],
+    "patchShin": [
+      "Shin et al. (2020) · ensayo aleatorizado de corta duración con personal de urgencias",
+      "https://pubmed.ncbi.nlm.nih.gov/32907352/"
+    ],
+    "patchSilva": [
+      "Silva-Filho et al. (2016) · aceite de pachulí, leucocitos y modelos de inflamación",
+      "https://pubmed.ncbi.nlm.nih.gov/27847207/"
+    ],
+    "patchLee": [
+      "Lee et al. (2020) · revisión mecanística del patchoulol aislado",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7543893/"
+    ],
+    "patchEFSA": [
+      "EFSA FEEDAP (2025) · cinco lotes de un aditivo para piensos y seguridad de sus manipuladores",
+      "https://doi.org/10.2903/j.efsa.2025.9357"
+    ],
+    "patchISO": [
+      "ISO 3757:2002 · aceite de pachulí, confirmada en 2023",
+      "https://www.iso.org/standard/32035.html"
+    ],
+    "patchEU": [
+      "Reglamento de Ejecución (UE) 2026/528 · aditivo para piensos y protección de usuarios",
+      "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32026R0528"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El aroma de un bosque que viajó entre tejidos",
+      "paragraphs": [
+        "Si el pachulí se presentara únicamente por su olor, sería fácil imaginar que procede del interior oscuro de un tronco o de unas raíces enterradas. Sin embargo, la materia que alimenta su destilería suele ser una planta verde, de hojas anchas, pariente de muchas hierbas aromáticas conocidas. Bajo el sol tropical, su aspecto no se corresponde con la impresión de madera antigua, suelo húmedo o tabaco que puede sugerir su perfume. Esa distancia entre el origen vegetal y la experiencia olfativa es el primer hilo conductor de esta monografía.",
+        "El aceite no se obtiene de la tierra que rodea la planta, ni necesita contener partículas de aquella para recordar a un bosque. El patchoulol, llamado también alcohol de pachulí, forma parte de una compleja combinación de sustancias volátiles en la que predominan muchos sesquiterpenos. El nombre alcohol, en este contexto, designa una familia química y no indica que el destilado esté hecho con etanol. La fragancia tiene un carácter persistente por el conjunto de sus componentes; reducirla a la molécula mayoritaria haría perder muchos matices.",
+        "Mucho antes de que el pachulí se vendiera en pequeños frascos, sus hojas viajaban entre prendas y artículos de comercio. En distintas regiones asiáticas se emplearon hojas secas de especies de Pogostemon para perfumar tejidos y espacios de almacenamiento. PROSEA relata cómo la llegada de chales de India dio a conocer ese olor en Europa y sitúa en 1844 la llegada a Londres de hojas secas. El interés de los fabricantes textiles por reproducir aquel perfume precede a su amplia incorporación a la perfumería industrial.",
+        "La reconstrucción agronómica de PROSEA propone que el cultivo orientado a obtener esencia comenzó en Penang, probablemente durante el siglo XIX, con plantas procedentes de Filipinas. Menciona su traslado a Java en 1895 y a Sumatra en 1910, y el establecimiento de la producción en Aceh hacia 1920. Son hitos consignados en una fuente histórica, no fechas de un supuesto descubrimiento único de la planta. Las rutas de una especie cultivada pueden ser tan complejas como las del perfume que produce. La FAO recuerda su asociación cultural con la década de 1960, pero la historia del comercio asiático de esta materia es mucho más antigua."
+      ],
+      "sources": [
+        "patchKew",
+        "patchFlora",
+        "patchReview",
+        "patchProsea",
+        "patchFao"
+      ]
+    },
+    {
+      "id": "identidad",
+      "title": "Cablin: la especie detrás de un nombre viajero",
+      "paragraphs": [
+        "El nombre aceptado en Plants of the World Online es Pogostemon cablin (Blanco) Benth., de la familia Lamiaceae. En 1837 Blanco lo había descrito bajo el nombre Mentha cablin; su traslado al género Pogostemon quedó publicado en 1848. Los nombres de los botánicos entre paréntesis y al final cuentan esa historia de clasificación. En etiquetas antiguas aparecen grafías como patchouly y nombres hoy tratados como sinónimos. No deben interpretarse automáticamente como otras especies, pero tampoco basta reconocer una palabra parecida para identificar una muestra.",
+        "La base de nombres de plantas medicinales de Kew vincula la palabra inglesa patchouli con varias identidades, entre ellas Pogostemon heyneanus. Este último es conocido en bibliografía asiática como pachulí de Java o de India, apelativos que pueden generar confusión porque Java también ha producido aceite de P. cablin. El nombre geográfico no sustituye al científico. PROSEA documenta usos aromáticos de ambos, aunque distingue la importancia comercial del destilado de P. cablin.",
+        "Kew incluye entre las áreas nativas de la especie zonas de Malesia, Sri Lanka y Nueva Guinea, mientras que la monografía histórica de PROSEA reconoce que el origen exacto es difícil de reconstruir tras siglos de cultivo y dispersión humana. Es importante separar el área tratada como nativa por una autoridad taxonómica, la hipótesis sobre el lugar donde comenzó su domesticación y el origen de un lote comercial actual. ISO 3757:2002 delimita la identidad de la materia regulada a P. cablin y no a cualquier producto de olor parecido."
+      ],
+      "sources": [
+        "patchKew",
+        "patchKewNames",
+        "patchFlora",
+        "patchISO"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Una labiácea de hojas grandes y flores discretas",
+      "paragraphs": [
+        "El pachulí es una hierba perenne o pequeño subarbusto aromático cuyo porte puede alcanzar aproximadamente un metro en las descripciones florísticas. Sus tallos ascendentes presentan una cubierta de pelos y las hojas se disponen opuestas. El limbo es relativamente ancho, entre redondeado y oval; el margen presenta incisiones y dientes irregulares. El haz y el envés no tienen exactamente el mismo aspecto: la pubescencia puede hacerse especialmente visible en la cara inferior, donde también sobresalen las nervaduras. Estas características lo alejan de una gramínea o de una planta resinosa.",
+        "Flora of China describe limbos de 2 a 10,5 centímetros de longitud, pecíolos apreciables y unas cinco parejas de nervios laterales. Cuando florece, desarrolla espigas terminales y axilares de alrededor de 4 a 6,5 centímetros de largo, pobladas por agrupaciones de flores pequeñas. Las corolas pueden ser púrpuras y los cálices son tubulares y pelosos. No todas las plantaciones presentan estas espigas en la visita de un observador: la propagación vegetativa y la cosecha del follaje producen campos que pueden permanecer durante mucho tiempo sin flores visibles.",
+        "Un retrato de una hoja es útil para reconocer la fisonomía general, pero otras labiáceas comparten hojas opuestas, pelos o márgenes dentados. La determinación de una especie exige valorar simultáneamente los caracteres de la planta, su documentación y, cuando haga falta, su material reproductivo o análisis adicional. La recreación floral de este capítulo ilustra la estructura descrita en la flora, no acredita la identidad de una población real ni representa un espécimen depositado en herbario."
+      ],
+      "sources": [
+        "patchFlora",
+        "patchKew",
+        "patchGuo"
+      ]
+    },
+    {
+      "id": "glandulas",
+      "title": "La reserva de esencia que no se ve desde fuera",
+      "paragraphs": [
+        "Al examinar el envés de una hoja de pachulí se ve una superficie de pelos y relieves. Su anatomía aromática, sin embargo, comprende mucho más que esas estructuras externas. Henderson y colaboradores publicaron en 1970 una investigación que combinaba análisis de cantidades pequeñas de tejido con microscopía. Hallaron sesquiterpenos en los tricomas glandulares de la cubierta foliar y también en células especializadas situadas dentro del tejido vegetal. Una hoja aromática no es necesariamente una película de aceite adherida a su superficie.",
+        "Cuatro décadas después, Guo y colaboradores describieron mediante técnicas histológicas y microscópicas tres tipos de tricomas que producen secreciones y dos clases de glándulas internas. Encontraron en estas últimas sustancias pertenecientes a diferentes grupos químicos y estudiaron estructuras celulares implicadas en su formación y transporte. Sus observaciones permiten distinguir dos espacios de acumulación, externo e interno, sin confundir los pelos vegetales visibles con las diminutas glándulas secretoras. Las investigaciones anatómicas no convierten una fotografía de una hoja en una micrografía.",
+        "La revisión especializada de Van Beek y Joulain resume las observaciones históricas que estiman una contribución comparable de ambas reservas al aceite de las hojas estudiadas; no se trata de una proporción garantizada para cada cultivar. Esa disposición interna ayuda a explicar por qué la destilación de follaje fresco puede recuperar menos esencia incluso al comparar sobre materia seca. Para el lector, es un ejemplo de cómo una diferencia invisible a simple vista puede tener consecuencias económicas notables en la fábrica."
+      ],
+      "sources": [
+        "patchHenderson",
+        "patchGuo",
+        "patchReview"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "Una planta tropical que vuelve a brotar tras el corte",
+      "paragraphs": [
+        "El cultivo comercial de pachulí depende del equilibrio entre humedad, suelo aireado y temperatura. La monografía agrícola de la FAO recoge condiciones de referencia de 22 a 32 grados centígrados y precipitaciones anuales de 1.500 a 3.000 milímetros distribuidas durante el año. Se trata de una caracterización de regiones favorables, no de una receta universal para regar una maceta. El agua acumulada junto a las raíces y una parcela agotada pueden perjudicar a la planta, incluso en un clima aparentemente idóneo para su desarrollo.",
+        "La multiplicación por esquejes facilita conservar plantas seleccionadas por sus características y permite establecer nuevas parcelas sin depender de que aparezcan semillas. Una población cultivada por este sistema puede ser uniforme, pero sigue respondiendo al ambiente, a las enfermedades y a las decisiones agrícolas. El estado sanitario de las plantas de propagación, el drenaje y la renovación de parcelas tienen consecuencias para el follaje disponible. El hecho de que una planta proceda de una región famosa por su pachulí no basta para prever su rendimiento.",
+        "Tripathi y Hazarika examinaron durante tres años el material cultivado en condiciones tropicales húmedas del noreste de India. Las hojas del primer año proporcionaron más aceite por masa seca que las de las cosechas de años posteriores, y dentro de las etapas de desarrollo estudiadas destacaron las hojas semimaduras. Los datos explican por qué ni el número de cortes ni el tamaño de las hojas, considerados aisladamente, son buenos sustitutos de una medición de rendimiento. La agricultura implica elegir qué se quiere optimizar: biomasa, aceite recuperable, composición o continuidad de la explotación."
+      ],
+      "sources": [
+        "patchFao",
+        "patchTripathi",
+        "patchProsea"
+      ]
+    },
+    {
+      "id": "secado",
+      "title": "El trabajo decisivo que ocurre antes de la destilación",
+      "paragraphs": [
+        "El secado del pachulí tiene una lógica distinta de la de otras plantas que se destilan rápidamente tras el corte. Al retirar parte del agua y alterar la accesibilidad de sus glándulas, se facilita la liberación del aceite interno. Una manera tradicional de tratar las hojas es distribuirlas en superficies ventiladas, protegidas de las condiciones que propician deterioro. Su transformación no se limita al cambio de color: el estado físico de los tejidos condiciona lo que puede recuperar el destilador. La presencia de mohos o un olor deteriorado no debe considerarse un requisito del auténtico pachulí.",
+        "En el estudio de Tripathi y Hazarika, el sistema de secado combinado y el período de almacenamiento de hojas secas fueron variables relevantes. Los autores situaron el máximo rendimiento observado en el intervalo de 135 a 150 días de almacenamiento. Se trata de su ensayo, con su materia vegetal y clima, no de una duración que el atlas recomiende aplicar. La revisión de Van Beek y Joulain recoge además estudios históricos con resultados diferentes entre tipos de secado y con incertidumbre acerca de qué transformaciones suceden durante el almacenamiento.",
+        "Conviene distinguir el secado de la fermentación deliberada y del envejecimiento del aceite ya destilado. Son fenómenos distintos. Hussin y colaboradores compararon aceites de plantas frescas, maduras y sometidas a fermentación, además de muestras comerciales; encontraron patchoulol como principal volátil en todos esos aceites, con variación en su proporción. No se puede deducir de ello que todas las hojas deban fermentar, ni que almacenar el frasco durante años produzca necesariamente un perfume mejor. Una materia vegetal bien conservada y una esencia trazable siguen siendo requisitos fundamentales."
+      ],
+      "sources": [
+        "patchTripathi",
+        "patchReview",
+        "patchHussin"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "Del follaje seco a un destilado de fondo profundo",
+      "paragraphs": [
+        "El pachulí comercial se obtiene habitualmente haciendo pasar vapor por la materia vegetal preparada. El vapor arrastra sustancias volátiles y después atraviesa un sistema de condensación; la fase oleosa se separa del agua condensada. No debe imaginarse que toda la esencia abandona el tejido al mismo tiempo, ni que añadir más calor siempre produzca un resultado mejor. La geometría de la carga, su compactación y el acceso del vapor afectan a la recuperación. La elaboración industrial exige equipo adecuado, control y personal capacitado.",
+        "También se han empleado procedimientos de hidrodestilación en los que la planta entra en contacto directo con el agua en ebullición. Los estudios de laboratorio pueden así comparar cantidades pequeñas de follaje o de órganos diferentes, aunque el comportamiento de ese equipo no sea idéntico al de una planta productiva. La revisión especializada describe cómo el período de destilación y las condiciones del sistema modifican el balance de compuestos. Un aceite obtenido mediante extracción con disolvente, o un extracto concentrado en una fracción, no debe venderse sin más como el destilado íntegro de hojas.",
+        "La FAO señala que el aspecto del aceite va desde tonos pardos hasta amarillos más claros en materiales obtenidos mediante técnicas modernas o redestilados. La coloración puede guardar relación con las condiciones del proceso, por lo que no es una escala de calidad por sí sola. Un lote bien descrito indica el órgano, método de obtención y posibles tratamientos posteriores. En ausencia de esa información, la palabra oscuro o claro ofrece una pista sensorial, pero no resuelve la identidad de la materia."
+      ],
+      "sources": [
+        "patchProsea",
+        "patchFao",
+        "patchReview",
+        "patchHussin"
+      ]
+    },
+    {
+      "id": "organos",
+      "title": "La geografía química dentro de una misma planta",
+      "paragraphs": [
+        "En Wanning, Hainan, un trabajo publicado en 2002 encontró un contraste muy preciso entre los destilados de tallos y de hojas. El alcohol de pachulí representaba un 36,06 % en los primeros y un 37,74 % en las segundas. En cambio, la pogostona pasó de 17,08 % en los tallos a solo 0,85 % en las hojas. Al comparar únicamente la proporción del constituyente famoso, se habría pasado por alto una diferencia importante en otro componente. Son cifras recogidas de los resultados del resumen de ese estudio concreto.",
+        "Otro análisis, publicado por Luo y colaboradores en 1999, examinó el material de Gaoyao, Guangdong. Allí se publicó un 30,99 % de pogostona en aceite de tallos y un 21,31 % en el de hojas; las cifras de patchoulol fueron respectivamente 10,26 % y 37,53 %. La dirección y amplitud de las diferencias entre órganos no reproducen exactamente lo observado en Hainan. Los perfiles de diversos territorios y materiales aportan pistas sobre la variación, aunque una comparación de artículos no permita atribuirla toda al clima.",
+        "En 2019, Verma y colaboradores analizaron aceites de hojas, inflorescencias, partes aéreas completas y raíces. Sus destilados aéreos presentaron entre 42,2 y 57,7 % de alcohol de pachulí, mientras que la raíz destacó por una proporción de pogostona del 70,2 %. Esta última no es una descripción de la esencia comercial de hojas. Una abundancia cromatográfica elevada no mide el rendimiento del órgano ni permite establecer cuál es más apropiado para un uso humano. El lector puede descubrir cómo la ubicación del tejido dentro de la planta es una variable científica, no un detalle ornamental."
+      ],
+      "sources": [
+        "patchLuo1999",
+        "patchLuo2002",
+        "patchVerma",
+        "patchLuo2003"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Patchoulol, guaienos y pogostona: tres maneras de leer una esencia",
+      "paragraphs": [
+        "Los sesquiterpenos constituyen una parte considerable del perfil típico de pachulí. El patchoulol es un alcohol sesquiterpénico, mientras que nombres como alfa-bulneseno y alfa-guaieno corresponden a hidrocarburos. El guaieno que aparece bajo denominaciones sistemáticas en los informes analíticos requiere atender al compuesto exacto: las denominaciones tradicionales pueden variar entre autores. La pogostona, en cambio, no es un sesquiterpeno; merece una categoría propia. Un mapa de familias químicas ofrece más información que una lista indiferenciada de nombres.",
+        "Luo y colaboradores encontraron en 2003 materiales chinos con dos patrones que denominaron tipo pogostona y tipo patchoulol. Los primeros se asociaron en su estudio al llamado Shipai Huoxiang y los segundos a Hainan Huoxiang, con diferencias en su composición. No se propone aquí que todos los cultivares se encajen de manera infalible en dos frascos comerciales. Para identificar un lote concreto harían falta su documentación y análisis, y para demostrar que una propiedad sanitaria difiere entre grupos harían falta estudios adecuados.",
+        "Un ejemplo particularmente bien documentado de variación entre lotes procede del dictamen de EFSA de 2025 sobre un producto destinado a piensos. Sus cinco lotes contenían 33,52–34,53 % de área cromatográfica de alcohol de pachulí y 16,43–17,21 % de alfa-bulneseno. La tabla reúne las cuatro sustancias consideradas en la especificación del solicitante. Son rangos medidos por GC-MS para ese producto, no los límites universales permitidos por una norma, ni porcentajes de masa comprobados con factores de respuesta individuales. El dictamen tampoco estudia el uso de esos lotes como cosméticos o remedios domésticos."
+      ],
+      "sources": [
+        "patchReview",
+        "patchLuo2003",
+        "patchHussin",
+        "patchEFSA"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Los componentes del perfume no pesan igual ante nuestra nariz",
+      "paragraphs": [
+        "Una fragancia tiene un paisaje temporal. Los primeros segundos de la percepción no son necesariamente idénticos al carácter que deja al transcurrir el tiempo. En perfumería, el pachulí suele situarse entre las materias de fondo por su persistencia y sus facetas que evocan tierra, madera y especias. No significa que sea madera de sándalo ni que proceda de raíces como el vetiver. La galería contrapone esas materias para ayudar a comprender que una impresión olfativa semejante puede tener orígenes botánicos y químicos muy diferentes.",
+        "Medir los constituyentes de un aceite por cromatografía permite describirlo químicamente, pero no indica directamente la intensidad con que cada componente aparece ante una nariz humana. El patchoulol aporta su carácter reconocible; la literatura especializada también estudia sustancias presentes en menor cantidad, como el norpatchoulenol. Las interacciones entre componentes, la volatilidad y los umbrales de percepción complican la relación entre composición y olor. Cualquier descripción sensorial debe considerarse una forma de comunicación, no una prueba de pureza ni una escala objetiva de eficacia.",
+        "El destilado puede actuar como soporte olfativo de una composición, aportando una transición entre facetas frescas y persistentes. Se trata de un concepto de perfumería distinto de una promesa de duración exacta en horas. El fondo terroso puede percibirse de manera distinta según la matriz, el material sobre el que se ha aplicado un perfume elaborado y la sensibilidad individual. Esta monografía no propone fórmulas de aplicación: el objetivo es enseñar al lector a reconocer el carácter de una materia aromática sin atribuirle propiedades médicas por su fama."
+      ],
+      "sources": [
+        "patchReview",
+        "patchProsea",
+        "patchFao"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Del experimento celular al estudio realizado en urgencias",
+      "paragraphs": [
+        "En 2020, Shin y colaboradores publicaron un ensayo aleatorizado de corta duración con cincuenta profesionales de enfermería de urgencias, distribuidos en dos grupos de veinticinco. Se comparó una intervención de inhalación de pachulí en aceite de almendras dulces con el aceite portador sin pachulí. Los autores comunicaron diferencias estadísticamente significativas entre grupos en estrés y satisfacción por compasión, una dimensión de la experiencia laboral del personal de cuidados. No comunicaron diferencias significativas entre grupos para presión arterial, ritmo cardíaco, fatiga por compasión ni agotamiento profesional.",
+        "El resumen también recoge una reducción intragrupo de la fatiga por compasión respecto al punto inicial entre quienes recibieron pachulí. Ese resultado no equivale a demostrar una diferencia frente al control. Las personas podían reconocer un aroma que el portador solo no reproduce, y la duración fue muy corta; no podemos garantizar cegamiento efectivo, ni inferir efectos sostenidos o extrapolar a pacientes diagnosticados con ansiedad. La monografía no proporciona el protocolo de exposición como pauta de uso ni interpreta una diferencia estadísticamente significativa como una indicación médica.",
+        "Por otra parte, Silva-Filho y colaboradores estudiaron en 2016 mecanismos inflamatorios mediante leucocitos y modelos animales. Observaron resultados que variaban según las condiciones y la vía experimental, incluyendo mayor edema en un ensayo de aplicación tópica. La revisión de Lee y colaboradores aborda investigaciones sobre la molécula aislada patchoulol, no necesariamente sobre el aceite entero. Se trata de niveles de evidencia distintos, que no justifican tratar una enfermedad inflamatoria con el contenido de un frasco ni sustituir un tratamiento. El interés científico está en las preguntas que abren, no en convertir las hipótesis en beneficios comerciales."
+      ],
+      "sources": [
+        "patchShin",
+        "patchSilva",
+        "patchLee"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La firma química, el color y los límites de una certificación",
+      "paragraphs": [
+        "ISO 3757:2002 es la norma específica para el aceite de P. cablin; su ficha oficial indica que la edición fue confirmada en 2023. El texto íntegro no es de acceso abierto. Por eso el atlas no reproduce requisitos que no ha verificado directamente ni certifica los lotes de un artículo científico. Un informe que contenga una serie de cifras parecidas a las publicadas para el pachulí puede ofrecer una referencia, pero no equivale por sí mismo a una evaluación completa según una norma.",
+        "La revisión de Van Beek y Joulain dedica especial atención a los perfiles anómalos y a las adiciones históricas de otros materiales aromáticos, como ciertos bálsamos de gurjun. Algunos compuestos se han propuesto como señales de alerta, aunque las asignaciones cromatográficas pueden confundirse. Los autores discuten casos donde una identificación errónea de un pico originó interpretaciones contradictorias. La presencia aislada de una señal no autoriza a acusar a un fabricante de fraude: es necesario confirmar la identidad del compuesto, evaluar la firma global y disponer de referencias auténticas.",
+        "Un comprador puede preferir un pachulí claro por su aspecto, o uno oscuro por la faceta que busca en una composición. Ninguna elección acredita que sea genuino. Tiene más valor solicitar el nombre botánico, órgano utilizado, método, origen, número de lote y un análisis fechado del producto exacto. La información sobre redestilación o fraccionamiento es importante cuando se compara una esencia con otra. Los perfiles cuantitativos publicados por Hussin y los lotes evaluados por EFSA tienen contextos distintos; no deben mezclarse sin comprobar cómo se obtuvieron las cifras."
+      ],
+      "sources": [
+        "patchISO",
+        "patchReview",
+        "patchEFSA",
+        "patchHussin"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Que una esencia sea persistente no implica que sea inocua",
+      "paragraphs": [
+        "El panel FEEDAP de EFSA evaluó en 2025 un aceite de pachulí destinado a la elaboración de piensos. Aunque su evaluación se refiere a ese ámbito, formula advertencias específicas sobre quienes manipulan el concentrado: se considera irritante para piel y ojos y potencial sensibilizante cutáneo y respiratorio. El Reglamento de Ejecución (UE) 2026/528 recoge estas advertencias y limita la autorización al ámbito definido en sus condiciones. Ninguno de los dos documentos establece una indicación terapéutica humana, ni permite derivar una pauta de ingestión del cálculo realizado para otros animales.",
+        "El atlas no recomienda ingerir el aceite esencial ni aplicarlo puro. Debe mantenerse fuera del alcance infantil y animal, evitando ojos, mucosas y piel dañada. Ante antecedentes de alergia, asma u otras enfermedades, durante embarazo o lactancia o cuando se siguen tratamientos, hace falta asesoramiento sanitario individual. ANSES desaconseja con carácter general los aceites esenciales en niños y embarazadas. El olor persistente o asociado a recuerdos agradables no anticipa la tolerancia cutánea o respiratoria de quien se expone.",
+        "Conserva el producto en su envase identificado y cerrado, con las condiciones que indique el fabricante. Ante molestias o una reacción durante la exposición, interrúmpela y pide orientación sanitaria. Si se produce una ingestión accidental, consulta sin demora al Servicio de Información Toxicológica en España, disponible en el 91 562 04 20; ante síntomas graves, llama al 112. La documentación presentada en esta enciclopedia permite explorar la identidad y la ciencia del pachulí, pero no sustituye una valoración profesional. La revisión sanitaria independiente permanece pendiente antes de la comercialización."
+      ],
+      "sources": [
+        "patchEFSA",
+        "patchEU",
+        "safetyAnses",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}

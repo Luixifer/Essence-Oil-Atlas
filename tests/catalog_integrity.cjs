@@ -814,7 +814,7 @@ const palDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const palArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/palmarosa-image-provenance.json'),'utf8'));
 assert.equal(palDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(palDeep.profileId,'palmarosa');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.palmarosa)),palDeep.chapters);
 assert.equal(palDeep.chapters.length,13);
 assert.equal(new Set(palDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(palDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3123);
@@ -856,6 +856,54 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(palOil))),palDeep.c
 assert.doesNotMatch(palPanel,/Sarrou et al\. \(2013\) · cuatro órganos, dos componentes|Kholiya et al\. \(2025\) · humedad del suelo y rendimiento/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel])assert.doesNotMatch(panel,/Smitha y Rana \(2015\) · desarrollo de la palmarosa|Dangol et al\. \(2023\) · distribución quiral del linalool/);
 console.log('PASS: independent palmarosa chapters, 3123 words, 16 sources, seven WebP images, grass identity and organ-specific chemistry and preserved prior editions.');
+
+// Sixteenth long-form edition: patchouli leaves, internal glands, drying and organ chemistry.
+const patDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-133-pachuli.json'),'utf8'));
+const patArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/pachuli-image-provenance.json'),'utf8'));
+assert.equal(patDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(patDeep.profileId,'pachuli');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters});
+assert.equal(patDeep.chapters.length,13);
+assert.equal(new Set(patDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(patDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3450);
+assert.equal(Object.keys(patDeep.sources).length,20);
+const patOil=d.oils.find(o=>o.id==='pachuli'),patPanel=d.longReadPanel(patOil);
+assert.equal((patPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((patPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(patOil).filter(x=>x[0]==='longread').length,1);
+for(const c of patDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(patPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(patOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(patDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('pachuli').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(patArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(patArt.images).length,7);
+assert.equal((patPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((patPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((patPanel.match(/class="reading-metrics"/g)||[]).length,5);
+assert.equal((patPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(patArt.images)){
+ assert.ok(patDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/pachuli/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.pachuli[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(patPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(patArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.pachuli)),{"botanica":["pachuli","menta","salvia-esclarea","albahaca","lavanda"],"olfato":["vetiver","sandalo","cedro","incienso","mirra"]});
+for(const term of ['ISO 3757:2002','135–150 días','17,08 / 0,85 %','30,99 / 21,31 %','70,2 %','33,52–34,53 %','Sin diferencias significativas','91 562 04 20','glándulas internas'])assert.ok(patPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(patOil))),patDeep.chapters);
+assert.doesNotMatch(patPanel,/Smitha y Rana \(2015\) · desarrollo de la palmarosa|Kholiya et al\. \(2025\) · humedad del suelo y rendimiento/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel])assert.doesNotMatch(panel,/Tripathi y Hazarika \(2014\) · resultado agronómico|EFSA \(2025\) · cinco lotes de un aditivo para piensos/);
+console.log('PASS: independent patchouli chapters, 3450 words, 20 sources, seven WebP images, internal glands and organ-specific chemistry and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
