@@ -1,0 +1,227 @@
+{
+  "edition": "0.1.127",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "manzanilla",
+  "sources": {
+    "romKew": [
+      "Kew · Plants of the World Online: Chamaemelum nobile",
+      "https://powo.science.kew.org/taxon/192489-1"
+    ],
+    "romKewGarden": [
+      "Royal Botanic Gardens, Kew · manzanilla romana, aroma y porte",
+      "https://www.kew.org/plants/chamomile"
+    ],
+    "romCornell": [
+      "Cornell Botanic Gardens · descripción botánica de la manzanilla romana",
+      "https://cornellbotanicgardens.org/plant/roman-chamomile"
+    ],
+    "romRhs": [
+      "Royal Horticultural Society · cultivo de las manzanillas",
+      "https://www.rhs.org.uk/herbs/chamomile/grow-your-own"
+    ],
+    "romRhsSpecies": [
+      "Royal Horticultural Society · Chamaemelum nobile, distribución y cultivo",
+      "https://www.rhs.org.uk/plants/29189/chamaemelum-nobile/details"
+    ],
+    "romEmaReport": [
+      "EMA/HMPC/560906/2010 · informe de evaluación de Chamaemelum nobile, flos",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-chamaemelum-nobile-l-all-flos_en.pdf"
+    ],
+    "romFarkas03": [
+      "Farkas et al. (2003) · composición de capítulos cultivados en Eslovaquia",
+      "https://doi.org/10.1080/10412905.2003.9712073"
+    ],
+    "romValor22": [
+      "Valorisation of Roman chamomile herb (2022) · fases de crecimiento y fracciones destiladas y no volátiles",
+      "https://pubmed.ncbi.nlm.nih.gov/36076410/"
+    ],
+    "romIso": [
+      "ISO 24600:2025 · características del aceite esencial de manzanilla romana",
+      "https://www.iso.org/standard/87933.html"
+    ],
+    "romPoison": [
+      "Poison Control · seguridad de aceites esenciales concentrados",
+      "https://www.poison.org/articles/essential-oils"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "La manzanilla que convierte un sendero en un jardín aromático",
+      "paragraphs": [
+        "En lugar de levantar sus flores por encima de un campo de tallos erguidos, la manzanilla romana puede formar una alfombra de vegetación. Cerca del suelo, las hojas finamente recortadas se superponen y las pequeñas flores claras sobresalen como puntos de luz. Una de sus peculiaridades es la fragancia de la propia planta, perceptible cuando se rozan o se aplastan las hojas. El Jardín Botánico de Kew la compara con el olor de la manzana. Esa imagen explica por qué ha despertado interés no solamente como hierba de infusión, sino también como elemento de un jardín.",
+        "El aceite que se recupera mediante destilación tiene una personalidad química muy distinta de la de la matricaria. Una parte importante de sus moléculas aromáticas pertenece a los ésteres. Entre ellos hay derivados del ácido angélico; sus nombres aparecerán más adelante cuando examinemos análisis reales. La palabra manzanilla reúne dos aromas que pueden compartir ciertas impresiones olfativas sin compartir exactamente la misma composición. En un atlas de aceites esenciales, distinguir ese parentesco de una identidad es fundamental.",
+        "Esta ficha sigue el recorrido de Chamaemelum nobile desde la planta hasta la muestra analizada. El interés está en relacionar el paisaje, la floración, el material que llega al destilador y los documentos que permiten reconocer un producto. No presupone que una especie sea mejor que otra, ni que una esencia concentre todos los usos atribuidos a la hierba. Las fotografías de acompañamiento son recreaciones editoriales, destinadas a comprender el tema y no a identificar un ejemplar de procedencia desconocida."
+      ],
+      "sources": [
+        "romKewGarden",
+        "romCornell",
+        "romRhs"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De los jardines ingleses al nombre de manzanilla romana",
+      "paragraphs": [
+        "El adjetivo romana podría hacernos imaginar que la especie procede exclusivamente de Italia. El registro taxonómico de Kew dibuja una historia geográfica más amplia: sitúa su área nativa en territorios de Europa occidental, el noroeste de África y las Azores, incluyendo la península ibérica. Las denominaciones tradicionales no siempre describen la distribución de una planta. En este caso, el informe histórico elaborado para la EMA vincula el nombre con una observación botánica publicada a finales del siglo XVI en las proximidades de Roma.",
+        "En Inglaterra se desarrolló desde antiguo otra relación con la misma planta: su empleo ornamental como cobertura aromática. La historia de esos jardines permite entender por qué una hierba apreciada por sus capítulos florales también podía seleccionarse por su follaje. A lo largo del tiempo aparecieron formas cultivadas de flor doble y otras destinadas principalmente a cubrir terreno. No todos los cultivares que hoy se venden para un jardín producen la misma clase de materia prima que un cultivo especializado en flores.",
+        "La documentación farmacéutica europea posterior registró la flor y ciertas preparaciones de ella. Esa trayectoria histórica tiene valor propio, pero no es una colección de ensayos sobre el aceite esencial. Una denominación histórica como Anthemis nobilis puede remitir a la especie que hoy se acepta como Chamaemelum nobile, mientras que un preparado de un herbario antiguo puede ser difícil de reconstruir. La lectura crítica conserva el dato sobre la tradición y deja abierta la pregunta sobre la eficacia de cada preparación moderna."
+      ],
+      "sources": [
+        "romEmaReport",
+        "romKew",
+        "romKewGarden",
+        "chamNybg"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Una planta baja con flores que son pequeñas comunidades",
+      "paragraphs": [
+        "La estructura floral comparte una característica de otras asteráceas: el centro agrupa numerosas flores de disco de color amarillo, rodeadas de flores periféricas que presentan lígulas blancas. A cierta distancia vemos lo que parece una margarita de pequeñas dimensiones; al aproximarnos descubrimos una organización compleja. El capítulo se sostiene sobre un receptáculo, y cada unidad fértil puede dar origen a su propio fruto. Las hojas, en cambio, ofrecen una silueta dividida en segmentos muy estrechos.",
+        "Cornell describe ejemplares cultivados de hábito extendido y tallos ascendentes o recostados; la Royal Horticultural Society caracteriza la forma habitual en jardines como una perenne herbácea que forma tapices. Debe señalarse una diferencia entre descripciones: la ficha taxonómica general de Plants of the World Online la clasifica como anual o bienal. En esta monografía, las imágenes y la explicación del porte se refieren a las formas perennes descritas por las fuentes hortícolas. No convertimos esa característica, por sí sola, en una identificación inequívoca de todos los ejemplares.",
+        "Una fotografía de un solo capítulo no proporciona datos como el comportamiento de la planta a lo largo del tiempo. Tampoco confirma el nombre científico de una bolsa anónima de flores secas. Para documentar una materia prima se necesita relacionar la descripción con información independiente sobre su procedencia y la identificación botánica. Es importante diferenciar una fotografía que ayuda a comprender una estructura de una muestra botánica autenticada que pueda examinar un especialista."
+      ],
+      "sources": [
+        "romCornell",
+        "romRhsSpecies",
+        "romKew",
+        "chamNybg"
+      ]
+    },
+    {
+      "id": "diferencias",
+      "title": "Romana y alemana: un parentesco que no implica equivalencia",
+      "paragraphs": [
+        "Imaginemos dos fotografías tomadas a ras de suelo en sus respectivos cultivos. En la primera destacan las masas bajas y las ramas que se extienden cerca de la superficie; en la segunda, los tallos ascendentes de la matricaria anual forman otra arquitectura. La apariencia de los capítulos puede resultar engañosa porque ambas pertenecen a la familia Asteraceae y organizan las flores de manera parecida. El patrón de crecimiento añade contexto, pero no sustituye una identificación especializada.",
+        "En un examen botánico se utiliza también la estructura interna del receptáculo. La manzanilla romana se describe con receptáculo macizo, mientras que la alemana presenta un receptáculo hueco. Este contraste es útil para entender por qué la identificación no debe limitarse a contar los elementos blancos de una cabezuela. La presencia de variedades cultivadas con flores dobles y de otras especies parecidas exige interpretar los rasgos en conjunto. La fotografía de este apartado ilustra el crecimiento extendido, no simula un corte diagnóstico.",
+        "La diferencia se vuelve especialmente relevante en el laboratorio: el aceite de la romana suele destacar por diversos ésteres y el de la matricaria puede contener cantidades importantes de derivados del bisabolol y camazuleno. No se debe invertir el nombre de una especie al citar un estudio realizado con la otra. Tampoco podemos elegir un aceite por su color y omitir el nombre científico. La aplicación conserva dos fichas, dos recorridos de lectura y referencias específicas, de modo que el lector pueda volver de una a otra sin mezclar los resultados."
+      ],
+      "sources": [
+        "romCornell",
+        "romRhs",
+        "chamNybg",
+        "chamWisconsin",
+        "emaMatricariaOil"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "El jardín de flores dobles frente al césped aromático",
+      "paragraphs": [
+        "Al seleccionar una manzanilla para jardinería conviene preguntarse qué aspecto se desea obtener. Las formas de flor simple presentan un disco amarillo bastante visible. El cultivar de flor doble conocido como Flore Pleno desarrolla capítulos densos, de aspecto muy diferente. Una selección destinada a cobertura vegetal, Treneague, es conocida por su escasa o nula floración. Por tanto, elegir una variedad únicamente por el nombre manzanilla puede conducir a un jardín muy distinto del que se pretendía plantar.",
+        "Las fuentes de horticultura recomiendan un terreno que evacúe bien el agua y una ubicación iluminada. En plantas destinadas a formar cubiertas, la expansión de las ramas y la multiplicación vegetativa ayudan a mantener una apariencia uniforme. En un cultivo para obtener capítulos, interesa en cambio caracterizar la floración, la cantidad de material aprovechable y las condiciones de la cosecha. Los requerimientos de un jardín doméstico no equivalen a los criterios utilizados por una instalación que compra materia prima por lotes.",
+        "El estudio de valorización de 2022 aporta un dato concreto: el rendimiento de aceite hidrodestilado aumentó desde el 0,22 % en una fase de crecimiento vegetativo intenso hasta el 0,80 % durante la floración plena, en las condiciones de aquella investigación. Esta comparación nos enseña que una cosecha no es una masa vegetal indiferenciada. No establece una expectativa universal de producción ni garantiza un rendimiento comercial. Además de la fase, es preciso considerar qué material se analizó y cómo se expresaron y obtuvieron los resultados."
+      ],
+      "sources": [
+        "romRhs",
+        "romRhsSpecies",
+        "chamNybg",
+        "romValor22"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "El instante en que la fracción aromática se separa de la planta",
+      "paragraphs": [
+        "Al llevar flores aromáticas a una instalación de destilación, el objetivo es recuperar una fracción volátil muy pequeña respecto del material de partida. En los estudios de composición de manzanilla romana se encuentra la hidrodestilación como técnica empleada para obtener muestras. El calor, el contacto con el agua y la recuperación posterior de los compuestos forman parte del proceso que define el producto final. La muestra que recibe el laboratorio depende tanto de la planta como de las condiciones de su elaboración.",
+        "La fase acuosa y el material sólido residual contienen componentes que no se recuperan necesariamente en el aceite. Una investigación de 2022 examinó estas fracciones por separado con el fin de valorar otras posibilidades de aprovechamiento del cultivo. Esta forma de estudiar la planta permite observar que el final de una destilación no equivale al agotamiento de todas las sustancias presentes en ella. Si se publican resultados sobre los residuos, no deben incorporarse automáticamente a la descripción del aceite esencial.",
+        "La apariencia de una esencia puede variar y una muestra ilustrativa de color claro tampoco representa por sí misma la identidad de todos los lotes. La mejor forma de distinguir un producto real es disponer de su documentación y de datos obtenidos mediante técnicas de análisis apropiadas. La fotografía representa una instalación y un frasco como contexto editorial. No proporciona instrucciones de fabricación, condiciones operativas ni una medición de pureza. El producto obtenido por un fabricante debe evaluarse conforme a su identidad y finalidad específicas."
+      ],
+      "sources": [
+        "romFarkas03",
+        "romValor22",
+        "romIso"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Tres productos que comparten un nombre pero no un contenido",
+      "paragraphs": [
+        "Una taza de infusión, una botella de extracto y un vial de aceite esencial pueden proceder de flores con el mismo nombre científico. No contienen necesariamente las mismas familias de compuestos en proporciones comparables. Al poner la flor en contacto con agua se obtiene una preparación determinada por ese medio; al preparar un extracto hidroalcohólico aparece otra distribución de sustancias; en la destilación se recupera fundamentalmente la fracción volátil. En la ficha separamos estos tres recorridos para que no se confundan.",
+        "La monografía europea de 2012 sobre Chamaemelum nobile corresponde a determinadas preparaciones de flor, entre ellas la sustancia vegetal fragmentada y un extracto líquido con etanol como disolvente. Su reconocimiento de uso tradicional se refiere al ámbito concreto que describe el documento. No incluye una autorización equivalente para ingerir esencia concentrada ni una conclusión de eficacia clínica bien establecida para el aceite del frasco. Las cantidades utilizadas en una preparación no se trasladan a productos de otra categoría.",
+        "La investigación sobre las fracciones no volátiles confirma una razón adicional para conservar esa distinción: pueden encontrarse sustancias y resultados analíticos diferentes al examinar los extractos acuosos y los volátiles. Un producto con aroma poco perceptible puede contener componentes no volátiles, y uno con olor intenso no constituye por eso una versión mejor de la flor. Cuando un fabricante o un artículo utiliza el término extracto de manzanilla conviene pedir una descripción precisa de la preparación antes de comparar sus propiedades."
+      ],
+      "sources": [
+        "romEmaReport",
+        "emaRomanFinal12",
+        "romValor22"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "La firma de los angelatos: leer un aceite rico en ésteres",
+      "paragraphs": [
+        "Los ésteres constituyen una familia de moléculas con una estructura química común que puede formarse a partir de un ácido y un alcohol. En la manzanilla romana destacan varios derivados del ácido angélico. El nombre angelato de isobutilo indica una identidad molecular distinta de la del angelato de 2-metilbutilo; la similitud de los nombres no los convierte en el mismo compuesto. La química aromática no se reduce a registrar la presencia de una sustancia genérica denominada manzanilla.",
+        "En el análisis de Farkas y colaboradores, publicado en 2003, se identificaron treinta y seis componentes de un aceite obtenido de capítulos cultivados en Eslovaquia. Cuatro ésteres destacados fueron el angelato de isobutilo, con 21,6 %, el de 2-metilbutilo, con 14,4 %, el de 2-metil-2-propenilo, con 9,1 %, y el de 3-metilamilo, con 8,4 %. Estos porcentajes forman una fotografía analítica de la muestra estudiada: su suma es 53,5 %, pero el resto de la composición también puede contribuir a sus características.",
+        "Un trabajo de 2022 sobre diferentes fases de crecimiento encontró otras proporciones; por ejemplo, la del angelato de isobutilo se situó entre el 4,84 y el 6,79 %. La diferencia entre estudios no demuestra por sí misma una adulteración. Cambian el material vegetal, las circunstancias del cultivo y el diseño analítico. Los valores publicados en esta ficha conservan su propio contexto y no se presentan como una fórmula de todos los aceites ni como márgenes normativos de aceptación."
+      ],
+      "sources": [
+        "romFarkas03",
+        "romValor22",
+        "romIso"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "El aroma de manzana y los matices que no caben en un porcentaje",
+      "paragraphs": [
+        "El aroma de las hojas de la manzanilla romana cuando se rozan recuerda a la manzana según la descripción de Kew. Ese referente ofrece una entrada intuitiva para imaginar el carácter de la planta. No significa que una esencia contenga zumo de manzana ni que cada muestra tenga que oler exactamente a una fruta recién cortada. El olor del producto destilado representa una selección de compuestos diferente de la que percibimos junto a una planta fresca.",
+        "Al leer una composición cromatográfica se puede caer en la tentación de identificar el componente mayoritario con la totalidad de la impresión olfativa. Sin embargo, la contribución perceptiva de una molécula no guarda una relación sencilla con su porcentaje. Influyen sus características aromáticas, la facilidad con que pasa al aire y su interacción con los demás componentes. Los perfiles de ésteres encontrados en distintos análisis son precisamente un ejemplo de por qué interesa observar el conjunto de la muestra y no una única cifra.",
+        "En perfumería y en la descripción sensorial de materias naturales, un vocabulario compartido ayuda a comparar productos sin prometer efectos fisiológicos. Palabras como frutal, herbáceo y floral describen asociaciones sensoriales, no categorías de eficacia. Dos personas pueden encontrar matices diferentes aun al describir la misma muestra. La galería de este apartado permite explorar otras plantas aromáticas de la colección; su proximidad visual no indica que sean sustitutos de esta esencia, ni que exista una mezcla recomendada para una finalidad sanitaria."
+      ],
+      "sources": [
+        "romKewGarden",
+        "romFarkas03",
+        "romValor22"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Lo que revelan las fracciones de una planta y lo que sigue abierto",
+      "paragraphs": [
+        "El trabajo publicado en 2022 comparó fases de vegetación y recuperó no solo el aceite sino también fracciones de los residuos de la hidrodestilación. Los autores examinaron mediante métodos de laboratorio las características antioxidantes de distintos extractos. Los resultados dependían del medio utilizado para obtenerlos y de la fase de desarrollo del cultivo. Esta investigación ofrece una visión más rica de la materia prima que un listado de propiedades promocionales, porque indica qué se midió en qué material.",
+        "Un ensayo químico de capacidad antioxidante no constituye una prueba de que una esencia prevenga una enfermedad en las personas. Para establecer una utilidad clínica hacen falta estudios diseñados para responder a una pregunta de salud, una preparación definida y una evaluación adecuada de los resultados y de los riesgos. Las diferencias entre experimentos de laboratorio, extractos y productos terminados deben permanecer visibles, especialmente cuando un titular omite cómo se obtuvieron las muestras.",
+        "La EMA documenta la tradición europea de determinadas preparaciones de la flor de manzanilla romana, pero su informe indica que la evidencia clínica y no clínica disponible no reúne las condiciones de uso medicinal bien establecido. No se puede utilizar ese reconocimiento tradicional como confirmación de una indicación del aceite esencial. En esta ficha no se ofrecen tratamientos de insomnio, ansiedad, problemas de digestión o infecciones. La ausencia de una recomendación comercial es deliberada: protege la información de una extrapolación que los datos citados no sostienen."
+      ],
+      "sources": [
+        "romValor22",
+        "romEmaReport",
+        "emaRomanFinal12"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Cómo interpretar una etiqueta frente a la norma ISO 24600:2025",
+      "paragraphs": [
+        "La documentación de compra debería comenzar con un nombre botánico que permita identificar la especie. Chamaemelum nobile y su sinónimo Anthemis nobilis se relacionan taxonómicamente. No ocurre lo mismo con Matricaria chamomilla, que corresponde a otra especie. Entre los datos que permiten contextualizar la botella están la parte vegetal, el método de obtención, el país de cultivo o elaboración cuando se conoce, la identificación del lote y la información del proveedor.",
+        "En septiembre de 2025 se publicó la primera edición de ISO 24600, dedicada a las características del aceite esencial de manzanilla romana, con referencia a su producción principalmente en Francia e Italia. La ficha pública de la norma explica su ámbito general; no hemos adquirido el texto completo. Por ello no reproducimos intervalos de conformidad ni afirmamos que las muestras citadas cumplan la norma. Los porcentajes de artículos académicos no se convierten en criterios ISO por aparecer en un documento científico.",
+        "Un análisis cromatográfico y su interpretación competente pueden aportar información sobre la coherencia de la muestra con su identidad declarada. Adquieren mayor sentido cuando el informe identifica el lote exacto y distingue los resultados medidos de los intervalos usados para compararlos. Un nombre atractivo, una procedencia prestigiosa o una fotografía cuidada no certifican la autenticidad. La trazabilidad y la calidad analítica tampoco garantizan que el producto sea apropiado para cualquier persona o cualquier uso. Son preguntas diferentes que requieren evidencias diferentes."
+      ],
+      "sources": [
+        "romIso",
+        "romKew",
+        "romFarkas03",
+        "romValor22"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Una esencia concentrada requiere precauciones propias",
+      "paragraphs": [
+        "La evaluación europea de la flor advierte sobre posibles reacciones de hipersensibilidad y contraindica los preparados contemplados en personas alérgicas a la sustancia vegetal o a otras asteráceas. Esa observación es relevante al valorar productos derivados de la planta, pero la seguridad de la flor no demuestra la del aceite esencial. Si existe una alergia conocida, una reacción previa o dudas acerca de la composición del producto, no se debe realizar una exposición deliberada para comprobar la tolerancia.",
+        "Para el aceite esencial concentrado, no se recomienda ingerirlo ni aplicarlo sin diluir. Evita improvisar aplicaciones sobre ojos, mucosas o piel lesionada. Las indicaciones de preparados herbarios específicos no establecen pautas de utilización de la esencia en niños, durante embarazo o lactancia, ni cuando existen enfermedades o medicamentos concomitantes. La orientación de un profesional cualificado y la información de seguridad del producto concreto deben prevalecer. Conserva los frascos cerrados, identificados y fuera del alcance de menores y animales.",
+        "Si se produce una ingestión accidental, no provoques el vómito; solicita asistencia toxicológica y facilita la identificación del producto. En España, el Servicio de Información Toxicológica atiende en el 91 562 04 20. Si aparecen síntomas graves, como dificultad para respirar o alteración de la conciencia, llama al 112. La función de Essence Oil Atlas es explicar el origen, las diferencias y las limitaciones de las materias aromáticas; no sustituye una evaluación sanitaria y no propone dosificaciones ni tratamientos individuales."
+      ],
+      "sources": [
+        "romPoison",
+        "romEmaReport",
+        "emaRomanFinal12",
+        "safetyAnses",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}
