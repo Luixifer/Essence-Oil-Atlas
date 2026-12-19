@@ -1,0 +1,227 @@
+{
+  "edition": "0.1.128",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "ylang-ylang",
+  "sources": {
+    "ylangKew": [
+      "Kew · Plants of the World Online: Cananga odorata",
+      "https://powo.science.kew.org/taxon/72580-1"
+    ],
+    "ylangUsda": [
+      "Parrotta · USDA Forest Service: Cananga odorata, morfología y cultivo",
+      "https://www.fs.usda.gov/research/publications/misc/63343_2009%20Parrotta%20Cananga%20odorata.pdf"
+    ],
+    "ylangProsea": [
+      "PROSEA · Cananga odorata: cultivo, flores y comercio de aceites",
+      "https://prosea.prota4u.org/view.aspx?id=654"
+    ],
+    "ylangNparks": [
+      "NParks · Cananga odorata, descripción y usos etnobotánicos",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2779"
+    ],
+    "ylangBrokl13": [
+      "Brokl et al. (2013) · GC×GC-TOFMS de fracciones de ylang-ylang de Mayotte, tabla 1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6270406/"
+    ],
+    "ylangIso": [
+      "ISO 3063:2004 · aceite de ylang-ylang, forma genuina (confirmada en 2023)",
+      "https://www.iso.org/standard/34878.html"
+    ],
+    "ylangCanangaIso": [
+      "ISO 3523:2002 · aceite de cananga, forma macrophylla (confirmada en 2023)",
+      "https://www.iso.org/standard/32030.html"
+    ],
+    "ylangCutaneous06": [
+      "Hongratanaworakit y Buchbauer (2006) · estudio cutáneo en voluntarios sanos",
+      "https://pubmed.ncbi.nlm.nih.gov/16807875/"
+    ],
+    "ylangSccs": [
+      "Comité Científico de Seguridad de los Consumidores · alérgenos de fragancias, SCCS/1459/11, tabla 7-5",
+      "https://health.ec.europa.eu/system/files/2016-11/sccs_o_073_0.pdf"
+    ],
+    "ylangDerm": [
+      "DermNet · dermatitis alérgica de contacto por aceites esenciales",
+      "https://dermnetnz.org/topics/allergic-contact-dermatitis-to-essential-oils"
+    ],
+    "ylangSupply": [
+      "H. Reynaud · ejemplo de oferta comercial de ylang-ylang por fracciones y completo",
+      "https://www.hreynaud.com/en/produit/floral/ylang-ylang/"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El árbol tropical que esconde varios perfumes en una flor",
+      "paragraphs": [
+        "Las flores del ylang-ylang parecen suspendidas de las ramas como estrellas blandas que la gravedad ha ido deshaciendo. Sus pétalos largos y estrechos se curvan hacia abajo, con tonos verdosos cuando son jóvenes y amarillos cuando maduran. La fragancia que desprenden contrasta con su aspecto discreto entre el follaje. A diferencia de otras materias aromáticas que nacen en pequeños arbustos o hierbas, esta florece en un árbol tropical, capaz de desarrollar una copa amplia y ramas colgantes si se deja crecer.",
+        "Su importancia no reside únicamente en la intensidad olfativa. Al destilar estas flores es habitual recuperar el aceite en fracciones sucesivas, en lugar de considerar toda la elaboración como una única partida homogénea. Las sustancias que llegan al condensado cambian a lo largo del proceso. Por tanto, de una misma especie pueden obtenerse productos con distintos perfiles aromáticos y composiciones, comercializados bajo denominaciones que merece la pena comprender. El adjetivo Extra no describe una esencia universalmente superior; identifica una categoría particular de elaboración.",
+        "En esta monografía seguiremos el viaje de Cananga odorata desde el árbol hasta los frascos y el laboratorio. Su nombre botánico, las condiciones del cultivo, la madurez floral, los grados de destilación y el análisis de cada fracción forman una historia continua. Comprender esa historia permite apreciar la materia prima sin recurrir a promesas de efectos extraordinarios. Las imágenes son recreaciones editoriales y las cifras corresponden a estudios identificados; ninguna fotografía representa un lote comercial certificado."
+      ],
+      "sources": [
+        "ylangKew",
+        "ylangUsda",
+        "ylangReview15"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De los bosques del Indo-Pacífico a las islas perfumistas",
+      "paragraphs": [
+        "El registro de distribución de Kew sitúa el origen natural de Cananga odorata en una amplia región que se extiende desde el sur de Indochina hasta Queensland. Incluye numerosas islas y territorios del sudeste asiático y del Pacífico occidental. El árbol fue trasladado a otras regiones tropicales, donde encontró condiciones que permitieron su cultivo. Por eso el nombre del territorio impreso en un frasco suele describir una etapa de su historia comercial, no necesariamente el lugar donde evolucionó la especie.",
+        "La documentación etnobotánica del sudeste asiático recoge el interés por las flores como elementos fragantes en la vida cotidiana. Antes de que los cromatógrafos pudieran revelar los componentes del aceite, su valor era perceptible en el propio jardín o al conservar las flores en contextos culturales. Más adelante, la destilación permitió separar una materia aromática transportable y la producción se desarrolló en lugares distantes del área nativa. El árbol pasó de ser una presencia local a integrarse en redes internacionales de ingredientes de perfumería.",
+        "Madagascar, Mayotte y Comoras aparecen expresamente en el ámbito de la norma ISO 3063:2004 para el aceite de ylang-ylang. Esas procedencias ayudan a comprender la importancia del océano Índico occidental en el comercio del producto. No significan que toda botella procedente de esos lugares tenga idéntica composición. Tampoco justifican atribuir una propiedad medicinal a un aceite por su procedencia. La región, el fabricante, el material de partida y la fracción recuperada son piezas distintas de una descripción que debería permanecer unida al lote."
+      ],
+      "sources": [
+        "ylangKew",
+        "ylangProsea",
+        "ylangReview15",
+        "ylangIso"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Seis pétalos colgantes y una copa de hojas onduladas",
+      "paragraphs": [
+        "Cananga odorata forma parte de la familia Annonaceae. En las descripciones forestales aparece como un árbol generalmente perennifolio, con un tronco principal y ramas que pueden extenderse y curvarse. Las hojas se presentan de manera alterna, con un limbo relativamente ancho, extremo aguzado y nervaduras bien visibles. El borde ondulado y el contraste entre las dos caras de la hoja son detalles que pueden observarse en una planta adulta, aunque por sí solos no bastan para identificarla.",
+        "Las flores nacen agrupadas en las ramas y poseen seis pétalos estrechos, alargados y dispuestos en dos verticilos. Su posición pendiente hace que las flores maduras resulten muy distintas de una rosa abierta o del capítulo redondeado de una manzanilla. Los pétalos se retuercen durante su desarrollo y la combinación de formas irregulares con el amarillo maduro produce un aspecto particularmente reconocible. Una fotografía de detalle ayuda a comprender la forma sin convertirse en una clave taxonómica.",
+        "Tras la floración pueden desarrollarse agrupaciones de frutos individuales que oscurecen al madurar. Son otras estructuras del árbol que aportan información botánica, pero no son la parte indicada en estas fichas como materia prima del aceite floral. La familia, el órgano y el estado de desarrollo deben tener un lugar en la descripción del ejemplar. Reconocer una flor en una imagen proporciona una primera impresión; autenticar el material para producir o analizar una esencia requiere documentación adicional y, cuando procede, identificación especializada."
+      ],
+      "sources": [
+        "ylangUsda",
+        "ylangNparks",
+        "ylangKew"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "La poda cambia el paisaje de una plantación",
+      "paragraphs": [
+        "El porte potencial de un árbol en un bosque no es el que necesariamente veremos en una explotación de flores. Una copa elevada dispersa la producción por encima del alcance cómodo de la recolección. En el cultivo comercial se manejan el crecimiento y las ramas para facilitar el acceso a la floración. Por este motivo, las imágenes de árboles bajos y copas extendidas de una plantación pueden parecer muy diferentes de la silueta de ejemplares adultos que crecen libremente.",
+        "La disponibilidad de luz tiene importancia en la organización del cultivo. El estudio forestal de Parrotta describe cómo una densidad excesiva puede afectar a las flores de las ramas inferiores. Es un ejemplo de que el objetivo de producir flores no siempre coincide con el de conseguir la mayor cantidad posible de árboles en una parcela. La gestión vegetal, las condiciones del suelo y el clima local deben interpretarse en su contexto. Los datos de unas pruebas de plantación no son reglas universales para otras regiones.",
+        "La actividad agrícola constituye una parte inseparable de la materia prima que termina en la industria. Una flor tiene valor comercial cuando su madurez, su condición y la manera de conservarla resultan adecuadas al proceso para el que se ha recolectado. Además, el destino de las flores puede ser ornamental o industrial. La fotografía de la plantación muestra una recreación de ese paisaje productivo, no prescribe cómo podar los árboles ni certifica una explotación concreta. Conocer la forma de cultivo ayuda a formular preguntas útiles a los proveedores."
+      ],
+      "sources": [
+        "ylangUsda",
+        "ylangProsea",
+        "ylangReview15"
+      ]
+    },
+    {
+      "id": "maduracion",
+      "title": "El paso del verde al amarillo antes de la cosecha",
+      "paragraphs": [
+        "Los pétalos del ylang-ylang cambian de aspecto mientras la flor se desarrolla. En una rama pueden verse flores inmaduras de color verdoso junto a otras más abiertas e intensamente amarillas. Ese cambio ofrece una pista del desarrollo floral, pero la madurez material también implica cambios de composición. Un productor interesado por la esencia debe considerar el conjunto de características del material y no limitarse a recoger flores bonitas como si fueran decorativas.",
+        "La relación entre la cosecha y la transformación puede observarse en un estudio de Brokl y colaboradores. Para comparar las fracciones del destilado se reunieron flores maduras recogidas de siete árboles de una plantación de Mavigoni, en Mayotte. Las muestras se agruparon antes del análisis. Esa decisión permite conocer mejor qué se comparaba: fracciones obtenidas de un material vegetal compuesto, no siete perfiles independientes que representaran toda la variabilidad de la región.",
+        "También importa el intervalo entre la recolección y la elaboración. Las flores han dejado de formar parte del árbol y pueden experimentar cambios durante el transporte o el almacenamiento. En el experimento citado se emplearon flores frescas y se procesaron cerca de la cosecha para estudiar unas condiciones definidas. El dato describe el diseño de aquella investigación, no una pauta universal. Las dos imágenes de este tramo muestran la maduración y una cesta de flores; son recreaciones separadas que ilustran momentos distintos de la cadena de producción."
+      ],
+      "sources": [
+        "ylangUsda",
+        "ylangProsea",
+        "ylangReview15",
+        "ylangBrokl13"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "Una esencia que se transforma mientras sale del destilador",
+      "paragraphs": [
+        "En una destilación de flores se recuperan compuestos que pueden acompañar al vapor y separarse después de que este se condense. La fase aromática comienza como una mezcla de sustancias con características físicas diversas. A medida que avanza la recuperación, los componentes que salen en mayor proporción no tienen por qué conservar el perfil de las primeras muestras. Esta variación temporal es particularmente interesante en el ylang-ylang porque forma parte de la manera habitual de distinguir sus productos comerciales.",
+        "Un ejemplo sencillo es imaginar que se conservan por separado varios recipientes sucesivos del aceite. El primero puede estar relativamente enriquecido en ciertas moléculas más volátiles; los últimos pueden presentar una mayor contribución relativa de otras sustancias menos volátiles. Brokl y sus colaboradores encontraron diferencias claras al comparar fracciones de flores de Mayotte. Esa comparación no necesita que las botellas posean colores diferentes, puesto que el cambio que se estudia es principalmente químico y no necesariamente visible a simple vista.",
+        "La separación real depende de múltiples factores del equipo y de la operación. No se debe confundir este relato con instrucciones para montar una instalación de destilación ni con una garantía de que cualquier equipo produzca los mismos grados. La responsabilidad de caracterizar cada aceite recae en quien lo elabora y analiza. En las fotografías se ha representado una instalación sencilla, junto a la materia floral, para visualizar la transición del cultivo al aceite. No se reproduce un montaje experimental concreto ni se ofrecen parámetros de funcionamiento."
+      ],
+      "sources": [
+        "ylangProsea",
+        "ylangBrokl13",
+        "ylangReview15"
+      ]
+    },
+    {
+      "id": "fracciones",
+      "title": "Extra, I, II, III y completo: lo que significa cada nombre",
+      "paragraphs": [
+        "Al visitar el catálogo de un proveedor pueden aparecer cinco nombres distintos asociados al mismo árbol. Tradicionalmente se distinguen cuatro fracciones principales: Extra, I, II y III. Sus nombres sitúan categorías sucesivas dentro de la obtención, con perfiles químicos y olfativos que no son indiferentes para quien diseña un perfume. Los procedimientos concretos y las especificaciones aplicables deben verificarse con el proveedor. Las cifras de separación de una investigación no se convierten automáticamente en límites oficiales de cada grado.",
+        "Extra y primera tienen una historia de utilización en perfumería fina según la documentación de PROSEA. Las categorías siguientes se emplean también en composiciones perfumadas para otros productos. Que una esencia se denomine tercera no significa que esté estropeada, diluida o sea un descarte sin valor. Puede tener un carácter químico adecuado para la finalidad del comprador. Las palabras de clasificación no son una escala que permita inferir seguridad, eficacia o autenticidad sin mirar los datos.",
+        "Además, algunos proveedores ofrecen un producto denominado completo. El término apunta a un perfil no seleccionado como una sola de las cuatro fracciones convencionales, pero conviene comprobar en su documentación cómo se obtuvo concretamente y si hubo reunión de fracciones. No podemos deducirlo de la palabra por sí sola. En las tablas de esta ficha mostramos las categorías comerciales por separado de las denominaciones de las muestras del laboratorio. Una representa el lenguaje del mercado y la otra el diseño de una investigación comparativa."
+      ],
+      "sources": [
+        "ylangProsea",
+        "ylangSupply",
+        "ylangIso"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Una comparación entre dos muestras del mismo destilado",
+      "paragraphs": [
+        "El artículo de Brokl y colaboradores de 2013 aplicó cromatografía de gases bidimensional acoplada a espectrometría de masas de tiempo de vuelo. Esta metodología añade una segunda separación cromatográfica, lo que ayuda a distinguir señales que podrían solaparse con una sola dimensión. El resultado permite estudiar una mezcla tan compleja con mayor detalle. La comparación que ofrecemos procede de la primera y la cuarta fracción del experimento, no de botellas comerciales cuya conformidad con un grado concreto haya sido certificada.",
+        "En la tabla de los autores, las abundancias relativas del acetato de bencilo fueron del 27,48 % en la fracción inicial y del 0,07 % en la cuarta. El linalool pasó del 8,95 % al 0,34 %, y el benzoato de metilo del 6,05 % al 0,69 %. En sentido distinto, el alfa-humuleno no fue registrado en la primera fracción en esa tabla, mientras que alcanzó el 6,20 % en la cuarta. Las cifras muestran cuánto puede cambiar la señal relativa de una sustancia a lo largo de la recuperación.",
+        "La comparación no establece un intervalo de concentración universal ni una fórmula para fabricar aceite de calidad. Las abundancias relativas publicadas se interpretan con las condiciones del estudio, la selección de flores y el método de análisis. Incluso cuando un componente disminuye, su desaparición aparente puede depender del límite de detección. La ausencia de una señal no debe expresarse como una garantía de concentración absolutamente nula. Esa precisión en el lenguaje permite leer la química con más confianza que una lista de ingredientes sin procedencia analítica."
+      ],
+      "sources": [
+        "ylangBrokl13",
+        "ylangProsea",
+        "ylangReview15"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "El carácter floral cambia sin perder la identidad del árbol",
+      "paragraphs": [
+        "Al describir la esencia del ylang-ylang suelen aparecer asociaciones florales, dulces e intensas. Son descriptores del olor, no indicaciones de salud. La misma etiqueta aromática puede reunir perfiles con algunas diferencias: los componentes más volátiles de una fracción y los menos volátiles de otra contribuyen de modo distinto a la percepción. Por eso una descripción sensorial cobra más sentido cuando se acompaña de la identificación del grado y, si está disponible, de los datos de la partida.",
+        "En perfumería, la relación entre una cifra de abundancia y la fuerza percibida de un olor no es lineal. Hay moléculas perceptibles en cantidades pequeñas y otras que forman una parte considerable de una mezcla sin dominar toda la experiencia. Los tiempos de evaporación y el entorno de la fórmula también influyen en la impresión. Una tabla de composición resulta valiosa, pero no reemplaza el examen sensorial competente del material ni permite reconstruir con exactitud el aroma a partir de una lista de cuatro porcentajes.",
+        "La colección floral del atlas incluye también neroli, rosa de Damasco y otros aceites de interés aromático. Compararlos en una galería ayuda a recordar que la palabra floral identifica una familia sensorial, no una familia botánica ni una composición única. Cada materia prima tiene su propia historia de cultivo y elaboración. El ylang-ylang destaca dentro de esa colección por la posibilidad de reconocer diferentes perfiles a partir de las fracciones del mismo destilado. No se ofrecen recetas de aplicación ni se presentan esas esencias como sustitutos equivalentes."
+      ],
+      "sources": [
+        "ylangProsea",
+        "ylangBrokl13",
+        "ylangSupply"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Dos estudios en voluntarios y las preguntas que todavía quedan",
+      "paragraphs": [
+        "En 2004, Hongratanaworakit y Buchbauer estudiaron la exposición olfativa al ylang-ylang con veinticuatro voluntarios sanos. Además de registrar variables fisiológicas, recogieron valoraciones subjetivas de los participantes. La combinación de resultados no encajaba simplemente en una etiqueta de efecto sedante: algunas valoraciones de atención y alerta aumentaban, mientras que determinadas medidas fisiológicas disminuían. Los autores relacionaron las observaciones con la experiencia sensorial de los participantes.",
+        "En 2006 se publicó otro estudio de los mismos investigadores con cuarenta voluntarios sanos, esta vez relacionado con exposición cutánea. El diseño no era idéntico al de 2004 y las valoraciones de calma y relajación fueron diferentes. Es importante no fusionar ambas muestras como si se tratara de un único ensayo ni utilizar las rutas de exposición como instrucciones de uso. La investigación estudió situaciones experimentales concretas y no la eficacia terapéutica en personas diagnosticadas de un trastorno.",
+        "Estos trabajos tienen interés porque intentan medir algo más que la preferencia aromática. Al mismo tiempo, su tamaño, las características de los participantes y la naturaleza de los resultados limitan las conclusiones. No permiten recomendar el aceite para tratar hipertensión, depresión, ansiedad o insomnio, ni sustituir medicamentos o atención profesional. La ficha distingue deliberadamente la percepción subjetiva, las variables fisiológicas observadas y los resultados clínicos relevantes que sería necesario demostrar mediante investigaciones específicamente diseñadas para esos fines."
+      ],
+      "sources": [
+        "ylangInhalation04",
+        "ylangCutaneous06",
+        "ylangReview15"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Ylang-ylang y cananga: una etiqueta botánica no siempre basta",
+      "paragraphs": [
+        "Hay otro detalle que puede sorprender al comprador: el aceite de cananga y el aceite de ylang-ylang pueden proceder de formas cultivadas de Cananga odorata, pero se distinguen comercialmente. La documentación de PROSEA relaciona el primero con la forma macrophylla y el segundo con la forma genuina. Esta distinción es importante cuando se consulta una etiqueta que únicamente contiene el nombre de la especie. No basta con que coincida Cananga odorata para confirmar que el aceite pertenece a la misma categoría comercial.",
+        "La existencia de dos normas técnicas diferentes refleja la relevancia de esa separación. ISO 3063:2004 se refiere al aceite floral de ylang-ylang de la forma genuina de las procedencias indicadas; ISO 3523:2002 corresponde al aceite de cananga de la forma macrophylla. Ambas ediciones fueron confirmadas en 2023 según sus fichas públicas. No se han consultado los documentos completos y por ello no se reproducen límites de conformidad, métodos normativos ni afirmaciones de cumplimiento de ningún lote.",
+        "Para interpretar una compra conviene conservar la información de la parte vegetal, la forma comercial declarada, el grado, el método, el origen y la referencia de la partida. El informe de un análisis pertinente permite comparar medidas del lote, en vez de juzgar la esencia por el precio, la etiqueta Extra o el color. Una muestra puede ser auténtica y, aun así, no ajustarse al perfil que buscaba un perfumista. La calidad analítica, el destino comercial y las precauciones de uso deben documentarse por separado."
+      ],
+      "sources": [
+        "ylangKew",
+        "ylangProsea",
+        "ylangIso",
+        "ylangCanangaIso"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Una fragancia agradable también puede ser un alérgeno",
+      "paragraphs": [
+        "La evaluación del Comité Científico de Seguridad de los Consumidores incluye los aceites de Cananga odorata y de ylang-ylang entre los extractos naturales con evidencia de alergia de contacto en humanos. DermNet documenta asimismo las reacciones cutáneas alérgicas relacionadas con aceites esenciales, incluido el ylang-ylang de ciertos grados. El olor floral no elimina la posibilidad de sensibilización. Las reacciones pueden surgir de manera retardada, por lo que la ausencia de molestias inmediatas tampoco certifica tolerancia.",
+        "El aceite del frasco es un concentrado: no se recomienda ingerirlo ni aplicarlo sin diluir. Las personas con alergia conocida al ingrediente deben evitar su exposición deliberada, y si existe una sospecha de dermatitis conviene consultar a un profesional de salud. La descripción de ensayos en voluntarios no establece pautas de utilización para niños, personas embarazadas, lactancia o personas que toman medicamentos. Tampoco permite justificar su aplicación a mucosas, ojos o piel dañada. Conserva los productos cerrados y fuera del alcance de menores y animales.",
+        "Ante una ingestión accidental, no provoques el vómito y pide asesoramiento toxicológico identificando el producto. En España, el Servicio de Información Toxicológica dispone del teléfono 91 562 04 20. Si hay síntomas graves, como dificultad respiratoria o pérdida de conciencia, llama al 112. La misión de la ficha es dar contexto fiable a la identidad, el aroma, el análisis y las limitaciones de las evidencias del ylang-ylang. No sustituye una evaluación sanitaria y no propone dosis, vías de aplicación ni tratamientos individuales."
+      ],
+      "sources": [
+        "ylangSccs",
+        "ylangDerm",
+        "romPoison",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}
