@@ -777,7 +777,13 @@ for(const c of gerDeep.chapters){
 }
 for(const [key,value] of Object.entries(gerDeep.sources)){
  assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
- assert.ok(d.sourceDirectoryMatches('geranio').some(x=>x.key===key&&x.profileCount===1),key);
+ // Palmarosa intentionally reuses the geranium chemistry and allergen references.
+ const sharedWithPalmarosa=['geraniumAllergens','geraniumHsouna2012'].includes(key);
+ assert.ok(d.sourceDirectoryMatches('geranio').some(x=>x.key===key&&x.profileCount===(sharedWithPalmarosa?2:1)),key);
+ if(sharedWithPalmarosa){
+  assert.ok(d.editorialReferenceKeys(d.oils.find(o=>o.id==='palmarosa')).includes(key),key);
+  assert.ok(d.sourceDirectoryMatches('palmarosa').some(x=>x.key===key&&x.profileCount===2),key);
+ }
 }
 assert.equal(gerArt.status,'ai-generated-editorial-recreations');
 assert.equal(Object.keys(gerArt.images).length,7);
