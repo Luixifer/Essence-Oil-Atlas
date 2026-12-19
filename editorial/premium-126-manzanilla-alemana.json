@@ -1,0 +1,222 @@
+{
+  "edition": "0.1.126",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "manzanilla-alemana",
+  "sources": {
+    "chamKew": [
+      "Kew · Plants of the World Online: Matricaria chamomilla",
+      "https://powo.science.kew.org/taxon/154715-2"
+    ],
+    "chamNybg": [
+      "New York Botanical Garden · diferencias entre las dos manzanillas",
+      "https://libguides.nybg.org/chamomile"
+    ],
+    "chamWisconsin": [
+      "Universidad de Wisconsin · botánica y cultivo de manzanilla alemana",
+      "https://hort.extension.wisc.edu/articles/chamomile-matricaria-chamomilla/"
+    ],
+    "chamGrowth": [
+      "International Society for Horticultural Science · edad de la planta, cosecha y aceite esencial",
+      "https://ishs.org/ishs-article/73_28/"
+    ],
+    "chamEmaReport": [
+      "EMA/HMPC/55837/2011 · evaluación de flor y aceite de matricaria, pp. 5–6 y 20",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-matricaria-recutita-l-flos-and-matricaria-recutita-l-aetheroleum-first-version_en.pdf-0"
+    ],
+    "chamFlower": [
+      "EMA · resumen público de medicamentos herbarios de flor de matricaria",
+      "https://www.ema.europa.eu/en/documents/herbal-summary/matricaria-flower-summary-public_en.pdf"
+    ],
+    "chamIso": [
+      "ISO 19332:2020 · características del aceite esencial de matricaria",
+      "https://www.iso.org/standard/77271.html"
+    ],
+    "chamAnxiety09": [
+      "Amsterdam et al. (2009) · ensayo de un extracto oral de matricaria, no de aceite esencial",
+      "https://pubmed.ncbi.nlm.nih.gov/19593179/"
+    ],
+    "chamNccih": [
+      "NCCIH · manzanilla alemana, evidencia y seguridad",
+      "https://www.nccih.nih.gov/health/chamomile"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "La flor blanca que esconde una esencia azul",
+      "paragraphs": [
+        "En un prado de manzanilla alemana destacan el blanco de las pequeñas flores periféricas, el amarillo de sus centros y el verde de las hojas recortadas. Nada en esa primera mirada anuncia el intenso azul que puede aparecer al destilar la planta. No es una contradicción de la naturaleza ni el resultado necesario de añadir un pigmento: una parte de ese color está relacionada con transformaciones químicas que se producen durante el proceso de obtención. Esa característica convierte a la matricaria en una magnífica introducción al mundo de los aceites esenciales.",
+        "La manzanilla es familiar en muchos hogares, donde el nombre suele evocar una bebida caliente preparada con flores secas. Sin embargo, lo conocido puede inducir a error cuando encontramos una botella de aceite. La flor entera, una preparación acuosa y el destilado concentrado contienen fracciones distintas de un material vegetal común. No tienen las mismas concentraciones ni están sometidos a los mismos criterios de evaluación. En el atlas queremos explicar esta diferencia antes de entrar en cualquier cuestión de química o uso.",
+        "El perfil que desarrollamos aquí corresponde a Matricaria chamomilla, una planta anual de la familia Asteraceae. Mantendremos su identidad separada de la manzanilla romana. A lo largo de los capítulos veremos qué es realmente una flor compuesta, cómo influye una cosecha en el producto obtenido, por qué el color no constituye una prueba de calidad y de qué manera podemos leer las publicaciones sobre distintas preparaciones. Una esencia no necesita atribuciones extraordinarias para que su historia resulte interesante."
+      ],
+      "sources": [
+        "chamKew",
+        "chamEmaReport",
+        "chamNybg"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De los herbarios a la destilación de las flores",
+      "paragraphs": [
+        "La historia europea de la manzanilla reúne observaciones botánicas, textos de medicina tradicional y prácticas que pasaron durante generaciones de una familia a otra. El informe de evaluación de la Agencia Europea de Medicamentos recoge menciones de autores antiguos y renacentistas, entre ellos Dioscórides y varios responsables de herbarios del siglo XVI. Estos testimonios muestran continuidad en el interés por la planta, pero su terminología no siempre permite comparar sin dificultad las preparaciones descritas en fuentes de épocas diferentes.",
+        "En aquellos contextos se conocían principalmente las flores y sus preparaciones. La maduración de las técnicas de destilación hizo posible aislar una parte aromática y estudiarla de manera independiente. Un relato sobre el uso de una infusión en el pasado no permite afirmar que los mismos fines se alcanzaran con un aceite concentrado moderno. De la misma manera, una representación antigua de la planta no siempre basta para confirmar la especie por los criterios actuales. Conviene conservar ambas dimensiones: la tradición y la identidad científica.",
+        "Hoy existen productos de manzanilla destinados a alimentación, a perfumería o a otras finalidades, así como determinados preparados herbarios medicinales. La coincidencia del nombre no elimina sus diferencias. Las evaluaciones europeas han establecido documentos separados para la flor y el aceite de matricaria, con alcance concreto para cada preparación. Esa distinción forma parte de la historia moderna del control de calidad y nos servirá a lo largo de la ficha para evitar convertir referencias culturales en indicaciones clínicas que no estén avaladas."
+      ],
+      "sources": [
+        "chamEmaReport",
+        "chamNccih",
+        "chamFlower"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Una pequeña cabezuela formada por muchas flores",
+      "paragraphs": [
+        "Aquello que vemos como una sola florecilla de manzanilla es, en realidad, un capítulo floral. En el centro se agrupan numerosas flores tubulares amarillas, mientras que la periferia presenta las flores con lígulas blancas que suelen confundirse con pétalos de una flor única. El conjunto ocupa un soporte llamado receptáculo. Comprender esta estructura ayuda a observar la materia prima con más precisión y explica por qué las fuentes botánicas emplean la palabra capítulos al identificar la parte vegetal destinada a la obtención de esencia.",
+        "La manzanilla alemana suele presentar tallos ramificados y hojas divididas en segmentos estrechos, de aspecto fino. Al desarrollarse los capítulos, el centro amarillo puede elevarse hasta adquirir una forma claramente abombada o cónica. Algunas lígulas blancas se inclinan hacia abajo. La apariencia de la planta cambia durante su ciclo anual, y por esa razón una foto de flor completamente abierta no representa todas las etapas de un cultivo. Los rasgos se valoran mejor teniendo en cuenta el conjunto del ejemplar.",
+        "La taxonomía de Kew acepta Matricaria chamomilla L. e incluye denominaciones como Matricaria recutita y Chamomilla recutita entre sus sinónimos. La EMA utiliza el nombre Matricaria recutita en sus documentos de referencia. Entender esta relación evita pensar que estamos leyendo sobre tres aceites completamente diferentes. Al mismo tiempo, otros géneros botánicos reciben nombres populares parecidos y algunos pueden confundirse visualmente. Las recreaciones de esta monografía sirven de acompañamiento educativo y no deben utilizarse como método para identificar o recolectar plantas silvestres."
+      ],
+      "sources": [
+        "chamKew",
+        "chamNybg",
+        "chamWisconsin"
+      ]
+    },
+    {
+      "id": "diferencias",
+      "title": "La pista botánica que distingue dos manzanillas",
+      "paragraphs": [
+        "La manzanilla romana, Chamaemelum nobile, y la alemana, Matricaria chamomilla, pertenecen a la misma familia, pero no al mismo género. La primera es una planta perenne con porte bajo y tendencia a extenderse, mientras que la segunda completa habitualmente su ciclo en un año y desarrolla tallos erguidos y ramificados. Los capítulos pueden parecer muy similares a simple vista. Esto explica parte de la confusión que encontramos en nombres populares y en fotografías poco detalladas de diferentes productos.",
+        "Los recursos del Jardín Botánico de Nueva York describen una diferencia interesante cuando se estudia el receptáculo: en la manzanilla alemana es hueco y en la romana es macizo. Mostramos una recreación del receptáculo de la primera para acompañar este concepto. La observación de una estructura concreta puede aportar información taxonómica, pero no elimina la necesidad de comprobar otras características. Hay plantas que se asemejan a las manzanillas y no deben considerarse equivalentes por compartir el aspecto de pequeñas margaritas.",
+        "La separación conserva también su importancia al consultar aceites esenciales. El nombre popular no garantiza que dos productos tengan la misma composición. La bibliografía técnica sobre la flor de manzanilla romana y la evaluación del aceite de matricaria corresponden a materiales distintos. Por ello, si un artículo examina un preparado denominado simplemente chamomile, hay que comprobar su nombre científico, órgano vegetal y método de preparación antes de aplicar sus conclusiones a una ficha. Hemos reservado un perfil independiente para la manzanilla romana."
+      ],
+      "sources": [
+        "chamNybg",
+        "chamWisconsin",
+        "emaRomanFlower",
+        "emaMatricariaOil"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "El momento de la floración deja una huella química",
+      "paragraphs": [
+        "Un campo de matricaria parece estar cubierto de innumerables capítulos idénticos, pero pueden coexistir plantas jóvenes, capítulos en formación y flores en fases avanzadas de desarrollo. En la producción agrícola interesa decidir cómo gestionar esas etapas para obtener un material adecuado a su finalidad. La materia prima destinada a secarse para una herboristería y la que se destina a una instalación de destilación pueden responder a exigencias distintas de recolección y almacenamiento. No todo se reduce al peso de una cosecha.",
+        "La literatura agronómica ha estudiado los cambios en el rendimiento y la composición conforme avanza el ciclo de las plantas. Una cosecha más abundante de capítulos no significa necesariamente que cada unidad de material proporcione más esencia, ni que su perfil químico sea idéntico. La búsqueda de un equilibrio entre cantidad de flores, contenido de aceite y composición implica decisiones de cultivo y elaboración. El atlas describe ese compromiso sin imponer una fecha de recolección aplicable a regiones y sistemas de cultivo distintos.",
+        "También hay diferencias entre poblaciones y cultivares. El estudio europeo de Orav, Raal y Arak analizó aceites con proporciones bastante diversas de constituyentes. No podemos inferir que el aceite de una planta con determinado origen geográfico sea por ello superior para cualquier finalidad. Una descripción de cosecha, material fresco o seco, procedencia y lote nos ofrece contexto. Su valor aumenta cuando va acompañada de datos químicos de la partida real. Esta es una forma más rigurosa de interpretar el origen que confiar solamente en la reputación de una región."
+      ],
+      "sources": [
+        "chamGrowth",
+        "chamWisconsin",
+        "germanChamReview22",
+        "chamomileReview"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "La transformación del precursor que da origen al azul",
+      "paragraphs": [
+        "Al recuperar la fracción aromática de las flores mediante destilación tiene lugar una separación, pero también pueden producirse transformaciones de algunas moléculas. La matricina, presente en la materia vegetal, pertenece a una familia de precursores que reciben el nombre de proazulenos. Bajo las condiciones de destilación puede transformarse en otros compuestos, y entre ellos destaca el camazuleno. Esta explicación ayuda a comprender por qué una preparación de flores claras puede producir un líquido intensamente azul.",
+        "El color del destilado no corresponde a una simple extracción de pintura de las flores. Es una consecuencia de la composición y el proceso. Del mismo modo, una preparación obtenida con otro método puede conservar una proporción diferente de los precursores y no presentar el mismo aspecto. Es fundamental especificar qué técnica se ha utilizado, particularmente al comparar un aceite destilado con un extracto. La semejanza de nombre botánico no evita las diferencias químicas resultantes de las operaciones posteriores.",
+        "La evaluación pública de la EMA describe la recuperación de esencia de flores frescas o secas, o de sumidades floridas, mediante vapor y separación del aceite respecto de la fase acuosa tras el enfriamiento. Lo importante aquí es comprender por qué el material obtenido no equivale químicamente a la flor completa. La imagen de la instalación es una recreación conceptual con una muestra azul de referencia, no un banco de pruebas real ni una guía operativa para elaborar aceites concentrados en casa."
+      ],
+      "sources": [
+        "emaMatricariaOil",
+        "chamEmaReport",
+        "germanChamReview22"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Por qué una taza de manzanilla no es un frasco de esencia",
+      "paragraphs": [
+        "Las flores contienen moléculas con afinidades diferentes por el agua, por otros disolventes y por las distintas fases del proceso de obtención. Según el informe europeo que evalúa la flor y el aceite de matricaria, en las preparaciones acuosas destacan ciertos flavonoides, componentes mucilaginosos y otras sustancias solubles, junto con una proporción menor de componentes de la fracción esencial. Estas diferencias explican por qué la experiencia asociada a una infusión no describe automáticamente las propiedades de un destilado concentrado.",
+        "Los extractos de flores preparados mediante métodos específicos constituyen una tercera categoría. Pueden diseñarse para recuperar o controlar determinados constituyentes, y su identidad depende del procedimiento y de su especificación final. Un ensayo clínico que examina un extracto estandarizado no se refiere necesariamente a la esencia de matricaria ni a una taza de té convencional. Asimismo, la presencia de moléculas de interés en las flores no demuestra que esas mismas moléculas formen parte del aceite en cantidades relevantes.",
+        "La evaluación sanitaria distingue entre medicamentos preparados de flor y medicamentos de aceite de matricaria, cada uno con información propia. Una materia prima aromática vendida en comercios no se convierte automáticamente en alguno de esos medicamentos. En la fotografía hemos mantenido la taza y el frasco concentrado separados para evitar confundir las dos presentaciones. No se recomienda añadir aceite esencial a una bebida ni emplearlo por cuenta propia como sustituto de un medicamento. El capítulo pretende aclarar identidades, no establecer fórmulas de preparación."
+      ],
+      "sources": [
+        "chamEmaReport",
+        "chamFlower",
+        "emaMatricariaOil",
+        "chamNccih"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Camazuleno, bisabolol y una familia de perfiles diversos",
+      "paragraphs": [
+        "El camazuleno llama la atención por su color, pero el aceite de matricaria no se reduce a esa molécula. El alfa-bisabolol es otro constituyente relevante; sus óxidos y otros compuestos contribuyen a la diversidad compositiva. Cuando se analizan aceites de orígenes diferentes, no siempre aparecen todos estos compuestos en las mismas proporciones. La bibliografía describe tanto materiales en los que predomina el alfa-bisabolol como otros ricos en óxidos de bisabolol. Estos perfiles ayudan a interpretar la identidad química, no a establecer una clasificación de potencia terapéutica.",
+        "Orav, Raal y Arak publicaron en 2010 una comparación de trece muestras de manzanilla de distintos orígenes. Identificaron treinta y nueve componentes, cuyos perfiles mostraban intervalos amplios. En ocho de las trece muestras predominaba el óxido A de bisabolol. Otros aceites tenían un perfil más rico en alfa-bisabolol. La tabla de este capítulo se apoya en ese trabajo para presentar intervalos observados, en lugar de crear una composición teórica de un aceite ideal.",
+        "Los límites de cada intervalo pertenecen al conjunto de muestras estudiadas, no a una receta química. Sería incorrecto sumar todos los valores máximos porque podrían proceder de muestras diferentes. Tampoco una concentración relativa obtenida de un análisis equivale a una concentración de aplicación. Para describir un aceite de una colección, resulta preferible consultar el análisis de su lote y mantener estos datos comparativos como un contexto educativo. Un frasco de color azul intenso no permite establecer, solamente por el color, las proporciones de los demás componentes."
+      ],
+      "sources": [
+        "chamEmaReport",
+        "chamomileReview",
+        "chamomileMatricin12"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "El color puede atraer la mirada, pero el aroma cuenta otra historia",
+      "paragraphs": [
+        "El contraste entre flores blancas y aceite azul es visualmente atractivo, y explica por qué esta materia prima resulta tan singular en un catálogo ilustrado. Sin embargo, el color no nos cuenta de manera completa cómo huele el líquido. El aroma depende del conjunto de moléculas volátiles presentes, su comportamiento en una mezcla y las percepciones de cada persona. Una esencia con un aspecto característico puede compartir algunos matices herbales con otros aceites y diferenciarse claramente en otros.",
+        "El perfil sensorial de la manzanilla alemana suele describirse con términos herbales, dulces o densos en comparación con otras flores. Es importante entender esas expresiones como vocabulario de perfumería y de experiencia sensorial, no como mediciones clínicas. La manzanilla romana ocupa un espacio diferente aunque ambas se reconozcan con facilidad como manzanillas. También podemos comparar otros ingredientes de las asteráceas, incluidas especies de flores amarillas que adquieren una tonalidad azul en determinados aceites, sin confundir su identidad botánica.",
+        "Una de las funciones de las galerías del atlas es permitir que el lector descubra relaciones y contrastes entre especies. Las imágenes se acompañan de los nombres de los perfiles, no de recomendaciones para mezclarlos o administrarlos. Algunas personas asocian el aroma a momentos tranquilos o a recuerdos familiares; otras lo perciben de manera distinta. Esa experiencia personal es válida como descripción, pero no permite afirmar que un producto tenga la capacidad de tratar dificultades del sueño o un trastorno de ansiedad."
+      ],
+      "sources": [
+        "germanChamReview22",
+        "chamomileReview",
+        "chamEmaReport"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Tradición documentada y evidencia clínica no significan lo mismo",
+      "paragraphs": [
+        "La evaluación de la EMA relativa al aceite de matricaria recoge un uso medicinal tradicional muy concreto en productos elaborados, como complementos para ciertos cuadros de irritación cutánea después de excluir situaciones graves. También indica que las pruebas obtenidas de ensayos clínicos son insuficientes para establecer esa conclusión sobre una base de eficacia clínica demostrada. El reconocimiento por uso tradicional se refiere a las condiciones de los medicamentos herbarios evaluados, y no constituye una autorización indiscriminada para cualquier aceite vendido en el mercado.",
+        "Otra línea de investigación examina extractos de flor. En 2009, Amsterdam y sus colaboradores publicaron un ensayo controlado en el que cincuenta y siete participantes fueron asignados a un extracto oral de manzanilla o a placebo durante ocho semanas. Observaron una diferencia estadísticamente significativa en la medida principal de ansiedad. El propio trabajo señala la necesidad de replicar los resultados. El tamaño reducido del estudio y el tipo de preparación limitan lo que podemos concluir, particularmente respecto a la esencia destilada.",
+        "El NCCIH indica que el conjunto de pruebas disponibles sobre usos de la manzanilla todavía no permite establecer con fiabilidad su utilidad clínica para muchas indicaciones. Algunas investigaciones emplean mezclas de plantas e impiden atribuir un resultado a un único ingrediente. Por tanto, nuestra ficha no presenta la esencia como tratamiento de la ansiedad, del insomnio o de una afección cutánea. Quien tenga síntomas o necesite decidir sobre un producto medicinal concreto debe seguir la información autorizada y consultar a un profesional sanitario."
+      ],
+      "sources": [
+        "emaMatricariaOil",
+        "chamFlower",
+        "chamAnxiety09",
+        "chamNccih"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Una identidad verificable es más importante que un azul perfecto",
+      "paragraphs": [
+        "Al valorar un aceite esencial de manzanilla alemana, lo primero es verificar el nombre científico y el órgano vegetal. La palabra manzanilla a secas no distingue entre dos perfiles botánicos ni informa de si encontramos un extracto, una fragancia o un aceite destilado. También interesa conocer el método de elaboración y su identificación de lote. Esta documentación permite relacionar la composición declarada con el producto concreto y no solamente con una descripción general de la especie.",
+        "Existe una norma específica, ISO 19332:2020, que establece características para facilitar la evaluación de la calidad del aceite esencial de matricaria. Su ficha bibliográfica pública confirma la finalidad de la norma; no reproducimos ni atribuimos límites analíticos de su texto íntegro porque no lo hemos consultado completo. Los intervalos mostrados en nuestro capítulo de química proceden de una publicación diferente. Conviene distinguir las especificaciones de calidad de los resultados de una selección de muestras de investigación.",
+        "El color por sí solo no garantiza conformidad. Es posible encontrar aceites de otras plantas con tonalidades azules, así como productos cuya composición ha variado durante el almacenamiento. Un análisis de los componentes volátiles y la documentación del origen ofrecen información que el ojo no puede aportar. Tampoco un certificado de calidad del material establece automáticamente que sea adecuado para un uso particular. La trazabilidad y la evaluación de seguridad son dos elementos relacionados, pero responden a preguntas diferentes."
+      ],
+      "sources": [
+        "chamIso",
+        "chamEmaReport",
+        "chamomileReview",
+        "chamKew"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Alergia, concentración y precauciones que importan",
+      "paragraphs": [
+        "La familiaridad con la manzanilla no debe confundirse con ausencia de riesgo. La EMA advierte de reacciones alérgicas relacionadas con preparaciones de matricaria, en ocasiones graves. Quienes tienen una alergia conocida a la matricaria o a plantas de la familia de las asteráceas deben prestar especial atención: los medicamentos de aceite de matricaria están contraindicados en estas personas. La existencia de un uso tradicional no justifica probar un concentrado para comprobar por cuenta propia si se tolera.",
+        "El aceite del frasco no es una infusión y no se recomienda ingerirlo ni aplicarlo sin diluir. En embarazo, lactancia o infancia no se deben extrapolar las indicaciones ni la seguridad de preparados de flor a la esencia concentrada. La evaluación europea de medicamentos de aceite incluye restricciones específicas de edad y otras contraindicaciones que deben consultarse para el producto concreto. En situaciones de piel dañada, problemas de salud o medicación concomitante, es preferible solicitar orientación profesional y no reproducir prácticas experimentales.",
+        "Conserva el aceite identificado y bien cerrado, siguiendo las condiciones del fabricante y fuera del alcance de niños y animales. Ante ingestión accidental no provoques el vómito y solicita asesoramiento toxicológico. En España, el Servicio de Información Toxicológica dispone del teléfono 91 562 04 20. Si hay dificultad respiratoria, pérdida de conciencia u otros síntomas graves, llama al 112. La información de Essence Oil Atlas está destinada a conocer los materiales aromáticos y no sustituye una valoración sanitaria, ni indica una preparación o cantidad de uso individual."
+      ],
+      "sources": [
+        "chamNccih",
+        "emaMatricariaOil",
+        "safetyAnses",
+        "general",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}

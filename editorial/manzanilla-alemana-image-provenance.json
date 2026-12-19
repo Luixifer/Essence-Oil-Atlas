@@ -1,0 +1,91 @@
+{
+  "profile": "manzanilla-alemana",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-paisaje.webp",
+      "alt": "Recreación de un prado con capítulos de manzanilla alemana.",
+      "caption": "Recreación de un prado con capítulos de manzanilla alemana.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 201778,
+      "sha256": "32e87d60deee7f9b1adf67cd471dc5147c973155af7b51bd8ad8b646404e5c4c",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Natural European meadow of true German chamomile (Matricaria chamomilla), masses of SMALL white daisy-like flower heads with prominent domed yellow discs and slender divided fernlike leaves, even pale summer morning light, not large ornamental daisies, low eye-level view."
+    },
+    "botanica": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-botanica.webp",
+      "alt": "Detalle recreado de capítulos florales, tallos ramificados y hojas divididas.",
+      "caption": "Detalle recreado de capítulos florales, tallos ramificados y hojas divididas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 54788,
+      "sha256": "e16c899d661c95ce47ac008090c4c753a77cba2bfa0c0fbe9fb29966b6c5ec4c",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Macro botanical portrait of true Matricaria chamomilla showing 3 or 4 small flower heads on branching thin green stems, tiny yellow conical central disc florets and narrow white ray florets, some rays slightly drooping, delicate finely divided feathery foliage below, authentic morphology, soft blurred meadow background. Not garden daisies."
+    },
+    "diferencias": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-diferencias.webp",
+      "alt": "Recreación del corte longitudinal de un capítulo de manzanilla alemana mostrando la cavidad del receptáculo. No es una clave de identificación.",
+      "caption": "Recreación del corte longitudinal de un capítulo de manzanilla alemana mostrando la cavidad del receptáculo. No es una clave de identificación.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 76436,
+      "sha256": "dc215db69f2e0e131b115b674bfa54d9116013c521d9043768a03b9ead7e9ab9",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Photorealistic close botanical specimen photograph of a single German chamomile flower head cut cleanly lengthwise through the tiny domed yellow receptacle, revealing the characteristic clearly HOLLOW conical interior cavity in its receptacle. A single whole chamomile flower alongside on a neutral botanical work surface, narrow white rays, tiny size. No tools, no hands, no labels, no schematic."
+    },
+    "cultivo": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-cultivo.webp",
+      "alt": "Recreación de capítulos florales recién recolectados en un campo de cultivo.",
+      "caption": "Recreación de capítulos florales recién recolectados en un campo de cultivo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 242834,
+      "sha256": "fb2f9f4f0f1b63995bfb8137d14bfd12c9e2b15ec862eb3c724c204c19b44283",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Documentary agriculture photograph of freshly gathered small German chamomile flower heads in a shallow wooden harvest tray beside a cultivated chamomile field, realistic conical yellow centers and small white rays, no other flowers, natural late morning light, no people."
+    },
+    "destilacion": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-destilacion.webp",
+      "alt": "Recreación conceptual de equipo de destilación, flores y muestra azul; no es un procedimiento técnico.",
+      "caption": "Recreación conceptual de equipo de destilación, flores y muestra azul; no es un procedimiento técnico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 120238,
+      "sha256": "8d6b37353a682724e627f1268241e264d7237c9502316896a705b6a7930c3382",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Plausible small botanical distillation workshop with clean stainless steel steam distillation unit and condenser, a closed clear glass sample vial of deep natural cobalt-blue German chamomile essential oil on a separate bench next to a shallow tray of white/yellow chamomile flower heads, realistic industrial light, no operating instructions."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-preparaciones.webp",
+      "alt": "Recreación de flor seca, infusión ya preparada y frasco cerrado de esencia como categorías separadas.",
+      "caption": "Recreación de flor seca, infusión ya preparada y frasco cerrado de esencia como categorías separadas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 165512,
+      "sha256": "02c0a51727b841c0cb2c4a136ca12df5da9826f752c2f2e52f60db03ff8d84e9",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Natural still life of three distinct preparations: loose dried German chamomile flower heads in a ceramic dish, a cup of pale amber tea placed far away from a small sealed amber essential oil vial on its own stone coaster. No oil added to the beverage, natural restrained daylight, authentic flowers, no hands, no text."
+    },
+    "quimica": {
+      "path": "photos/editorial/manzanilla-alemana/manzanilla-alemana-quimica.webp",
+      "alt": "Recreación de una muestra azul de aceite junto a capítulos de matricaria; no es una muestra analizada.",
+      "caption": "Recreación de una muestra azul de aceite junto a capítulos de matricaria; no es una muestra analizada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 55066,
+      "sha256": "580cbafbf2cb8f81b083c98f0e3a5603b50524920922877951026a499ad79bb2",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, restrained real-world setting. No text, labels, collage, frames, or drawings. Photorealistic laboratory still life on clean light neutral background with one small sealed transparent glass sample vial of rich deep blue German chamomile essential oil, and fresh white-and-yellow chamomile flower heads on a separate small dish, subtle natural lighting, no food, no glowing liquid, no text."
+    }
+  }
+}
