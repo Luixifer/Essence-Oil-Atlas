@@ -1,0 +1,91 @@
+{
+  "profile": "limon",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/limon/limon-paisaje.webp",
+      "alt": "Recreación de un huerto mediterráneo de limoneros.",
+      "caption": "Recreación de un huerto mediterráneo de limoneros.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 305510,
+      "sha256": "2f9590ba6d0085ead6954d4289eb015ed9782d752d7ce2e38d9f459f67bce2a9",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. A Mediterranean lemon orchard with mature Citrus × limon trees heavy with ripe yellow fruits, limestone terraces and golden afternoon light, authentic working orchard, ground-level documentary photography."
+    },
+    "botanica": {
+      "path": "photos/editorial/limon/limon-botanica.webp",
+      "alt": "Detalle recreado de la flor, las hojas y los frutos de un limonero.",
+      "caption": "Detalle recreado de la flor, las hojas y los frutos de un limonero.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 94320,
+      "sha256": "d91cadae3f5cebd523fa166cf1b7329f83a43fe638c39426b74aa3f3bbdf2882",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. Macro botanical portrait of Citrus × limon on a living branch, showing elliptical glossy green leaves, white five-petaled flowers with slight pink outer petals, one small green fruit and a ripe natural yellow lemon, subtle blurred grove background."
+    },
+    "cultivo": {
+      "path": "photos/editorial/limon/limon-cultivo.webp",
+      "alt": "Recreación de fruta cosechada en un huerto.",
+      "caption": "Recreación de fruta cosechada en un huerto.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 122558,
+      "sha256": "ae9f7d238b34dcaac595f0febd79348f6a171a2ba6a50e37203c89f701d29d93",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. Documentary photo of a real citrus harvest, a few freshly harvested lemons with natural minor peel blemishes in a wooden orchard crate beneath a lemon tree, no humans, natural daylight."
+    },
+    "extraccion": {
+      "path": "photos/editorial/limon/limon-extraccion.webp",
+      "alt": "Recreación conceptual de una línea de recuperación industrial de aceite de cáscara. No es un esquema técnico.",
+      "caption": "Recreación conceptual de una línea de recuperación industrial de aceite de cáscara. No es un esquema técnico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 123416,
+      "sha256": "6cff8411f31104e1e71c04427279bc873734b544cd68a051138f47842d52c68e",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. A realistic small food-grade industrial citrus peel essential oil extraction line, whole lemons on stainless fruit conveyor entering gentle mechanical abrasive peel oil recovery equipment, intact lemons, clean processing room, not juice press, no labels, plausible industrial machinery, no instructional details."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/limon/limon-preparaciones.webp",
+      "alt": "Recreación comparativa de la sección del fruto, un frasco de esencia y el jugo.",
+      "caption": "Recreación comparativa de la sección del fruto, un frasco de esencia y el jugo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 107474,
+      "sha256": "c079e31f9b4a50170abb14586e61f7488c9803ef08c48d6109f568557a1ba08e",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. Close-up editorial still life on neutral stone: a whole lemon cut crosswise with visible yellow outer zest, thick white pith, juicy translucent pale yellow segments, beside a small unmarked amber essential oil vial, a small clear glass of cloudy lemon juice, no garnish, readable natural textures."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/limon/limon-autenticidad.webp",
+      "alt": "Recreación de laboratorio con instrumental analítico; no documenta los estudios citados.",
+      "caption": "Recreación de laboratorio con instrumental analítico; no documenta los estudios citados.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 78482,
+      "sha256": "3568daae1bca87fd09fa685a4977949f897100920ccf277e8bb73765d9c6da17",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. Professional laboratory for citrus essential oil analysis, realistic autosampler gas chromatography instrument with clear sealed small sample vials and a small amber oil sample, laboratory daylight, no screen text, no humans."
+    },
+    "seguridad": {
+      "path": "photos/editorial/limon/limon-conservacion.webp",
+      "alt": "Recreación de envases cerrados en un armario protegido de la luz. El fruto identifica el tema de la imagen, no una pauta de almacenamiento.",
+      "caption": "Recreación de envases cerrados en un armario protegido de la luz. El fruto identifica el tema de la imagen, no una pauta de almacenamiento.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 69790,
+      "sha256": "3de15de7efbd1a8a2dff0955b528953c41a98bbf576397ef4b6eef571e326bb3",
+      "prompt": "Photography, photorealistic editorial photograph for premium botanical reference, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, borders or drawings. A capped small amber glass bottle of lemon peel essential oil stored in a cool dark dry wooden cabinet, neatly arranged unlabeled closed bottles only, subtle natural side light, no medical props."
+    }
+  }
+}

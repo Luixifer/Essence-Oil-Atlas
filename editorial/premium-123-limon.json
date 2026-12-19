@@ -1,0 +1,229 @@
+{
+  "edition": "0.1.123",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "limon",
+  "sources": {
+    "lemKew": [
+      "Kew · Plants of the World Online: Citrus × limon",
+      "https://powo.science.kew.org/taxon/60454758-2"
+    ],
+    "lemHistory": [
+      "Universidad de Tel Aviv · investigación arqueobotánica de Langgut (2017)",
+      "https://english.tau.ac.il/node/2171"
+    ],
+    "lemUcrEureka": [
+      "Universidad de California, Riverside · limonero Eureka",
+      "https://citrusvariety.ucr.edu/crc3005"
+    ],
+    "lemUcrLisbon": [
+      "Universidad de California, Riverside · limonero Lisbon",
+      "https://citrusvariety.ucr.edu/crc3010"
+    ],
+    "lemExtraction": [
+      "SN Applied Sciences (2024) · revisión de extracción de aceites cítricos",
+      "https://link.springer.com/article/10.1007/s42452-024-06100-z"
+    ],
+    "lemIndustry": [
+      "Cohen et al. (2019) · fabricación de aceites de la cáscara",
+      "https://www.femaflavor.org/sites/default/files/2018-12/Cohen%20et%20al.%2C%202019.pdf"
+    ],
+    "lemPhEur": [
+      "Comité belga de preparados vegetales (2024) · composición de limón expresado según Farmacopea Europea",
+      "https://www.health.belgium.be/sites/default/files/uploads/fields/fpshealth_theme_file/monografie_citrus_limon_sept2024.pdf"
+    ],
+    "lemIso": [
+      "ISO 855:2003 · aceite de limón obtenido por expresión",
+      "https://www.iso.org/standard/32042.html"
+    ],
+    "lemDerm": [
+      "DermNet · alergia a hidroperóxidos de limoneno y linalool",
+      "https://dermnetnz.org/topics/contact-allergy-to-limonene-and-linalool"
+    ],
+    "lemTrial": [
+      "Yavari Kia et al. (2014) · ensayo de inhalación en náuseas del embarazo",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4005434/"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El perfume que estaba escondido en la piel",
+      "paragraphs": [
+        "El aroma de un limón recién pelado aparece antes de que probemos su pulpa. A veces basta con doblar ligeramente la piel para percibirlo en el aire. Esa experiencia cotidiana permite entender algo fundamental: el material aromático del fruto no es su jugo ácido, sino una colección de sustancias alojadas principalmente en pequeñas cavidades de su superficie. Al transformar esa fracción en un aceite esencial, obtenemos un producto que representa una parte muy concreta del fruto, no el limón en su totalidad. Por eso conocer qué se ha extraído importa tanto como aprender su nombre.",
+        "El limonero pertenece a las rutáceas, la misma familia que reúne a los naranjos y las mandarinas. En la nomenclatura que emplea Kew es Citrus × limon; el signo de multiplicación recuerda su origen híbrido. En los comercios suelen aparecer otros nombres científicos históricos o escritos sin ese signo. La identificación por el nombre común resulta suficiente para comprar fruta, pero en una colección de aceites conviene saber qué especie, qué órgano y qué proceso están detrás de cada botella.",
+        "La experiencia de oler una esencia de limón suele evocar frescura y ligereza. El interés de esta ficha consiste en ir más allá de esa primera impresión: recorreremos el origen de la planta, su cultivo, el trabajo sobre la piel y la composición del líquido aromático. También veremos por qué dos botellas que parecen iguales pueden requerir precauciones diferentes. La intensidad del olor no será nuestro criterio de autenticidad y una asociación agradable tampoco se convertirá en una promesa de salud."
+      ],
+      "sources": [
+        "lemKew",
+        "lemIndustry",
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De los híbridos asiáticos a los huertos mediterráneos",
+      "paragraphs": [
+        "Hablar del lugar de origen del limón exige distinguir el linaje de los cítricos de la historia del limonero cultivado. Los trabajos genómicos modernos estudian el parentesco entre las especies y reconstruyen el origen de sus híbridos. Según la investigación de Wu y sus colaboradores publicada en Nature en 2018, el limón reúne ascendencia de un naranjo amargo y de un cidro. A su vez, el naranjo amargo contiene líneas de mandarino y pummelo. La genealogía es mucho más interesante que la idea de una especie aislada que habría viajado intacta desde un único punto.",
+        "La arqueobotánica permite seguir otro rastro, el que dejan semillas, restos vegetales y representaciones antiguas. La investigación de Dafna Langgut sobre el Mediterráneo interpreta las primeras presencias de cedras y limones como productos escasos y valiosos. Los hallazgos de diferentes épocas no dibujan una sola expedición ni demuestran cuándo se generalizó cada cultivo. Ayudan, en cambio, a comprender cómo unos frutos relativamente exóticos llegaron a formar parte de los paisajes agrícolas que hoy reconocemos.",
+        "En la historia de la perfumería, la posibilidad de recoger sustancias fragantes directamente de una piel ofreció otra forma de aprovechar la fruta. Pero sería un error leer todas las referencias antiguas al limón como referencias a aceite esencial industrial. Una receta culinaria, un preparado histórico de corteza y un destilado moderno pertenecen a contextos diferentes. La continuidad del nombre no garantiza continuidad química. Esta distinción nos protege de atribuir al concentrado actual todos los usos culturales acumulados por el fruto durante siglos."
+      ],
+      "sources": [
+        "lemKew",
+        "citrusGenomics18",
+        "lemHistory"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Reconocer flores, hojas, pulpa y cavidades aromáticas",
+      "paragraphs": [
+        "En un árbol de limón bien desarrollado, la copa sostiene hojas verdes de contorno elíptico y flores claras que pueden presentar tonos violáceos por fuera. Los frutos se desarrollan desde el ovario y cambian progresivamente de tamaño, textura y color. La forma alargada, la prominencia de los extremos y el grosor de la piel varían incluso entre los cultivares más conocidos. No todos los limones tienen el mismo aspecto que el ejemplar amarillo perfecto de una fotografía, ni el color es un identificador inequívoco de la especie.",
+        "Si observamos una sección transversal podemos distinguir la envoltura coloreada del fruto, llamada flavedo, de su zona blanca interior, el albedo. Hacia el centro aparecen los gajos, llenos de vesículas con jugo. La anatomía explica qué productos se obtienen de cada parte. La recolección del aceite esencial se dirige al exterior aromático, mientras que exprimir los gajos produce otra matriz, principalmente acuosa. Aunque ambas operaciones se describan con verbos semejantes, no deben confundirse.",
+        "Dentro del grupo de los limoneros cultivados, las colecciones botánicas de Riverside describen diferencias entre Eureka y Lisbon, tanto en el porte de la planta como en sus frutos. Los caracteres se solapan y una sola pieza de fruta no suele permitir asignar con confianza un cultivar. Las fotografías de esta ficha recrean rasgos generales para acompañar la lectura, no constituyen una clave de identificación ni prueban la variedad de un lote de aceite."
+      ],
+      "sources": [
+        "lemKew",
+        "lemUcrEureka",
+        "lemUcrLisbon",
+        "lemIndustry"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "La huella del huerto y de cada campaña",
+      "paragraphs": [
+        "Un aceite comercial empieza mucho antes del momento de extracción. El productor ha escogido material vegetal, ha organizado el riego, ha cuidado la copa y ha decidido el momento de cosecha. El árbol ofrece frutos en diferentes grados de desarrollo que no son químicamente idénticos. En climas apropiados algunos cultivares presentan varias floraciones y cosechas distribuidas a lo largo del año. Por ello, un origen geográfico impreso en la etiqueta dice algo sobre la procedencia, pero no describe todas las circunstancias agrícolas.",
+        "En Riverside se observa que Eureka puede ofrecer fruta durante buena parte del año, mientras que el patrón de Lisbon concentra más su producción en otras épocas. Es un ejemplo local ilustrativo, no un calendario que debamos aplicar a toda plantación mediterránea. Entre parcelas, estaciones, árboles y condiciones de conservación después de cosechar pueden aparecer diferencias. Si el aceite tiene un lote identificable, el comprador puede pedir información de la materia prima y no depender exclusivamente de una descripción de catálogo.",
+        "El aprovechamiento industrial del cítrico también tiene una dimensión económica: una planta que procesa fruta puede recuperar corrientes diferentes, como jugo y fracciones de la piel. La recuperación de aceite contribuye a valorizar una materia que de otro modo podría desecharse. Eso no significa que todo proceso sea automáticamente sostenible ni convierte una certificación agrícola en un análisis químico. Son preguntas independientes. Para evaluar bien el producto necesitamos distinguir las prácticas del huerto, la eficiencia de la transformación y el control del aceite terminado."
+      ],
+      "sources": [
+        "lemUcrEureka",
+        "lemUcrLisbon",
+        "citrusPeel2022",
+        "lemExtraction"
+      ]
+    },
+    {
+      "id": "extraccion",
+      "title": "Recuperar esencia sin confundirla con el jugo",
+      "paragraphs": [
+        "La expresión en frío es una particularidad importante de numerosos aceites cítricos. La materia prima contiene cavidades aromáticas próximas a la superficie. En las instalaciones de procesamiento, los mecanismos físicos liberan esa fracción y permiten recuperarla por separado. La industria trabaja con mezclas que pueden contener agua y pequeñas partículas de la fruta, por lo que la estabilización y la separación forman parte del proceso. No se trata únicamente de apretar un limón, filtrar el contenido y vender el resultado como esencia.",
+        "Otra familia de productos procede de la destilación. El objetivo es trasladar los componentes volátiles a una fase de vapor y recuperarlos posteriormente. La composición resultante puede diferir de la expresión mecánica porque no todas las sustancias de la piel pasan de igual manera por la etapa de volatilización. Es una diferencia de identidad del producto que afecta tanto al perfil aromático como a la evaluación de seguridad. Las fracciones poco volátiles merecen especial atención en los aceites expresados.",
+        "ISO 855 caracteriza el aceite de limón obtenido mediante expresión, no un destilado indistinto ni cualquier fragancia con olor cítrico. Es útil preguntar al proveedor qué método empleó y qué especificación corresponde realmente al material adquirido. Una botella sin esa información deja una incógnita importante, especialmente si se pretende valorar su compatibilidad con un cosmético. La imagen de maquinaria es una recreación conceptual de una planta y no un procedimiento de fabricación doméstica."
+      ],
+      "sources": [
+        "lemExtraction",
+        "lemIndustry",
+        "lemIso",
+        "citrusSafetyReview"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Cinco productos con nombres que no deben confundirse",
+      "paragraphs": [
+        "El jugo de limón se compone sobre todo de agua y contiene sustancias solubles que contribuyen a su sabor. El aceite esencial de cáscara, en cambio, es una mezcla concentrada principalmente de moléculas aromáticas lipófilas. La vitamina C presente en el alimento no es un argumento para atribuir un aporte nutricional equivalente al aceite. Tampoco una descripción de las propiedades del jugo justifica extrapolar resultados al concentrado aromático. El origen vegetal compartido no salva esas diferencias.",
+        "Existe además el aceite vegetal de semillas, obtenido por otros procesos y constituido principalmente por lípidos no volátiles. Es una categoría distinta de la esencia. También se comercializan extractos de corteza preparados en distintos disolventes, o fragancias cuya formulación puede incluir sustancias aromáticas naturales o sintéticas. Algunas recuerdan olfativamente al limón con gran fidelidad, pero no por ello son aceite esencial de Citrus × limon. Un nombre atractivo no sustituye la declaración de ingredientes.",
+        "Incluso dentro de los aceites esenciales de la misma piel conviene diferenciar el expresado, el destilado y el que ha sido sometido a tratamientos posteriores de fraccionamiento o reducción de componentes. La palabra puro, por sí sola, no describe esas operaciones. Un material manipulado tecnológicamente puede ser una materia prima legítima para perfumería si está identificado por lo que es. Lo que debemos evitar es que una descripción ambigua nos haga tomar una preparación por otra y adoptar criterios inapropiados para ella."
+      ],
+      "sources": [
+        "lemIndustry",
+        "lemExtraction",
+        "citrusReview",
+        "citrusSafety2018"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Tres terpenos presentes en una muestra analizada",
+      "paragraphs": [
+        "La química del limón resulta más interesante si empezamos por la composición real de una muestra y no por una lista de beneficios. Una investigación publicada en Pharmaceuticals en 2026 incluyó un aceite de piel fresca recuperado por expresión. En la tabla analítica del artículo, el limoneno representaba el 70,7 % y figuraban también cantidades relevantes de beta-pineno y gamma-terpineno. Estos números describen una muestra estudiada: no aseguran que todos los productos comercializados bajo el mismo nombre tengan esa proporción.",
+        "El limoneno pertenece a los monoterpenos, al igual que los otros dos componentes citados. Sus estructuras moleculares no son idénticas y las notas del olor de una mezcla dependen de la combinación, concentración y percepción de numerosas sustancias, incluso de algunas minoritarias. La presencia de una molécula frecuente en cítricos tampoco basta para atribuirle todo el olor reconocible del limón. Las pequeñas contribuciones pueden resultar decisivas en la identidad olfativa de la mezcla.",
+        "Una monografía belga de 2024 recoge intervalos compositivos de la Farmacopea Europea para aceite expresado. En este contexto se permiten valores distintos para el limoneno, el beta-pineno y el gamma-terpineno. Comparar un resultado con su intervalo de referencia es más sensato que exigir que reproduzca una fotografía química concreta. Y aun dentro de un intervalo, es necesario revisar el resto de parámetros de calidad. Ninguno de estos porcentajes pretende indicar concentración de uso ni constituye una fórmula de aplicación sobre una persona."
+      ],
+      "sources": [
+        "chem2026a",
+        "lemPhEur",
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "variabilidad",
+      "title": "Por qué el método modifica el riesgo de luz solar",
+      "paragraphs": [
+        "Hay un contraste especialmente importante entre aceites cítricos que no se explica mirando únicamente los terpenos mayoritarios. Ciertas moléculas poco volátiles, entre ellas algunas furocumarinas, pueden incorporarse a la fracción obtenida mecánicamente de la piel. Una parte de estas moléculas es capaz de reaccionar cuando recibe radiación ultravioleta. En el contexto de la aplicación cutánea, esa interacción puede provocar fototoxicidad. No es simplemente una preferencia personal por el perfume ni equivale al mecanismo de una alergia.",
+        "La destilación separa los materiales según su comportamiento durante la volatilización. En general, las furocumarinas se transfieren mucho menos a las fracciones destiladas que a las expresadas. Aun así, la declaración comercial de un método no permite garantizar la concentración residual de cada producto. Mezclas, tratamientos adicionales o documentación incompleta pueden complicar la interpretación. Un material que se presenta como reducido en furocumarinas necesita especificaciones analíticas apropiadas para comprobar qué significa esa afirmación.",
+        "Las diferencias entre especies y lotes tampoco se resuelven usando una regla única para todos los cítricos. Una tabla de composición volátil no necesariamente responde a la pregunta sobre sustancias menos volátiles. La literatura analítica revisa métodos específicos para estudiar estas familias químicas. Si desconocemos el método, el lote o el contenido pertinente, no podemos concluir que el producto sea seguro para la piel durante exposición ultravioleta. En esta ficha no damos pautas de exposición solar ni concentraciones caseras: esa evaluación corresponde al producto formulado y a su uso previsto."
+      ],
+      "sources": [
+        "citrusSafety2018",
+        "citrusSafetyReview",
+        "citrusFurocoumarin22",
+        "lemIso"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Un olor luminoso no es una propiedad medicinal",
+      "paragraphs": [
+        "El perfil del aceite de limón se describe a menudo con palabras como vivo, fresco, brillante o verde. Estos términos pertenecen al dominio sensorial. Pueden ayudarnos a ordenar una biblioteca de aromas y comparar cómo se perciben las composiciones, pero no son medidas de una respuesta fisiológica. Un perfumista puede reconocer una impresión más seca o más dulce que otra persona no distinguiría. La evaluación depende de la experiencia previa, de la mezcla que contiene el material y de cómo se presenta el estímulo.",
+        "Comparar el limón con la mandarina, la naranja o la bergamota invita a apreciar los diferentes matices de una familia de olores. En una lectura del catálogo resulta útil fijarse en qué parte de la planta representa cada entrada: una cáscara posee un perfil distinto al de una flor o unas hojas cítricas. Si encontramos un olor similar en una planta no emparentada, eso no implica proximidad taxonómica. La repetición de ciertas moléculas aromáticas a través de familias botánicas diferentes explica parte de esas similitudes.",
+        "Los aromas pueden acompañar recuerdos de una cocina, un paisaje o una experiencia personal. Esa conexión tiene valor cultural y subjetivo, sin necesidad de adornarla con una afirmación clínica. Los estudios que registran actividad cerebral después de presentar olores exploran preguntas concretas y dependen de las condiciones del experimento. Una sensación inmediata de agrado no es una demostración de eficacia frente a una enfermedad. Tampoco nos informa por sí sola de los riesgos de contacto, inhalación o exposición solar."
+      ],
+      "sources": [
+        "citrusReview",
+        "chem2026a",
+        "citrusSafetyReview"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Qué preguntó el ensayo clínico y qué deja sin responder",
+      "paragraphs": [
+        "En 2014, un equipo investigador estudió la exposición olfativa al limón en cien participantes embarazadas con síntomas de náuseas de intensidad leve a moderada. Distribuyó a las mujeres entre dos grupos y registró los síntomas mediante un cuestionario durante cuatro días. El artículo encontró diferencias estadísticamente significativas en algunos momentos de seguimiento. Es una pregunta muy específica sobre una intervención breve en una población seleccionada; no investigaba el uso oral del aceite ni su aplicación como cosmético.",
+        "Para interpretar el resultado hay que atender a aspectos que pueden influir en él. Un olor tan característico dificulta que todas las participantes ignoren completamente el grupo al que pertenecen. Los resultados incluyen percepciones subjetivas y pueden verse afectados por factores psicológicos que los propios autores reconocen difíciles de controlar. Un seguimiento de cuatro días tampoco permite establecer seguridad a largo plazo. Convertir ese ensayo en una recomendación universal para las gestantes desbordaría lo que se estudió.",
+        "La investigación de los aceites cítricos abarca además numerosos experimentos con microorganismos y cultivos de células. Sirven para generar y explorar hipótesis, pero las condiciones de laboratorio difieren de las que existen en el organismo humano. Una actividad observada allí no demuestra que podamos tratar infecciones o prevenir enfermedades con un frasco de esencia. Durante el embarazo, ante vómitos persistentes o cualquier duda sobre tratamientos y productos concentrados, lo adecuado es solicitar valoración de un profesional sanitario y no reproducir intervenciones experimentales por cuenta propia."
+      ],
+      "sources": [
+        "lemTrial",
+        "chem2026a",
+        "citrusSafetyReview",
+        "safetyAnses"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Una ficha técnica aporta más que una promesa de pureza",
+      "paragraphs": [
+        "Al comprar una esencia de limón interesa que la descripción responda a unas preguntas verificables: cuál es el nombre botánico, si se ha trabajado con la cáscara, qué técnica se ha utilizado y a qué lote pertenece el producto. Si el proveedor vende una gama con aceites expresados y destilados, debería poder distinguirlos claramente. Una etiqueta bonita, el precio o un perfume intenso no pueden sustituir por sí solos esa información. Tampoco existe una prueba sensorial doméstica capaz de reconstruir la composición del líquido con la precisión necesaria.",
+        "El análisis por cromatografía de gases, a menudo combinado con espectrometría de masas, ayuda a observar e identificar componentes volátiles. Los resultados se interpretan mediante datos de referencia y el conocimiento del proceso. Un perfil dominado por limoneno sería compatible con varias materias primas cítricas, por lo que reconocer ese compuesto no demuestra autenticidad por sí solo. Otros métodos analíticos podrían ser pertinentes para estudiar sustancias poco volátiles o diferencias entre materiales. El conjunto de datos pesa más que cualquiera de ellos considerado aisladamente.",
+        "Cuando se habla de conformidad con una norma, conviene identificar la versión y el tipo de aceite al que se aplica, además de disponer de resultados vinculados a un lote. La norma ISO 855 se refiere a limón expresado. Un documento genérico sobre todas las esencias de una marca resulta menos informativo que uno específico para el material que tenemos. La imagen de laboratorio de esta monografía es una recreación: no procede de una campaña real de análisis ni certifica los productos de ningún fabricante."
+      ],
+      "sources": [
+        "lemIso",
+        "lemPhEur",
+        "chem2026a",
+        "citrusFurocoumarin22"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Fototoxicidad, oxidación y decisiones prudentes",
+      "paragraphs": [
+        "La piel puede reaccionar a un producto aromático por motivos distintos. Ya hemos visto que parte de los aceites expresados pueden plantear riesgo fototóxico. Además, sustancias como el limoneno se transforman cuando están expuestas al oxígeno. Algunos productos de esa oxidación, en particular los hidroperóxidos, pueden sensibilizar la piel con mayor facilidad que sus moléculas de partida. Es una razón para atender a las condiciones de almacenamiento sin confiar en que un olor agradable confirme que el contenido está en buen estado.",
+        "El cierre adecuado, la protección de la luz y seguir las condiciones y la caducidad indicadas por el fabricante favorecen una conservación responsable. No se puede deducir una vida útil exacta del nombre de la planta: influyen el envasado, el historial de aperturas, la formulación y otras características del lote. Un aceite cuya procedencia o estado no podemos comprobar no debe considerarse apto para aplicaciones sobre el cuerpo. Tampoco es seguro asumir que por ser un fruto comestible su esencia se pueda ingerir. No se recomienda el consumo ni la aplicación sin diluir.",
+        "Mantener los frascos cerrados y fuera del alcance de niños y animales reduce la posibilidad de accidentes. Las personas con sensibilidad respiratoria o cutánea y las gestantes requieren especial precaución con productos concentrados. Ante ingestión accidental, no provocar el vómito y solicitar asesoramiento toxicológico; si hay dificultad respiratoria, pérdida de conciencia u otros síntomas graves, recurrir a emergencias. En España el Servicio de Información Toxicológica atiende en el 91 562 04 20 y el teléfono de emergencias es 112. La monografía aporta información educativa, no indica tratamientos ni determina la seguridad individual de un producto."
+      ],
+      "sources": [
+        "lemDerm",
+        "citrusSafety2018",
+        "citrusSafetyReview",
+        "safetyAnses",
+        "general",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}
