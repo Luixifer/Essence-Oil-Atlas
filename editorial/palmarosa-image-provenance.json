@@ -1,0 +1,98 @@
+{
+  "profile": "palmarosa",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/palmarosa/palmarosa-descubrir.webp",
+      "alt": "Mata alta de palmarosa con tallos floríferos en un paisaje de pastizal subtropical recreado.",
+      "caption": "Mata alta de palmarosa con tallos floríferos en un paisaje de pastizal subtropical recreado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 232822,
+      "sha256": "993683991c7a7321ed5f2ea280626e740712697ce4c12b64b445e72ec87be44e",
+      "promptSummary": "Wide landscape realistic documentary botanical photograph of wild palmarosa grass (Cymbopogon martini) in open dry subtropical Indian grassland at dawn, tall erect individual dense clumps of 1.5 to 2.5 m, linear to lanceolate green leaves with prominent midrib tapering to narrow tips, tall upright slender stems, narrow branched tawny to reddish brown compound panicles with discrete paired short clustered racemes enclosed in slender reddish bract spatheoles. No roses, no decorative pink flowers, no feathery pampas grass plumes, no cereal grain heads.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    },
+    "botanica": {
+      "path": "photos/editorial/palmarosa/palmarosa-botanica.webp",
+      "alt": "Detalle recreado de la inserción de una hoja de gramínea, su vaina y ramas floríferas.",
+      "caption": "Detalle recreado de la inserción de una hoja de gramínea, su vaina y ramas floríferas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 110904,
+      "sha256": "74fc54a75abc468f5ed4da6675bee931867ecd054504b14a507fe15e437b1dd6",
+      "promptSummary": "Photorealistic macro botanical documentary image of a living Cymbopogon martini (palmarosa) stem with a long flat lanceolate grass leaf attached at a swollen node and bases sheathing the culm; in focus nearby small dry reddish-brown branched slender grass racemes, not rose petals or huge fluffy grass plumes. Natural daylight in an Indian grassland, subtle depth of field, realistic plant proportions.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    },
+    "cultivo": {
+      "path": "photos/editorial/palmarosa/palmarosa-cultivo.webp",
+      "alt": "Hileras de palmarosa cultivada en una explotación rural recreada.",
+      "caption": "Hileras de palmarosa cultivada en una explotación rural recreada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 269306,
+      "sha256": "426020093f486df26a3b1cf248d3e8b9d22adeb79af0039b4b5849401bef44b1",
+      "promptSummary": "Documentary agricultural photograph of real cultivated Cymbopogon martini palmarosa in central India, clean well-spaced rows of tall erect clumps with long narrow green flat grassy blades and a few thin brownish compound panicles, reddish earth and countryside, realistic working farm at early morning, not a lemongrass kitchen herb bed or rice paddy, no people, no equipment.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    },
+    "floracion": {
+      "path": "photos/editorial/palmarosa/palmarosa-floracion.webp",
+      "alt": "Detalle recreado de ramas florales rojizas y pardas; no es una muestra de laboratorio autenticada.",
+      "caption": "Detalle recreado de ramas florales rojizas y pardas; no es una muestra de laboratorio autenticada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 63204,
+      "sha256": "1ef63ec251ef39e937ed8d72b9d8bf5aceedef960218badb63e8d05115697163",
+      "promptSummary": "Macro botanical editorial photograph of mature palmarosa grass inflorescence: a narrow branched cluster of small tawny-red paired racemes with fine brown awns and slim lance-shaped reddish spatheoles, realistic relative size along slender upright culm; blurred other palmarosa stalks behind, natural backlight. Not roses, not wheat, not lavender, no broad petals, no fluffy plume.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    },
+    "organos": {
+      "path": "photos/editorial/palmarosa/palmarosa-organos.webp",
+      "alt": "Mata recreada con raíces fibrosas, tallos, hojas e inflorescencias visibles.",
+      "caption": "Mata recreada con raíces fibrosas, tallos, hojas e inflorescencias visibles.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 230870,
+      "sha256": "2837d439a23a0f934fc4647c8a6b750dc77c7cebdf9d2f53e0a2b74ca3e15a2a",
+      "promptSummary": "Close-up natural documentary photo of one freshly harvested palmarosa grass clump laid gently on plain weathered wood beside soil with visible slender fibrous roots on one end, long linear flat green leaves, tall culms and narrow tawny reddish paired spikelet inflorescences extending on the other. Single coherent specimen, no panel or diagram, no labels. Botanical educational aesthetic, no hands.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    },
+    "destilacion": {
+      "path": "photos/editorial/palmarosa/palmarosa-destilacion.webp",
+      "alt": "Hierba recién cortada junto a un destilador rural recreado; no representa un plano técnico.",
+      "caption": "Hierba recién cortada junto a un destilador rural recreado; no representa un plano técnico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 249162,
+      "sha256": "e093340ca67838ad01faf6a6d7d39585fefe0125dabf0852345dc1c3a1988263",
+      "promptSummary": "Documentary photograph of fresh cut palmarosa grass piled loosely beside a credible rural Indian small stainless steel steam distillation still and simple connected condenser, upright slender cut culms, long green blades and scattered brown panicles. Practical clean distillery, daylight, not a technical plan, no people, no visible text.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    },
+    "olfato": {
+      "path": "photos/editorial/palmarosa/palmarosa-olfato.webp",
+      "alt": "Frasco ámbar y una rama de palmarosa: evocación fotográfica de la materia aromática.",
+      "caption": "Frasco ámbar y una rama de palmarosa: evocación fotográfica de la materia aromática.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 110808,
+      "sha256": "f0fd4536d3a110c4c5f87afcdfadca58deb0fb07a4df0a5d9b9cdd109f46df71",
+      "promptSummary": "Fine fragrance editorial photograph of a capped unlabelled small amber essential oil bottle beside one authentic palmarosa grass twig with long slender flat green blade and modest reddish tawny branched panicle, on matte neutral stone in natural window light. Elegant natural scene no pink flowers or roses, no labels no extra objects.",
+      "visualReview": "Revisada visualmente; recreación de carácter divulgativo, no espécimen identificado ni registro de un lugar real."
+    }
+  }
+}

@@ -760,7 +760,7 @@ const gerDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const gerArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/geranio-image-provenance.json'),'utf8'));
 assert.equal(gerDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(gerDeep.profileId,'geranio');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.geranio)),gerDeep.chapters);
 assert.equal(gerDeep.chapters.length,13);
 assert.equal(new Set(gerDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(gerDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3265);
@@ -802,6 +802,54 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(gerOil))),gerDeep.c
 assert.doesNotMatch(gerPanel,/Sarrou et al\. \(2013\) · cuatro órganos, dos componentes|Intervalos de aceites Noorjahan/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel])assert.doesNotMatch(panel,/Kholiya et al\. \(2025\) · humedad del suelo y rendimiento|Rashidi Fakari et al\. \(2015\) · puntuaciones de ansiedad de estado/);
 console.log('PASS: independent geranium chapters, 3265 words, 16 sources, seven WebP images, distinct cultivars and preserved prior editions.');
+
+// Fifteenth long-form edition: palmarosa, grass identity, harvest and organ chemistry.
+const palDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-132-palmarosa.json'),'utf8'));
+const palArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/palmarosa-image-provenance.json'),'utf8'));
+assert.equal(palDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(palDeep.profileId,'palmarosa');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters});
+assert.equal(palDeep.chapters.length,13);
+assert.equal(new Set(palDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(palDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3123);
+assert.equal(Object.keys(palDeep.sources).length,16);
+const palOil=d.oils.find(o=>o.id==='palmarosa'),palPanel=d.longReadPanel(palOil);
+assert.equal((palPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((palPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(palOil).filter(x=>x[0]==='longread').length,1);
+for(const c of palDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(palPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(palOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(palDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('palmarosa').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(palArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(palArt.images).length,7);
+assert.equal((palPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((palPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((palPanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((palPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(palArt.images)){
+ assert.ok(palDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/palmarosa/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.palmarosa[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(palPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(palArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.palmarosa)),{"botanica":["palmarosa","hierba-limon","hierba-limon-india","citronela","citronela-ceilan"],"olfato":["geranio","rosa-damasco","neroli","ylang-ylang","lavanda"]});
+for(const term of ['ISO 4727:2021','0,85–2,72 %','63,88–90,59 %','87,9 / 76,6 %','53,1 / 36,1 %','86,2 %','parece estar intercambiada','91 562 04 20'])assert.ok(palPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(palOil))),palDeep.chapters);
+assert.doesNotMatch(palPanel,/Sarrou et al\. \(2013\) · cuatro órganos, dos componentes|Kholiya et al\. \(2025\) · humedad del suelo y rendimiento/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel])assert.doesNotMatch(panel,/Smitha y Rana \(2015\) · desarrollo de la palmarosa|Dangol et al\. \(2023\) · distribución quiral del linalool/);
+console.log('PASS: independent palmarosa chapters, 3123 words, 16 sources, seven WebP images, grass identity and organ-specific chemistry and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);

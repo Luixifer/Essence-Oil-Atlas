@@ -1,0 +1,266 @@
+{
+  "edition": "0.1.132",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "palmarosa",
+  "sources": {
+    "palmaKew": [
+      "Royal Botanic Gardens, Kew · Cymbopogon martini, nombre aceptado y distribución",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396962-1"
+    ],
+    "palmaGrassbase": [
+      "Kew · GrassBase, descripción de tallos, hojas y estructuras florales",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396962-1/general-information"
+    ],
+    "palmaProsea": [
+      "PROSEA · Cymbopogon martini, historia de cultivo, destilación y materias aromáticas",
+      "https://prosea.prota4u.org/view.aspx?id=661"
+    ],
+    "palmaDmapr": [
+      "ICAR-DMAPR · Cultivation of Palmarosa, variedades y manejo agrícola",
+      "https://www.dmapr.org.in/Publications/bulletine/Palmarosa16-1-15.pdf"
+    ],
+    "palmaFao": [
+      "FAO EcoCrop · Cymbopogon martini var. motia, descripción del cultivo",
+      "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=5123"
+    ],
+    "palmaSmitha": [
+      "Smitha y Rana (2015) · desarrollo de inflorescencias, rendimientos y composición",
+      "https://doi.org/10.1016/j.indcrop.2014.12.062"
+    ],
+    "palmaDubey": [
+      "Dubey y Luthra (2001) · biotransformación del acetato de geranilo durante el desarrollo floral",
+      "https://pubmed.ncbi.nlm.nih.gov/11397433/"
+    ],
+    "palmaLeafAge": [
+      "Rajeswara Rao et al. (2010) · variación química durante el desarrollo de once hojas",
+      "https://pubmed.ncbi.nlm.nih.gov/21299128/"
+    ],
+    "palmaTnau": [
+      "Tamil Nadu Agricultural University · manual hortícola, cultivo de palmarosa",
+      "https://www.agritech.tnau.ac.in/ta/pdf/HORTICULTURE.pdf"
+    ],
+    "palmaNHB": [
+      "National Horticulture Board, India · tecnología poscosecha y destilación",
+      "https://nhb.gov.in/bulletin_files/aromatic/palmarosa/pal008.pdf"
+    ],
+    "palmaFCC": [
+      "United States Pharmacopeia · FCC, definición de aceite de palmarosa",
+      "https://doi.usp.org/USPFCC/FCC_F101044_03_01.html"
+    ],
+    "palmaCannon": [
+      "Cannon et al. (2013) · modificación del rendimiento y composición según el tiempo de destilación",
+      "https://doi.org/10.1016/j.indcrop.2012.04.021"
+    ],
+    "palmaDangolEditor": [
+      "Dangol et al. (2023) · edición del editor, discrepancia entre resumen, sección 2.2 y tablas 3–4",
+      "https://doi.org/10.3390/molecules28020543"
+    ],
+    "palmaPrashar": [
+      "Prashar et al. (2003) · investigación de membranas de levadura con aceite de palmarosa",
+      "https://pubmed.ncbi.nlm.nih.gov/12809717/"
+    ],
+    "palmaBiofilm": [
+      "Polat Sağsöz et al. (2025) · ensayo de biopelículas sobre resina acrílica y análisis in silico",
+      "https://pubmed.ncbi.nlm.nih.gov/39875714/"
+    ],
+    "palmaIso": [
+      "ISO 4727:2021 · aceite esencial de palmarosa var. motia, confirmada en 2026",
+      "https://www.iso.org/standard/79148.html"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "Una pradera que huele a rosa, pero no tiene pétalos de rosa",
+      "paragraphs": [
+        "Desde cierta distancia, una mata de palmarosa puede confundirse con otras hierbas altas que se agitan al viento. Sus hojas alargadas y sus tallos erectos no anuncian el carácter floral que hizo de ella una materia prima de perfumería. La inflorescencia se compone de pequeñas espiguillas agrupadas en ramas, lejos de las grandes corolas de una rosa. Es precisamente el contraste entre el paisaje de gramíneas y la fragancia rosada lo que hace de este aceite uno de los más interesantes para comprender cómo se construye un perfume vegetal.",
+        "El geraniol desempeña un papel central en esta historia. Está presente en otras materias del atlas, como el geranio aromático y la rosa de Damasco, pero en determinados destilados de palmarosa representa una proporción especialmente elevada de la mezcla. Esa coincidencia molecular no convierte una hierba en un geranio ni hace intercambiables sus aceites. La perfumería agrupa a menudo ingredientes por su olor, mientras que la botánica los clasifica de acuerdo con su identidad y parentesco.",
+        "En la colección de aceites esenciales, esta monografía seguirá el proceso desde la gramínea viva hasta la lectura crítica de un análisis. Nos detendremos en la edad de las hojas, el desarrollo de las espiguillas y las diferencias entre raíces y órganos aéreos. Las imágenes son recreaciones editoriales generadas por inteligencia artificial. Permiten visualizar el entorno y las estructuras de interés, pero no acreditan un lugar, una variedad o una muestra analizada."
+      ],
+      "sources": [
+        "palmaKew",
+        "palmaGrassbase",
+        "palmaProsea"
+      ]
+    },
+    {
+      "id": "identidad",
+      "title": "Martini, martinii y motia: poner orden en los nombres",
+      "paragraphs": [
+        "Plants of the World Online, del Real Jardín Botánico de Kew, acepta el nombre Cymbopogon martini (Roxb.) Will.Watson para esta especie de la familia Poaceae. En las publicaciones agronómicas y las etiquetas también se encuentra la grafía martinii. El atlas mantiene la denominación histórica de su catálogo para facilitar la búsqueda, pero la diferencia ortográfica no representa por sí misma dos especies. Las fuentes taxonómicas pueden además tratar como sinónimos nombres que en la literatura del cultivo siguen utilizándose para identificar materiales concretos.",
+        "Los términos motia y sofia sirven tradicionalmente para diferenciar dos clases cultivadas de Cymbopogon martini. La primera se vincula al aceite comercial de palmarosa, caracterizado habitualmente por su contribución de geraniol; la segunda se asocia a la materia denominada gingergrass. Esta última puede tener un olor y una composición muy diferentes. La clasificación botánica no debe confundirse con esa distinción práctica de la industria. El nombre gingergrass tampoco identifica al jengibre, cuyo rizoma pertenece a otro género y a otra familia.",
+        "En este caso la referencia ISO 4727:2021 menciona expresamente la variedad motia. Su alcance público ayuda a descifrar una etiqueta que diga palmarosa, pero no acredita un frasco cuyo origen o análisis se desconoce. Si un proveedor solo informa de la especie, todavía queda por preguntar qué material cultivado empleó, qué parte destiló y cómo caracterizó su partida. No proponemos adivinar una variedad a través del color ni de la concentración aislada de geraniol."
+      ],
+      "sources": [
+        "palmaKew",
+        "palmaIso",
+        "palmaProsea",
+        "palmaDmapr"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De las colinas del subcontinente a los jabones perfumados",
+      "paragraphs": [
+        "El territorio de origen natural consignado por Kew se extiende desde el subcontinente indio hacia Indochina. La palmarosa no nació en una explotación mediterránea de flores ni en los rosales de una ciudad perfumista. PROSEA describe la explotación histórica de poblaciones silvestres de India y el posterior establecimiento de cultivos comerciales, durante las primeras décadas del siglo XX. El aprovechamiento de una hierba local se convirtió así en una forma de obtener materia prima aromática con una identidad reconocible en los mercados internacionales.",
+        "En los años treinta, el cultivo se introdujo en Java. Las rutas de suministro cambiaron con las circunstancias económicas e históricas del siglo XX, y también se documentó su cultivo en países de América y África. Esa historia explica por qué hoy pueden asociarse distintas procedencias al mismo ingrediente. No tomamos las cifras comerciales históricas de PROSEA como una estimación del mercado actual. Una ficha de procedencia debe referirse al lugar y al lote reales, no al país que más fama ha adquirido por su cultivo.",
+        "La denominación antigua geranio de las Indias Orientales ilustra otra consecuencia de esa circulación: un nombre comercial puede describir el papel de una esencia dentro de una fórmula, antes que su origen taxonómico. El aceite se utilizó especialmente como ingrediente aromático de jabones y perfumes florales y como fuente de geraniol para la industria. El interés histórico de ese aprovechamiento no constituye una indicación médica ni demuestra que el contenido de un frasco pueda usarse directamente sobre la piel."
+      ],
+      "sources": [
+        "palmaKew",
+        "palmaProsea",
+        "palmaFao",
+        "palmaFCC"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Los tallos, las vainas y los racimos que no parecen flores",
+      "paragraphs": [
+        "Como gramínea perenne cespitosa, Cymbopogon martini desarrolla un conjunto de tallos a partir de una base persistente. GrassBase describe tallos erectos de entre 150 y 300 centímetros en los ejemplares de la especie que considera. El tamaño en una parcela concreta puede depender de la edad, el material cultivado y el ambiente. Las hojas se presentan como láminas lineares o lanceoladas, de extremo muy estrecho y bordes ásperos, con una base que se relaciona con la vaina que abraza el tallo.",
+        "La lígula es una pequeña estructura situada en la transición entre la vaina y la lámina. En la descripción botánica de esta especie es membranosa y mide aproximadamente entre 1,5 y 4 milímetros. Resulta más fácil encontrar en una imagen una hoja larga que observar con claridad esta estructura. Ese detalle recuerda la necesidad de examinar un ejemplar de cerca y no identificar las gramíneas por su silueta general o por el hecho de que huelen al manipularlas.",
+        "En el extremo de los tallos, la floración se organiza en conjuntos de racimos asociados a pequeñas brácteas denominadas espatéolas. Las espiguillas aparecen en pares y pueden incluir una unidad sésil fértil junto a una pedicelada de función diferente. Son estructuras diminutas y no pétalos vistosos. Los detalles de la vaina, la inflorescencia y las espiguillas forman parte del examen de las gramíneas. La representación fotográfica del atlas es solo una ayuda para reconocer los conceptos descritos."
+      ],
+      "sources": [
+        "palmaGrassbase",
+        "palmaDmapr",
+        "palmaKew"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "Una planta perenne que vuelve a crecer después de la cosecha",
+      "paragraphs": [
+        "El interés de una gramínea aromática para una explotación no se reduce a una única recolección. Las matas persistentes permiten que los tallos se renueven después del corte. Los manuales agronómicos indios describen sistemas establecidos mediante semilla o división del material vegetal, preparados para producir sucesivas cosechas. Al seleccionar el origen de la semilla o de los individuos que se multiplican, el productor influye sobre la uniformidad de la parcela y sobre la materia disponible para el destilador.",
+        "Las recomendaciones institucionales de cultivo destacan la luz, el drenaje y la adaptación al clima. Una mata que tolera determinadas condiciones de sequía no necesariamente produce en ellas la mayor cantidad de esencia. Tampoco todos los suelos y estaciones pueden gestionarse de una misma forma. La información agrícola publicada corresponde a contextos delimitados, con variedades disponibles y condiciones ambientales de la región. Esta ficha no transforma esas prácticas en un programa universal de plantación ni de fertilización.",
+        "Una explotación que busca un destilado para perfumería debe valorar simultáneamente la biomasa cosechable y la fracción de aceite obtenida. Si una variedad produce más kilos de hojas pero tiene un rendimiento porcentual inferior, los resultados pueden ser distintos de los de una planta con menos biomasa. La composición también interesa al comprador. Esa relación entre productividad agrícola, eficiencia de destilación y perfil olfativo ayuda a entender por qué la selección de variedades tiene un valor comercial que no se aprecia en la apariencia de un campo verde."
+      ],
+      "sources": [
+        "palmaDmapr",
+        "palmaTnau",
+        "palmaFao",
+        "palmaProsea"
+      ]
+    },
+    {
+      "id": "floracion",
+      "title": "El cambio de color de las espiguillas y la química de la maduración",
+      "paragraphs": [
+        "Las espiguillas de una gramínea se transforman durante el desarrollo, aunque ese cambio sea menos visible que la apertura de una rosa. Smitha y Rana compararon en 2015 quince clones de mejora de palmarosa, una mezcla de esos clones y una variedad de referencia llamada Trishna. Obtuvieron aceites de hojas y de inflorescencias en cuatro etapas: desde espiguillas sin abrir hasta las plenamente maduras de color pardo. La investigación contempló dos temporadas de crecimiento y empleó hidrodestilación seguida de cromatografía.",
+        "En el conjunto de tratamientos, los rendimientos de aceite oscilaron entre 0,85 y 2,72 % sobre materia seca. En la última fase de desarrollo, las abundancias de geraniol publicadas para las inflorescencias estuvieron entre 63,88 y 90,59 %, y para las hojas entre 76,77 y 94,03 %. Se trata de intervalos de materiales distintos, no de porcentajes que deban aparecer juntos en una sola muestra. La fase final fue la más favorable en aquel estudio según sus criterios de cosecha y composición.",
+        "También existen trabajos que estudian la acumulación de aceite en inflorescencias inmaduras y manuales que sitúan la recolección cerca del comienzo de la floración. No hay que resolver esas diferencias eligiendo una recomendación sin examinar qué órgano, criterio, variedad o unidad se utilizó. El productor puede buscar un equilibrio entre cantidad de biomasa, proporción de aceite y perfil de geraniol. Las cifras del artículo no prometen un rendimiento idéntico en otra explotación, ni constituyen instrucciones de cosecha para plantas silvestres."
+      ],
+      "sources": [
+        "palmaSmitha",
+        "palmaDubey",
+        "palmaLeafAge"
+      ]
+    },
+    {
+      "id": "organos",
+      "title": "La misma mata puede contener más de una esencia",
+      "paragraphs": [
+        "En un tallo de palmarosa pueden convivir hojas en plena expansión con otras que llevan más tiempo realizando sus funciones. Rajeswara Rao y colaboradores investigaron once hojas distribuidas desde el extremo del brote hacia su base. Encontraron que los indicadores de biomasa, proporción recuperable de aceite y cantidad de aceite por hoja no alcanzaban sus valores máximos necesariamente en la misma posición. El perfil químico también cambiaba: el geraniol era relativamente más abundante en hojas maduras y el acetato de geranilo tendía a destacar en hojas jóvenes.",
+        "En una investigación de Dangol y colaboradores de 2023 se analizaron por separado hojas y raíces de palmarosa cultivada en Sunsari, al este de Nepal. La tabla 4 y los resultados atribuyen a las raíces hidrodestiladas un 87,9 % de geraniol y un 4,4 % de acetato de geranilo. En las hojas, las cifras son 76,6 % y 15,2 %, respectivamente. Estos porcentajes de composición deben distinguirse del volumen o masa de aceite que puede recuperarse de un kilogramo de raíz o de hoja.",
+        "Un comprador no debería inferir que el aceite radicular es mejor por presentar un valor relativo superior de geraniol. Ni siquiera se trata necesariamente de la materia que suele venderse como palmarosa: la literatura comercial se refiere principalmente a partes aéreas, y el aprovechamiento de raíces compromete la continuidad de la mata. Esta comparación científica se presenta para entender la distribución de sustancias en distintos tejidos, no para recomendar el cambio de órgano en la producción."
+      ],
+      "sources": [
+        "palmaLeafAge",
+        "palmaSmitha",
+        "cymboDangol2023",
+        "palmaDangolEditor"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "La transformación de una hierba voluminosa en un pequeño frasco",
+      "paragraphs": [
+        "Los brotes cortados ocupan mucho espacio y conservan agua en sus tejidos. La documentación de poscosecha del National Horticulture Board de India describe tanto la destilación de material recién recolectado como el marchitamiento previo. Reducir parte de la humedad puede cambiar la cantidad de biomasa que ocupa una cámara de destilación. No es lo mismo secar hasta obtener una hierba completamente deshidratada que dejar perder una parte de su agua antes de procesarla. El estado de la materia debe quedar registrado para interpretar el rendimiento.",
+        "La definición pública de la monografía Palmarosa Oil del Food Chemicals Codex describe un aceite volátil obtenido por destilación de hierba parcialmente seca. En el procedimiento de arrastre por vapor, el condensado permite recuperar una fase oleosa de un gran volumen de material vegetal. La imagen de esta sección ilustra esa transición industrial, no representa un equipo específico ni pretende enseñar cómo diseñar o manejar instalaciones térmicas a presión.",
+        "Un artículo de Cannon y colaboradores de 2013 comparó la recuperación y composición de tres aceites, incluida la palmarosa, al variar la duración de la destilación de sus materiales. Los resultados ilustran que prolongar indiscriminadamente una operación no garantiza recuperar una cantidad mayor. Cada ensayo tiene condiciones de carga y equipo propias. Por eso, al contrastar datos publicados, es imprescindible distinguir los porcentajes referidos a materia seca de los referidos a biomasa fresca, además de conservar el método y la identificación de los tejidos."
+      ],
+      "sources": [
+        "palmaNHB",
+        "palmaFCC",
+        "palmaProsea",
+        "palmaCannon"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Geraniol y acetato de geranilo: una relación que cambia con la madurez",
+      "paragraphs": [
+        "El geraniol es un alcohol monoterpénico, mientras que el acetato de geranilo es un éster relacionado. Ambos contribuyen a la personalidad aromática de la palmarosa. Dubey y Luthra identificaron en 2001 actividad de una esterasa en inflorescencias inmaduras capaz de transformar acetato de geranilo en geraniol. La relación entre los compuestos se modificaba al desarrollarse la inflorescencia. Es un ejemplo de que la planta sintetiza y transforma sustancias antes de que intervenga la destilación.",
+        "Los datos de Dangol et al. ofrecen una oportunidad de practicar la lectura crítica de un artículo científico. El resumen publicado presenta una atribución de los perfiles de hierba limón y palmarosa que parece estar intercambiada respecto a las tablas 3 y 4 y a los resultados detallados. Hemos seguido las filas de la tabla 4 correspondientes a Cymbopogon martini y su explicación en la sección 2.2, no las cifras descontextualizadas del resumen. Dejamos constancia de la discrepancia en lugar de corregirla silenciosamente.",
+        "Además de los dos constituyentes principales, la tabla 4 atribuye a las hojas un 2,0 % de linalool, un 1,3 % de farnesol con la configuración indicada por los autores y un 0,5 % de beta-cariofileno. Son valores de composición cromatográfica de esa muestra; no equivalen a concentraciones adecuadas para una aplicación. Una mezcla compleja no puede caracterizarse únicamente por el compuesto predominante. Los elementos minoritarios y los cambios asociados al órgano pueden aportar información sobre su procedencia y su carácter."
+      ],
+      "sources": [
+        "palmaDubey",
+        "palmaSmitha",
+        "cymboDangol2023",
+        "palmaDangolEditor"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Distinguir tres hierbas aromáticas mediante el lenguaje del perfume",
+      "paragraphs": [
+        "Las tres materias de Nepal estudiadas por Dangol pertenecen al género Cymbopogon, pero muestran una diversidad química muy instructiva. Las hojas de C. citratus, conocidas como hierba limón, presentaron un perfil dominado por geranial y neral, dos aldehídos que componen el citral. La citronela de Java, C. winterianus, mostró geraniol, citronelal y otros compuestos destacados en su muestra de hojas. En la palmarosa estudiada predominaron el alcohol geraniol y su éster acetato de geranilo.",
+        "Al mirar las cifras de la tabla comparativa se comprende por qué es insuficiente que un frasco diga hierba aromática o citronela. Hay varias citronelas, y tampoco todo destilado de un mismo órgano reproduce exactamente los resultados de Nepal. Las diferencias entre geraniol y geranial, aunque sus nombres se parezcan, representan diferencias moleculares importantes. Su semejanza lingüística no debe inducir al lector a pensar que se trata de la misma sustancia.",
+        "La palmarosa suele ofrecer una impresión florida y dulce acompañada de una faceta herbácea. Su carácter es diferente al de una rosa obtenida de pétalos y al del geranio aromático, que puede incluir una proporción relevante de citronelol y formiatos. Los descriptores olfativos son una herramienta de comparación, no de diagnosis ni de tratamiento. La galería reúne materias relacionadas por su botánica y por su perfume para facilitar la exploración, sin recomendar su combinación o sustitución."
+      ],
+      "sources": [
+        "palmaProsea",
+        "cymboDangol2023",
+        "palmaDangolEditor",
+        "geraniumHsouna2012"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Qué enseña un experimento con levaduras y qué no puede demostrar",
+      "paragraphs": [
+        "Prashar y colaboradores analizaron en 2003 el efecto de una muestra de palmarosa sobre células de Saccharomyces cerevisiae, una levadura empleada como organismo experimental. Su aceite contenía aproximadamente un 65 % de geraniol y un 20 % de acetato de geranilo. Detectaron pérdida de determinados iones a través de las células y cambios en componentes de la membrana. También advirtieron que parte de la esencia se volatilizaba durante el ensayo, de modo que no podían determinar exactamente la exposición efectiva de las células.",
+        "En 2025, Polat Sağsöz y colaboradores investigaron tres aceites y un producto de comparación frente a la formación de biopelículas de Candida albicans sobre una resina acrílica utilizada en odontología. El diseño incluyó pruebas in vitro, una evaluación de citotoxicidad celular y cálculos informáticos de interacción molecular. Ese trabajo estudia muestras de material acrílico y células de laboratorio, no la eficacia o seguridad de un enjuague en pacientes. El componente que obtiene una puntuación favorable en una simulación no demuestra por sí solo un mecanismo clínico.",
+        "Los ensayos de actividad antimicrobiana de Dangol et al. se centraron en compuestos aislados seleccionados y destilados de citronela, no en demostrar que el aceite entero de palmarosa cure infecciones humanas. Hemos mantenido separadas las tres líneas de investigación. No se ofrecen concentraciones experimentales como pautas domésticas. Para justificar el tratamiento de una infección serían necesarios datos clínicos adecuados sobre una formulación concreta, con evaluación de seguridad, comparación pertinente y resultados reproducibles."
+      ],
+      "sources": [
+        "palmaPrashar",
+        "palmaBiofilm",
+        "cymboDangol2023",
+        "palmaDangolEditor"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La paradoja de una esencia natural que también sirve para imitar otras",
+      "paragraphs": [
+        "Una materia de olor rosado y abundante en geraniol reúne características apreciadas por la perfumería. La documentación histórica de PROSEA recoge el uso de palmarosa como sustituto o adición a materias de rosa, y a su vez menciona sustituciones de palmarosa mediante geraniol obtenido de otras procedencias o por síntesis. La existencia de una sustancia en una planta no acredita que toda muestra de esa molécula provenga de ella. La honestidad en la denominación del producto es tan importante como que su olor resulte agradable.",
+        "En los análisis de autenticidad se pueden comparar perfiles de componentes principales y secundarios. El trabajo de Nepal incluyó además cromatografía quiral para estudiar la distribución de formas espaciales de algunos terpenos. Por ejemplo, en su tabla 5 las señales enantioméricas de linalool de la hoja de palmarosa fueron 86,2 % para la forma positiva y 13,8 % para la negativa. Estas proporciones se refieren a los dos enantiómeros del linalool detectado, no a la composición total del aceite ni a un criterio general de autenticidad.",
+        "ISO 4727:2021 establece características destinadas a facilitar la evaluación de la calidad de la palmarosa var. motia y figura como confirmada en 2026. Consultamos su ficha pública y no los requisitos completos del documento de pago. No afirmamos la conformidad de las muestras estudiadas, ni utilizamos intervalos de estudios agrícolas como límites normativos. Al examinar una oferta, la identificación del material vegetal, el método de obtención, el lugar, el número de lote y un análisis asociado son datos mucho más informativos que una declaración genérica de pureza."
+      ],
+      "sources": [
+        "palmaIso",
+        "palmaProsea",
+        "palmaFCC",
+        "cymboDangol2023"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Natural y floral no significan inocuo",
+      "paragraphs": [
+        "Esta esencia se caracteriza habitualmente por una contribución considerable de geraniol. El Comité Científico de Seguridad de los Consumidores de la Unión Europea ha estudiado su capacidad sensibilizante y la formación de productos que pueden aumentar ese riesgo por oxidación o transformación metabólica. La documentación también aborda derivados como el acetato de geranilo. La percepción de un aroma suave o familiar no permite prever la tolerancia de una persona, especialmente si tiene antecedentes de dermatitis de contacto.",
+        "El aceite esencial es una mezcla concentrada y no se recomienda ingerirlo ni aplicarlo puro. Mantenerlo alejado de ojos, mucosas, piel lesionada y del alcance infantil o animal es una precaución básica. ANSES desaconseja con carácter general el uso de aceites esenciales en niños y embarazadas y recomienda asesoramiento de un profesional sanitario. Durante la lactancia, ante alergias, enfermedades respiratorias o tratamientos en curso, no deducimos pautas individuales a partir de los resultados de un estudio de laboratorio.",
+        "Conserva el frasco identificado y cerrado, de acuerdo con las indicaciones del fabricante, evitando el deterioro innecesario por luz, calor y exposición al aire. Ante una reacción adversa interrumpe la exposición y solicita orientación sanitaria. En caso de ingestión accidental, consulta sin demora al Servicio de Información Toxicológica, disponible en España las 24 horas en el 91 562 04 20. Si aparecen síntomas graves, llama al 112. La revisión profesional independiente de la aplicación sigue siendo necesaria antes de la comercialización."
+      ],
+      "sources": [
+        "geraniumAllergens",
+        "safetyAnses",
+        "safetySitSpain",
+        "safety112EU",
+        "palmaPrashar"
+      ]
+    }
+  ]
+}
