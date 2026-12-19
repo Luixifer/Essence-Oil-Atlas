@@ -2045,6 +2045,43 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Neroli read overflow '+width);
    }
    console.log('PASS: thirteenth illustrated monograph, organ comparison, clinical distinctions, search, images, citations and mobile layout.');
+   // Fourteenth edition: rose geranium, cultivar identity, chemistry and mobile layout.
+   await deepPage.evaluate(()=>detail('geranio'));
+   const gerDeep=JSON.parse(await fs.readFile('editorial/premium-131-geranio.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),4);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing geranium photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'110-geranio-lectura.png')});
+   for(const c of gerDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-cultivo .reading-metrics').innerText(),/1,40 mL\/planta/);
+   assert.match(await deepPage.locator('#reading-quimica .reading-metrics').innerText(),/51,0–63,4 %/);
+   assert.match(await deepPage.locator('#reading-investigacion .reading-metrics').innerText(),/No fue posible/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('enzimas PhCIR');
+   const gerSearch=deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'Las pequeñas fábricas químicas de la superficie vegetal'});
+   assert.equal(await gerSearch.count(),1);
+   await gerSearch.click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-hoja');
+   await deepPage.screenshot({path:path.join(dest,'111-geranio-hoja.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Geranium read overflow '+width);
+   }
+   console.log('PASS: fourteenth illustrated monograph, cultivars, clinical limits, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);
