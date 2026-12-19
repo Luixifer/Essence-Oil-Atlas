@@ -280,7 +280,7 @@ const lemDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const lemArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/limon-image-provenance.json'),'utf8'));
 assert.equal(lemDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(lemDeep.profileId,'limon');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.limon)),lemDeep.chapters);
 assert.equal(lemDeep.chapters.length,12);
 assert.equal(new Set(lemDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(lemDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2943);
@@ -300,7 +300,7 @@ for(const c of lemDeep.chapters){
 }
 for(const [key,value] of Object.entries(lemDeep.sources)){
  assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
- assert.ok(d.sourceDirectoryMatches('limón').some(x=>x.key===key&&x.profileCount===1),key);
+ assert.ok(d.sourceDirectoryMatches('limón').some(x=>x.key===key&&x.profileCount===(['lemKew','lemIndustry','lemExtraction','lemDerm'].includes(key)?2:1)),key);
 }
 assert.equal(lemArt.status,'ai-generated-editorial-recreations');
 assert.equal(Object.keys(lemArt.images).length,7);
@@ -331,6 +331,65 @@ assert.match(lemPanel,/No es una recomendación de uso en el embarazo/);
 assert.doesNotMatch(lemPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel])assert.doesNotMatch(panel,/Muestra expresada y referencia farmacopéica|Ensayo de Yavari Kia et al/);
 console.log('PASS: independent lemon chapters, 2943 words, ten sources, seven WebP images, profile-specific data and preserved prior editions.');
+
+// Seventh long-form edition: photography, real source distinctions and phototoxicity.
+const bergDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-124-bergamota.json'),'utf8'));
+const bergArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/bergamota-image-provenance.json'),'utf8'));
+assert.equal(bergDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(bergDeep.profileId,'bergamota');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters});
+assert.equal(bergDeep.chapters.length,12);
+assert.equal(new Set(bergDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(bergDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2917);
+assert.equal(Object.keys(bergDeep.sources).length,9);
+const bergOil=d.oils.find(o=>o.id==='bergamota'),bergPanel=d.longReadPanel(bergOil);
+assert.equal((bergPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((bergPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(bergOil).filter(x=>x[0]==='longread').length,1);
+for(const c of bergDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(bergPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(bergOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(bergDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('bergamota').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(bergArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(bergArt.images).length,7);
+assert.equal((bergPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((bergPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((bergPanel.match(/class="reading-metrics"/g)||[]).length,3);
+assert.equal((bergPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(bergArt.images.preparaciones);
+for(const [chapter,a] of Object.entries(bergArt.images)){
+ assert.ok(bergDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/bergamota/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.bergamota[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(bergPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(bergArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.bergamota)),{botanica:['bergamota','limon','naranja-amarga','mandarina','lima'],olfato:['neroli','petitgrain','lavanda','lavandin','naranja']});
+assert.match(bergPanel,/Intervalos de composición recogidos por la EMA/);
+assert.match(bergPanel,/23–35 %/);
+assert.match(bergPanel,/Dos fracciones con relevancia analítica distinta/);
+assert.match(bergPanel,/41 mujeres sanas/);
+assert.match(bergPanel,/91 562 04 20/);
+assert.match(bergPanel,/No se recomienda ingerir el aceite esencial del frasco ni aplicarlo sin diluir/);
+assert.match(bergPanel,/no son necesariamente equivalentes entre proveedores/);
+assert.doesNotMatch(bergPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel])assert.doesNotMatch(panel,/Intervalos de composición recogidos por la EMA|Estudio cruzado de Watanabe et al/);
+for(const key of ['lemKew','lemIndustry','lemExtraction','lemDerm'])assert.ok(d.sourceDirectoryMatches('bergamota').some(x=>x.key===key&&x.profileCount===2),key);
+console.log('PASS: independent bergamot chapters, 2917 words, nine sources, seven WebP images, shared references and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);

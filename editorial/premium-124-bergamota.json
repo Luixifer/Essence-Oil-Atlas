@@ -1,0 +1,225 @@
+{
+  "edition": "0.1.124",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "bergamota",
+  "sources": {
+    "bergKew": [
+      "Kew · Citrus × bergamia, tratamiento taxonómico",
+      "https://powo.science.kew.org/taxon/771860-1"
+    ],
+    "bergUcr": [
+      "Universidad de California, Riverside · colección de bergamota",
+      "https://citrusvariety.ucr.edu/crc2881"
+    ],
+    "bergFantastico": [
+      "Universidad de California, Riverside · Bergamotto Fantastico",
+      "https://citrusvariety.ucr.edu/crc4267"
+    ],
+    "bergDop": [
+      "EUR-Lex · Reglamento (CE) 509/2001, inscripción de la DOP",
+      "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=celex%3A32001R0509"
+    ],
+    "bergSpec": [
+      "Diario Oficial C 193 (2000) · resumen del pliego de la denominación de Reggio Calabria",
+      "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ%3AC%3A2000%3A193%3A0012%3A0013%3AEN%3APDF"
+    ],
+    "bergProduction": [
+      "Encyclopedia (2021) · botánica, producción y procesos de la bergamota",
+      "https://www.mdpi.com/2673-8392/1/1/16"
+    ],
+    "bergIso": [
+      "ISO 3520:2022 · características del aceite de bergamota de tipo calabrés",
+      "https://www.iso.org/standard/81602.html"
+    ],
+    "bergClinical": [
+      "Watanabe et al. (2015) · estudio cruzado de aroma y respuestas transitorias",
+      "https://pubmed.ncbi.nlm.nih.gov/25824404/"
+    ],
+    "bergReview": [
+      "Frontiers in Pharmacology (2015) · revisión de investigación y seguridad de la bergamota",
+      "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2015.00036/full"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El cítrico que cambió el lenguaje de la perfumería",
+      "paragraphs": [
+        "Una bergamota no tiene por qué impresionar por su pulpa. Su interés aromático reside en la piel, cuya esencia reúne el brillo familiar de los cítricos y un matiz que muchos perfumistas describen como delicadamente floral. Si el limón suele evocar una sensación de acidez luminosa, la bergamota puede sugerir hojas verdes, flores y cáscara al mismo tiempo. No es una descripción de todas las muestras, sino una manera de acercarnos a un material cuyo valor histórico procede en buena medida de la complejidad de su perfume.",
+        "En rincones del sur de Italia, la fruta adquirió importancia como materia prima industrial precisamente porque su aroma ofrecía posibilidades distintas a las de otros cítricos. La historia de esta esencia conecta la agricultura de la costa con los talleres de perfumería, las técnicas de recuperación de los aceites y el trabajo de los laboratorios modernos. Un pequeño frasco es el final de una cadena en la que intervienen cultivadores, elaboradores, especialistas en composición y formuladores.",
+        "Esta monografía propone entender ese recorrido sin convertir un material perfumístico en una medicina universal. Examinaremos el nombre de la planta, el papel de Calabria, la arquitectura química de la esencia y la importancia de distinguir tres familias de preparaciones comerciales. La última pregunta será cómo reconocer los límites de una información comercial: una esencia puede ser de excelente calidad olfativa y, aun así, no ser apropiada para un determinado uso cutáneo. Son dos dimensiones diferentes de la calidad."
+      ],
+      "sources": [
+        "bergUcr",
+        "bergProduction",
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De Calabria a las mesas de los perfumistas",
+      "paragraphs": [
+        "Es difícil contar la historia de la bergamota sin toparse con relatos distintos sobre su origen. Se han propuesto lugares y genealogías diversos, y la historia de los cítricos cultivados admite movimientos, selecciones y cruces que no siempre podemos reconstruir. Las fuentes coinciden mejor en documentar su presencia mediterránea de varios siglos que en señalar un acontecimiento fundador. La descripción de la fruta en las obras botánicas de comienzos del siglo XVIII confirma el interés temprano por su carácter particular.",
+        "Su utilización en aguas perfumadas ayudó a crear demanda de la esencia. Imaginemos el valor de una materia prima que aportaba frescor cítrico sin limitarse al aroma lineal de una sola sustancia. En los talleres, su papel se definía en relación con otros ingredientes, igual que una nota musical adquiere sentido junto a las que la rodean. Las formas de perfumar y los mercados cambiaban, pero el trabajo agrícola vinculado a la bergamota fue consolidándose en la región de Reggio Calabria.",
+        "No obstante, las historias de las primeras colonias y los nombres atribuidos a sus inventores a veces mezclan tradición comercial y documentación histórica. Aquí nos interesa la influencia demostrable del material en la perfumería, no adjudicar una receta exacta a una persona concreta. El registro europeo de la denominación de origen en 2001 ilustra la continuidad del vínculo territorial en época reciente. La imagen de época que acompaña el texto es una recreación visual, no una fotografía histórica ni la reconstrucción verificada de un taller particular."
+      ],
+      "sources": [
+        "bergProduction",
+        "bergUcr",
+        "bergReview",
+        "bergDop"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Una fruta particular dentro de un linaje de híbridos",
+      "paragraphs": [
+        "La bergamota pertenece al género Citrus y a la familia de las rutáceas. Las hojas ovaladas, flores claras y frutos carnosos recuerdan a otros parientes cultivados, pero los frutos muestran rasgos propios. La colección de Riverside describe ejemplares de forma variable, desde bastante redondeados hasta ligeramente ensanchados en un extremo, con piel aromática y pulpa ácida. Durante la maduración pueden aparecer tonos que van del verde al amarillo. La forma o el color por sí solos no bastan para identificar con rigor un ejemplar.",
+        "En los manuales de aceites esenciales sigue siendo habitual la denominación Citrus bergamia. El tratamiento taxonómico de Kew incluye el nombre Citrus × bergamia como sinónimo de Citrus × limon. Las colecciones de material cultivado pueden mantener otras denominaciones porque están describiendo variedades y accesiones históricas. No hay que forzar todos los catálogos a una única etiqueta sin explicar qué autoridad y qué fecha se han empleado. En nuestro catálogo retenemos el nombre técnico comercial de la bergamota y explicitamos esta relación.",
+        "La proximidad taxonómica con el limón no convierte ambos aceites en la misma materia prima. Las selecciones de cultivo y su identidad comercial siguen siendo importantes para comprender su composición. También debemos evitar una confusión con las hierbas conocidas como bergamota, género Monarda, cuya relación con el cítrico es olfativa o lingüística y no una identidad vegetal. Las recreaciones de esta ficha proponen un acercamiento visual al fruto y al árbol, pero no sustituyen una identificación profesional de la materia prima."
+      ],
+      "sources": [
+        "bergKew",
+        "bergUcr",
+        "bergFantastico",
+        "lemKew"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "El significado de una denominación vinculada al territorio",
+      "paragraphs": [
+        "Los paisajes de bergamota están estrechamente asociados con el sur de Calabria, donde el trabajo con el clima costero forma parte de una cultura agrícola especializada. Una plantación precisa organizar la maduración y el aprovechamiento de una fruta cuya piel tiene gran interés económico. La colección de Riverside menciona clones con nombres reconocibles como Fantastico, Femminello y Castagnaro. Estos nombres son más informativos que una simple alusión evocadora al Mediterráneo, aunque no permiten anticipar con exactitud el análisis de cada cosecha.",
+        "En el año 2001, un reglamento comunitario inscribió Bergamotto di Reggio Calabria-Olio essenziale como denominación de origen protegida. Es un reconocimiento de la vinculación entre el producto y un área. No significa que todo aceite con aroma a bergamota proceda de ella. También podemos encontrar productos cultivados en otros lugares, o preparados aromáticos que incorporan componentes diferentes. La denominación, cuando se utiliza debidamente, permite distinguir una identidad territorial regulada de una simple descripción de estilo.",
+        "El lugar y el proceso de origen son cuestiones que conviene documentar al incorporar un aceite a una colección. La procedencia aporta contexto al olor, pero no reemplaza un certificado analítico ni demuestra la ausencia de sustancias fototóxicas. Incluso dentro de una misma zona puede haber variaciones estacionales y diferencias entre materiales. La calidad agrícola y la seguridad del producto acabado requieren datos que responden a preguntas diferentes, y valorar ambas cosas por separado nos permite interpretar cada etiqueta con más criterio."
+      ],
+      "sources": [
+        "bergDop",
+        "bergSpec",
+        "bergUcr",
+        "bergFantastico"
+      ]
+    },
+    {
+      "id": "extraccion",
+      "title": "De la esponja al sistema de recuperación industrial",
+      "paragraphs": [
+        "Las pequeñas cavidades situadas en la zona externa y coloreada de la corteza contienen la parte aromática que se desea recuperar. Históricamente, los trabajadores se valían de herramientas sencillas para liberar esa esencia. Una técnica conocida con el nombre italiano de spugna utilizaba esponjas naturales para recoger la emulsión procedente de la piel. La ejecución dependía de la habilidad manual, exigía tiempo y era difícil de ampliar a grandes volúmenes. Nuestro interés en ella es histórico, no proponer una técnica doméstica de preparación.",
+        "La demanda de perfumería impulsó la mecanización. La literatura sobre el aceite calabrés describe precedentes del siglo XIX que facilitaron el trabajo antes de las líneas modernas de procesamiento. El propósito era conservar el carácter aromático mientras se aumentaba la capacidad productiva. Con maquinaria especializada, recuperar la fracción de aceite implica separar una mezcla compleja de materia oleosa, agua y restos de fruta. El resultado depende del modo de transformación y de las etapas posteriores de purificación y conservación.",
+        "La expresión de la cáscara permite conservar sustancias que no pasarían en la misma proporción durante una destilación basada en volatilidad. Es precisamente esa diferencia la que hace insuficiente una etiqueta que diga únicamente aceite de bergamota. Los procesos industriales posteriores pueden modificar de nuevo el equilibrio de componentes. La palabra frío describe un método inicial, no una garantía de que jamás se haya aplicado otra transformación. Para entender el aceite adquirido, es necesaria una descripción completa de la preparación, preferiblemente vinculada al lote."
+      ],
+      "sources": [
+        "bergProduction",
+        "lemIndustry",
+        "lemExtraction",
+        "bergSpec"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Té, aceite expresado y fracciones depuradas",
+      "paragraphs": [
+        "Earl Grey es un ejemplo conocido de cómo una impresión olfativa puede estar ligada a un alimento. La identidad de ese té corresponde al producto alimenticio elaborado y a los ingredientes autorizados para su fabricación. No debe confundirse un alimento comercial aromatizado con una botella de aceite concentrado adquirida para perfumería. La existencia de un té con bergamota no es una justificación para añadir aceite esencial sin control a una bebida. Son presentaciones con objetivos, composiciones y controles diferentes.",
+        "Otra distinción separa la esencia expresada íntegra de las preparaciones fraccionadas. Encontraremos siglas como FCF, asociadas a la reducción o eliminación de furocumarinas, y menciones específicas a la retirada del bergapteno. Estas expresiones no son necesariamente equivalentes entre proveedores. Una comprobación interesante consiste en averiguar qué compuestos se han cuantificado, qué método se ha utilizado y a qué lote corresponden los resultados. El nombre comercial de una fracción no permite por sí solo estimar el riesgo residual.",
+        "Los extractos de otras partes del fruto y las formulaciones de jugo estudiadas en investigaciones alimentarias constituyen todavía otra categoría. Son materiales diferentes de la mezcla esencial de cáscara. Si una publicación habla de polifenoles o de un extracto de zumo, debemos comprobar si la sustancia examinada tiene alguna relación real con nuestro producto. La monografía no transfiere automáticamente resultados entre esas preparaciones. Elegimos ilustrar sus diferencias precisamente para que el lector pueda reconocer dónde se produce una confusión."
+      ],
+      "sources": [
+        "bergUcr",
+        "bergReview",
+        "emaBergamot2011",
+        "citrusSafetyReview"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Tres familias aromáticas en una misma esencia",
+      "paragraphs": [
+        "La parte volátil de la bergamota contiene hidrocarburos terpénicos y compuestos oxigenados que contribuyen a construir su carácter. El informe de evaluación publicado por la Agencia Europea de Medicamentos recoge intervalos de composición de referencia para varios constituyentes. Entre los más relevantes aparecen el limoneno, el linalool y el acetato de linalilo. El primero es un hidrocarburo; el segundo, un alcohol; el tercero, un éster. Son elementos de una mezcla, no tres principios aislados que puedan definir por completo las propiedades del producto.",
+        "En el mismo documento se distingue una fracción que no se evapora con facilidad. Incluye diversos componentes minoritarios, entre los que se encuentran ceras, pigmentos y sustancias de las familias de cumarinas y furocumarinas. Aunque representan una parte pequeña respecto del conjunto, algunas de esas moléculas tienen gran relevancia para la seguridad. Si un análisis describe únicamente qué compuestos volátiles están presentes y en qué proporción, no necesariamente ha respondido a las preguntas químicas sobre el resto del aceite.",
+        "La tabla que acompaña este capítulo recoge intervalos citados en el informe de 2011, no la composición de una muestra única ni los requisitos de una norma actual que no hemos consultado íntegramente. Los extremos de cada columna no deben sumarse como si fueran una receta. Distintas muestras ocuparán posiciones diferentes en esos intervalos. Para comparar con otras fichas de cítricos podemos atender a la presencia relativa de los dos compuestos oxigenados y al aporte del limoneno, sin traducir las proporciones a efectos clínicos."
+      ],
+      "sources": [
+        "emaBergamot2011",
+        "citrusReview",
+        "bergReview"
+      ]
+    },
+    {
+      "id": "fototoxicidad",
+      "title": "La fracción invisible que cambia la seguridad cutánea",
+      "paragraphs": [
+        "Entre las moléculas que merecen mayor atención aparece el bergapteno, conocido también como 5-metoxipsoraleno. El nombre de esta sustancia guarda relación con la historia química de la bergamota. En presencia de radiación ultravioleta, ciertas furocumarinas pueden desencadenar reacciones fototóxicas en la piel. Su interés no deriva de que dominen el olor: de hecho, una sustancia que contribuye poco a la impresión aromática puede condicionar seriamente la evaluación del producto. Oler un aceite no permite detectar esa propiedad de manera fiable.",
+        "La presencia de furocumarinas no se describe correctamente con la simple idea de que todos los aceites cítricos son equivalentes. Depende de la especie, del proceso y de la composición real del material final. Mediante procesos industriales se pueden producir fracciones de bergamota con niveles reducidos de determinados compuestos. Pero afirmar que se ha eliminado el bergapteno no es lo mismo que proporcionar resultados sobre el conjunto de furocumarinas. Para valorar el riesgo hace falta saber qué se ha medido y con qué sensibilidad.",
+        "Además, fototoxicidad y dermatitis alérgica de contacto no son sinónimos. La primera implica una interacción con la luz; la segunda puede producirse por sensibilización a sustancias químicas aunque no concurra esa exposición. Un aceite anunciado como FCF no queda automáticamente libre de otros riesgos, incluidos los asociados a productos de oxidación. Si desconoces la composición o la idoneidad de una formulación, evita emplearla en la piel expuesta a la luz. Esta guía no incluye cantidades de aplicación ni recomendaciones para broncearse."
+      ],
+      "sources": [
+        "citrusSafety2018",
+        "citrusSafetyReview",
+        "emaBergamot2011",
+        "citrusFurocoumarin22"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "El equilibrio entre salida cítrica y matices florales",
+      "paragraphs": [
+        "En perfumería, hablar de salida significa describir lo que percibimos en una fase temprana de la fragancia. La bergamota se ha utilizado con frecuencia para crear esa sensación inicial de claridad. A diferencia de una descripción química, un vocabulario olfativo proporciona herramientas para comparar experiencias: algo puede parecer verde, amargo, suave, seco o luminoso sin que estas palabras representen concentraciones mensurables. Es la percepción de la mezcla la que orienta al perfumista hacia una u otra descripción.",
+        "Comparar la bergamota con el limón y la naranja ayuda a reconocer un contexto cítrico común. Añadir a la comparación el neroli, procedente de flores, o el petitgrain, obtenido de hojas y ramas, nos recuerda que un perfume puede relacionar varios órganos vegetales sin que estos constituyan aceites equivalentes. Del mismo modo, ciertos componentes florales aparecen en aceites no cítricos. El parentesco químico parcial no es una prueba de parentesco botánico, ni autoriza a sustituir un ingrediente por otro sin revisar la formulación.",
+        "Un olor también puede provocar asociaciones personales con un espacio limpio, un jardín o recuerdos de un té. Esas asociaciones pueden ser agradables, indiferentes o desagradables para distintas personas. Una aplicación de consulta aromática puede recoger esos matices sin imponer un estado emocional que el lector deba experimentar. En las galerías se han escogido otros perfiles botánicos del catálogo para facilitar la exploración, no proponer una mezcla, una dosis o una exposición inhalatoria con finalidad terapéutica."
+      ],
+      "sources": [
+        "citrusReview",
+        "bergReview",
+        "bergUcr"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "El experimento que comparó tres situaciones de reposo",
+      "paragraphs": [
+        "En 2015, Watanabe y colaboradores publicaron un estudio cruzado con cuarenta y una mujeres sanas. Las participantes pasaron por tres condiciones experimentales, que permitían comparar el reposo, el efecto de vapor de agua y una condición que incorporaba aroma de bergamota. Los investigadores analizaron tanto cuestionarios como medidas fisiológicas y tomaron muestras de saliva. En los análisis comunicaron diferencias en algunos resultados de estado de ánimo, cortisol o actividad parasimpática, dependiendo de las condiciones comparadas.",
+        "El diseño cruzado permite realizar comparaciones dentro de las mismas personas, pero no elimina todos los sesgos posibles. En especial, un olor reconocible puede dificultar que alguien desconozca qué condición está experimentando. Los resultados fisiológicos no son por sí solos diagnósticos ni prueban cambios clínicos duraderos. La selección de mujeres sanas y las exposiciones breves limitan las extrapolaciones a pacientes con trastornos de ansiedad, a otros grupos de edad y a situaciones de uso reiterado.",
+        "La EMA, en un informe anterior de 2011, encontró que los datos disponibles no permitían establecer una monografía europea de uso tradicional con una posología definida. La existencia posterior de estudios exploratorios tampoco constituye por sí misma una autorización de tratamiento. Las observaciones en laboratorio o las investigaciones con otros extractos no mejoran esa certeza automáticamente. En Essence Oil Atlas distinguimos una hipótesis interesante de una indicación médica: ningún resultado descrito en este apartado se presenta como motivo para abandonar una terapia o iniciar una exposición por cuenta propia."
+      ],
+      "sources": [
+        "bergClinical",
+        "bergReview",
+        "emaBergamot2011"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Leer dos informes químicos, no solamente un cromatograma",
+      "paragraphs": [
+        "Una evaluación de autenticidad comienza con la identidad declarada: bergamota, órgano vegetal, proceso, fecha de fabricación y lote. La información relevante aumenta si el proveedor especifica si hablamos de una esencia expresada, un destilado o una preparación obtenida retirando determinadas fracciones. Un resultado analítico puede ser muy informativo cuando está unido de manera inequívoca al frasco correspondiente. Si se presenta un documento sin fecha ni identificación, no podemos asumir que describa ese contenido concreto.",
+        "La norma ISO 3520:2022 define características de la esencia de bergamota de tipo calabrés para ayudar a valorar su calidad. Es distinta de la inscripción de una denominación geográfica. Por otra parte, para estudiar la composición volátil pueden utilizarse técnicas cromatográficas de gases, mientras que para ciertas moléculas poco volátiles la cromatografía líquida puede ser especialmente adecuada. La elección del método depende de qué pregunta hacemos. No existe una única cifra que certifique simultáneamente origen, pureza, seguridad e idoneidad para cualquier formulación.",
+        "Cuando interese una fracción con reducción de furocumarinas, un certificado debería explicar qué analitos abarca y cómo se expresan sus resultados. Una notación del tipo no detectado se interpreta en relación con la capacidad de detección de la prueba; no significa ausencia absoluta. Igualmente, un certificado sobre calidad olfativa no demuestra que podamos aplicar el producto de cualquier forma. Aprender a distinguir estos documentos es una herramienta más útil que buscar una prueba casera de pureza. La imagen de laboratorio es una recreación ilustrativa."
+      ],
+      "sources": [
+        "bergIso",
+        "emaBergamot2011",
+        "citrusFurocoumarin22",
+        "bergDop"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Una esencia perfumística no es una preparación de uso universal",
+      "paragraphs": [
+        "La principal prudencia con la bergamota expresada tiene que ver con los componentes fototóxicos, pero esa no es la única consideración de seguridad. El limoneno y el linalool pueden transformarse por el contacto con el oxígeno y originar productos de oxidación con capacidad sensibilizante. Una esencia de olor aún agradable puede haber sufrido cambios químicos durante el almacenamiento. Seguir las condiciones de cierre, protección frente a la luz y conservación indicadas por el fabricante es preferible a confiar en reglas generales sobre la duración de todos los aceites.",
+        "No se recomienda ingerir el aceite esencial del frasco ni aplicarlo sin diluir. Las personas con sensibilidad cutánea o respiratoria, las gestantes y los niños requieren especial prudencia ante concentrados aromáticos. Tampoco una aerosolización excluye necesariamente el contacto físico con gotículas de aceite; la ventilación y las instrucciones específicas del producto son relevantes. Ante una reacción, interrumpir la exposición y solicitar orientación sanitaria es más sensato que intentar resolverla con otra esencia. No hay un uso cutáneo, respiratorio o alimentario universalmente autorizado por esta ficha.",
+        "Los envases deben mantenerse fuera del alcance de niños y animales. Ante ingestión accidental no se debe provocar el vómito; se requiere asesoramiento toxicológico. En España, el Servicio de Información Toxicológica dispone del teléfono 91 562 04 20. Si aparecen dificultad respiratoria, pérdida de conciencia u otros síntomas graves, el número de emergencias es 112. Conserva los datos de identificación del producto para que quien atienda la consulta pueda evaluar la exposición. El atlas aporta contexto educativo y no sustituye una valoración profesional."
+      ],
+      "sources": [
+        "lemDerm",
+        "citrusSafety2018",
+        "safetyAnses",
+        "safetyAnsesAir",
+        "general",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}
