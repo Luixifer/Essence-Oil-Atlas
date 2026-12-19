@@ -1,0 +1,234 @@
+{
+  "edition": "0.1.129",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "rosa-damasco",
+  "sources": {
+    "roseRhs": [
+      "Royal Horticultural Society · descripción hortícola de Rosa × damascena",
+      "https://www.rhs.org.uk/plants/33926/rosa-%C3%97-damascena-d/details"
+    ],
+    "roseIwata00": [
+      "Iwata, Kato y Ohno (2000) · origen genético de cuatro variedades antiguas de rosas de Damasco",
+      "https://pubmed.ncbi.nlm.nih.gov/11163961/"
+    ],
+    "rosePgi": [
+      "Comisión Europea · registro eAmbrosia PGI-BG-1050, aceite de rosa búlgaro",
+      "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/EUGI00000014369"
+    ],
+    "rosePgiSpec": [
+      "Diario Oficial de la UE C 122 (2014) · documento único de la IGP Bulgarsko rozovo maslo",
+      "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A52014XC0425%2802%29"
+    ],
+    "roseBaydar05": [
+      "Baydar y Göktürk Baydar (2005) · fecha de cosecha, fermentación y composición",
+      "https://doi.org/10.1016/j.indcrop.2004.04.004"
+    ],
+    "roseVerma11": [
+      "Verma et al. (2011) · volátiles de aceite y agua de rosas de Uttarakhand",
+      "https://pubmed.ncbi.nlm.nih.gov/21711177/"
+    ],
+    "roseEmaReport": [
+      "EMA/HMPC/137298/2013 · informe de evaluación de pétalos de rosa, composición de preparados",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-rosa-gallica-l-rosa-centifolia-l-rosa-damascena-mill-flos_en.pdf"
+    ],
+    "roseEmaFlower": [
+      "EMA/HMPC/137299/2013 · monografía europea de flor de rosa, no del aceite esencial",
+      "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-rosa-gallica-l-rosa-centifolia-l-rosa-damascena-mill-flos_en.pdf"
+    ],
+    "roseBapp": [
+      "Mykhailenko (2024) · boletín de prevención de adulteración de aceite de rosa, BAPP",
+      "https://umb.herbalgram.org/media/swpjd2yl/bapp-babs-roseoil-062024-final.pdf"
+    ],
+    "roseUcl": [
+      "UCL School of Pharmacy · autenticidad y riesgos de adulteración del aceite de rosa",
+      "https://www.ucl.ac.uk/life-sciences/news/2024/dec/botanical-adulterants-prevention-bulletin-rose-rosa-damascena-essential-oil"
+    ],
+    "roseIso24": [
+      "ISO 9842:2024 · aceite esencial de Rosa × damascena Miller",
+      "https://www.iso.org/standard/86897.html"
+    ],
+    "roseReview21": [
+      "Revisión sistemática (2021) · preparados de Rosa damascena, ansiedad, depresión y estrés",
+      "https://pubmed.ncbi.nlm.nih.gov/34405933/"
+    ],
+    "roseCir22": [
+      "Expert Panel for Cosmetic Ingredient Safety (2022) · ingredientes derivados de Rosa damascena",
+      "https://www.cir-safety.org/sites/default/files/FR_RosaDamascena_032022.pdf"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El valor de una rosa empieza mucho antes del perfume",
+      "paragraphs": [
+        "En el Valle de las Rosas, una hilera de arbustos floridos puede parecer ante todo un espectáculo ornamental. Sin embargo, para quienes cultivan la rosa de Damasco, la flor es también una materia prima extraordinariamente delicada. Los pétalos rosados, de contornos suaves e irregulares, aparecen reunidos en las ramas y ofrecen una fragancia que no se parece del todo a la de un ramo de rosas modernas de floristería. La belleza de la planta es visible; la reducida fracción que acabará en un vial es mucho más difícil de imaginar.",
+        "Para entender el interés de esta esencia conviene abandonar la idea de que el aceite es una versión líquida de todos los pétalos. Una parte considerable de las sustancias de la flor se queda en el agua o en los otros materiales de elaboración. Algunas moléculas que asociamos con la fragancia pueden encontrarse en cantidades muy distintas según se conserve el aceite, el agua aromática o un extracto. La rosa de Damasco proporciona un ejemplo magnífico de cómo el método transforma la identidad de una materia aromática.",
+        "Su valor económico y cultural tampoco se explica solamente por el olor. La cantidad de flores necesaria, la brevedad de la cosecha, el trabajo de selección y las operaciones de elaboración dejan una huella en el coste. A lo largo de la ficha veremos las relaciones entre estos factores y la documentación que permite interpretar una muestra real. Las imágenes recrean los paisajes y materiales que intervienen en el proceso, pero no son fotografías de una explotación certificada ni de productos cuya autenticidad hayamos comprobado."
+      ],
+      "sources": [
+        "roseRhs",
+        "rosePgiSpec",
+        "roseBapp"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "La historia de una rosa antigua conservada por los cultivadores",
+      "paragraphs": [
+        "La rosa de Damasco se encuentra entre los grupos de rosales antiguos que han circulado durante generaciones por jardines y explotaciones aromáticas. Su denominación evoca la ciudad siria, pero un nombre tradicional no permite determinar por sí solo el origen geográfico exacto de cada variedad cultivada. Los rosales seleccionados pueden viajar con frecuencia gracias a su multiplicación vegetativa. Reconstruir su parentesco implica combinar los testimonios de jardinería, la nomenclatura y las investigaciones sobre su material genético.",
+        "La documentación técnica refleja incluso una dificultad relativa al nombre científico. El boletín de prevención de adulteraciones de 2024 explica la controversia histórica entre las descripciones de Herrmann y Miller y adopta Rosa × damascena Mill. para la rosa aromática estudiada. En esta ficha mantenemos el signo de híbrido y seguimos la denominación de Miller utilizada también en la norma ISO dedicada a la esencia. Esa decisión evita tratar como necesariamente equivalentes todas las entradas históricas que contienen la palabra damascena.",
+        "La tradición búlgara del cultivo y la elaboración está documentada en el expediente de su indicación geográfica. Las referencias a exposiciones comerciales y al desarrollo local de la destilación ilustran la transformación del conocimiento de los cultivadores en un sector especializado. En 2014 se registró la IGP Bulgarsko rozovo maslo. El reconocimiento protege un nombre con condiciones de producción definidas, no el monopolio de cualquier esencia obtenida de la especie. Hay otros territorios con tradiciones de cultivo importantes y sus productos merecen una descripción propia."
+      ],
+      "sources": [
+        "roseIwata00",
+        "roseBapp",
+        "rosePgiSpec",
+        "rosePgi"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Un rosal híbrido con una genealogía sorprendente",
+      "paragraphs": [
+        "La Royal Horticultural Society describe un rosal de porte arbustivo y ramas arqueadas, con hojas verdes, tallos provistos de aguijones y flores rosadas agrupadas. Los cultivares presentan variaciones en número de pétalos, forma y época de floración. Por ello, la imagen de una flor concreta no representa toda la diversidad del grupo. El interés de los rosales aromáticos se encuentra tanto en la estructura de sus flores como en la selección de plantas con características adecuadas a su aprovechamiento.",
+        "En 2000, Iwata, Kato y Ohno analizaron cuatro variedades antiguas de rosas de Damasco. Los perfiles genéticos estudiados indicaban un ancestro común, y la secuenciación permitió proponer la participación de tres especies: Rosa moschata, Rosa gallica y Rosa fedschenkoana. Se trata de un resultado sobre las variedades examinadas; no de un análisis de todos los rosales que se comercializan hoy con esa denominación. El trabajo muestra hasta qué punto la historia del grupo puede ser más compleja que un simple cruce entre dos plantas.",
+        "La posibilidad de mantener variedades por multiplicación vegetativa ha desempeñado un papel importante en su continuidad. Un cultivar propagado de esta manera puede conservar características seleccionadas durante mucho tiempo, aunque el ambiente y el ciclo de crecimiento sigan influyendo en la floración. Las fotografías del atlas presentan hojas compuestas, flores abiertas y capullos como elementos de contexto. No permiten confirmar la genealogía de una planta ni sustituir la documentación de un vivero o el examen botánico especializado."
+      ],
+      "sources": [
+        "roseRhs",
+        "roseIwata00",
+        "roseBapp"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "La cosecha concentra en pocas semanas el trabajo de todo un año",
+      "paragraphs": [
+        "El cultivo de flores aromáticas exige una atención al calendario que no se aprecia al contemplar un frasco terminado. En una plantación, las flores no se abren todas simultáneamente. Durante la época de cosecha pueden coexistir capullos, rosas recién abiertas y pétalos que empiezan a deteriorarse. La selección de las flores destinadas a elaboración pretende mantener una relación adecuada entre la cantidad recogida y las características de la materia fresca que se entregará al destilador.",
+        "El documento europeo de la indicación geográfica búlgara explica que la recolección tradicional se concentra en un periodo de unas semanas y que las flores se recogen en las horas frescas de la mañana. Estas condiciones están asociadas a las prácticas de esa región y a su producto específico. No deben convertirse en un calendario único para otros lugares, variedades o años. La cosecha depende de la floración real y del sistema de producción, no solamente de una fecha escrita en un manual.",
+        "Baydar y Göktürk Baydar publicaron en 2005 un estudio que comparó varias fechas de recolección. En el ensayo, el contenido de esencia de las flores descendió desde el 0,040 % en la cosecha del 24 de mayo de 2002 hasta el 0,032 % el 15 de junio. Los valores pertenecen a esas muestras y circunstancias, pero muestran que la fecha tiene consecuencias medibles. La planificación del trabajo agrícola y del procesamiento debe tener en cuenta esta variabilidad y no asumir que dos cargas de flores pesan y producen lo mismo."
+      ],
+      "sources": [
+        "rosePgiSpec",
+        "roseBaydar05",
+        "roseRhs"
+      ]
+    },
+    {
+      "id": "rendimiento",
+      "title": "Cuántas flores se esconden en un pequeño vial",
+      "paragraphs": [
+        "Una de las razones por las que el aceite de rosa suele ser costoso es el bajo rendimiento de la destilación. El expediente publicado en el Diario Oficial de la Unión Europea para la IGP búlgara utiliza como referencia unos 3.500 kilogramos de flores por kilogramo de aceite esencial. Reducida a una escala doméstica, esa relación de masas equivale aproximadamente a tres kilogramos y medio de flores por cada gramo de aceite recuperado. Es una forma intuitiva de comprender el volumen de cosecha que puede requerir un ingrediente de perfumería.",
+        "La conversión anterior se refiere al peso, no al volumen. Un frasco de determinado número de mililitros no equivale automáticamente al mismo número de gramos. Para transformar una medida de volumen en masa sería necesario conocer la densidad del material en las condiciones correspondientes. Además, el dato del expediente no describe todos los cultivares, procedencias ni sistemas de destilación. La cifra ilustra una relación aproximada dentro de un contexto productivo documentado; no permite calcular una producción comercial segura de otra plantación.",
+        "El rendimiento también ayuda a entender por qué tiene tanta importancia la autenticidad. Si una esencia requiere una gran cantidad de flores y de trabajo, es razonable que existan incentivos económicos para vender otros materiales con un nombre atractivo. Pero el precio, alto o bajo, no prueba por sí solo si un producto es genuino. En lugar de entregar una lista de precios esperados, la ficha explica qué documentos deberían acompañar al material y por qué conviene identificar el proceso de fabricación antes de realizar comparaciones entre ofertas."
+      ],
+      "sources": [
+        "rosePgiSpec",
+        "roseBaydar05",
+        "roseBapp"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "El agua y el aceite toman caminos distintos",
+      "paragraphs": [
+        "Durante la destilación se recupera una parte de los componentes aromáticos de las flores al enfriar el vapor. El condensado contiene una fase acuosa y una fracción oleosa que puede separarse. En el caso de la rosa, esa fase acuosa es especialmente interesante: retiene sustancias cuya afinidad por el agua hace que no todas lleguen al aceite en la misma proporción. El hidrolato de rosas no es simplemente un aceite al que se haya añadido agua después de la fabricación.",
+        "El expediente de la IGP búlgara describe un proceso de elaboración que incorpora la recuperación de componentes aromáticos mediante el tratamiento de la fase acuosa de la destilación. Esta particularidad ayuda a entender por qué el perfil químico de un aceite también depende del sistema de separación y recuperación. En el atlas nos interesa la relación entre el proceso y los materiales resultantes, no convertir el documento de fabricación en una receta que reproduzca una destilación industrial en casa.",
+        "La apariencia del líquido final depende de su composición y de factores como la temperatura a la que se observa. Por tanto, ni una fotografía de un vial ni una imagen de un alambique pueden demostrar la pureza de una partida. La recreación de la instalación muestra el paso que conecta las flores recogidas con los diferentes productos. El análisis de éstos requiere la identificación de su método de elaboración, el origen y la referencia de lote; los nombres comerciales por sí solos son incompletos."
+      ],
+      "sources": [
+        "rosePgiSpec",
+        "roseEmaReport",
+        "roseVerma11"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Aceite, hidrolato, concreto y absoluto: cuatro materiales",
+      "paragraphs": [
+        "En la industria de las materias aromáticas, las flores frescas de rosa pueden someterse a procedimientos distintos. La destilación da lugar al aceite esencial y al destilado acuoso. La extracción con disolventes, en cambio, puede recuperar un material semisólido en el que se encuentran sustancias aromáticas acompañadas de otros componentes, como ceras. Se denomina concreto en ese contexto comercial. Un tratamiento posterior del concreto permite obtener un absoluto, mediante otro procedimiento de separación.",
+        "El absoluto de rosa es apreciado como ingrediente de perfumería por su perfil propio de compuestos. No es simplemente un aceite esencial más fuerte. Los procedimientos de extracción hacen que la composición relativa de las fracciones se modifique. Se pueden encontrar materiales de aspecto, textura y olor muy diferentes que llevan el mismo nombre de la planta. No todos los compradores desean el mismo producto y no es apropiado comparar el precio por mililitro sin averiguar primero qué categoría están adquiriendo.",
+        "El agua de rosas también tiene aplicaciones y requisitos de conservación propios. Un hidrolato obtenido por destilación no es equivalente a una fórmula de agua perfumada con una fragancia añadida. La palabra agua no indica ni la composición exacta ni el fin para el que está formulado el producto. En la tabla distinguimos las cuatro materias y en la fotografía se recrea su apariencia general, sin afirmar que un color o una consistencia permitan autenticar un producto. No se dan instrucciones para preparar extractos con disolventes."
+      ],
+      "sources": [
+        "roseBapp",
+        "roseEmaReport",
+        "roseVerma11"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Alcoholes aromáticos, hidrocarburos y el carácter del aceite",
+      "paragraphs": [
+        "Citronelol, geraniol y nerol son nombres que aparecen a menudo en los análisis del aceite de rosa. Estos compuestos aromáticos forman parte de una mezcla compleja que incluye también hidrocarburos de cadena más larga y componentes presentes en menor proporción. La identidad olfativa de la rosa depende de ese conjunto, no de alcanzar una cantidad determinada de un ingrediente aislado. Es posible analizar dos aceites genuinos y observar diferencias que requieren una interpretación cuidadosa.",
+        "El estudio de Verma y colaboradores de 2011 comparó aceites de la variedad Noorjahan procedentes de dos lugares de cultivo de Uttarakhand, India. Los intervalos publicados incluyen citronelol del 15,9 al 35,3 %, geraniol del 8,3 al 30,2 %, nerol del 4,0 al 9,6 % y nonadecano del 4,5 al 16,0 %. Son resultados observados para las muestras de esas condiciones, no una lista de límites de conformidad ni una composición única que sume necesariamente cien por cien.",
+        "Los hidrocarburos que cristalizan con el descenso de la temperatura ayudan a explicar por qué determinados aceites de rosa pueden presentar una parte sólida o un aspecto parcialmente turbio. La evaluación pública de la EMA describe el papel de los estearoptenos en ese comportamiento. No se debe rechazar o aceptar una muestra exclusivamente por solidificar o permanecer líquida. La fotografía compara estados físicos recreados con finalidad didáctica; no es una prueba de calidad. Para establecer la identidad siguen siendo necesarios los datos apropiados del material."
+      ],
+      "sources": [
+        "roseVerma11",
+        "roseEmaReport",
+        "roseIso24"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Por qué el hidrolato puede recordar tanto a una flor fresca",
+      "paragraphs": [
+        "En una flor fresca, una gran parte de aquello que percibimos como olor se debe a compuestos presentes en cantidades pequeñas que llegan al aire. Cuando la flor se transforma, algunas de esas moléculas se distribuyen de manera distinta entre las fases del proceso. El alcohol feniletílico es un ejemplo relevante en las rosas: tiene mayor afinidad por el agua que muchos componentes típicos del aceite separado. Por eso puede aparecer en proporción elevada entre los volátiles que se analizan en el destilado acuoso.",
+        "En el trabajo de Verma sobre el cultivar Ranisahiba, el alcohol feniletílico representó entre el 66,2 y el 79,0 % de los volátiles del agua de rosa obtenida en tres etapas de desarrollo floral. Es fundamental leer correctamente el denominador: estos porcentajes describen la fracción de compuestos volátiles estudiada, no la proporción del líquido total de la botella. De ninguna manera se debe interpretar que ese hidrolato contiene más de la mitad de su masa en alcohol feniletílico puro.",
+        "El contraste invita a relacionar las materias aromáticas por algo más que su nombre. Geranio y palmarosa pueden compartir algunos componentes asociados con la impresión rosada, mientras que su origen es botánicamente distinto. Neroli y ylang-ylang ofrecen otras formas de carácter floral. Podemos apreciar esas relaciones en un vocabulario sensorial sin considerar que todos los materiales sean intercambiables o aptos para las mismas aplicaciones. El aroma agradable no certifica la autenticidad ni demuestra efectos médicos."
+      ],
+      "sources": [
+        "roseVerma11",
+        "roseEmaReport",
+        "roseBapp"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Una revisión de estudios no es una autorización del destilado",
+      "paragraphs": [
+        "El interés sanitario por distintas preparaciones de rosa ha dado lugar a investigaciones clínicas y revisiones. Un metaanálisis publicado en 2021 examinó treinta y dos publicaciones de ensayos aleatorizados en adultos sobre ansiedad, depresión y estrés. Su criterio de inclusión contemplaba preparaciones de Rosa damascena administradas de diferentes maneras, no exclusivamente un aceite destilado con composición y lote definidos. Los autores comunicaron resultados favorables en algunas medidas, pero no en todas las formas de ansiedad evaluadas.",
+        "Los propios investigadores señalaron limitaciones metodológicas y una certeza de las pruebas que oscilaba entre muy baja y moderada. Esa información forma parte del resultado, no un detalle secundario que pueda omitirse al presentar un titular. La heterogeneidad de materiales, contextos y medidas impide convertir la revisión en una pauta terapéutica de un frasco comercial. Se necesitan investigaciones de mayor calidad que definan el producto y la pregunta clínica de manera suficientemente precisa.",
+        "Hay otra distinción esencial al consultar evaluaciones de organismos públicos. La monografía de la EMA sobre flor de rosa incluye pétalos secos de varias rosas y determinadas preparaciones herbarias de éstos, bajo el marco de uso tradicional. No evalúa como equivalente el aceite esencial, el absoluto o el hidrolato. Por este motivo, esta ficha se limita a explicar la naturaleza y las limitaciones de las publicaciones. No recomienda usar esencia de rosa como tratamiento de ansiedad, depresión, dolor o trastornos del sueño."
+      ],
+      "sources": [
+        "roseReview21",
+        "roseEmaFlower",
+        "roseEmaReport"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Cómo proteger el valor de una rosa auténtica",
+      "paragraphs": [
+        "El boletín de 2024 del Botanical Adulterants Prevention Program describe problemas de autenticidad relacionados con el aceite de rosa. Entre los ejemplos de sustitución se encuentran ingredientes sintéticos y aceites de otras plantas con algunos componentes aromáticos parecidos. Una imitación puede conseguir una impresión olfativa rosada sin haber recorrido la cadena de cultivo y elaboración de Rosa × damascena. Reconocer ese problema no implica que la presencia de una molécula compartida sea prueba automática de fraude.",
+        "La norma ISO 9842 fue actualizada en octubre de 2024 y su tercera edición se refiere a características del aceite de Rosa × damascena cultivada en Turquía, Marruecos y Bulgaria. Hemos consultado la ficha pública, no el texto completo. No se presentan aquí límites de aceptación de la norma. Por separado, el registro europeo acredita la existencia de una IGP del producto búlgaro; para afirmar que un frasco concreto cumple esa figura se requiere la documentación correspondiente.",
+        "La identidad botánica y el método de elaboración deberían estar acompañados por datos de trazabilidad y análisis vinculados con la referencia exacta de la partida. En algunos casos, el análisis de composición convencional necesita complementarse con otras técnicas y una interpretación especializada para investigar sustituciones. El usuario puede valorar si un proveedor ofrece documentación coherente, pero no puede certificar la composición, pureza o origen mediante una prueba casera de olor, color, precio o congelación. La apariencia ocupa un lugar secundario frente a la evidencia analítica."
+      ],
+      "sources": [
+        "roseBapp",
+        "roseUcl",
+        "roseIso24",
+        "rosePgi"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Una esencia delicada en apariencia sigue siendo un concentrado",
+      "paragraphs": [
+        "La utilización de derivados de rosa en productos cosméticos no significa que la sustancia concentrada pueda utilizarse directamente. La evaluación publicada en 2022 por el Expert Panel for Cosmetic Ingredient Safety se refiere a ingredientes derivados de Rosa damascena en las condiciones de uso y concentración examinadas, y a formulaciones que no resulten sensibilizantes. La conclusión está ligada al producto formulado y a ese contexto. No autoriza la ingestión ni demuestra la seguridad de cualquier esencia pura.",
+        "El aceite del frasco es un concentrado: no se recomienda ingerirlo ni aplicarlo sin diluir. Evita improvisar aplicaciones sobre piel dañada, mucosas u ojos y no utilices una exposición voluntaria para comprobar si aparece una reacción alérgica. Los datos sobre pétalos, extractos y productos formulados no establecen pautas seguras de uso de la esencia durante embarazo, lactancia o infancia. Si existen antecedentes de reacciones, enfermedades o medicación concomitante, solicita orientación profesional y consulta las restricciones específicas del producto.",
+        "El agua de rosas, el absoluto y otros productos requieren también conservar su identificación y respetar su finalidad declarada, sin asumir que todos son alimentarios o cosméticos. Guarda los frascos cerrados y fuera del alcance de menores y animales. Ante ingestión accidental, no provoques el vómito y pide orientación toxicológica; en España, el teléfono del Servicio de Información Toxicológica es 91 562 04 20. Si hay dificultad respiratoria, pérdida de conciencia u otros síntomas graves, llama al 112. El atlas ofrece información educativa y no pautas de tratamiento ni dosificación individual."
+      ],
+      "sources": [
+        "roseCir22",
+        "roseEmaFlower",
+        "safetyAnses",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}

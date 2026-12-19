@@ -579,7 +579,7 @@ const ylangDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/pre
 const ylangArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/ylang-ylang-image-provenance.json'),'utf8'));
 assert.equal(ylangDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(ylangDeep.profileId,'ylang-ylang');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs['ylang-ylang'])),ylangDeep.chapters);
 assert.equal(ylangDeep.chapters.length,12);
 assert.equal(new Set(ylangDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(ylangDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2901);
@@ -634,6 +634,66 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(ylangOil))),ylangDe
 assert.doesNotMatch(ylangPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam|Cuatro ésteres de la muestra eslovaca/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel])assert.doesNotMatch(panel,/Brokl et al\. \(2013\) · fracción 1 frente a fracción 4|Denominaciones habituales de ylang-ylang/);
 console.log('PASS: independent ylang-ylang chapters, 2901 words, eleven sources, seven WebP images, fractions and preserved prior editions.');
+
+// Twelfth long-form edition: Damask rose, yield, extraction, chemistry and evidence.
+const roseDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-129-rosa-damasco.json'),'utf8'));
+const roseArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rosa-damasco-image-provenance.json'),'utf8'));
+assert.equal(roseDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(roseDeep.profileId,'rosa-damasco');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters});
+assert.equal(roseDeep.chapters.length,12);
+assert.equal(new Set(roseDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(roseDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2925);
+assert.equal(Object.keys(roseDeep.sources).length,13);
+const roseOil=d.oils.find(o=>o.id==='rosa-damasco'),rosePanel=d.longReadPanel(roseOil);
+assert.equal((rosePanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((rosePanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(roseOil).filter(x=>x[0]==='longread').length,1);
+for(const c of roseDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(rosePanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(roseOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(roseDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('rosa de Damasco').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(roseArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(roseArt.images).length,7);
+assert.equal((rosePanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((rosePanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((rosePanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((rosePanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(roseArt.images.preparaciones);
+for(const [chapter,a] of Object.entries(roseArt.images)){
+ assert.ok(roseDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/rosa-damasco/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos['rosa-damasco'][chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(rosePanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(roseArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries['rosa-damasco'])),{botanica:['rosa-damasco','geranio','palmarosa','neroli','ylang-ylang'],olfato:['geranio','palmarosa','neroli','ylang-ylang','lavanda']});
+assert.match(rosePanel,/3.500 kg/);
+assert.match(rosePanel,/3,5 kg de flor por 1 g de aceite/);
+assert.match(rosePanel,/15,9–35,3 %/);
+assert.match(rosePanel,/ISO 9842:2024/);
+assert.match(rosePanel,/Muy baja a moderada/);
+assert.match(rosePanel,/no la proporción del líquido total/);
+assert.match(rosePanel,/91 562 04 20/);
+assert.match(rosePanel,/no se recomienda ingerirlo ni aplicarlo sin diluir/);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(roseOil))),roseDeep.chapters);
+assert.doesNotMatch(rosePanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam|Cuatro ésteres de la muestra eslovaca|Denominaciones habituales de ylang-ylang/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel])assert.doesNotMatch(panel,/La escala de la cosecha según el expediente búlgaro|Intervalos de aceites Noorjahan/);
+console.log('PASS: independent Damask rose chapters, 2925 words, thirteen sources, seven WebP images, distinct preparation types and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
