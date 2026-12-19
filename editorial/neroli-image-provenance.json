@@ -1,0 +1,91 @@
+{
+  "profile": "neroli",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/neroli/neroli-paisaje.webp",
+      "alt": "Recreación de un naranjal amargo en flor en un paisaje mediterráneo.",
+      "caption": "Recreación de un naranjal amargo en flor en un paisaje mediterráneo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 263914,
+      "sha256": "9864c05f336a8924dc923cf3dca29d27e8e7a39f7425fe2ece2a3fa90ea55422",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Spring orchard of flowering bitter orange trees in Mediterranean North Africa, low rounded green canopies with small scattered white flowers, sunny light and distant hills, realistic agricultural field, no people."
+    },
+    "botanica": {
+      "path": "photos/editorial/neroli/neroli-botanica.webp",
+      "alt": "Detalle recreado de azahar, capullos y hojas; no es una muestra botánica autenticada.",
+      "caption": "Detalle recreado de azahar, capullos y hojas; no es una muestra botánica autenticada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 82888,
+      "sha256": "0c3e08943cc5688e730d17e6d20a02fef54a423abc5e16fde971651072356b2f",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Macro of one open bitter-orange blossom attached to real leafy branch, five fleshy white petals and upright yellow stamens, white unopened buds and a broad green leaf with winged petiole in focus, naturally soft background."
+    },
+    "organos": {
+      "path": "photos/editorial/neroli/neroli-organos.webp",
+      "alt": "Recreación de flores, hojas y cáscara del naranjo amargo como materias primas distintas.",
+      "caption": "Recreación de flores, hojas y cáscara del naranjo amargo como materias primas distintas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 160808,
+      "sha256": "d484245001ba20fd7afd29d10a1b47508722e2b12338f735fb7f6013965f0dee",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. A natural agricultural tabletop beside a citrus tree showing separate freshly cut bitter orange blossoms, a leafy twig, and one rough orange fruit with a small strip of peel alongside, all from bitter orange; clear realistic distinction of plant organs."
+    },
+    "cultivo": {
+      "path": "photos/editorial/neroli/neroli-cosecha.webp",
+      "alt": "Recreación de una cesta de azahar recién recogido.",
+      "caption": "Recreación de una cesta de azahar recién recogido.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 172364,
+      "sha256": "41c8ea1e10bcd968a5895fa75d169807d51fe6f73f28a9556c52e7b56e97cf10",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. A shallow woven basket of freshly picked small white bitter orange blossoms with yellow stamens, beside a flowering tree in orchard early morning, fresh natural flowers, no hands."
+    },
+    "destilacion": {
+      "path": "photos/editorial/neroli/neroli-destilacion.webp",
+      "alt": "Recreación de instalación de destilación artesanal y flores; no es una guía técnica.",
+      "caption": "Recreación de instalación de destilación artesanal y flores; no es una guía técnica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 156200,
+      "sha256": "3e5d8c87d078398a162727549f4c068b9c61ffd223f67bca06ed733d86f1dcc2",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Authentic clean artisanal orange-blossom distillation workshop with closed stainless steel vessel and condenser in background, basket of white orange blossoms on wooden bench, warm natural side light, no technical diagram."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/neroli/neroli-preparaciones.webp",
+      "alt": "Recreación de aceite destilado, hidrolato y absoluto; su apariencia no acredita identidad.",
+      "caption": "Recreación de aceite destilado, hidrolato y absoluto; su apariencia no acredita identidad.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 129868,
+      "sha256": "a03cca83eb3333923d96f40318d324e6e0ea4ea6403a390e41d46c9c297e7877",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. One continuous neutral tabletop scene with three physically distinct unlabeled closed glass samples: tiny pale-yellow neroli oil vial, larger clear orange blossom hydrosol bottle, tiny amber orange blossom absolute vial. A few white orange blossoms and green leaves nearby, natural realistic proportions."
+    },
+    "quimica": {
+      "path": "photos/editorial/neroli/neroli-quimica.webp",
+      "alt": "Recreación conceptual de muestras de aceite y los órganos de partida junto a un cromatógrafo; no representa muestras analizadas.",
+      "caption": "Recreación conceptual de muestras de aceite y los órganos de partida junto a un cromatógrafo; no representa muestras analizadas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 109490,
+      "sha256": "898b564fea7b259649a12c678d17d4fe01ff8a10f47eb5fd1cd20a0b481b6d91",
+      "prompt": "Landscape 16:9 photorealistic documentary editorial photograph for premium botanical atlas. Realistic bitter orange Citrus × aurantium tree: small white fragrant blossoms with five thick white petals and cluster of yellow stamens, shiny ovate simple leaves with winged petioles, round rough orange fruit where relevant. Natural restrained colors, authentic setting, no text, label, collage, frame or illustration. Modern analytical laboratory workbench with three identical small clear sealed vials of pale oil beside separate specimens of bitter orange flower, leafy twig and rough orange peel, realistic gas chromatograph out of focus, no labels or screens with legible data."
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "edition": "0.1.130",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "neroli",
+  "sources": {
+    "neroliKew": [
+      "Royal Botanic Gardens, Kew · Citrus × aurantium, naranjo amargo",
+      "https://www.kew.org/plants/bitter-orange"
+    ],
+    "neroliValencia": [
+      "Jardí Botànic de la Universitat de València · monografía de Citrus aurantium",
+      "https://www.jardibotanic.org/fotos/pdf/publicacion_3_84_CITRUS-ENGLISH.pdf"
+    ],
+    "neroliNaturalis": [
+      "Naturalis · botánica económica y aceites del naranjo amargo",
+      "https://useful-plants.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=127830"
+    ],
+    "neroliNabeul": [
+      "Gobernación de Nabeul · cosecha y transformación del azahar en Túnez, dato regional histórico",
+      "https://www.nabeul.gov.tn/fr/la-production-des-fleurs-de-bigaradier-a-nabeul-depassera-les-2-500-tonnes/"
+    ],
+    "neroliPerfume": [
+      "Givaudan · ficha técnica-comercial de neroli tunecino y contraste con absoluto",
+      "https://www.givaudan.com/fragrance-beauty/fragrance-ingredients-business/natural-ingredients/neroli-oil-tunisia"
+    ],
+    "neroliAbsolute": [
+      "Albert Vieille · ficha comercial de absoluto de azahar tunecino por extracción",
+      "https://www.albertvieille.com/en/product/orange-blossom-tunisia/"
+    ],
+    "neroliBonaccorsi11": [
+      "Bonaccorsi et al. (2011) · composición de neroli egipcio y sustituciones",
+      "https://pubmed.ncbi.nlm.nih.gov/21834247/"
+    ],
+    "neroliIso": [
+      "ISO 3517:2012 · aceite esencial de neroli (confirmada en 2023)",
+      "https://www.iso.org/standard/45645.html"
+    ],
+    "neroliChoiFull": [
+      "Choi et al. (2014) · artículo del editor, pérdidas de participantes y tablas 3–4",
+      "https://onlinelibrary.wiley.com/doi/10.1155/2014/796518"
+    ],
+    "neroliCir21": [
+      "Burnett et al. (2021) · evaluación de ingredientes cosméticos de flores y hojas de cítricos",
+      "https://pubmed.ncbi.nlm.nih.gov/34747255/"
+    ],
+    "neroliHydro": [
+      "Ficha de proveedor · ejemplo de hidrolato de azahar por destilación",
+      "https://www.nhrorganicoils.com/uploads/20220126111409e_Neroli_Floral_Water_Spec.pdf"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El azahar: un perfume que nace antes de que exista la naranja",
+      "paragraphs": [
+        "A principios de la floración de un naranjal, las ramas oscuras y las hojas brillantes quedan salpicadas por capullos claros. Cuando se abren las pequeñas flores blancas, su fragancia forma parte del paisaje incluso antes de que los frutos hayan empezado a desarrollarse. En los naranjos amargos, esa flor constituye la materia prima del neroli. El nombre describe un aceite muy particular, no el perfume que se obtiene al comprimir la cáscara de una naranja. El contraste entre ambos permite explorar el árbol desde una perspectiva aromática diferente.",
+        "Un naranjo puede proporcionar varias materias de interés sin dejar de ser la misma planta. La cáscara del fruto, las hojas y las flores contienen mezclas de compuestos volátiles diferentes. Al elegir una de esas partes para obtener una esencia, el fabricante no extrae un perfume genérico de naranja: recupera una fracción de un órgano concreto, en unas circunstancias determinadas de elaboración. En el caso del neroli, la palabra azahar sitúa la atención en la flor y su extraordinario valor sensorial.",
+        "Esta monografía recorre el origen cultural del naranjo amargo, la estructura de sus flores, la cosecha, el destilado y el análisis comparativo de sus distintos aceites. Veremos por qué el hidrolato y el absoluto de azahar merecen también una descripción independiente. Las recreaciones fotográficas acompañan ese recorrido y no representan ejemplares identificados por un especialista ni botellas de un fabricante determinado. La identidad de las materias se explica con datos botánicos, documentación de procesos y resultados publicados."
+      ],
+      "sources": [
+        "neroliKew",
+        "neroliValencia",
+        "neroliNaturalis"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "Del naranjo de jardín a los talleres de perfumería mediterránea",
+      "paragraphs": [
+        "El naranjo amargo pertenece a una historia de circulación de plantas entre Asia y el Mediterráneo. El Jardín Botánico de la Universidad de València relaciona su origen con el entorno del nordeste del subcontinente indio y territorios vecinos, y describe su introducción en Europa mediante los intercambios árabes. El árbol ha tenido un lugar tanto en jardines ornamentales como en las explotaciones frutícolas. En España, la presencia de naranjos en calles y patios permite reconocer una relación cultural con la floración que va más allá de la producción industrial de esencias.",
+        "Las flores fueron apreciadas por su intensidad aromática mucho antes de que se pudieran identificar sus componentes mediante técnicas de laboratorio. La perfumería aprovechó la posibilidad de separar el aroma de la materia fresca y transportarlo como ingrediente concentrado. En la tradición comercial se utiliza el nombre neroli para el aceite floral obtenido por destilación. Los relatos que intentan explicar el origen de esa denominación son diversos; en este perfil preferimos apoyarnos en la identidad del material documentada por la botánica económica y las referencias técnicas.",
+        "La producción contemporánea se vincula particularmente a Túnez, Marruecos y Egipto, territorios mencionados en la ficha pública de ISO 3517:2012. Al mismo tiempo, existen otras regiones en las que se cultivan naranjos amargos y se obtienen productos del azahar. Es importante separar el área de origen de una planta, sus regiones de cultivo y la procedencia comercial de un aceite. Una etiqueta que destaca el Mediterráneo no sustituye la documentación del lugar de elaboración ni acredita por sí misma la identidad de la partida."
+      ],
+      "sources": [
+        "neroliValencia",
+        "neroliNaturalis",
+        "neroliIso",
+        "neroliPerfume"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Una flor blanca entre hojas con pecíolo alado",
+      "paragraphs": [
+        "El naranjo amargo, Citrus × aurantium, pertenece a la familia Rutaceae y conserva sus hojas durante el año. En las descripciones botánicas destacan sus ramas con espinas, el follaje verde y los frutos de corteza gruesa. Las hojas pueden presentar una expansión lateral en el pecíolo, un detalle que ayuda a comprender las descripciones comparativas con otros cítricos. No todas las variedades muestran las características con idéntica intensidad, de modo que conviene observar la planta en conjunto.",
+        "Las flores presentan pétalos blancos, carnosos en apariencia, y estambres conspicuos que aportan tonos amarillos al centro. Su forma contrasta con la de flores que forman capítulos, como las manzanillas, o los pétalos alargados y pendientes del ylang-ylang. La fragancia del azahar procede de la mezcla de sustancias volátiles que se liberan de la flor. Su intensidad perceptible puede variar a lo largo del desarrollo y no constituye una medida directa del porcentaje de aceite recuperable.",
+        "La clasificación de los cítricos cultivados es compleja, y los nombres utilizados por las fuentes antiguas y las normas comerciales pueden variar. El nombre Citrus × aurantium aparece en la ficha de Kew; otros documentos utilizan Citrus aurantium L. acompañado de una indicación de la variedad amarga. Por esta razón damos especial importancia al órgano de la planta, a la denominación comercial y a la documentación botánica. Una fotografía de azahar no permite distinguir inequívocamente todas las variedades de cítricos ni identificar el aceite de un recipiente anónimo."
+      ],
+      "sources": [
+        "neroliKew",
+        "neroliValencia",
+        "neroliNaturalis"
+      ]
+    },
+    {
+      "id": "organos",
+      "title": "Tres aceites del mismo árbol que no son intercambiables",
+      "paragraphs": [
+        "Imaginemos tres recipientes que contienen materiales recogidos de un mismo naranjal. Uno está lleno de flores blancas; otro contiene hojas y pequeñas ramas; el tercero conserva cáscaras de los frutos. Todos pueden oler a cítrico en algún sentido, pero la materia aromática que se obtiene de cada uno responde a una función distinta de la planta. El nombre neroli se reserva en este contexto para el aceite de flor, mientras que petitgrain bigarade se vincula tradicionalmente con hojas y ramillas del naranjo amargo.",
+        "La esencia de cáscara del naranjo amargo constituye otra categoría comercial. La capa exterior del fruto contiene estructuras secretoras que permiten recuperar aceites, frecuentemente mediante métodos de expresión en la industria citrícola. No se debe equiparar ese método con la destilación de las flores. Incluso si en un laboratorio se utiliza hidrodestilación para comparar distintos órganos, el resultado caracteriza las muestras de ese procedimiento y no todos los aceites expresados disponibles en el mercado.",
+        "La separación es fundamental al consultar advertencias, estudios o fichas de compra. Una publicación sobre el aceite de la piel de la naranja no describe automáticamente el neroli, aunque el nombre botánico coincida. Del mismo modo, un análisis de hojas jóvenes no es una caracterización de todas las ramas posibles de petitgrain. Los perfiles del atlas se mantienen separados para explicar su relación y conservar sus particularidades. La tabla resume el material de partida y el método habitual, sin afirmar que los aceites compartan la misma composición o seguridad."
+      ],
+      "sources": [
+        "bitterPeel",
+        "sourOrangeSarrou2013",
+        "neroliNaturalis",
+        "neroliValencia"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "La primavera concentra la cosecha del azahar",
+      "paragraphs": [
+        "El árbol desarrolla su follaje, sus flores y sus frutos a lo largo del ciclo anual. En una explotación dedicada al azahar, el interés principal durante la floración no es la maduración posterior de cada naranja, sino la disponibilidad de flores frescas adecuadas para la elaboración. La recogida modifica así los objetivos del cultivo. La cantidad de capullos, su apertura y el tiempo del que dispone el agricultor para entregarlos son elementos relevantes en una cadena de producción de materias delicadas.",
+        "La Gobernación de Nabeul ha documentado la actividad de cultivo y destilación de flores de naranjo amargo en el nordeste de Túnez, tanto mediante instalaciones industriales como mediante procedimientos tradicionales. En el territorio coexisten la producción de aceite y la de agua de azahar. Esta relación entre dos productos ayuda a comprender el valor de la cosecha para distintos usos, más allá del frasco pequeño que suele encontrar quien busca una esencia concentrada.",
+        "El clima y la evolución de la floración influyen en la organización de una campaña. Una estimación regional publicada en un momento determinado no es un dato actual de producción mundial ni una garantía de rendimiento de otra plantación. En el atlas hemos elegido mostrar el trabajo de recolección mediante una recreación de flores recién recogidas, sin simular una explotación certificada ni una variedad comprobada. La calidad del material debe valorarse con información sobre la procedencia, la conservación de la cosecha y el proceso utilizado."
+      ],
+      "sources": [
+        "neroliNabeul",
+        "neroliPerfume",
+        "neroliValencia"
+      ]
+    },
+    {
+      "id": "rendimiento",
+      "title": "Cuánto azahar se transforma en un gramo de neroli",
+      "paragraphs": [
+        "El aceite floral es una fracción pequeña del material que llega al destilador. Una comunicación de la Gobernación de Nabeul recoge una relación productiva orientativa de una tonelada de flores para un kilogramo de neroli y unos seiscientos litros de agua de azahar. El dato tiene interés porque describe conjuntamente los dos productos de la destilación en su contexto regional. No representa una medición de todas las instalaciones ni indica que cada lote vaya a reproducir exactamente esa relación.",
+        "En un experimento de Sarrou y colaboradores, publicado en 2013, se hidrodestilaron órganos del naranjo amargo de un mismo origen agrícola en Grecia. El rendimiento de flor fue de 0,12 mililitros de aceite por cien gramos de tejido fresco; el de cáscara alcanzó 1,67 mililitros por cien gramos. Los investigadores también recuperaron volátiles de hojas jóvenes y maduras. El resultado ilustra por qué la cantidad disponible de esencia puede diferir en función del órgano, incluso cuando procede del mismo árbol.",
+        "Las cifras de Nabeul y del estudio griego no se deben comparar directamente como si expresaran la misma unidad. En el primer caso, el aceite se expresa en masa por masa de flores; en el segundo, en volumen por masa de material fresco. Para convertir ambos datos se necesitaría conocer la densidad correspondiente. Además, se refieren a contextos y métodos distintos. Las referencias nos permiten comprender la escala aproximada de la cosecha sin convertirla en una previsión de producción comercial ni atribuir al rendimiento una medida absoluta de pureza."
+      ],
+      "sources": [
+        "neroliNabeul",
+        "bitterPeel",
+        "sourOrangeSarrou2013",
+        "neroliBonaccorsi11"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "Del vapor al aceite y al agua aromática",
+      "paragraphs": [
+        "La obtención del neroli se basa en recuperar la fracción volátil de las flores mediante destilación. En el proceso se forma un condensado del que puede separarse el aceite y una fase acuosa aromática. La composición de esas dos fracciones no es necesariamente equivalente. Algunas sustancias se distribuyen de manera distinta entre el aceite y el agua; otras pueden permanecer asociadas a la materia floral. Esa separación es central para entender por qué la destilación produce más de un material de interés.",
+        "El estudio de Bonaccorsi y colaboradores sobre el neroli egipcio describe tanto la destilación con agua como con vapor entre los métodos empleados para obtener el aceite floral. Las variaciones de equipo, de materia vegetal y de condiciones de trabajo pueden tener consecuencias en la composición resultante. No nos interesa reproducir la maquinaria como un procedimiento doméstico: la imagen acompaña el concepto de recuperación de compuestos y recuerda que la fracción obtenida depende del proceso y no únicamente de la especie.",
+        "A partir del destilado acuoso se obtiene el hidrolato o agua aromática de azahar. Una ficha técnica de proveedor sirve de ejemplo de esta categoría, no como certificación de cualquier agua de flores disponible. Es fundamental saber si el producto es un hidrolato de destilación, una agua perfumada formulada u otro preparado. Cada uno tiene características de conservación y finalidades distintas. La palabra agua no establece automáticamente su aptitud alimentaria o cosmética, ni la palabra natural implica que sea apropiado para cualquier persona."
+      ],
+      "sources": [
+        "neroliNabeul",
+        "neroliBonaccorsi11",
+        "neroliHydro"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Neroli, absoluto e hidrolato: el azahar en tres perfiles",
+      "paragraphs": [
+        "Quien busca un aroma de flor de naranjo puede encontrarse con aceites esenciales, absolutos, aguas aromáticas y fragancias compuestas. Aunque todos evoquen el azahar, los procedimientos de obtención difieren. El neroli es destilado, mientras que un absoluto comercial de flor de naranjo puede obtenerse mediante un proceso de extracción con disolventes y separaciones posteriores. El hidrolato corresponde a la fase acuosa recuperada de la destilación. Ninguno se identifica únicamente por tener un olor floral o un color determinado.",
+        "En perfumería, la diferencia puede ser especialmente relevante. La descripción comercial del neroli tunecino de Givaudan distingue su carácter más fresco y verde frente a una impresión más opulenta del absoluto de azahar. Esta es una evaluación sensorial de dos tipos de material, no una comparación clínica ni una regla aplicable a todo lote. Los procesos recuperan perfiles distintos y cada ingrediente proporciona al perfumista posibilidades diferentes. La clasificación importa para interpretar una fórmula sin confundir su identidad con la de otro producto.",
+        "Para un comprador, la etiqueta debería especificar el tipo de materia, la parte de la planta y la obtención; si está diluida o mezclada, también es necesario conocer esos datos. Un producto perfumado que utiliza una reconstrucción aromática no es necesariamente fraudulento si se presenta de forma transparente como tal. El problema surge cuando la denominación de una esencia auténtica se usa para otra categoría no declarada. Las imágenes del atlas son recreaciones de estos materiales en recipientes separados, no patrones visuales de pureza o procedimientos de extracción."
+      ],
+      "sources": [
+        "neroliPerfume",
+        "neroliAbsolute",
+        "neroliHydro",
+        "neroliBonaccorsi11"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Cuatro perfiles químicos comparados en un mismo estudio",
+      "paragraphs": [
+        "Sarrou y sus colaboradores analizaron mediante cromatografía de gases y espectrometría de masas muestras de flores, cáscara, hojas jóvenes y hojas maduras de naranjo amargo de Tesalónica. Su diseño es especialmente apropiado para esta ficha porque compara varios órganos mediante un marco experimental común. La tabla que hemos preparado selecciona resultados de la publicación para mostrar cómo cambia la distribución de los componentes. Los porcentajes no proceden de una mezcla de resultados de diferentes proveedores.",
+        "En el aceite de flor se observó un 29,14 % de linalool, un 19,08 % de beta-pineno y un 12,04 % de limoneno. En el destilado de cáscara, el limoneno alcanzó el 94,67 %, mientras que el linalool quedó en el 0,76 %. En hojas jóvenes y maduras, el linalool mostró proporciones de 58,21 % y 36,03 %, respectivamente. La comparación revela que ni siquiera la edad de las hojas es indiferente a los datos del análisis.",
+        "Cada valor corresponde a la media publicada en la tabla de ese estudio y describe una muestra experimental de hidrodestilación, no un grado normativo ni una composición universal. No se debe utilizar un único porcentaje para certificar la identidad de todos los nerolis. Otras muestras, procedencias y métodos pueden modificar los resultados. El perfil químico de un aceite real requiere identificar la partida analizada y el método utilizado. En el atlas conservamos esta información junto a las cifras para que la comparación siga siendo interpretable."
+      ],
+      "sources": [
+        "bitterPeel",
+        "sourOrangeSarrou2013",
+        "neroliBonaccorsi11"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Una nota floral que conserva la frescura cítrica",
+      "paragraphs": [
+        "La descripción general del neroli suele evocar una combinación de matices florales, verdes y cítricos. Su personalidad se percibe de forma distinta a la de un aceite de cáscara, donde otros componentes pueden dominar la sensación aromática. Los perfiles de linalool, limoneno y beta-pineno del estudio griego ofrecen una base para entender que los materiales no son idénticos. Sin embargo, la proporción de las señales cromatográficas no permite reconstruir de manera directa lo que una persona percibirá al oler una muestra.",
+        "El vocabulario de perfumería permite conversar sobre el carácter de un ingrediente sin atribuirle efectos terapéuticos. La descripción de una esencia como delicada puede indicar una impresión sensorial y no una baja capacidad de provocar una reacción adversa. Del mismo modo, una nota fresca no representa una propiedad clínica y la intensidad percibida no determina la concentración de una mezcla. Una evaluación olfativa profesional puede ser útil para el diseño aromático, pero no sustituye la identificación documental ni los análisis.",
+        "La galería reúne materias relacionadas por la planta o por familias de olor. El petitgrain y la cáscara permiten volver sobre los órganos del naranjo amargo; la rosa, el ylang-ylang y la bergamota aportan otros perfiles aromáticos. Estas relaciones ayudan a explorar el catálogo sin sugerir combinaciones sanitarias ni sustituciones automáticas. El objetivo es que un lector pueda reconocer la diferencia entre compartir una nota aromática y compartir una identidad química, un origen botánico o una categoría de producto."
+      ],
+      "sources": [
+        "neroliPerfume",
+        "neroliAbsolute",
+        "bitterPeel"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Sesenta y tres participantes y un resultado que exige matices",
+      "paragraphs": [
+        "En 2014, Choi y colaboradores publicaron un estudio de exposición olfativa al neroli en mujeres posmenopáusicas sanas. El texto completo ofrece un detalle esencial que se pierde al leer solamente el resumen: entre las noventa y dos mujeres inicialmente evaluadas para participar, once no continuaron hasta el estudio y dieciocho de las ochenta y una restantes abandonaron durante el periodo de investigación. El análisis presentado incluyó finalmente sesenta y tres mujeres. Estas pérdidas son importantes para valorar el alcance de los resultados.",
+        "Los investigadores compararon dos grupos de neroli con un control de aceite de almendra. El seguimiento fue de cinco días y se examinaron varias medidas, entre ellas cuestionarios, variables fisiológicas y concentraciones séricas. Se observaron diferencias en algunos resultados, pero las tablas de cortisol y estrógenos no mostraron diferencias estadísticamente significativas entre grupos. Este detalle evita interpretar las observaciones como una demostración de regulación hormonal o como evidencia de que la esencia modifica de manera fiable esos parámetros.",
+        "El tamaño de la muestra final, el breve seguimiento y la selección de participantes limitan la generalización. La exposición experimental no establece una pauta de aplicación del aceite comercial y no permite sustituir tratamientos de síntomas menopáusicos, hipertensión, trastornos del ánimo u otras condiciones. Un buen atlas debe explicar lo que un ensayo permite y no permite concluir, sin convertir un resultado parcial en una promesa universal. No reproducimos cantidades ni protocolos de exposición para que el lector no confunda el diseño de investigación con una indicación de uso."
+      ],
+      "sources": [
+        "neroliClinical14",
+        "neroliChoiFull",
+        "neroliFull14"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Cómo reconocer la documentación de un neroli de calidad",
+      "paragraphs": [
+        "En el comercio de materias de perfumería se distingue el producto natural auténtico de las reconstrucciones, mezclas o sustitutos destinados a conseguir un olor relacionado. Bonaccorsi y colaboradores señalaron el interés económico por buscar alternativas a un aceite floral relativamente costoso. La existencia de esas alternativas no significa que todos los productos compuestos sean inadecuados, pero exige que se identifiquen de manera honesta. El problema documental aparece cuando el material que se entrega no corresponde a la categoría anunciada.",
+        "ISO 3517:2012 describe características del aceite esencial de neroli y su ficha pública indica que la edición fue confirmada en 2023. El documento se refiere al producto floral de naranjo amargo, no al aceite de cáscara ni al absoluto. Hemos consultado la ficha pública, no el contenido completo del estándar. Por lo tanto, no ofrecemos límites normativos de calidad ni afirmamos que las muestras del estudio griego sean conformes a sus especificaciones.",
+        "Al comparar frascos conviene buscar documentación que relacione la identidad botánica y la parte vegetal con el método de elaboración, el origen y el lote. Un informe cromatográfico de la partida proporciona contexto adicional, especialmente si permite distinguir entre los resultados medidos y los criterios usados para evaluar su identidad. El aroma solo no puede demostrar la autenticidad y la procedencia escrita en la etiqueta tampoco sustituye la trazabilidad. La calidad de una materia aromática y la adecuación de su uso deben evaluarse como preguntas separadas."
+      ],
+      "sources": [
+        "neroliIso",
+        "neroliBonaccorsi11",
+        "neroliAbsolute",
+        "neroliNaturalis"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Las precauciones dependen del órgano y de la preparación",
+      "paragraphs": [
+        "La evaluación cosmética de ingredientes de flores y hojas de cítricos publicada por Burnett y colaboradores señala la importancia de la formulación y de evitar irritación y sensibilización. Entre las sustancias de interés menciona los hidroperóxidos resultantes de la oxidación del limoneno y del linalool. El contexto es el producto cosmético formulado, no la aplicación del aceite puro. Las advertencias relacionadas con aceites de cáscara expresados y exposición solar tampoco deben trasladarse sin verificar la parte vegetal y el método de un aceite de flor.",
+        "El aceite del frasco es un concentrado: no se recomienda ingerirlo ni aplicarlo sin diluir. Evita improvisar aplicaciones sobre piel dañada, ojos o mucosas. Las publicaciones sobre preparados de fruto de naranja amarga y sus sustancias no volátiles no caracterizan por sí mismas el destilado floral. Tampoco los estudios breves de neroli establecen seguridad en infancia, embarazo, lactancia o en personas con enfermedades o tratamientos farmacológicos. Consulta las precauciones del producto concreto y a un profesional cualificado cuando existan dudas.",
+        "Conserva el aceite identificado, cerrado y protegido de las condiciones que facilitan su deterioro, siguiendo las indicaciones del fabricante y lejos de menores y animales. Ante ingestión accidental, no provoques el vómito y solicita asesoramiento toxicológico. En España, el teléfono del Servicio de Información Toxicológica es 91 562 04 20. Si hay síntomas graves, como dificultad respiratoria o pérdida de conciencia, llama al 112. El atlas describe materias aromáticas y el alcance de la evidencia, sin establecer una dosificación, un protocolo de aplicación ni una recomendación sanitaria individual."
+      ],
+      "sources": [
+        "neroliCir21",
+        "citrusSafety2018",
+        "nccihBitterOrange",
+        "safetyAnses",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}

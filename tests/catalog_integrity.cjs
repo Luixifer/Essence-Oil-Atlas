@@ -640,7 +640,7 @@ const roseDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/prem
 const roseArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rosa-damasco-image-provenance.json'),'utf8'));
 assert.equal(roseDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(roseDeep.profileId,'rosa-damasco');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs['rosa-damasco'])),roseDeep.chapters);
 assert.equal(roseDeep.chapters.length,12);
 assert.equal(new Set(roseDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(roseDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2925);
@@ -694,6 +694,66 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(roseOil))),roseDeep
 assert.doesNotMatch(rosePanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam|Cuatro ésteres de la muestra eslovaca|Denominaciones habituales de ylang-ylang/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel])assert.doesNotMatch(panel,/La escala de la cosecha según el expediente búlgaro|Intervalos de aceites Noorjahan/);
 console.log('PASS: independent Damask rose chapters, 2925 words, thirteen sources, seven WebP images, distinct preparation types and preserved prior editions.');
+
+// Thirteenth long-form edition: neroli, organs, yield, chemistry and clinical limits.
+const nerDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-130-neroli.json'),'utf8'));
+const nerArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/neroli-image-provenance.json'),'utf8'));
+assert.equal(nerDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(nerDeep.profileId,'neroli');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters});
+assert.equal(nerDeep.chapters.length,13);
+assert.equal(new Set(nerDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(nerDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3192);
+assert.equal(Object.keys(nerDeep.sources).length,11);
+const nerOil=d.oils.find(o=>o.id==='neroli'),nerPanel=d.longReadPanel(nerOil);
+assert.equal((nerPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((nerPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(nerOil).filter(x=>x[0]==='longread').length,1);
+for(const c of nerDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(nerPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(nerOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(nerDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('neroli').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(nerArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(nerArt.images).length,7);
+assert.equal((nerPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((nerPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((nerPanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((nerPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(nerArt.images.preparaciones);
+for(const [chapter,a] of Object.entries(nerArt.images)){
+ assert.ok(nerDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/neroli/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.neroli[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(nerPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(nerArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.neroli)),{botanica:['neroli','petitgrain','naranja-amarga','naranja','mandarina'],olfato:['rosa-damasco','ylang-ylang','bergamota','petitgrain','lavanda']});
+assert.match(nerPanel,/0,12 mL\/100 g/);
+assert.match(nerPanel,/Linalool 29,14 % · limoneno 12,04 %/);
+assert.match(nerPanel,/Linalool 0,76 % · limoneno 94,67 %/);
+assert.match(nerPanel,/Linalool 58,21 % · limoneno 0,53 %/);
+assert.match(nerPanel,/ISO 3517:2012/);
+assert.match(nerPanel,/Sin diferencias significativas entre grupos/);
+assert.match(nerPanel,/91 562 04 20/);
+assert.match(nerPanel,/no se recomienda ingerirlo ni aplicarlo sin diluir/);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(nerOil))),nerDeep.chapters);
+assert.doesNotMatch(nerPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA|Perfil GC-FID de la muestra omaní número 1|Intervalos observados por Orav|Ensayo de extracto oral de Amsterdam|Cuatro ésteres de la muestra eslovaca|Denominaciones habituales de ylang-ylang|Intervalos de aceites Noorjahan/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel])assert.doesNotMatch(panel,/Sarrou et al\. \(2013\) · cuatro órganos, dos componentes|Rendimientos de hidrodestilación en el estudio griego/);
+console.log('PASS: independent neroli chapters, 3192 words, eleven sources, seven WebP images, distinct organs and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
