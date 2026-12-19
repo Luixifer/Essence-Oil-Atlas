@@ -226,7 +226,7 @@ const rozDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const rozArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/romero-image-provenance.json'),'utf8'));
 assert.equal(rozDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(rozDeep.profileId,'romero');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.romero)),rozDeep.chapters);
 assert.equal(rozDeep.chapters.length,12);
 assert.equal(new Set(rozDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(rozDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2521);
@@ -275,6 +275,63 @@ assert.match(rozPanel,/no demuestra equivalencia ni no inferioridad clínica/);
 assert.doesNotMatch(rozPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel])assert.doesNotMatch(panel,/Cinco agrupaciones de Satyal|Comparación en alopecia androgenética/);
 console.log('PASS: independent rosemary chapters, 2521 words, eleven sources, seven WebP images, profile-specific data and preserved prior editions.');
+// Sixth long-form edition: citrus extraction and safety distinctions.
+const lemDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-123-limon.json'),'utf8'));
+const lemArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/limon-image-provenance.json'),'utf8'));
+assert.equal(lemDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(lemDeep.profileId,'limon');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters});
+assert.equal(lemDeep.chapters.length,12);
+assert.equal(new Set(lemDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(lemDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2943);
+assert.equal(Object.keys(lemDeep.sources).length,10);
+const lemOil=d.oils.find(o=>o.id==='limon'),lemPanel=d.longReadPanel(lemOil);
+assert.equal((lemPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((lemPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(lemOil).filter(x=>x[0]==='longread').length,1);
+for(const c of lemDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(lemPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(lemOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(lemDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('limón').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(lemArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(lemArt.images).length,7);
+assert.equal((lemPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((lemPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((lemPanel.match(/class="reading-metrics"/g)||[]).length,3);
+assert.equal((lemPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(lemArt.images.preparaciones);
+for(const [chapter,a] of Object.entries(lemArt.images)){
+ assert.ok(lemDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/limon/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.limon[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(lemPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(lemArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.limon)),{botanica:['limon','lima','mandarina','naranja','bergamota'],olfato:['pomelo','naranja-amarga','hierba-limon','mirto-limon','eucalipto-limon']});
+assert.match(lemPanel,/Muestra expresada y referencia farmacopéica/);
+assert.match(lemPanel,/70,7 %/);
+assert.match(lemPanel,/Extracción y evaluación de fototoxicidad/);
+assert.match(lemPanel,/91 562 04 20/);
+assert.match(lemPanel,/No se recomienda el consumo ni la aplicación sin diluir/);
+assert.match(lemPanel,/No es una recomendación de uso en el embarazo/);
+assert.doesNotMatch(lemPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel])assert.doesNotMatch(panel,/Muestra expresada y referencia farmacopéica|Ensayo de Yavari Kia et al/);
+console.log('PASS: independent lemon chapters, 2943 words, ten sources, seven WebP images, profile-specific data and preserved prior editions.');
+
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
 assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);
