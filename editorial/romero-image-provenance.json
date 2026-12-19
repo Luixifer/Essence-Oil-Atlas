@@ -1,0 +1,91 @@
+{
+  "profile": "romero",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/romero/romero-paisaje.webp",
+      "alt": "Recreación de romero en un matorral costero mediterráneo.",
+      "caption": "Recreación de romero en un matorral costero mediterráneo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 287010,
+      "sha256": "50a194fec81df9b88e1184742dd426483cf4b7e19c873104ccd06da9c16c6aa8",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Natural Mediterranean coastal scrubland of northeastern Spain, with a large wild aromatic flowering rosemary shrub (Salvia rosmarinus), dense slender needlelike dark green leaves and tiny pale blue flowers, limestone rocks, low shrubs and distant Mediterranean hills, warm late-afternoon light, not lavender field."
+    },
+    "botanica": {
+      "path": "photos/editorial/romero/romero-botanica.webp",
+      "alt": "Detalle recreado de hojas estrechas y flores bilabiadas de romero.",
+      "caption": "Detalle recreado de hojas estrechas y flores bilabiadas de romero.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 88078,
+      "sha256": "b320b777d07795e0c2150eccf069d63a9acccda6cd9ad24f80ba6995c3a94d28",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Macro botanical close-up of living rosemary Salvia rosmarinus sprig, narrow opposite leathery linear leaves rolled downward at edges, dark green upper side and whitish underside visible on one leaf, several small pale lavender-blue bilabiate flowers emerging from leaf axils, accurate two-lipped lamiaceae blossoms, natural blurred background, no purple lavender spikes."
+    },
+    "historia": {
+      "path": "photos/editorial/romero/romero-historia.webp",
+      "alt": "Recreación de una botica mediterránea del siglo XIX.",
+      "caption": "Recreación de una botica mediterránea del siglo XIX.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 157412,
+      "sha256": "72285d97fea6e03cdd54e3ce59a74b3619e96ea5262515dbf4aeff7d8e6a99fd",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Historically plausible recreation of a traditional Mediterranean apothecary study in nineteenth century, woody rosemary sprigs with narrow leaves on a worn wooden counter alongside a simple stone mortar, two unlabelled dark glass bottles and old folded cloth, soft morning window light, no legible writing or archival claims, restrained and unposed."
+    },
+    "cultivo": {
+      "path": "photos/editorial/romero/romero-cultivo.webp",
+      "alt": "Recreación de una plantación mediterránea de romero con ramas cosechadas.",
+      "caption": "Recreación de una plantación mediterránea de romero con ramas cosechadas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 297720,
+      "sha256": "e798492ee94c133528276bf0b45236d4d6ddca46a48926be1a98fcad9b7971f7",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Documentary-style view of commercial rosemary cultivation on gently sloping Mediterranean farm, many low rounded shrubs with dense slender dark green leaves and subtle pale-blue flowers, discrete cut branches laid in a simple wooden crate at edge, natural dry stony soil, distant hills, realistic farm scale, no lavender rows."
+    },
+    "destilacion": {
+      "path": "photos/editorial/romero/romero-destilacion.webp",
+      "alt": "Recreación de una instalación agrícola de arrastre por vapor.",
+      "caption": "Recreación de una instalación agrícola de arrastre por vapor.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 134046,
+      "sha256": "1db2d3b0ab4284072e5f321a6003741cf0511ee663b370443c5d0f3d5ee217f1",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Photorealistic modest professional agricultural essential oil distillery, closed stainless steel steam extraction vessel with realistic connected condenser pipes, freshly harvested rosemary woody leafy sprigs in a container next to equipment, small clear pale essential oil sample, clean working environment, soft natural daylight, no dramatic steam."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/romero/romero-preparaciones.webp",
+      "alt": "Comparación visual recreada: hoja fresca y seca, destilado y un extracto distinto.",
+      "caption": "Comparación visual recreada: hoja fresca y seca, destilado y un extracto distinto.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 204534,
+      "sha256": "8ffbd12bda78c3d16ad72f852ab41459235de5096885f152a103f40de6d802d9",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Editorial still life comparing distinct rosemary materials without implying medicinal use: a few fresh and dried woody needle-leaf rosemary sprigs on stoneware, transparent small sealed essential oil vial with pale clear fluid, second separate sealed dark viscous green-brown botanical extract sample in small glass jar, all modestly arranged on neutral natural wood, not cooking or dosing, no text."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/romero/romero-autenticidad.webp",
+      "alt": "Recreación de un laboratorio analítico; no documenta los estudios citados.",
+      "caption": "Recreación de un laboratorio analítico; no documenta los estudios citados.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 69236,
+      "sha256": "e45e67b7f6e95824779168abeb4d97af480fee3e0a6bd9c8820d826bccbfcaaf",
+      "prompt": "Photography, photorealistic editorial image for premium Spanish botanical mobile encyclopedia, landscape 16:9, natural colors, realistic textures, restrained documentary style, no text, brands, montage, frames, or drawings. Editorial photo of analytical chemistry bench with realistic chromatography instrument, small autosampler vials and three separate plain amber sealed oil samples, a rosemary sprig nearby, neutral natural lighting, no computer graphics or invented results, no clutter."
+    }
+  }
+}

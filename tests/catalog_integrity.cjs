@@ -172,7 +172,7 @@ const eucDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const eucArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/eucalipto-image-provenance.json'),'utf8'));
 assert.equal(eucDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(eucDeep.profileId,'eucalipto');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.eucalipto)),eucDeep.chapters);
 assert.equal(eucDeep.chapters.length,12);
 assert.equal(new Set(eucDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(eucDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2603);
@@ -220,6 +220,61 @@ assert.match(eucPanel,/El aceite concentrado de eucalipto no debe ingerirse/);
 assert.doesNotMatch(eucPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts/);
 for(const panel of [deepPanel,teaPanel,mintPanel])assert.doesNotMatch(panel,/Ensayo con cineol aislado|Comparación de extracciones de hojas en Perú/);
 console.log('PASS: independent eucalyptus chapters, 2603 words, eight sources, seven WebP images, profile-specific data and preserved prior editions.');
+
+// Fifth long-form edition, with distinct preparations and chemical profiles.
+const rozDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-122-romero.json'),'utf8'));
+const rozArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/romero-image-provenance.json'),'utf8'));
+assert.equal(rozDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(rozDeep.profileId,'romero');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters});
+assert.equal(rozDeep.chapters.length,12);
+assert.equal(new Set(rozDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(rozDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2521);
+assert.equal(Object.keys(rozDeep.sources).length,11);
+const rozOil=d.oils.find(o=>o.id==='romero'),rozPanel=d.longReadPanel(rozOil);
+assert.equal((rozPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((rozPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(rozOil).filter(x=>x[0]==='longread').length,1);
+for(const c of rozDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(rozPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(rozOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(rozDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('romero').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(rozArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(rozArt.images).length,7);
+assert.equal((rozPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((rozPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((rozPanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((rozPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(rozArt.images.preparaciones);
+for(const [chapter,a] of Object.entries(rozArt.images)){
+ assert.ok(rozDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/romero/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.romero[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(rozPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(rozArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.romero)),{botanica:['romero','salvia','salvia-espanola','tomillo','lavanda'],olfato:['eucalipto','menta','pino-silvestre','cipres','limon']});
+assert.match(rozPanel,/Cinco agrupaciones de Satyal/);
+assert.match(rozPanel,/48,0 %/);assert.match(rozPanel,/0,43 %/);assert.match(rozPanel,/91 562 04 20/);
+assert.match(rozPanel,/No se recomienda ingerir el aceite esencial del frasco/);
+assert.match(rozPanel,/no demuestra equivalencia ni no inferioridad clínica/);
+assert.doesNotMatch(rozPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel])assert.doesNotMatch(panel,/Cinco agrupaciones de Satyal|Comparación en alopecia androgenética/);
+console.log('PASS: independent rosemary chapters, 2521 words, eleven sources, seven WebP images, profile-specific data and preserved prior editions.');
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
 assert.equal(new Set(directory.map(x=>x.key)).size,directory.length);

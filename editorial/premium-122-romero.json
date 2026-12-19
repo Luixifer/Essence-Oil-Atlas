@@ -1,0 +1,140 @@
+{
+  "edition": "0.1.122",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "romero",
+  "sources": {
+    "rozDrew2017": ["Drew et al. (2017) · filogenia y delimitación del género Salvia", "https://doi.org/10.12705/661.7"],
+    "rozFlora": ["Flora iberica · descripción de Rosmarinus, R. Morales", "https://www.floraiberica.es/floraiberica/texto/borradores/vol_XII/12_140_16_Rosmarinus.pdf"],
+    "rozEmaAR": ["EMA/HMPC/681037/2021 · evaluación de aceite y hoja de romero, revisión 1", "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-rosmarinus-officinalis-l-aetheroleum-rosmarinus-officinalis-l-folium-revision-1_en.pdf"],
+    "rozEmaMonograph": ["EMA/HMPC/513893/2021 · monografía europea del aceite de romero, revisión 1", "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rosmarinus-officinalis-l-aetheroleum-revision-1_en.pdf"],
+    "rozSatyal2017": ["Satyal et al. (2017) · caracterización de quimiotipos y actividad biológica del romero", "https://doi.org/10.3390/foods6030020"],
+    "rozIso": ["ISO 1342:2012 · aceite esencial de romero (confirmada en 2023)", "https://www.iso.org/standard/56521.html"],
+    "rozZhel2015": ["Zheljazkov et al. (2015) · efecto del material y la duración de la destilación", "https://pubmed.ncbi.nlm.nih.gov/25843283/"],
+    "rozPanahi2015": ["Panahi et al. (2015) · comparación aleatorizada en alopecia androgenética", "https://pubmed.ncbi.nlm.nih.gov/25842469/"],
+    "rozMoss2012": ["Moss y Oliver (2012) · estudio correlacional de cineol plasmático y tareas cognitivas", "https://pubmed.ncbi.nlm.nih.gov/23983963/"],
+    "rozAttentionNull": ["Flavour and Fragrance Journal · ensayo de atención sostenida con romero, lavanda y controles", "https://doi.org/10.1002/ffj.3392"],
+    "rozEmaSummary": ["EMA/HMPC/387788/2025 · resumen público de la evaluación del aceite de romero", "https://www.ema.europa.eu/en/documents/herbal-summary/rosemary-oil-assessment-report-summary-public-arsp_en.pdf"]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El perfume de una ladera mediterránea",
+      "paragraphs": [
+        "Hay lugares donde el aroma forma parte del paisaje: las piedras claras de una ladera, el suelo calentado por el sol y pequeñas plantas que conservan sus hojas durante la estación seca. El romero es una de las imágenes más características de ese entorno. Sus ramas firmes, el follaje estrecho y las flores azuladas configuran un arbusto discreto pero reconocible. El perfume combina una impresión verde y resinosa con facetas que unas veces recuerdan el eucalipto y otras el alcanfor o las coníferas.",
+        "Lo interesante es que dos aceites procedentes de romeros correctamente identificados pueden tener perfiles químicos muy diferentes. En vez de buscar una esencia única e invariable, conviene entender la diversidad natural y el papel que desempeña el proceso de extracción. El nombre científico nos informa de la identidad vegetal; no nos ofrece automáticamente la composición del lote que tenemos delante.",
+        "El objetivo de esta lectura es recorrer esa diversidad desde la propia planta hasta la documentación analítica, con incursiones en la historia, la investigación médica y el mercado de esencias. Separaremos el aceite de la hoja culinaria y de los extractos ricos en sustancias no volátiles. También distinguiremos lo que se ha observado en un laboratorio de lo que realmente se ha demostrado en personas."
+      ],
+      "sources": ["kewRosemary", "rozFlora", "rozSatyal2017"]
+    },
+    {
+      "id": "historia",
+      "title": "Una planta antigua con dos nombres científicos",
+      "paragraphs": [
+        "El romero lleva mucho tiempo presente en la cocina, en el comercio de plantas aromáticas y en distintas tradiciones medicinales mediterráneas. Pero la familiaridad de una planta no debe llevarnos a identificar cualquier antigua preparación con su aceite esencial moderno. Una rama incorporada a un alimento, una preparación acuosa y un destilado representan exposiciones distintas, incluso cuando todos parten de la misma especie vegetal.",
+        "El nombre Rosmarinus officinalis fue publicado por Linneo en 1753 y sigue apareciendo en textos, etiquetas y documentación farmacéutica. En 2017, Drew y colaboradores defendieron una delimitación más amplia de Salvia basada, entre otros elementos, en los parentescos evolutivos. Kew reconoce actualmente Salvia rosmarinus Spenn. como nombre aceptado y trata Rosmarinus officinalis L. como sinónimo. La nomenclatura se reorganiza cuando cambia la comprensión del parentesco, no porque el romero de los jardines haya cambiado.",
+        "Esta continuidad resulta particularmente útil cuando consultamos bibliografía. Buscar únicamente el nombre más moderno podría ocultar décadas de trabajos científicos y buscar solo el tradicional podría dejar fuera publicaciones recientes. Por ese motivo el atlas conserva ambos nombres para facilitar la búsqueda y la identificación bibliográfica. Ninguno de ellos, por sí solo, informa de si un preparado es aceite esencial, extracto o producto medicinal terminado."
+      ],
+      "sources": ["kewRosemary", "rozDrew2017", "rozEmaAR"]
+    },
+    {
+      "id": "botanica",
+      "title": "Hojas estrechas, flores bilabiadas y vida mediterránea",
+      "paragraphs": [
+        "El romero pertenece a las lamiáceas, un grupo que incluye también tomillos, mentas, salvias y lavandas. Las ramas jóvenes presentan hojas opuestas, firmes y muy estrechas, con bordes que se curvan hacia la cara inferior. La superficie superior suele verse verde y la inferior más clara y cubierta de pelos finos. Cuando observamos estas hojas de perfil, su geometría no se parece a la de una aguja de pino aunque su silueta pueda evocarla.",
+        "Las flores se agrupan cerca de las hojas y presentan una corola con forma de dos labios característica de muchas lamiáceas. Su color puede variar; no es necesario que siempre sean de un azul intenso. Tampoco forman las grandes espigas florales que asociamos habitualmente a las lavandas. Las imágenes de esta ficha muestran una recreación de estos caracteres para ayudar a comprender la descripción, pero nunca constituyen una identificación botánica certificada.",
+        "La superficie de las partes aéreas alberga estructuras secretoras asociadas a los compuestos aromáticos. Los volátiles son solo una fracción de la química del arbusto. El resto de sus tejidos contiene materiales que pueden estudiarse con procedimientos muy distintos. Precisamente por eso una imagen de las hojas resulta útil como introducción, pero no permite anticipar el cromatograma del aceite ni reconocer de manera fiable un quimiotipo."
+      ],
+      "sources": ["rozFlora", "rozEmaAR", "kewRosemary"]
+    },
+    {
+      "id": "cultivo",
+      "title": "La cosecha es mucho más que la cantidad de ramas",
+      "paragraphs": [
+        "La gestión agrícola de una planta aromática tiene que equilibrar la producción vegetal con la calidad del producto que se desea obtener. En el romero, una cosecha voluminosa no garantiza por sí sola el mayor rendimiento en aceite de un determinado perfil. Las diferencias entre lugares, plantas seleccionadas, edad de los tejidos y preparación del material deben documentarse para que el resultado pueda compararse con otras cosechas.",
+        "Una investigación publicada en 2015 por Zheljazkov y colaboradores comparó material fresco y seco en un experimento de destilación por vapor. En sus condiciones, el rendimiento comunicado fue mayor para la biomasa seca. Ese resultado no equivale a afirmar que secar cualquier cosecha incremente necesariamente la cantidad total de aceite que se recupera: el contenido de agua afecta a la masa que sirve como referencia y las condiciones del proceso también pueden variar.",
+        "Desde la perspectiva de la trazabilidad, sería deseable poder conocer el origen de la materia vegetal, el estado del material al destilar y la identificación del lote obtenido. Las indicaciones geográficas pueden resultar interesantes como contexto histórico y comercial, pero un país de producción no determina automáticamente un quimiotipo. El análisis del producto terminado sigue siendo imprescindible cuando se quiere comprobar una composición concreta."
+      ],
+      "sources": ["rozZhel2015", "rozSatyal2017", "rozIso"]
+    },
+    {
+      "id": "destilacion",
+      "title": "El tiempo dentro del alambique deja una huella",
+      "paragraphs": [
+        "El aceite esencial medicinal descrito por la evaluación europea se obtiene mediante destilación por vapor de las partes aéreas del romero. El vapor moviliza sustancias volátiles de la carga vegetal, que se recuperan después por condensación y separación. La imagen de una destilería permite entender el recorrido general, pero el resultado real depende de múltiples características del equipo y de la materia prima, que deben registrarse para una producción reproducible.",
+        "El trabajo de Zheljazkov y colaboradores combinó diferentes condiciones de destilación y estados del material. En aquel experimento encontraron aceites cuya distribución relativa de α-pineno, cineol y alcanfor cambiaba con el tiempo del proceso. Algunos constituyentes pasaban a la fracción recuperada antes que otros, y prolongar la destilación después de alcanzar un determinado rendimiento no aportaba necesariamente más cantidad de aceite en ese sistema.",
+        "El interés de este estudio no consiste en convertir sus condiciones experimentales en instrucciones domésticas. Nos enseña que una destilación no es una operación neutra que preserve exactamente todos los porcentajes de la planta. Dos productores pueden obtener resultados diferentes incluso con material parecido. Por eso el nombre de la especie, la técnica de extracción y el análisis del lote deberían tratarse como partes de una misma historia documental."
+      ],
+      "sources": ["rozEmaAR", "rozZhel2015", "rozIso"]
+    },
+    {
+      "id": "preparaciones",
+      "title": "La hoja, el aceite y el extracto no son intercambiables",
+      "paragraphs": [
+        "Cuando una publicación habla de romero es fundamental averiguar qué material estudió. La hoja seca conserva compuestos que no necesariamente pasan al aceite esencial. Entre ellos están derivados fenólicos como el ácido rosmarínico. El nombre de esta molécula está ligado al de la planta, pero eso no justifica presentarla como el principal componente del aceite destilado. Su comportamiento químico y su método de extracción son distintos de los de muchos monoterpenos volátiles.",
+        "La evaluación europea dispone de información diferenciada sobre la hoja y el aceite, y trata sus preparaciones medicinales por separado. Un extracto antioxidante de romero empleado en determinados contextos industriales tampoco es automáticamente una esencia de perfumería. La forma de elaborar un preparado selecciona qué sustancias llegan al producto final y cuáles quedan en el material residual, por lo que un resultado correspondiente a un extracto no se debe trasladar sin más al aceite.",
+        "Esta distinción es especialmente importante al interpretar referencias a la actividad antioxidante. Un ensayo químico puede medir la capacidad de una muestra para participar en una reacción bajo determinadas condiciones. Eso no demuestra que esa misma muestra produzca un beneficio sanitario en personas ni autoriza su consumo. Para comprender un artículo hay que identificar primero el objeto de estudio, después el método y por último las limitaciones de los resultados."
+      ],
+      "sources": ["rozEmaAR", "rozZhel2015", "rozSatyal2017"]
+    },
+    {
+      "id": "quimica",
+      "title": "Cineol, alcanfor y pineno: tres estructuras distintas",
+      "paragraphs": [
+        "Al acercarnos a la química del romero aparecen nombres que ya hemos visto en otras fichas. El 1,8-cineol es un monoterpeno oxigenado de tipo éter cíclico; el alcanfor pertenece a las cetonas, mientras que el α-pineno es un hidrocarburo monoterpénico. Estas diferencias no son simples detalles académicos: ayudan a entender por qué las muestras pueden mostrar perfiles instrumentales y comportamientos físicos distintos.",
+        "Una publicación de 2026 que empleó un aceite de partes aéreas floridas de romero informó de una composición en la que predominaba el cineol, seguido del alcanfor y el α-pineno. En la tabla de este capítulo se conservan varios de los valores publicados para esa muestra concreta. El total no pretende representar toda la materia analizada; se han seleccionado los constituyentes principales según la tabla de origen.",
+        "Ni un valor elevado de cineol ni una nota alcanforada convierten automáticamente un aceite en una preparación clínica determinada. Los porcentajes que se comunican en una investigación describen su material analizado; no son recetas, cantidades aplicables a la piel ni límites de exposición personal. Una comparación útil debe distinguir el resultado de una muestra, el criterio de una norma de calidad y las instrucciones de seguridad de un producto terminado."
+      ],
+      "sources": ["chem2026a", "rozEmaAR", "rozIso"]
+    },
+    {
+      "id": "quimiotipos",
+      "title": "Por qué tres etiquetas no describen toda la diversidad",
+      "paragraphs": [
+        "En aromaterapia se suelen encontrar referencias al romero de cineol, de alcanfor o de verbenona. Estas denominaciones buscan resumir perfiles químicos característicos, pero no describen tres especies distintas ni categorías rígidas que puedan reconocerse por mirar sus hojas. Las clasificaciones dependen del conjunto de muestras estudiadas, de las sustancias seleccionadas y de la manera de agrupar químicamente los resultados.",
+        "Satyal y colaboradores analizaron seis aceites y añadieron setenta y dos composiciones publicadas para estudiar la diversidad del romero en 2017. Su agrupación estadística distinguió cinco perfiles principales, con combinaciones diferentes de pinenos, cineol, verbenona, mirceno, alcanfor y otros constituyentes. Los autores también informaron de actividades generalmente marginales en las pruebas biológicas de cribado que realizaron. Es importante no convertir una clasificación química en una jerarquía terapéutica.",
+        "Un trabajo de 2022 utilizó otro enfoque, basado en espectroscopía infrarroja y métodos estadísticos, y reconoció cuatro perfiles en las muestras de romero consideradas. No hay contradicción necesaria entre ambos números: las categorías representan los criterios y la colección de aceites de cada estudio. Si un proveedor declara un quimiotipo, conviene pedir la información analítica que sustenta esa denominación, en vez de deducirlo exclusivamente del país de origen."
+      ],
+      "sources": ["rozSatyal2017", "rosemaryChemotypes", "rozEmaAR"]
+    },
+    {
+      "id": "olfato",
+      "title": "El olor, la atención y las expectativas",
+      "paragraphs": [
+        "El romero puede producir una impresión de claridad y energía en el lenguaje cotidiano de las fragancias. Esa descripción es subjetiva, no un diagnóstico del estado mental ni una medición de memoria. Una faceta resinosa puede recordar el pino, una impresión fresca al eucalipto y otras notas acercarse al carácter herbal de la salvia. Cada persona percibe estas relaciones de manera diferente y el contexto puede modificar la impresión.",
+        "En 2012, Moss y Oliver estudiaron a veinte voluntarios sanos expuestos al aroma y encontraron asociaciones entre los niveles plasmáticos de cineol y el desempeño en determinadas tareas cognitivas. El estudio era correlacional: que una variable acompañe a otra no demuestra que sea la única causa de las diferencias ni permite predecir mejoras en la vida cotidiana. Tampoco constituye evidencia de tratamiento para los trastornos de la memoria.",
+        "Otra investigación con 128 jóvenes comparó grupos de romero, lavanda, placebo presentado como estimulante y control en una tarea de atención sostenida. No encontró los efectos esperados sobre el rendimiento, el estado de alerta o la frecuencia cardíaca, pese a registrar expectativas positivas. Considerar resultados de este tipo junto a los estudios que encuentran asociaciones evita seleccionar únicamente las conclusiones más atractivas. La exploración del vocabulario olfativo del atlas no ofrece pautas de exposición."
+      ],
+      "sources": ["rozMoss2012", "rozAttentionNull", "chem2026a"]
+    },
+    {
+      "id": "investigacion",
+      "title": "Cabello, piel y tradición: cómo leer la evidencia",
+      "paragraphs": [
+        "Gran parte del interés contemporáneo por el romero en el ámbito cosmético procede de un estudio de Panahi y colaboradores publicado en 2015. En él se asignaron cien personas con alopecia androgenética a dos grupos, uno de un preparado de romero y otro de minoxidil al 2 %. A los tres meses no se había observado un aumento significativo del recuento capilar respecto al inicio en ninguno de los grupos; a los seis meses ambos mostraban una mejoría respecto a las evaluaciones anteriores.",
+        "La comparación no mostró diferencias estadísticamente significativas entre grupos en el recuento capilar en esos momentos. Esto no demuestra equivalencia ni no inferioridad clínica: para establecerlas se necesita un diseño y un margen de comparación apropiados. Además, el estudio no incluyó grupo de placebo inerte y se registró picor del cuero cabelludo en los dos grupos. Por sí solo no permite recomendar cualquier aceite comercial, asegurar el crecimiento del cabello ni aconsejar el abandono de un tratamiento.",
+        "La evaluación de la EMA distingue también ciertos medicamentos semisólidos de romero con uso tradicional para molestias musculares, articulares y circulatorias menores. La categoría se fundamenta en la utilización prolongada para indicaciones delimitadas, no en resultados clínicos concluyentes. La prevención o atención de una enfermedad requiere identificar el producto concreto y el contexto individual; no se puede extrapolar la tradición de una planta a todas sus formas de presentación."
+      ],
+      "sources": ["rozPanahi2015", "emaRosemary", "rozEmaMonograph"]
+    },
+    {
+      "id": "autenticidad",
+      "title": "Del cromatograma a la etiqueta que conserva el lote",
+      "paragraphs": [
+        "La norma ISO 1342:2012 describe características destinadas al control de calidad del aceite esencial de romero. Su ficha pública indica que esta edición fue confirmada en 2023. No se transcribe aquí el contenido completo de una norma de pago ni se certifica el cumplimiento de ningún frasco. La referencia permite entender que la calidad se evalúa respecto a condiciones documentadas y no únicamente por la impresión aromática.",
+        "La cromatografía de gases permite separar numerosos compuestos de una mezcla, mientras que otras técnicas pueden ofrecer información complementaria. El estudio de 2022 sobre clasificación utilizó señales infrarrojas y herramientas estadísticas para reconocer perfiles químicos. Los modelos de clasificación necesitan muestras de referencia representativas y no sustituyen universalmente a la identificación botánica ni eliminan la necesidad de analizar resultados atípicos.",
+        "Al comprar y conservar un aceite merece la pena guardar la etiqueta, el número de lote y la información del proveedor. Un documento genérico sobre romero no acredita las características de cualquier frasco; el informe debe vincularse a una muestra concreta. Respeta las condiciones de conservación indicadas por el fabricante, evita el calor y la luz intensa, y mantén el recipiente original bien cerrado y fuera del alcance de menores. La calidad analítica tampoco garantiza que el aceite sea apto para todas las personas o todas las vías de exposición."
+      ],
+      "sources": ["rozIso", "rosemaryChemotypes", "rozSatyal2017", "general"]
+    },
+    {
+      "id": "seguridad",
+      "title": "Una planta culinaria no es un concentrado inocuo",
+      "paragraphs": [
+        "El uso cotidiano de la hoja como condimento no permite concluir que el aceite esencial concentrado sea seguro por vía oral o que admita cualquier aplicación. La proporción de alcanfor y otros componentes puede variar entre productos y la exposición a un concentrado es muy diferente de la que acompaña a una pequeña cantidad de hierba culinaria. No se recomienda ingerir el aceite esencial del frasco ni preparar medicamentos domésticos con él.",
+        "En su documentación europea, los medicamentos cutáneos de aceite de romero se desaconsejan en menores de edad, embarazo y lactancia. El resumen público incluye también precauciones para personas con enfermedad cardíaca o renal y contraindicaciones relacionadas con la alergia. Se han descrito reacciones de hipersensibilidad como dermatitis y síntomas respiratorios. Esas indicaciones se refieren a los medicamentos evaluados; no constituyen una autorización para usar el concentrado en otros contextos ni para establecer una concentración segura universal.",
+        "Evita el contacto del concentrado con ojos, mucosas o piel lesionada y mantenlo bajo llave si hay niños en casa. Ante una posible ingestión accidental, solicita asistencia toxicológica o médica inmediatamente y no provoques el vómito salvo indicación sanitaria. En España, el Servicio de Información Toxicológica atiende en el 91 562 04 20; ante dificultad respiratoria, pérdida de consciencia u otra emergencia, llama al 112. La finalidad del atlas es informar, no diagnosticar ni reemplazar la atención sanitaria."
+      ],
+      "sources": ["rozEmaMonograph", "rozEmaSummary", "general", "safetyFirstAid", "safetySitSpain", "safety112EU"]
+    }
+  ]
+}
