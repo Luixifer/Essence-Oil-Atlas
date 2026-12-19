@@ -777,12 +777,17 @@ for(const c of gerDeep.chapters){
 }
 for(const [key,value] of Object.entries(gerDeep.sources)){
  assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
- // Palmarosa intentionally reuses the geranium chemistry and allergen references.
+ // Palmarosa shares chemistry and allergens; vetiver shares the allergen opinion.
  const sharedWithPalmarosa=['geraniumAllergens','geraniumHsouna2012'].includes(key);
- assert.ok(d.sourceDirectoryMatches('geranio').some(x=>x.key===key&&x.profileCount===(sharedWithPalmarosa?2:1)),key);
+ const expectedProfiles=key==='geraniumAllergens'?3:sharedWithPalmarosa?2:1;
+ assert.ok(d.sourceDirectoryMatches('geranio').some(x=>x.key===key&&x.profileCount===expectedProfiles),key);
  if(sharedWithPalmarosa){
   assert.ok(d.editorialReferenceKeys(d.oils.find(o=>o.id==='palmarosa')).includes(key),key);
-  assert.ok(d.sourceDirectoryMatches('palmarosa').some(x=>x.key===key&&x.profileCount===2),key);
+  assert.ok(d.sourceDirectoryMatches('palmarosa').some(x=>x.key===key&&x.profileCount===expectedProfiles),key);
+ }
+ if(key==='geraniumAllergens'){
+  assert.ok(d.editorialReferenceKeys(d.oils.find(o=>o.id==='vetiver')).includes(key),key);
+  assert.ok(d.sourceDirectoryMatches('vetiver').some(x=>x.key===key&&x.profileCount===3),key);
  }
 }
 assert.equal(gerArt.status,'ai-generated-editorial-recreations');
@@ -862,7 +867,7 @@ const patDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const patArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/pachuli-image-provenance.json'),'utf8'));
 assert.equal(patDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(patDeep.profileId,'pachuli');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.pachuli)),patDeep.chapters);
 assert.equal(patDeep.chapters.length,13);
 assert.equal(new Set(patDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(patDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3450);
@@ -904,6 +909,54 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(patOil))),patDeep.c
 assert.doesNotMatch(patPanel,/Smitha y Rana \(2015\) · desarrollo de la palmarosa|Kholiya et al\. \(2025\) · humedad del suelo y rendimiento/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel])assert.doesNotMatch(panel,/Tripathi y Hazarika \(2014\) · resultado agronómico|EFSA \(2025\) · cinco lotes de un aditivo para piensos/);
 console.log('PASS: independent patchouli chapters, 3450 words, 20 sources, seven WebP images, internal glands and organ-specific chemistry and preserved prior editions.');
+
+// Seventeenth long-form edition: vetiver roots, microbiota, field conservation and fragrance chemistry.
+const vetDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-134-vetiver.json'),'utf8'));
+const vetArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/vetiver-image-provenance.json'),'utf8'));
+assert.equal(vetDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(vetDeep.profileId,'vetiver');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters});
+assert.equal(vetDeep.chapters.length,13);
+assert.equal(new Set(vetDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(vetDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3301);
+assert.equal(Object.keys(vetDeep.sources).length,21);
+const vetOil=d.oils.find(o=>o.id==='vetiver'),vetPanel=d.longReadPanel(vetOil);
+assert.equal((vetPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((vetPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(vetOil).filter(x=>x[0]==='longread').length,1);
+for(const c of vetDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(vetPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(vetOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(vetDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('vetiver').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(vetArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(vetArt.images).length,7);
+assert.equal((vetPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((vetPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((vetPanel.match(/class="reading-metrics"/g)||[]).length,6);
+assert.equal((vetPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(vetArt.images)){
+ assert.ok(vetDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/vetiver/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.vetiver[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(vetPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(vetArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.vetiver)),{"botanica":["vetiver","palmarosa","hierba-limon","hierba-limon-india","citronela"],"olfato":["pachuli","sandalo","cedro","angelica-raiz","incienso"]});
+for(const term of ['ISO 4716:2013','0,02 %','0,35 %','0,65–1,45 %','3,4–13,7 %','8,4–13,3 %','29 picogramos','4 de 8','1 de 200','91 562 04 20'])assert.ok(vetPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(vetOil))),vetDeep.chapters);
+assert.doesNotMatch(vetPanel,/Tripathi y Hazarika \(2014\) · resultado agronómico|EFSA \(2025\) · cinco lotes de un aditivo para piensos/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel])assert.doesNotMatch(panel,/Adams et al\. \(2004\) · comparación experimental|Schripsema et al\. \(2022\) · ocho aceites comerciales/);
+console.log('PASS: independent vetiver chapters, 3301 words, 21 sources, seven WebP images, six contextual tables and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
