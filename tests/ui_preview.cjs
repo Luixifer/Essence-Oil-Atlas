@@ -1805,6 +1805,46 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Bergamot read overflow '+width);
    }
    console.log('PASS: seventh illustrated monograph, chapter isolation, search, images, citations and mobile layout.');
+   // Eighth edition: frankincense, unique analytical data, citations, photos and responsive layout.
+   await deepPage.evaluate(()=>detail('incienso'));
+   const incDeep=JSON.parse(await fs.readFile('editorial/premium-125-incienso.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),4);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing frankincense photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'98-incienso-lectura.png')});
+   for(const c of incDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-quimica .reading-metrics').innerText(),/71,44 %/);
+   assert.match(await deepPage.locator('#reading-preparaciones .reading-metrics').innerText(),/Por debajo del límite de cuantificación/);
+   assert.match(await deepPage.locator('#reading-conservacion .reading-metrics').innerText(),/3\.465 km²/);
+   assert.match(await deepPage.locator('#reading-conservacion .reading-metrics').innerText(),/97 %/);
+   assert.doesNotMatch(await deepPage.locator('#longread').innerText(),/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('brinzales');
+   const incSearch=deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'Lo que nos cuentan los árboles jóvenes de Dhofar'});
+   assert.equal(await incSearch.count(),1);
+   assert.match(await incSearch.innerText(),/brinzales/i);
+   await incSearch.click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-conservacion');
+   await deepPage.screenshot({path:path.join(dest,'99-incienso-conservacion.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Frankincense read overflow '+width);
+   }
+   console.log('PASS: eighth illustrated monograph, chapter isolation, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);
