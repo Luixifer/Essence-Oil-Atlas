@@ -1716,7 +1716,10 @@ const dest = path.resolve('build/ui-previews');
    await deepPage.locator('[data-reader-search-open]').click();
    await deepPage.locator('#readerTextQuery').fill('setenta y dos');
    assert.ok(await deepPage.locator('#readerSearchResults [data-reader-search-result]').count()>=1);
-   await deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'Satyal y colaboradores analizaron seis aceites'}).click();
+   const rosemarySearch=deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'Por qué tres etiquetas no describen toda la diversidad'});
+   assert.equal(await rosemarySearch.count(),1);
+   assert.match(await rosemarySearch.innerText(),/setenta y dos/i);
+   await rosemarySearch.click();
    assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-quimiotipos');
    await deepPage.screenshot({path:path.join(dest,'93-romero-quimiotipos.png')});
    for(const width of [320,360,393,480,768]){
