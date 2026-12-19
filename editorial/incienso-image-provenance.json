@@ -1,0 +1,91 @@
+{
+  "profile": "incienso",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/incienso/incienso-paisaje.webp",
+      "alt": "Recreación de un paisaje rocoso de Dhofar con árboles de incienso.",
+      "caption": "Recreación de un paisaje rocoso de Dhofar con árboles de incienso.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 287306,
+      "sha256": "5482c91ca50c73546f8e68fc1c1b16744c6f7c71ed9f6d1233776a740850ec44",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Natural dry rocky wadi landscape in Dhofar, southern Oman, a few real Boswellia sacra frankincense trees growing in gravelly desert with exposed limestone hills, stocky irregular pale trunks with papery bark, spreading sparse crowns of small compound green leaves, soft morning light, not acacia or baobab, documentary landscape."
+    },
+    "botanica": {
+      "path": "photos/editorial/incienso/incienso-botanica.webp",
+      "alt": "Detalle recreado de la corteza, hojas compuestas y flores de Boswellia sacra.",
+      "caption": "Detalle recreado de la corteza, hojas compuestas y flores de Boswellia sacra.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 129766,
+      "sha256": "3a16a6cdadeef2b799f6ee9147e4c8937a2bf8d9660eb343d3a351941848f14f",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Detailed close-up of a true Boswellia sacra branch in Dhofar: pale gray-brown peeling papery bark, imparipinnate compound deciduous leaves with several paired small ovate subtly scalloped or toothed leaflets and terminal leaflet, tiny cream-white five-petaled flowers in modest clusters, arid blurred rocky background. Credible botanical morphology, no fruit."
+    },
+    "historia": {
+      "path": "photos/editorial/incienso/incienso-historia.webp",
+      "alt": "Recreación de resina y recipientes en un ambiente comercial antiguo, no documentación arqueológica.",
+      "caption": "Recreación de resina y recipientes en un ambiente comercial antiguo, no documentación arqueológica.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 161732,
+      "sha256": "6d046d2be445f1c323e6aad1d9d5a3ae813ce889c74653b63b9a684fb91a6212",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Historically plausible still life of ancient frankincense maritime trade in southern Arabia, shallow woven mat and clay storage jar holding pale yellow translucent irregular resin tears, out of focus simple stone masonry of an old coastal trading settlement, no people, no ships unless far background, natural atmospheric light."
+    },
+    "recoleccion": {
+      "path": "photos/editorial/incienso/incienso-recoleccion.webp",
+      "alt": "Recreación de resina endurecida sobre corteza; no muestra un procedimiento de recolección.",
+      "caption": "Recreación de resina endurecida sobre corteza; no muestra un procedimiento de recolección.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 185788,
+      "sha256": "c36230a43517d8350387b0b8ab4504f524992625d44c9236f554814cb206fa9b",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Close-up documentary photograph of Boswellia sacra trunk with papery pale reddish gray bark and a few small naturally hardened creamy amber exudate droplets on an old healed shallow scar; no fresh wounds, cuts, blades, hands, no tapping instructions, arid Oman grove softly out of focus."
+    },
+    "destilacion": {
+      "path": "photos/editorial/incienso/incienso-destilacion.webp",
+      "alt": "Recreación conceptual de materiales y equipo de destilación; no es un esquema técnico.",
+      "caption": "Recreación conceptual de materiales y equipo de destilación; no es un esquema técnico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 117682,
+      "sha256": "25ad9ef2a1ccb234cade7b8bf751017bfddea4bd4f2ca20acd0c929254eca5bc",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Authentic clean small-scale hydrodistillation workshop with plausible stainless steel distillation equipment, condenser and sealed receiver, on a separate bench a small tray of light golden irregular frankincense resin pieces; no labels, no people, natural industrial lighting, not a diagram or operating instructions."
+    },
+    "preparaciones": {
+      "path": "photos/editorial/incienso/incienso-preparaciones.webp",
+      "alt": "Recreación de tres preparaciones distintas: lágrimas de resina, frasco cerrado de esencia y extracto sólido.",
+      "caption": "Recreación de tres preparaciones distintas: lágrimas de resina, frasco cerrado de esencia y extracto sólido.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 152850,
+      "sha256": "7d27e69e9f8958b6e018fc19f2a6f040c6b48404c650c97bcc6a852636f283fe",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Natural documentary still life: a shallow ceramic dish of irregular translucent cream to honey-colored frankincense resin tears, a closed small amber glass bottle of essential oil on its own area of the same neutral stone table, and a tiny separate bowl of dark resinous solid extract, all visibly distinct, no suggestion of ingestion, no candles or smoke."
+    },
+    "conservacion": {
+      "path": "photos/editorial/incienso/incienso-sostenibilidad.webp",
+      "alt": "Recreación de un árbol joven en terreno rocoso; no es una fotografía del estudio citado.",
+      "caption": "Recreación de un árbol joven en terreno rocoso; no es una fotografía del estudio citado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 210078,
+      "sha256": "6674986024a005403fc75eb2865727c6000d2c173e42de65f7b8e19ac0bbbc68",
+      "prompt": "Photorealistic documentary editorial photograph for premium botanical reference, landscape 16:9, natural colors and textures, understated real-world setting. No text, labels, collage, frames, or drawings. Low angle documentary photograph in arid limestone gravel land of southern Oman, a young naturally regenerated Boswellia sacra sapling with a handful of compound leaves growing safely in a small rock crevice, and older twisted frankincense trees at a distance; natural dry scrubland, no people or props."
+    }
+  }
+}

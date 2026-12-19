@@ -337,7 +337,7 @@ const bergDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/prem
 const bergArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/bergamota-image-provenance.json'),'utf8'));
 assert.equal(bergDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(bergDeep.profileId,'bergamota');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.bergamota)),bergDeep.chapters);
 assert.equal(bergDeep.chapters.length,12);
 assert.equal(new Set(bergDeep.chapters.map(c=>c.id)).size,12);
 assert.equal(bergDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2917);
@@ -390,6 +390,66 @@ assert.doesNotMatch(bergPanel,/51 productos etiquetados|Muestras auténticas con
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel])assert.doesNotMatch(panel,/Intervalos de composición recogidos por la EMA|Estudio cruzado de Watanabe et al/);
 for(const key of ['lemKew','lemIndustry','lemExtraction','lemDerm'])assert.ok(d.sourceDirectoryMatches('bergamota').some(x=>x.key===key&&x.profileCount===2),key);
 console.log('PASS: independent bergamot chapters, 2917 words, nine sources, seven WebP images, shared references and preserved prior editions.');
+
+// Eighth long-form edition: frankincense, resin identity and conservation.
+const incDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-125-incienso.json'),'utf8'));
+const incArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/incienso-image-provenance.json'),'utf8'));
+assert.equal(incDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(incDeep.profileId,'incienso');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters});
+assert.equal(incDeep.chapters.length,12);
+assert.equal(new Set(incDeep.chapters.map(c=>c.id)).size,12);
+assert.equal(incDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,2903);
+assert.equal(Object.keys(incDeep.sources).length,9);
+const incOil=d.oils.find(o=>o.id==='incienso'),incPanel=d.longReadPanel(incOil);
+assert.equal((incPanel.match(/data-editorial-part="reading-/g)||[]).length,12);
+assert.equal((incPanel.match(/data-jump="reading-/g)||[]).length,12);
+assert.equal(d.readerSectionsFor(incOil).filter(x=>x[0]==='longread').length,1);
+for(const c of incDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(incPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){
+  assert.ok(d.sources[key]?.[1].startsWith('https://'),key);
+  assert.ok(d.editorialReferenceKeys(incOil).includes(key),key);
+ }
+}
+for(const [key,value] of Object.entries(incDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('incienso de Omán').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(incArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(incArt.images).length,7);
+assert.equal((incPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((incPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((incPanel.match(/class="reading-metrics"/g)||[]).length,4);
+assert.equal((incPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.ok(incArt.images.preparaciones);
+for(const [chapter,a] of Object.entries(incArt.images)){
+ assert.ok(incDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/incienso/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+ assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.incienso[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(incPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(incArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.incienso)),{botanica:['incienso','incienso-india','incienso-frereana','incienso-papyrifera','mirra'],olfato:['elemi','copaiba-langsdorffii','cedro','pino-silvestre','cipres']});
+assert.match(incPanel,/Rendimientos de cuatro destilados estudiados en 2021/);
+assert.match(incPanel,/9,7 %/);
+assert.match(incPanel,/71,44 %/);
+assert.match(incPanel,/Área cromatográfica relativa sin corregir/);
+assert.match(incPanel,/Por debajo del límite de cuantificación/);
+assert.match(incPanel,/3\.465 km²/);
+assert.match(incPanel,/97 %/);
+assert.match(incPanel,/91 562 04 20/);
+assert.match(incPanel,/no se recomienda ingerirlo ni aplicarlo sin diluir/);
+assert.doesNotMatch(incPanel,/51 productos etiquetados|Muestras auténticas conocidas|Respuesta al dolor abdominal en el ensayo de Weerts|Ensayo con cineol aislado|Cinco agrupaciones de Satyal|Muestra expresada y referencia farmacopéica|Intervalos de composición recogidos por la EMA/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel])assert.doesNotMatch(panel,/Perfil GC-FID de la muestra omaní número 1|Evaluación de Boswellia sacra en Omán/);
+console.log('PASS: independent frankincense chapters, 2903 words, nine sources, seven WebP images, distinct resin fractions and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);

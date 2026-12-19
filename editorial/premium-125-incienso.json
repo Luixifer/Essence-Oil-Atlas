@@ -1,0 +1,222 @@
+{
+  "edition": "0.1.125",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "incienso",
+  "sources": {
+    "incKew": [
+      "Kew · Plants of the World Online: Boswellia sacra",
+      "https://powo.science.kew.org/taxon/127065-1"
+    ],
+    "incMorph": [
+      "CITES · informe botánico de Boswellia, características y hábitat (PC25 Inf. 3)",
+      "https://cites.org/sites/default/files/eng/com/pc/25/Inf/E-PC25-Inf-03-.pdf"
+    ],
+    "incUnesco": [
+      "UNESCO · Land of Frankincense, paisaje y patrimonio comercial",
+      "https://whc.unesco.org/en/list/1010/"
+    ],
+    "incOman25": [
+      "Johnson et al. (2025) · evaluación de conservación de Boswellia sacra en Omán",
+      "https://doi.org/10.1016/j.jaridenv.2025.105368"
+    ],
+    "incHarvest25": [
+      "Discover Plants (2025) · recolección y zonas agroecológicas de Boswellia sacra",
+      "https://link.springer.com/article/10.1007/s44372-025-00186-4"
+    ],
+    "incWoolley": [
+      "Woolley et al. (2012) · análisis comparativo y cromatografía quiral",
+      "https://pubmed.ncbi.nlm.nih.gov/22835693/"
+    ],
+    "incResin19": [
+      "Molecules (2019) · ácidos triterpénicos y fracciones de oleogomorresina",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6600171/"
+    ],
+    "incTrace19": [
+      "Plants (2019) · Boswellia occulta y trazabilidad del incienso",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6524464/"
+    ],
+    "incSmoke": [
+      "Tirler y Settimo (2015) · emisiones de partículas y benceno de productos de incienso",
+      "https://pubmed.ncbi.nlm.nih.gov/25857381/"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El perfume que nace de la corteza de un árbol",
+      "paragraphs": [
+        "En una ladera árida de Omán, una planta de ramas retorcidas puede ofrecer una de las materias aromáticas más apreciadas a lo largo de la historia del comercio. No son sus flores las que protagonizan el relato, sino unas pequeñas masas de material que emergen de la corteza y se endurecen en contacto con el aire. Algunas parecen piedras de color miel y otras tienen un tono pálido, casi cremoso. Su aspecto recuerda que antes de existir un frasco de aceite, existió un árbol que produjo una resina.",
+        "En el lenguaje cotidiano llamamos incienso a muchas cosas: a ciertas secreciones vegetales, a varillas aromáticas, a mezclas perfumadas para quemar y a esencias destiladas. La palabra tiene una riqueza cultural extraordinaria, pero no identifica por sí sola el contenido de un envase. Esta monografía se centra en el aceite esencial de la oleogomorresina de Boswellia sacra, con especial atención a los materiales procedentes de Omán. Es una elección botánica y técnica, no una recomendación de una variedad comercial sobre todas las demás.",
+        "La belleza de este ingrediente reside también en entender las conexiones entre un ecosistema difícil, las personas que trabajan en él y la industria que transforma el material. Visitaremos esas relaciones, estudiaremos el papel de la resina, compararemos sus fracciones y examinaremos los límites de la investigación sobre el género. El objetivo es que el nombre de incienso deje de ser una etiqueta vaga y se convierta en el punto de partida para preguntas concretas sobre identidad, composición, calidad y procedencia."
+      ],
+      "sources": [
+        "incKew",
+        "incUnesco",
+        "boswelliaFractions"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "La ruta de un bien precioso entre el desierto y el mar",
+      "paragraphs": [
+        "Encontrar incienso en una historia antigua no significa que alguien hubiera destilado el material con los métodos que utiliza hoy la perfumería. Durante siglos, la sustancia que circuló por numerosas rutas comerciales fue principalmente la resina. Su aroma, su capacidad de producir humo fragante y su carga simbólica contribuyeron a convertirla en un artículo de gran valor. Las rutas no fueron un único camino inmutable: se modificaron con las ciudades, las redes marítimas y las relaciones entre diferentes pueblos.",
+        "En el sur de Omán, la UNESCO reconoce un conjunto patrimonial llamado Tierra del Incienso. Los árboles de Wadi Dawkah, el antiguo asentamiento caravanero de Shisr y los enclaves portuarios de Khor Rori y Al-Baleed permiten comprender varias etapas de este comercio. El paisaje productivo y las infraestructuras de distribución ofrecen perspectivas complementarias sobre una mercancía que se desplazaba desde los lugares de recolección hacia mercados muy alejados. El valor cultural de esos sitios trasciende el producto que llega a la tienda actual.",
+        "En diversos contextos religiosos se ha asociado el aroma a la contemplación, el ceremonial o el valor de una ofrenda. Ese significado pertenece a la historia de las comunidades y a las experiencias de quienes participan en ellas. No es una prueba de un efecto farmacológico específico. La imagen de antiguas mercancías que acompaña el capítulo recrea de forma ilustrativa la relación entre resina y comercio. No es una fotografía de una excavación arqueológica ni pretende reproducir un objeto histórico identificado."
+      ],
+      "sources": [
+        "incUnesco",
+        "incKew",
+        "incMorph"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Un árbol resistente que no es un pino",
+      "paragraphs": [
+        "Aunque su perfume puede recordar a otras materias resinosas, la planta del incienso pertenece a las burseráceas, no a las coníferas. La corteza suele desprenderse en capas delgadas y la copa puede dividirse en ramas de aspecto tortuoso. Las hojas compuestas se agrupan hacia los extremos de las ramas; las flores son pequeñas y presentan pétalos claros. En terrenos rocosos, la base del tronco puede adaptarse al sustrato y contribuir a sujetar el árbol. Estos rasgos generales no bastan, individualmente, para confirmar la especie.",
+        "Plants of the World Online de Kew acepta Boswellia sacra Flück. y sitúa su distribución nativa en Omán, Yemen y el norte y nordeste de Somalia. En ese tratamiento, Boswellia carteri figura como sinónimo. Existen, sin embargo, estudios químicos que trabajan con denominaciones diferenciadas para material somalí y material arábigo. Es necesario aclarar en qué sentido se utilizan esos nombres, porque un nombre histórico en una etiqueta no equivale automáticamente a una identificación botánica actual.",
+        "El apelativo incienso de Omán en el catálogo identifica el perfil de referencia que estamos desarrollando, pero no autoriza a atribuir esa procedencia a cualquier producto rotulado con el nombre científico. La localidad de recolección debe poder documentarse. También encontraremos otras especies reconocidas en fichas propias, como Boswellia serrata, Boswellia frereana o Boswellia papyrifera. Conviene conservar sus identidades, y utilizar las ilustraciones de esta monografía como orientación educativa, nunca como una clave para seleccionar árboles o resinas en la naturaleza."
+      ],
+      "sources": [
+        "incKew",
+        "incMorph",
+        "incWoolley"
+      ]
+    },
+    {
+      "id": "recoleccion",
+      "title": "La lágrima aromática y el coste biológico de obtenerla",
+      "paragraphs": [
+        "La secreción del incienso es una oleogomorresina. Su nombre refleja la coexistencia de materiales con características diferentes: componentes aromáticos volátiles, sustancias resinosas y una fracción gomosa. Cuando el material sale al exterior cambia de consistencia y puede acabar formando pequeñas piezas sólidas. El aspecto de estas depende de factores como su evolución después de la secreción y la presencia de partículas ajenas. Una fotografía de lágrimas claras no nos permite determinar el contenido químico del lote.",
+        "La obtención comercial de resina tradicionalmente implica una intervención sobre la corteza. Pero el árbol necesita mantener sus funciones vitales y recuperarse. La capacidad de producir un bien valioso no implica que pueda hacerlo indefinidamente en condiciones de presión creciente. Los estudios sobre recolección investigan cómo la forma de explotación, el entorno y la recuperación de los árboles se relacionan con el rendimiento y el bienestar de la planta. No incluimos aquí instrucciones de incisión, calendario ni pautas para intervenir en un ejemplar.",
+        "El color y tamaño de las piezas pueden utilizarse en sistemas locales de clasificación comercial. Esa experiencia forma parte del saber de quienes manipulan la resina y ayuda a entender el mercado. No obstante, una categoría apreciada olfativa o visualmente no prueba una mayor eficacia biológica ni un perfil farmacológico determinado. Para valorar la materia prima hacen falta datos de recolección y, cuando proceda, análisis. La fotografía de la corteza es una recreación respetuosa que representa el material endurecido, no la ejecución del proceso."
+      ],
+      "sources": [
+        "incMorph",
+        "incHarvest25",
+        "incOman25",
+        "boswelliaFractions"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "De una materia sólida a una fracción volátil",
+      "paragraphs": [
+        "Una de las peculiaridades del aceite esencial está en aquello que no contiene en cantidades relevantes. La destilación intenta recuperar las sustancias capaces de transferirse con una fase vapor y volver después a una fase líquida. Una oleogomorresina no se transforma íntegramente en esencia. Queda una fracción con sustancias que se comportan de otra manera durante la separación. Es por ello por lo que un extracto preparado para recuperar determinados compuestos puede tener un aspecto y una composición muy diferentes.",
+        "Un estudio de Molecules publicado en 2021 caracterizó ocho destilados elaborados con muestras seleccionadas de resinas de Boswellia. Para la muestra número uno, procedente de Omán y asignada a Boswellia sacra, se obtuvo un rendimiento del 9,7 % en masa en las condiciones concretas del laboratorio. Otras preparaciones del mismo trabajo dieron valores distintos. Esa comparación no establece el rendimiento que debería lograr una plantación, una cosecha completa ni una máquina industrial; refleja los materiales y procesos investigados.",
+        "La hidrodestilación y el arrastre por vapor son procedimientos industriales o de laboratorio que pueden producir perfiles diferentes si se alteran las condiciones o la materia prima. Conservamos en el capítulo una tabla que permite comparar varias muestras del estudio, con el fin de ayudar a entender el significado de rendimiento. No contiene instrucciones operativas ni propone fabricar aceite en casa. Una separación analítica tiene más interés para nuestro lector cuando sabemos de qué producto procede y qué parte representa, en vez de memorizar cifras sin su contexto."
+      ],
+      "sources": [
+        "boswelliaFractions",
+        "boswelliaResin2021",
+        "incResin19"
+      ]
+    },
+    {
+      "id": "preparaciones",
+      "title": "Por qué los ácidos boswélicos no definen el aceite destilado",
+      "paragraphs": [
+        "En la resina original existen componentes pertenecientes a familias distintas. Los ácidos boswélicos, incluidos determinados derivados cetónicos o acetilados, son triterpenos que han despertado interés en investigaciones farmacológicas. Su comportamiento durante la destilación difiere radicalmente del de monoterpenos pequeños como el alfa-pineno. Para recuperar determinados componentes no volátiles se recurre a preparaciones y técnicas diferentes, de modo que un extracto de oleogomorresina y el aceite esencial de la misma materia prima no son sustancias equivalentes.",
+        "El estudio de 2021 examinó tanto los destilados como otros materiales de resina mediante técnicas analíticas apropiadas para cada familia. En el destilado de la muestra de Boswellia sacra, los ácidos cetoboswélicos y los acetil-cetoboswélicos analizados quedaron por debajo del límite de cuantificación. Un límite analítico no equivale a demostrar ausencia molecular absoluta, pero sí impide presentarlos como componentes abundantes de ese aceite. Esta diferencia es crucial al interpretar anuncios que destacan un contenido elevado de ácidos boswélicos sin identificar la preparación.",
+        "También deben distinguirse los preparados aromáticos para quemar. Pueden incluir materiales aglutinantes, otros perfumes o combustibles, y su emisión al calentarse no es idéntica al aceite aislado en un frasco. En la fotografía hemos separado visualmente las lágrimas, un frasco cerrado y una representación de un extracto sólido. La apariencia de los tres ayuda a comprender la diferencia conceptual; no permite verificar su identidad ni establece que una preparación sea idónea para ingerirla o para tratar una afección."
+      ],
+      "sources": [
+        "boswelliaFractions",
+        "incResin19",
+        "boswelliaResin2021",
+        "nccihBoswellia"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Una muestra muy rica en alfa-pineno",
+      "paragraphs": [
+        "El perfil de volátiles de ciertos inciensos presenta un componente que resulta familiar para quien ya ha leído otras fichas de aceites esenciales: el alfa-pineno. Su presencia puede ayudar a explicar parte de la impresión resinoso-amaderada de determinadas muestras. Sin embargo, también está presente en especies ajenas a las burseráceas. Una sola molécula no identifica la procedencia de un material, y las cualidades olfativas de una esencia dependen de la combinación de muchas contribuciones, incluidas las de sus componentes minoritarios.",
+        "Los autores del estudio de 2021 analizaron por cromatografía de gases el destilado de la muestra omaní número uno. Reportaron un 71,44 % de área relativa para alfa-pineno, junto con otros componentes como limoneno, sabineno, mirceno y canfeno. El método empleó un detector de ionización de llama y normalización de áreas sin corregir. Por tanto, las cifras son una descripción cromatográfica específica, no una lista de porcentajes en masa ni una especificación generalizada para todos los inciensos.",
+        "Las diferencias entre especies pueden ser muy marcadas. En el mismo trabajo, la muestra de Boswellia papyrifera presentaba una proporción destacada de acetato de octilo. El material asignado a Boswellia frereana mostraba otro perfil, con participación importante de alfa-tuyeno. La comparación debe hacerse entre resultados medidos con método comparable y conociendo la asignación de la planta. El objetivo no es elegir la especie más potente, sino entender cuántas preparaciones diferentes se esconden detrás de una familia de aromas que puede parecernos inicialmente homogénea."
+      ],
+      "sources": [
+        "boswelliaResin2021",
+        "incWoolley",
+        "boswelliaCompare"
+      ]
+    },
+    {
+      "id": "conservacion",
+      "title": "Lo que nos cuentan los árboles jóvenes de Dhofar",
+      "paragraphs": [
+        "Una escena de árboles adultos sanos no responde a todas las preguntas sobre el estado de una población. Para conocer la posibilidad de que se mantenga a largo plazo interesa observar también el establecimiento de plantas jóvenes, la distribución de tamaños y las presiones que afectan a distintos lugares. En un ambiente árido, estas variables pueden depender de episodios de lluvia irregulares, del sustrato, de la actividad de animales y del manejo humano. Una sola visita no describe necesariamente toda la trayectoria.",
+        "En 2025, Johnson y sus colaboradores publicaron una evaluación rápida de Boswellia sacra en Omán. Estimaron que su distribución omaní abarcaba al menos 3.465 kilómetros cuadrados y hallaron indicios de regeneración en gran parte de los transectos estudiados. En concreto, el 97 % incluía al menos un 10 % de árboles pequeños o brinzales. No hallaron en ese estudio señales de un descenso generalizado comparable al descrito en otros contextos. Es un resultado matizado, no una conclusión de que la especie esté libre de riesgos.",
+        "El trabajo documentó presiones localmente diferentes, desde el pastoreo hasta la recolección excesiva o las alteraciones del hábitat. Por ello, proteger la capacidad de regeneración implica medidas adaptadas a cada zona. Los resultados de estudios de Boswellia papyrifera en otros países tampoco deben trasladarse como si describieran la población omaní. Un consumidor puede apreciar el valor del incienso preguntando por el origen de la materia prima y la trazabilidad de la cadena, sin dar por hecho que cualquier sello comercial demuestra sostenibilidad."
+      ],
+      "sources": [
+        "incOman25",
+        "incHarvest25",
+        "frankincenseConservation19",
+        "incMorph"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "El aroma de la resina no es el olor del humo",
+      "paragraphs": [
+        "Al describir la esencia de incienso en perfumería podemos recurrir a un vocabulario de sensaciones balsámicas, secas, resinosas o ligeramente cítricas, dependiendo del material y de nuestra percepción. La experiencia no siempre coincide con el recuerdo de una sala perfumada con humo. Cuando se calienta o quema una resina, cambian las condiciones físicas y químicas; pueden producirse o liberarse sustancias adicionales. El resultado olfativo corresponde a una situación distinta de la simple presencia de una esencia concentrada.",
+        "Es interesante comparar fragancias derivadas de la mirra, otras especies de incienso y materias aromáticas de madera o resina. Esta comparación permite identificar semejanzas parciales sin borrar las diferencias botánicas. Un perfume puede depender de la interacción de diversos materiales dentro de una fórmula, del modo de presentación y de las experiencias de quien lo huele. La ficha utiliza imágenes de otros perfiles existentes para explorar ese repertorio del atlas, no para recomendar combinaciones ni estimular exposiciones innecesarias.",
+        "El perfume tradicional de un ritual puede asociarse a experiencias personales de calma o recogimiento. Esa descripción no permite establecer una acción terapéutica ni resulta agradable para todo el mundo. Además, existen investigaciones sobre emisiones de partículas y contaminantes de productos de incienso al arder. Las experiencias olfativas y la calidad ambiental son fenómenos distintos. No conviene pensar que un aroma de origen vegetal purifica el aire o que, por recordar un ambiente tranquilo, resulte apropiado para cualquier persona o cualquier espacio cerrado."
+      ],
+      "sources": [
+        "boswelliaFractions",
+        "boswelliaCompare",
+        "incSmoke"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "La investigación de los extractos no demuestra la del destilado",
+      "paragraphs": [
+        "En la literatura científica sobre Boswellia encontramos estudios dirigidos a preguntas muy diferentes. Algunos extraen y aíslan moléculas para estudiar su interacción con procesos celulares. Otros examinan preparados específicos de resina en personas que presentan determinadas afecciones. Los resultados no forman un conjunto homogéneo aplicable a todo lo que se vende como incienso. Antes de interpretar un titular, conviene localizar la identificación de la planta, el material utilizado y el desenlace que se midió en el trabajo.",
+        "El Centro Nacional de Salud Complementaria e Integrativa estadounidense, NCCIH, señala que muchas investigaciones sobre Boswellia son pequeñas o adolecen de limitaciones metodológicas y que falta evidencia robusta para establecer beneficios en condiciones de salud. La información se refiere particularmente a preparados de Boswellia serrata. No permite atribuir los resultados de esos extractos al aceite destilado de Boswellia sacra. La distinción resulta especialmente importante cuando se habla de dolor articular, inflamación o enfermedades que requieren seguimiento médico.",
+        "Un ejemplo es la investigación experimental de triterpenos de la resina frente a células cancerosas. Una modificación observada en un modelo celular no demuestra que un aceite esencial trate un cáncer en una persona. Además, ya hemos visto que esos triterpenos no son constituyentes característicos del destilado. Nuestro atlas incluye esa explicación para prevenir inferencias incorrectas, no para sugerir tratamientos alternativos. No hay motivo para abandonar una indicación médica ni iniciar un tratamiento con aceite esencial a partir de tales experimentos."
+      ],
+      "sources": [
+        "nccihBoswellia",
+        "incResin19",
+        "boswelliaResin2021"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La identidad que va mucho más allá del olor",
+      "paragraphs": [
+        "El perfume de una muestra puede proporcionar una primera impresión sobre su calidad sensorial, pero una misma palabra comercial puede englobar orígenes, especies y preparaciones diferentes. Un registro de lote útil debería describir el órgano vegetal, la procedencia de la resina y la transformación realizada. Si el fabricante declara una especie concreta, es importante que esa afirmación se vincule a datos verificables de la cadena de suministro. La ausencia de tal información dificulta interpretación y comparación.",
+        "Woolley y colaboradores, en un estudio de 2012, compararon materiales comercialmente diferenciados como sacra y carterii. Hallaron diferencias químicas, incluida la relación entre formas enantioméricas del alfa-pineno, moléculas que comparten fórmula pero difieren en su configuración espacial. Los investigadores propusieron una separación botánica; Kew mantiene actualmente un tratamiento sinonímico. Estas conclusiones deben presentarse juntas y con su contexto. Un perfil químico puede revelar diferencias entre muestras sin resolver automáticamente el sistema de clasificación de las plantas.",
+        "En otro trabajo, publicado en 2019, investigadores documentaron Boswellia occulta en la investigación de incienso comercial etiquetado como otra especie, incluso en productos con certificación ecológica. Es un ejemplo de los límites de la información comercial en cadenas de resinas recolectadas. No significa que todo producto certificado o todo incienso omaní sea fraudulento. La autenticación combina el conocimiento de la planta, la procedencia real del material y las técnicas analíticas pertinentes, y no puede sustituirse por una sencilla comparación visual de la resina."
+      ],
+      "sources": [
+        "incWoolley",
+        "incKew",
+        "incTrace19",
+        "boswelliaFractions"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Respeto por una materia concentrada y por el aire que respiramos",
+      "paragraphs": [
+        "Que una materia aromática haya acompañado a tantas culturas no implica que sus diferentes presentaciones sean inocuas. El aceite esencial es una mezcla concentrada y no se recomienda ingerirlo ni aplicarlo sin diluir. Mantener el frasco identificado, cerrado y protegido de la luz según las instrucciones del fabricante ayuda a limitar cambios o confusiones durante el almacenamiento. Un olor agradable no comprueba que la composición se haya mantenido inalterada ni que un producto sea adecuado para un uso sobre el cuerpo.",
+        "El humo de productos de incienso puede contribuir a la presencia de partículas y otras sustancias en el aire interior. No debemos confundir ese fenómeno con la impresión agradable de un perfume ni dar por hecho que el aire se ha purificado. Las personas con afecciones respiratorias o sensibilidad al humo y a los aromas han de extremar la prudencia, y las gestantes y los niños requieren especial atención ante productos concentrados. En ausencia de información específica de seguridad, no recomendamos reproducir intervenciones experimentales.",
+        "Mantén los aceites concentrados lejos de niños y animales. Ante ingestión accidental, no provoques el vómito y contacta con un servicio de toxicología; en España puedes consultar al Servicio de Información Toxicológica, teléfono 91 562 04 20. Si hay dificultad respiratoria, pérdida de conciencia u otros síntomas graves, llama al 112. Conserva la etiqueta para facilitar la identificación de la exposición. Essence Oil Atlas es una herramienta educativa y no sustituye una valoración sanitaria, ni acredita la idoneidad universal de un producto comercial."
+      ],
+      "sources": [
+        "general",
+        "safetyAnsesAir",
+        "safetyAnses",
+        "safetyFirstAid",
+        "safetySitSpain",
+        "safety112EU",
+        "incSmoke",
+        "nccihBoswellia"
+      ]
+    }
+  ]
+}
