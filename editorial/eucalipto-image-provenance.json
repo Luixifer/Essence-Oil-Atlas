@@ -1,0 +1,91 @@
+{
+  "profile": "eucalipto",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/eucalipto/eucalipto-paisaje.webp",
+      "alt": "Recreación de un bosque abierto de eucaliptos en Tasmania.",
+      "caption": "Recreación de un bosque abierto de eucaliptos en Tasmania.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 264750,
+      "sha256": "fd9bd11f4e4171967586a1e2aec4088b14b37db08f63cc11b6ebf6f6d438ebfb",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Tall open forest of Eucalyptus globulus in southeastern Tasmania, with tall straight trunks and peeling grey-white bark and long ribbons, a rough dark base, sparse canopy of mature lanceolate foliage, fern undergrowth, soft early morning daylight, true temperate Australian scene, no tropical rainforest, no koalas."
+    },
+    "botanica": {
+      "path": "photos/editorial/eucalipto/eucalipto-juvenil.webp",
+      "alt": "Recreación del follaje juvenil azulado y de disposición opuesta.",
+      "caption": "Recreación del follaje juvenil azulado y de disposición opuesta.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 60158,
+      "sha256": "59bb3348b603ae82a12fdf91ba1e88be7f5dc6477cf3dfae0c12ad600c15fd18",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Botanical close-up of juvenile Eucalyptus globulus blue gum on a living sapling: broad oblong-ovate waxy blue-grey leaves in opposite pairs attached directly to a square stem, leaves with pointed tips, not round silver-dollar eucalyptus, dew-free, plant habitat blurred behind, realistic detail and natural diffuse light."
+    },
+    "madurez": {
+      "path": "photos/editorial/eucalipto/eucalipto-adulto.webp",
+      "alt": "Recreación del follaje maduro, una flor y cápsulas leñosas de eucalipto.",
+      "caption": "Recreación del follaje maduro, una flor y cápsulas leñosas de eucalipto.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 101358,
+      "sha256": "bc2d190144c2266a100768f8b8d7cdcbd4fa6201129c8f1c1e858dae26d424c0",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Botanical close-up of mature Eucalyptus globulus branch: alternate narrow long curved sickle-shaped glossy dark green leaves, stout warty ribbed individual woody capsules and one cream-white brushlike flower with numerous stamens singly in leaf axil, natural backdrop, no large petaled flowers, no round juvenile leaves."
+    },
+    "historia": {
+      "path": "photos/editorial/eucalipto/eucalipto-historia.webp",
+      "alt": "Recreación histórica de una mesa de estudio botánico; no es una fotografía de archivo.",
+      "caption": "Recreación histórica de una mesa de estudio botánico; no es una fotografía de archivo.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 142616,
+      "sha256": "80ea928ebd2d5711ee5425b76261af1568556ab9d58bb71906cca5c6b9e0f8ec",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Historically plausible recreation of a late nineteenth century botanical researcher desk: old unlabelled pressed long sickle-shaped eucalyptus leaves and woody capsules on aged herbarium paper, worn brass magnifying glass, amber specimen bottle and wooden desk in natural window light, no legible writing, no portrait or actual archival claim."
+    },
+    "cultivo": {
+      "path": "photos/editorial/eucalipto/eucalipto-cultivo.webp",
+      "alt": "Recreación de una plantación forestal en un paisaje ibérico atlántico.",
+      "caption": "Recreación de una plantación forestal en un paisaje ibérico atlántico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 248894,
+      "sha256": "38a4f5939aeb8ef3dd5f530fbbc9974c9ac1b963f35eb2c7924fc07a6538d01d",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Documentary-style aerial-oblique wide landscape of a managed eucalyptus globulus plantation in a hilly Atlantic Iberian landscape, long rows of tall slender eucalyptus trees and cleared forest service track, neighboring patches of mixed woodland and agricultural land, soft natural daylight, plausible scale and terrain, no deforestation spectacle."
+    },
+    "destilacion": {
+      "path": "photos/editorial/eucalipto/eucalipto-destilacion.webp",
+      "alt": "Recreación de una instalación de destilación de materia prima foliar.",
+      "caption": "Recreación de una instalación de destilación de materia prima foliar.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 124938,
+      "sha256": "87e0b93138f5b6606f64328d422adc66609b218970a38b60e5dc91f880c1d09c",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Photorealistic forestry essential oil distillation site, modern closed stainless steel steam distillation vessel connected to condenser pipes in a clean modest industrial shed, loose harvested long curved eucalyptus leaves in a simple container beside vessel, small sample of transparent pale oil, realistic engineering, no dramatic steam, no brand."
+    },
+    "autenticidad": {
+      "path": "photos/editorial/eucalipto/eucalipto-autenticidad.webp",
+      "alt": "Recreación de un laboratorio de cromatografía; no documenta el estudio citado.",
+      "caption": "Recreación de un laboratorio de cromatografía; no documenta el estudio citado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 58854,
+      "sha256": "fb1313cc59ea4faf78995789d0dfcddf9e6f0dc86ce46f3a1e7b3579e0ca3d55",
+      "prompt": "Use case: photorealistic-natural, editorial photograph for a premium Spanish botanical mobile encyclopedia. Landscape 16:9, natural colors, realistic photographic textures, restrained and documentary-style without pretending to be evidence. No text, logos, collage, frames or illustrations. Editorial photo of analytical chemistry bench with realistic GC-FID and sample autosampler vials, sealed small amber vial beside narrow mature eucalyptus leaves, simple neutral daylight, no invented data or noisy labels, no exaggerated laboratory props."
+    }
+  }
+}
