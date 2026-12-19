@@ -1,0 +1,98 @@
+{
+  "profile": "pachuli",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/pachuli/pachuli-descubrir.webp",
+      "alt": "Recreación de plantas de pachulí en un jardín tropical, con hojas anchas y opuestas.",
+      "caption": "Recreación de plantas de pachulí en un jardín tropical, con hojas anchas y opuestas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 205158,
+      "sha256": "ee29e03c6a949babb6efa0d62a14ef7fd88e650981f1831952c3087f9326d33d",
+      "promptSummary": "Wide 16:9 documentary botanical photograph of living true patchouli (Pogostemon cablin) in a shaded tropical Indonesian home garden, upright branching aromatic perennial herb/subshrub 30–100 cm, broad ovate to nearly rounded opposite leaves with irregular crenate-incised margins, distinct green veins, softly hairy matte leaf surface, long petioles, modest erect soft hairy stems. Plant fills foreground, humid tropical vegetation background, diffused natural daylight, realistic unstyled. No basil-style narrow leaves, no flowers if vegetative.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "botanica": {
+      "path": "photos/editorial/pachuli/pachuli-botanica.webp",
+      "alt": "Detalle recreado de una espiga floral púrpura, brácteas y hojas anchas; no es un ejemplar de herbario.",
+      "caption": "Detalle recreado de una espiga floral púrpura, brácteas y hojas anchas; no es un ejemplar de herbario.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 107614,
+      "sha256": "9b65364f20f68e9c88942b88d986f6b8011c2c5086adb451c8000c19468851df",
+      "promptSummary": "Wide 16:9 macro botanical documentary photograph of a flowering Pogostemon cablin patchouli plant. Focus on its short dense terminal spike about 4–6.5 cm, compact whorls of tiny purple-lilac tubular bilabiate flowers and fuzzy narrow bracts, not a long lavender spike; opposite broad ovate-to-round dark green irregularly scalloped toothed leaves on petioles, upper surface soft hairy. Authentic scale and natural setting, soft side light, photograph not botanical illustration.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "glandulas": {
+      "path": "photos/editorial/pachuli/pachuli-glandulas.webp",
+      "alt": "Envés recreado de una hoja de pachulí, con nervios y pubescencia; no es una micrografía de glándulas internas.",
+      "caption": "Envés recreado de una hoja de pachulí, con nervios y pubescencia; no es una micrografía de glándulas internas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 136974,
+      "sha256": "c5de8409a59e947a3fc69b47171ad176c948bc4550414a616596b7fe9ddfb001",
+      "promptSummary": "Wide 16:9 close macro realistic botanical photograph of the underside and edge of a fresh broad round-ovate Pogostemon cablin patchouli leaf with irregularly scalloped margins, branching raised veins, soft fine pale hairs (tomentum), natural green surface texture and shallow depth of field, no invented visible oil droplets, no microscopy, not a cross section. Soft natural daylight and believable botanical morphology.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "cultivo": {
+      "path": "photos/editorial/pachuli/pachuli-cultivo.webp",
+      "alt": "Hileras de plantas de pachulí en una explotación rural tropical recreada.",
+      "caption": "Hileras de plantas de pachulí en una explotación rural tropical recreada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 253242,
+      "sha256": "d21d031ac937d724a9d8d8ef24f7fc630e697e17377fe3cf9991fb27bbbbe88a",
+      "promptSummary": "Wide 16:9 realistic documentary agricultural photograph of a small working patchouli Pogostemon cablin field in rural Indonesia, low to medium dense row-grown branching plants with broad rounded ovate opposed scalloped softly hairy green leaves, inter-row red-brown soil and distant tropical trees, diffuse morning daylight, authentic farm, no ornamental flowers, no people, no machines.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "secado": {
+      "path": "photos/editorial/pachuli/pachuli-secado.webp",
+      "alt": "Recreación de hojas de pachulí extendidas sobre bandejas de secado ventiladas y protegidas.",
+      "caption": "Recreación de hojas de pachulí extendidas sobre bandejas de secado ventiladas y protegidas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 251004,
+      "sha256": "0a8cb4bc21078ad2f465b6cea5b64695450a654b5907df81ba169d4cc32b13e4",
+      "promptSummary": "Wide 16:9 documentary photograph of recently harvested genuine patchouli broad rounded-to-ovate irregularly scalloped matte green and partially wilted brown-green leaves spread loosely in thin layers over porous bamboo drying trays in a simple roofed airy Indonesian rural shelter, multiple trays receding naturally, diffuse shade daylight, no steam, no piles of tea-looking narrow leaves, no mildew, no hands.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "destilacion": {
+      "path": "photos/editorial/pachuli/pachuli-destilacion.webp",
+      "alt": "Hojas secas junto a un destilador rural recreado; la escena no constituye un diseño técnico.",
+      "caption": "Hojas secas junto a un destilador rural recreado; la escena no constituye un diseño técnico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 210048,
+      "sha256": "1837e81545aeaccd549736cecfaf1c559784f7d65f8a6eb0691db8e6c655d155",
+      "promptSummary": "Wide 16:9 realistic editorial documentary photograph of a small patchouli distilling workshop in rural Indonesia, simple credible stainless steel steam still with sealed lid and visible pipe to condenser, broad ovate scalloped dry brown-green patchouli leaves in a woven basket beside it, tropical farm shed, natural daylight, credible industrial materials and proportions, not technical plan, no people, no text.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "olfato": {
+      "path": "photos/editorial/pachuli/pachuli-olfato.webp",
+      "alt": "Frasco ámbar y follaje fresco y seco de pachulí en una composición fotográfica aromática.",
+      "caption": "Frasco ámbar y follaje fresco y seco de pachulí en una composición fotográfica aromática.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 127174,
+      "sha256": "9c033fbb92cea7a2e94354994a030d7910a3c960f3e2fa74a211648a5d07ea7b",
+      "promptSummary": "Wide 16:9 natural fine fragrance editorial photograph of one unlabeled small amber glass bottle of patchouli essential oil beside several dried curled broad ovate scalloped patchouli leaves and one fresh opposite-leaved sprig on dark weathered wood, soft warm side light, earthy restrained tactile atmosphere, no decorative flowers, no incense smoke, no bowls of spices, no hands, no text.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    }
+  }
+}
