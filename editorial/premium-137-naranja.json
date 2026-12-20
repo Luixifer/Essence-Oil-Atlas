@@ -1,0 +1,275 @@
+{
+  "edition": "0.1.137",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "naranja",
+  "sources": {
+    "oraKew": [
+      "Royal Botanic Gardens, Kew · Citrus × sinensis, sinonimia en POWO",
+      "https://powo.science.kew.org/taxon/772052-1"
+    ],
+    "oraBotanicValencia": [
+      "Jardí Botànic de la Universitat de València · monografías botánicas de Citrus, naranjo dulce",
+      "https://www.jardibotanic.org/fotos/pdf/publicacion_3_84_CITRUS-ENGLISH.pdf#page=71"
+    ],
+    "oraNaturalis": [
+      "Naturalis · botánica económica de Citrus sinensis",
+      "https://useful-plants.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=127836"
+    ],
+    "oraLanggut": [
+      "Dafna Langgut, ASOR · historia arqueobotánica de los cítricos en el Mediterráneo",
+      "https://www.asor.org/anetoday/2018/01/citrus-mediterranean"
+    ],
+    "oraNavel": [
+      "UC Riverside Citrus Variety Collection · Parent Washington navel CRC 1241A",
+      "https://citrusvariety.ucr.edu/crc1241A"
+    ],
+    "oraNavelate": [
+      "UC Riverside Citrus Variety Collection · Navelate, CRC 4022",
+      "https://citrusvariety.ucr.edu/crc4022"
+    ],
+    "oraSalustiana": [
+      "UC Riverside Citrus Variety Collection · Salustiana, CRC 3868",
+      "https://citrusvariety.ucr.edu/crc3868"
+    ],
+    "oraBerna": [
+      "UC Riverside Citrus Variety Collection · Berna, CRC 3272",
+      "https://citrusvariety.ucr.edu/crc3272"
+    ],
+    "oraRootstock": [
+      "University of Florida IFAS · selección de patrón y variedad en citricultura",
+      "https://ask.ifas.ufl.edu/publication/HS1308"
+    ],
+    "oraKnight": [
+      "Knight, Klieber y Sedgley (2001) · glándulas oleíferas durante el desarrollo de Washington Navel",
+      "https://doi.org/10.1006/anbo.2001.1546"
+    ],
+    "oraFAO": [
+      "FAO · procesamiento de cítricos, recuperación de aceite de cáscara y tabla 11.2",
+      "https://www.fao.org/4/Y2515e/y2515e13.htm"
+    ],
+    "oraXiao": [
+      "Xiao et al. (2016) · análisis sensorial y olfatometría de seis aceites de naranja dulce",
+      "https://doi.org/10.1002/ffj.3268"
+    ],
+    "oraEssence": [
+      "Högnadóttir y Rouseff (2003) · volátiles y odorantes de aceite de esencia de naranja",
+      "https://pubmed.ncbi.nlm.nih.gov/12862384/"
+    ],
+    "oraPMF": [
+      "Agriculture (2023) · polimetoxiflavonas y autenticidad de aceites de naranja expresados, tabla 3",
+      "https://www.mdpi.com/2077-0472/13/1/179"
+    ],
+    "oraISO": [
+      "ISO 3140:2019 · aceite esencial de naranja dulce obtenido por expresión",
+      "https://www.iso.org/standard/74546.html"
+    ],
+    "oraDental00": [
+      "Lehrner et al. (2000) · aroma ambiental de naranja en una consulta odontológica",
+      "https://pubmed.ncbi.nlm.nih.gov/11134689/"
+    ],
+    "oraDental05": [
+      "Lehrner et al. (2005) · cuatro condiciones ambientales en una consulta odontológica",
+      "https://pubmed.ncbi.nlm.nih.gov/16095639/"
+    ],
+    "oraAnsesVigil": [
+      "Vigil’Anses (2024) · toxicovigilancia de aceites esenciales, prevención de exposiciones accidentales",
+      "https://vigilanses.anses.fr/sites/default/files/VigilAnses_N24_essentialoils.pdf"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El perfume escondido a plena vista",
+      "paragraphs": [
+        "Al abrir una naranja madura, mucho antes de probar su pulpa, se percibe una ráfaga aromática que recuerda a la fruta fresca. Esa fragancia procede en gran medida de las pequeñas cavidades situadas en la zona externa de la cáscara. Cuando la piel se flexiona o se rompe, salen gotitas de su contenido oleoso. La fruta que habitualmente se compra como alimento contiene así una de las materias aromáticas más conocidas de la industria. Lo sorprendente es que la parte que muchas personas desechan tiene una identidad comercial propia.",
+        "El aceite de naranja dulce merece una lectura distinta a la de un destilado de flores o de una madera aromática. Su producción está estrechamente relacionada con la transformación del fruto completo, especialmente con la industria del zumo. El valor de un lote de naranjas puede repartirse entre distintas corrientes de producción: aromas, zumo, residuos vegetales y otros aprovechamientos. Eso permite explicar por qué la abundancia de este aceite en perfumería no depende exclusivamente de plantaciones dedicadas a recoger cáscaras con destino aromático.",
+        "En esta ficha se estudia el aceite de la piel de la naranja dulce, preferentemente obtenido por expresión mecánica. No es zumo, no es extracto de semillas y no es una esencia sintética de naranja. Tampoco es neroli, aunque una flor de naranjo pueda compartir con el fruto determinadas moléculas. El recorrido comienza en la compleja historia botánica de los cítricos y termina en la documentación que permite distinguir una materia prima bien definida de un producto simplemente perfumado."
+      ],
+      "sources": [
+        "oraKnight",
+        "oraFAO",
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "identidad",
+      "title": "Una naranja con dos antepasados y varios nombres",
+      "paragraphs": [
+        "El nombre Citrus × sinensis (L.) Osbeck, publicado en 1765, se utiliza ampliamente en agricultura, publicaciones científicas y comercio de aceites. Plants of the World Online de Kew lo considera sinónimo de Citrus × aurantium f. aurantium. Es una interpretación taxonómica que agrupa formas cultivadas y puede resultar desconcertante si se está acostumbrado a distinguir naranjo dulce y amargo como especies diferentes. El atlas mantiene la denominación comercial y hortícola Citrus sinensis para reconocer la materia prima y documenta la interpretación de Kew.",
+        "La genómica ofrece una perspectiva más reveladora que una lista de nombres. Los cítricos cultivados tienen antepasados que se cruzaron e intercambiaron fragmentos de sus genomas. La naranja dulce reúne ascendencia de mandarina y pummelo; el trabajo de Wu y colaboradores de 2018 reconstruye una historia compleja de parentesco e introgresión. No hay que imaginar una variedad moderna recién creada mediante un único cruce conocido. El nombre del fruto actual representa una larga trayectoria de cultivo, selección y conservación de determinados genotipos.",
+        "La naranja amarga, el limón, el pomelo y la mandarina son materias distintas para la perfumería, incluso si una clasificación muy inclusiva agrupa ciertas formas de cítricos bajo un mismo nombre aceptado. Una etiqueta que diga únicamente Citrus aurantium exige aclaraciones: variedad o grupo comercial, órgano utilizado y procedimiento de extracción. El aceite de naranja dulce se identifica por el conjunto de esos datos. La afinidad genética no autoriza a sustituir una materia prima por otra ni a copiar sus recomendaciones de seguridad."
+      ],
+      "sources": [
+        "oraKew",
+        "citrusGenomics18",
+        "oraISO",
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De las rutas comerciales a los naranjales mediterráneos",
+      "paragraphs": [
+        "Hoy parece difícil imaginar algunos paisajes de la península ibérica sin naranjos, pero su presencia no se remonta de manera indiferenciada a la Antigüedad. La arqueobotánica de los cítricos distingue evidencias correspondientes a cidros, limones tempranos, naranjas amargas y naranjas dulces. Dafna Langgut sitúa la llegada de la naranja dulce al ámbito mediterráneo alrededor del siglo XV, vinculada probablemente al comercio genovés y, posteriormente, a la expansión portuguesa en el XVI. Es una reconstrucción histórica basada en distintas clases de evidencias, no una fecha exacta de primera plantación.",
+        "En las fuentes antiguas, un nombre traducido como naranja puede aludir a un fruto distinto del que reconocemos en la actualidad. La investigación arqueológica y botánica busca evidencias combinadas, como restos vegetales, representaciones reconocibles y testimonios escritos. Las narraciones que adjudican a la naranja dulce todos los usos medicinales o perfumísticos antiguos de los cítricos no respetan esas diferencias. El cultivo mediterráneo de cítricos tuvo fases sucesivas, en las que los intercambios comerciales y las técnicas hortícolas fueron transformando los paisajes.",
+        "La citricultura española también conserva una historia reciente de selección varietal. La colección de UC Riverside registra que Navelate se descubrió en 1948 en la provincia de Castellón como una mutación de rama de Washington navel; su propagación comercial comenzó después. Salustiana se relaciona con una selección de un naranjo común localizada cerca de Énova, Valencia. Estas historias muestran el trabajo de hortelanos y viveristas para conservar características interesantes. No prueban por sí solas que el aceite aromático de estas variedades posea un perfil único; eso requeriría comparar muestras."
+      ],
+      "sources": [
+        "oraLanggut",
+        "oraNaturalis",
+        "oraNavelate",
+        "oraSalustiana"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "El árbol de hoja persistente y sus azahares",
+      "paragraphs": [
+        "El naranjo dulce pertenece a Rutaceae y mantiene el follaje durante todo el año bajo condiciones apropiadas. La forma de su copa depende del cultivar, la edad, el patrón sobre el que se injertó y el manejo. Los brotes pueden presentar espinas, más o menos marcadas. Las hojas tienen un limbo generalmente ovalado o elíptico, lustroso y unido a un pecíolo relativamente corto con alas estrechas. Observar estas pequeñas alas y la articulación del pecíolo ayuda más que identificar el árbol solo por el color de una naranja fotografiada.",
+        "Las flores son blancas, fragantes y suelen mostrar cinco pétalos con numerosos estambres. Pueden aparecer solitarias o reunidas en grupos pequeños. La descripción de Naturalis señala flores de aproximadamente dos a tres centímetros de diámetro, con frutos que oscilan entre cuatro y doce centímetros. Son cifras descriptivas, no criterios absolutos de clasificación; los cultivares y las condiciones de crecimiento generan variación. El Jardín Botánico de la Universitat de València diferencia grupos de naranjas comunes, navel, sanguinas y de baja acidez.",
+        "La naranja es un hesperidio, un tipo especializado de fruto carnoso con segmentos internos y una piel diferenciada. En Washington navel, el conocido ombligo corresponde a un pequeño fruto secundario que se forma en el extremo opuesto al pedúnculo. La colección de UC Riverside explica que la escasa funcionalidad de sus estructuras reproductoras se relaciona con la ausencia habitual de semillas. No todas las naranjas son navel y no todas presentan pulpa de igual color. Una recreación de la planta puede mostrar su aspecto típico pero no certificar un cultivar específico. La galería reúne materias relacionadas, incluidas flores y hojas de naranjo amargo; estas recreaciones no son claves de identificación."
+      ],
+      "sources": [
+        "oraNaturalis",
+        "oraBotanicValencia",
+        "oraNavel"
+      ]
+    },
+    {
+      "id": "flavedo",
+      "title": "Las miles de cámaras aromáticas de la cáscara",
+      "paragraphs": [
+        "No toda la piel tiene la misma función. El flavedo es la zona externa coloreada; el albedo, la capa interior más clara y esponjosa. Debajo se encuentran los segmentos con sus vesículas de zumo. En el flavedo están las cavidades secretoras asociadas a la mayor parte del aceite recuperado industrialmente. Por eso una cáscara puede ser perfumada incluso cuando su albedo apenas recuerda al aroma de la primera gota de aceite. La ilustración fotográfica del corte muestra la diferencia entre las capas, sin pretender representar una micrografía.",
+        "Knight, Klieber y Sedgley estudiaron el crecimiento de las glándulas de Washington Navel desde antes de la apertura floral hasta el fruto adulto. Observaron que su iniciación se limita a etapas tempranas, mientras las cavidades ya formadas continúan aumentando de tamaño a medida que crece el fruto. En ese material estudiado, los frutos maduros tenían entre 8.000 y 12.000 glándulas. Se trata de una cifra vinculada a un cultivar y a ese experimento anatómico, no de un recuento fijo para cada naranja que se vende.",
+        "Como las cámaras están distribuidas cerca de la superficie, una presión sobre la piel puede liberar su contenido sin que sea necesario calentar intensamente todo el fruto. Cuando se examina una naranja a contraluz, los pequeños puntos de su superficie permiten imaginar esta arquitectura, aunque no contar con fiabilidad todas las cavidades. La composición del líquido almacenado y el volumen de cada glándula no son magnitudes intercambiables. Un fruto de piel llamativa no garantiza mayor rendimiento ni mejor fragancia; para evaluar la materia aromática se necesitan mediciones de extracción y análisis específicos."
+      ],
+      "sources": [
+        "oraKnight",
+        "oraFAO",
+        "oraBotanicValencia"
+      ]
+    },
+    {
+      "id": "cultivo",
+      "title": "El injerto: dos genotipos en un mismo árbol",
+      "paragraphs": [
+        "Un naranjo comercial suele ser una planta injertada. La variedad que forma la copa y da los frutos se une a un patrón o portainjerto que aporta el sistema radicular y parte del tronco inferior. La selección de ese patrón responde a variables como suelo, clima, vigor, enfermedades y comportamiento productivo. La guía de citricultura de University of Florida distingue explícitamente las decisiones sobre variedad e identidad del patrón. El hecho de que un naranjo crezca sobre un patrón de otro cítrico no convierte automáticamente sus frutos en híbridos nuevos.",
+        "Esta diferencia tiene consecuencias prácticas. El cultivar de la copa determina en buena parte el tipo de fruta que busca el agricultor, mientras el patrón modula su comportamiento en el terreno. El agua disponible, la nutrición, la radiación solar y el manejo de la copa se relacionan con el desarrollo del árbol. El aceite puede variar entre cosechas y lugares; atribuir cualquier diferencia química a un único factor sin un diseño experimental es una simplificación. Los rendimientos frutícolas tampoco equivalen al rendimiento de aceite por unidad de peso.",
+        "Los naranjales mediterráneos representan una combinación de decisiones agronómicas y comerciales. La elección de cultivares con diferentes ventanas de maduración distribuye la actividad de recolección y procesamiento. La selección de material vegetal sano y la gestión del agua son componentes esenciales de un sistema de producción responsable. La imagen de esta sección muestra un marco agrícola con riego localizado como ejemplo de contexto, no una explotación certificada ni una pauta universal de cultivo. Para la trazabilidad del aceite interesa registrar procedencia, campaña y cultivar si se conoce."
+      ],
+      "sources": [
+        "oraRootstock",
+        "oraNavelate",
+        "oraSalustiana",
+        "oraFAO"
+      ]
+    },
+    {
+      "id": "cosecha",
+      "title": "El calendario de la fruta no es el del perfume",
+      "paragraphs": [
+        "Una variedad temprana puede cosecharse cuando una tardía todavía desarrolla sus cualidades comerciales. En las fichas de UC Riverside, Washington navel tiene una ventana de maduración de noviembre a enero y Salustiana de diciembre a febrero, mientras Berna se registra de febrero a abril. Son observaciones de una colección en California y no deben importarse directamente a Valencia, Andalucía o cualquier otra región productora. El contraste permite ver cómo la elección varietal puede escalonar el abastecimiento de fruta a una industria.",
+        "El color de la piel no describe por sí solo el estado interno de una naranja. En ciertos climas los frutos maduros pueden conservar áreas verdes; en la descripción histórica de Berna incluso se señala un posible reverdecimiento posterior a la madurez. La decisión de cosechar para zumo o mercado fresco atiende a rasgos distintos, como calidad interna, apariencia externa y conservación. En el caso del aceite de cáscara conviene documentar la fase de madurez y la gestión poscosecha si se quieren interpretar diferencias entre las muestras analizadas.",
+        "La FAO reproduce resultados históricos de Kesterson y colaboradores sobre rendimiento de aceite expresado por tonelada de fruta entera. Para Valencia figura un promedio de 6,7 kg/t y para Hamlin 3,9 kg/t. La tabla de ese manual permite comparar cuatro cultivares en las condiciones originales, sin prometer que una campaña actual vaya a reproducir esos rendimientos. El volumen final depende también del equipo, de la calidad de la fruta y de las pérdidas de recuperación. El dato ilustra algo valioso: una tonelada de naranjas no equivale a una tonelada de perfume."
+      ],
+      "sources": [
+        "oraNavel",
+        "oraSalustiana",
+        "oraBerna",
+        "oraFAO",
+        "oraNaturalis"
+      ]
+    },
+    {
+      "id": "extraccion",
+      "title": "Expresión, emulsión y el oficio de recuperar el aceite",
+      "paragraphs": [
+        "En el mundo de los cítricos, expresión designa la recuperación de la fracción aromática a partir de la piel mediante operaciones mecánicas. Una línea de procesamiento puede romper las cavidades oleíferas durante la extracción del zumo y recoger el aceite disperso en agua. El manual técnico de la FAO explica cómo se trata esa emulsión para retirar restos sólidos y separar las fases mediante centrifugación. El aceite recuperado puede acondicionarse posteriormente para que determinadas ceras precipiten y se retiren. Es una familia de operaciones, no el sencillo equivalente industrial de apretar una botella.",
+        "La expresión en frío es una denominación histórica consolidada: no significa necesariamente que toda la maquinaria moderna sea una prensa de tornillo ni que se conozca la temperatura exacta en cada punto del proceso. Lo decisivo es identificar el producto y la técnica. A diferencia de la destilación, la expresión puede arrastrar sustancias poco volátiles de la piel. Estas acompañan al aceite y contribuyen al perfil analítico, por lo que un cromatograma centrado exclusivamente en volátiles puede no describir todos los componentes pertinentes.",
+        "Hay otras corrientes que requieren atención. El aceite de esencia recuperado en la concentración del zumo, un aceite destilado de cáscara y una fracción obtenida por destilación molecular del aceite expresado no son denominaciones intercambiables. Las operaciones de concentración o reducción de terpenos pueden modificar la relación entre componentes. La norma ISO 3140:2019 delimita su alcance al aceite de naranja dulce expresado; no debe aplicarse sin más a materiales aromáticos fraccionados. La fotografía del equipo es una recreación general de un entorno de procesado, no una ficha de ingeniería."
+      ],
+      "sources": [
+        "oraFAO",
+        "oraISO",
+        "orangeGuo2018",
+        "oraEssence"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Limoneno: importante, pero no suficiente",
+      "paragraphs": [
+        "El limoneno es un hidrocarburo monoterpénico con diez átomos de carbono y dos formas enantioméricas. La que predomina normalmente en los aceites de cáscara de naranja dulce es (R)-(+)-limoneno, denominado también d-limoneno. Una tabla de cromatografía convencional que enumera simplemente limoneno no determina necesariamente la proporción entre enantiómeros. Además, componentes como el mirceno, el sabineno, el alfa-pineno, ciertos aldehídos y el alcohol linalool aportan información que se perdería al reducir todo el perfil a un único porcentaje.",
+        "Guo y colaboradores compararon un aceite expresado de cáscara Newhall de Gannan, China, con su fracción ligera preparada mediante destilación molecular. En su tabla 1, el limoneno pasó del 85,32 al 60,44 % de composición cromatográfica. Los compuestos oxigenados sumaron el 4,25 frente al 17,28 %. El octanal se detectó en el material de partida, pero no se consignó en la fracción ligera. Se mantiene la distinción entre ausencia en la tabla y prueba de ausencia absoluta en cualquier fracción de naranja.",
+        "Los resultados tienen interés porque demuestran que un producto derivado puede poseer un perfil muy distinto al que se esperaba a partir del aceite inicial. Las cifras no son intervalos normativos de naranja dulce ni demuestran que una fracción tenga mayor calidad. La composición porcentual depende también de la identificación, cuantificación y preparación de las muestras. La selección de datos incluye moléculas presentes en cantidad relativamente elevada y otras de interés sensorial, sin pretender reproducir todo el cromatograma. Las muestras deben compararse con otros estudios del mismo tipo de materia prima."
+      ],
+      "sources": [
+        "orangeGuo2018",
+        "citrusReview",
+        "oraXiao",
+        "citrusSafety2018"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Los matices que convierten el limoneno en naranja",
+      "paragraphs": [
+        "En perfumería, la naranja dulce suele describirse como una nota de salida jugosa, abierta y luminosa. Es un lenguaje sensorial, no una afirmación sobre el estado de ánimo de todas las personas. Un aceite que huele a naranja reconocible contiene más información olfativa que la de una sustancia aislada. El umbral de percepción de cada compuesto y su interacción con los demás ayudan a explicar por qué una molécula muy minoritaria puede modificar la impresión que se obtiene al oler una mezcla.",
+        "Xiao y colaboradores publicaron en 2016 una comparación de seis aceites esenciales de naranja dulce de orígenes diferentes. Detectaron 64 volátiles y estudiaron, mediante cromatografía y olfatometría, cuáles se relacionaban con atributos como afrutado, corteza, verde o floral. Entre los componentes que covariaban con el aroma característico figuraban octanal, decanal y dodecanal. Esa asociación estadística no significa que exista una fórmula única de naranja ni que la presencia de cualquiera de esos aldehídos sea suficiente para identificar una muestra comercial.",
+        "Un estudio de Högnadóttir y Rouseff, centrado específicamente en aceite de esencia de naranja, encontró 95 volátiles y 55 con actividad olfativa. El limoneno representaba el 94,5 % del área FID, pero varios compuestos menos abundantes contribuyeron intensamente a la percepción. El ejemplo resulta didáctico, siempre que no confundamos esa esencia con el aceite expresado. En la galería aromática podemos comparar mandarina, limón, bergamota, pomelo y lima; compartir una salida cítrica no hace equivalentes sus métodos de obtención ni sus precauciones."
+      ],
+      "sources": [
+        "oraXiao",
+        "oraEssence",
+        "citrusReview"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La huella de las sustancias que no dominan el olor",
+      "paragraphs": [
+        "Un proveedor de aceite expresado debe poder vincular el frasco a un lote, su identidad, procedencia, parte vegetal, extracción y documentación analítica. La pureza no se puede establecer solo porque la muestra huela a fruta o porque contenga mucho limoneno. Los aceites cítricos tienen perfiles parcialmente solapados; además, las corrientes industriales pueden emplearse en preparados aromáticos diferentes. Una composición reconstruida o una fracción comercial pueden tener usos legítimos si se identifican como tales, pero no son automáticamente el aceite integral obtenido por expresión.",
+        "Un estudio de 2023 en Agriculture analizó tres aceites expresados comerciales, un aceite crudo y una mezcla aromática comercial. Buscó, entre otras sustancias, tres polimetoxiflavonas: tangeretina, sinensetina y nobiletina. El aceite crudo presentó 24,5, 197,1 y 73,5 microgramos por mililitro, respectivamente. En la mezcla aromática del estudio no se detectaron esos marcadores. Las diferencias ilustran qué información adicional pueden aportar los compuestos poco volátiles, pero cinco muestras no bastan para convertir estos resultados en un detector universal de fraude.",
+        "ISO 3140:2019, quinta edición confirmada en 2024, establece características para evaluar la calidad del aceite esencial expresado de naranja dulce. La ficha oficial permite conocer el alcance y la edición; la conformidad de un lote exige consultar la norma completa y realizar los ensayos pertinentes. Aquí no se reproducen límites no revisados. La composición publicada de Newhall es una muestra de investigación, no un certificado de cumplimiento de aquella norma. También interesa conocer el historial de almacenamiento, ya que el envejecimiento puede alterar el olor y la seguridad del aceite."
+      ],
+      "sources": [
+        "oraPMF",
+        "oraISO",
+        "orangeGuo2018",
+        "citrusFurocoumarin22"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "Aromas en la consulta y preguntas de investigación",
+      "paragraphs": [
+        "En 2000, Lehrner y colaboradores estudiaron a 72 pacientes adultos de una consulta odontológica, comparando una condición ambiental con olor a naranja frente a otra sin ese aroma. Comunicaron diferencias en ansiedad situacional y ánimo entre las mujeres expuestas, pero no el mismo resultado en hombres. La pregunta era cómo podía influir una característica sensorial del entorno antes de un procedimiento dental. No se estaba evaluando el tratamiento de un trastorno de ansiedad diagnosticado ni demostrando resultados sostenidos después de salir de la consulta.",
+        "En 2005, otro trabajo de ese equipo incluyó 200 pacientes, de 18 a 77 años, distribuidos en cuatro condiciones: aroma de naranja, aroma de lavanda, música y ausencia de esas intervenciones. Los autores comunicaron resultados favorables en medidas de ansiedad y ánimo para las condiciones aromáticas frente al control. Las expectativas y la identificación del olor dificultan el enmascaramiento sensorial. No es apropiado transformar estas comparaciones contextuales en una indicación clínica ni en una garantía de que un difusor reduzca la ansiedad de una persona concreta.",
+        "La investigación de Guo sobre el aceite expresado y la fracción ligera de Newhall planteó otra cuestión: su actividad frente a microorganismos en condiciones experimentales, con interés en conservación de alimentos. Los resultados dependieron del producto y del entorno de ensayo. No avalan ingerir aceite esencial, utilizarlo para tratar infecciones o improvisar conservantes domésticos. En una monografía enciclopédica conviene distinguir entre mecanismos de laboratorio, respuesta sensorial de personas en una situación concreta y eficacia y seguridad para una indicación sanitaria validada. Esta última exige un conjunto de evidencias mucho más amplio."
+      ],
+      "sources": [
+        "oraDental00",
+        "oraDental05",
+        "orangeGuo2018"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Un aceite familiar sigue siendo un concentrado",
+      "paragraphs": [
+        "La familiaridad con la naranja como alimento no es una prueba de inocuidad de su aceite de cáscara. Los productos comerciales aromáticos son mezclas concentradas y distintas del alimento completo. Tampoco el hecho de que una materia prima se utilice en formulaciones alimentarias reguladas autoriza a ingerir un frasco vendido para perfumería. La ANSES recuerda que las condiciones de empleo y los riesgos dependen del preparado y la exposición. Esta ficha no prescribe cantidades, diluciones terapéuticas, ingestión ni aplicación tópica sin supervisión profesional.",
+        "El limoneno puede oxidarse al contacto con el aire y generar hidroperóxidos con mayor capacidad sensibilizante. Por eso la fecha, la conservación y el estado del aceite importan, incluso cuando conserva un olor reconocible. La fototoxicidad es una cuestión diferente: algunas sustancias de los aceites cítricos expresados pueden reaccionar con la radiación ultravioleta. No hay que trasladar automáticamente al aceite de naranja dulce las restricciones de la bergamota o de otras cáscaras, ni interpretar esa diferencia como permiso universal para usarlo sobre la piel antes de tomar el sol. Se requiere evaluar el producto y su formulación.",
+        "La toxicovigilancia de ANSES destaca exposiciones accidentales de niños y confusiones con otros productos. Hay que mantener los frascos identificados, bien cerrados y fuera de su alcance; no guardarlos junto a preparados infantiles. Las personas embarazadas, menores y quienes tengan afecciones respiratorias o dermatológicas requieren particular prudencia y consejo sanitario. Si se sospecha una intoxicación, en España se puede contactar con el Servicio de Información Toxicológica, 91 562 04 20, y ante una emergencia grave llamar al 112. La revisión sanitaria independiente sigue siendo necesaria antes de la comercialización del atlas."
+      ],
+      "sources": [
+        "oraAnsesVigil",
+        "safetyAnses",
+        "limoneneHydroperoxides19",
+        "sccsFragrance2012",
+        "citrusSafety2018",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}

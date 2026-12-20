@@ -2275,6 +2275,46 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Atlas cedar read overflow '+width);
    }
    console.log('PASS: nineteenth illustrated monograph, forest ecology, wood chemistry, search, images, citations and mobile layout.');
+   // Twentieth edition: sweet orange peel anatomy, expression, chemistry and mobile layout.
+   await deepPage.evaluate(()=>detail('naranja'));
+   const oraDeep=JSON.parse(await fs.readFile('editorial/premium-137-naranja.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),7);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing naranja photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'122-naranja-lectura.png')});
+   for(const c of oraDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-flavedo .reading-metrics').innerText(),/8\.000–12\.000/);
+   assert.match(await deepPage.locator('#reading-cosecha .reading-metrics').innerText(),/6,7 kg\/t/);
+   assert.match(await deepPage.locator('#reading-quimica .reading-metrics').innerText(),/85,32 \/ 60,44 %/);
+   assert.match(await deepPage.locator('#reading-olfato .reading-metrics').innerText(),/55 con actividad olfativa/);
+   assert.match(await deepPage.locator('#reading-autenticidad .reading-metrics').innerText(),/24,5 \/ 114,2–138,8/);
+   assert.match(await deepPage.locator('#reading-investigacion .reading-metrics').innerText(),/200 pacientes/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('cavidades ya formadas');
+   const oraSearch=deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'Las miles de cámaras aromáticas de la cáscara'});
+   assert.equal(await oraSearch.count(),1);
+   await oraSearch.click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-flavedo');
+   await deepPage.screenshot({path:path.join(dest,'123-naranja-flavedo.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Sweet orange read overflow '+width);
+   }
+   console.log('PASS: twentieth illustrated monograph, fruit anatomy, peel oil recovery, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);
