@@ -26,6 +26,14 @@ const dest = path.resolve('build/ui-previews');
    page.on('pageerror',e=>errors.push(String(e)));
    await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    const capture=async name=>{await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:path.join(dest,name+'.png')});};
+   const jumpIndex=async(page,id)=>{
+     await page.locator('#readerSection').click();
+     const wanted=id.startsWith('reading-')?'chapters':'sections';
+     const tab=page.locator('#readerIndexTabs [data-reader-index-view="'+wanted+'"]');
+     if(await tab.isVisible()&&await tab.getAttribute('aria-pressed')!=='true')await tab.click();
+     await page.locator('#readerIndexList [data-reader-index-target="'+id+'"]').click();
+     assert.equal(await page.locator('#readerIndexDialog').evaluate(d=>d.open),false);
+   };
    const ensureCatalogFilters=async()=>{if(await page.locator('#catalogFiltersToggle').getAttribute('aria-expanded')==='false')await page.locator('#catalogFiltersToggle').click();};
    const ensureCarrierFilters=async()=>{if(await page.locator('#carrierFiltersToggle').getAttribute('aria-expanded')==='false')await page.locator('#carrierFiltersToggle').click();};
    const openJournal=async()=>{await page.locator('#nav [data-go="collection"]').click();await page.locator('[data-go="journal"]').click();};
@@ -40,6 +48,18 @@ const dest = path.resolve('build/ui-previews');
    }
    await page.setViewportSize({width:393,height:852});
    await capture('53-inicio-editorial');
+   await page.locator('[data-open-deep-catalog]').click();
+   assert.equal(await page.locator('#catalogFilter').inputValue(),'deep');
+   assert.equal(await page.locator('#results .catalog-card').count(),20);
+   assert.equal(await page.locator('#results .catalog-depth').count(),20);
+   await page.locator('#results [data-oil=lavanda]').click();
+   assert.equal(await page.locator('[data-reader-resume]').count(),1);
+   await page.evaluate(()=>window.atlasBack());
+   assert.equal(await page.locator('#catalogFilter').inputValue(),'deep');
+   assert.equal(await page.locator('#results .catalog-card').count(),20);
+   await page.locator('#nav [data-go=home]').click();
+   await page.screenshot({path:path.join(dest,'126-inicio-acceso-monografias.png')});
+
    await page.evaluate(()=>{query='obsoleta';family='Especiado';catalogFilter='missing-photo';sort='family';});
    await page.locator('#homeSearch').fill('mānuka');
    await page.locator('#homeSearchForm button[type=submit]').click();
@@ -230,13 +250,17 @@ const dest = path.resolve('build/ui-previews');
      }
      await page.setViewportSize({width:393,height:852});
      await capture('60-ficha-'+id);
-     const sections=await page.locator('#readerSection option').evaluateAll(nodes=>nodes.map(n=>n.value).filter(Boolean));
+     await page.locator('#readerSection').click();
+     const quickTab=page.locator('#readerIndexTabs [data-reader-index-view=sections]');
+     if(await quickTab.isVisible()&&await quickTab.getAttribute('aria-pressed')!=='true')await quickTab.click();
+     const sections=await page.locator('#readerIndexList [data-reader-index-target]').evaluateAll(nodes=>nodes.map(n=>n.dataset.readerIndexTarget));
+     await page.locator('[data-reader-index-close]').click();
      const expectedReaderSections=carrier?['monograph','identity','precautions','lipids','physical','evidence','storage','references','my-note']:['aroma',...(['rosa-damasco','manzanilla'].includes(id)?['longread']:[]),'monograph','identity','chemistry','evidence','precautions','storage','references','my-note'];
      assert.deepEqual(sections,expectedReaderSections,id+' reader sections');
      for(const section of sections){
-       await page.locator('#readerSection').selectOption(section);
+       await jumpIndex(page,section);
        assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
-       assert.equal(await page.locator('#readerSection').inputValue(),'');
+       assert.equal(await page.locator('#readerIndexDialog').evaluate(d=>d.open),false);
        const geometry=await page.evaluate(section=>{
          const b=document.getElementById(section).getBoundingClientRect(),nav=document.querySelector('.reader-sticky').getBoundingClientRect(),header=document.querySelector('header').getBoundingClientRect(),bottom=document.querySelector('#nav').getBoundingClientRect();
          return {sectionTop:b.top,sectionBottom:b.bottom,indexTop:nav.top,indexBottom:nav.bottom,headerBottom:header.bottom,bottom:bottom.top};
@@ -244,7 +268,7 @@ const dest = path.resolve('build/ui-previews');
        assert.ok(geometry.indexTop>=geometry.headerBottom-2,JSON.stringify(geometry));
        assert.ok(geometry.sectionTop>=geometry.indexBottom-2&&geometry.sectionTop<geometry.bottom,section+' obscured '+JSON.stringify(geometry));
      }
-     await page.locator('#readerSection').selectOption(carrier?'lipids':'chemistry');
+     await jumpIndex(page,carrier?'lipids':'chemistry');
      if(!carrier){
        const type=await page.locator('#chemistry .chem-profile-type').innerText();
        assert.equal(type,await page.evaluate(id=>chemistry[id]?'Muestra cuantitativa':'Identificación cualitativa',id));
@@ -262,7 +286,7 @@ const dest = path.resolve('build/ui-previews');
        await page.locator('.reader-action[data-jump="my-note"]').click();
        assert.equal(await page.evaluate(()=>document.activeElement.id),'my-note');
      }else{
-       await page.locator('#readerSection').selectOption('chemistry');
+       await jumpIndex(page,'chemistry');
        const component=page.locator('#chemistry [data-component]').first();
        await component.scrollIntoViewIfNeeded();
        const position=await page.evaluate(()=>window.scrollY);
@@ -316,8 +340,8 @@ const dest = path.resolve('build/ui-previews');
        origin.click();
        const closed=new Promise(resolve=>dialog.addEventListener('close',resolve,{once:true}));
        window.atlasBack();
-       const selector=document.querySelector('#readerSection');selector.value='monograph';
-       selector.dispatchEvent(new Event('change',{bubbles:true}));
+       document.querySelector('#readerSection').click();
+       document.querySelector('#readerIndexList [data-reader-index-target=monograph]').click();
        await closed;
        return {open:dialog.open,active:document.activeElement.id};
      });
@@ -1485,7 +1509,7 @@ const dest = path.resolve('build/ui-previews');
    for(const [id,m] of Object.entries(expanded)){
      const carrier=id.startsWith('carrier-');
      await editorialPage.evaluate(([id,carrier])=>{if(carrier){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else detail(id);},[id,carrier]);
-     await editorialPage.locator('#readerSection').selectOption('monograph');
+     await jumpIndex(editorialPage,'monograph');
      assert.equal(await editorialPage.evaluate(()=>document.activeElement.id),'monograph');
      const sections=editorialPage.locator('#monograph .editorial-block');
      assert.equal(await sections.count(),3);
@@ -1512,12 +1536,12 @@ const dest = path.resolve('build/ui-previews');
          assert.ok(await editorialPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Monograph overflow '+id+' '+width);
        }
        await editorialPage.setViewportSize({width:393,height:852});
-       await editorialPage.locator('#readerSection').selectOption('monograph');
+       await jumpIndex(editorialPage,'monograph');
        await editorialPage.screenshot({path:path.join(dest,'78-monografia-'+id+'.png')});
        assert.ok(await sections.first().locator('.editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18));
        if(id==='carrier-jojoba'){
          await editorialPage.evaluate(()=>{changeAppearance('theme','dark');changeAppearance('text','large')});
-         await editorialPage.locator('#readerSection').selectOption('monograph');
+         await jumpIndex(editorialPage,'monograph');
          assert.ok(await sections.first().locator('.editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=21));
          await sections.first().locator('summary').click();
          await editorialPage.screenshot({path:path.join(dest,'79-monografia-oscura-fuentes.png')});
@@ -1527,7 +1551,10 @@ const dest = path.resolve('build/ui-previews');
    }
    await editorialPage.evaluate(()=>detail('ravintsara'));
    assert.equal(await editorialPage.locator('#monograph .editorial-block').count(),3);
-   assert.equal(await editorialPage.locator('#readerSection option[value="monograph"]').count(),1);
+   await editorialPage.locator('#readerSection').click();
+   assert.equal(await editorialPage.locator('#readerIndexList [data-reader-index-target=monograph]').count(),1);
+   assert.equal(await editorialPage.locator('#readerIndexTabs').isVisible(),false);
+   await editorialPage.locator('[data-reader-index-close]').click();
    assert.equal(Object.keys(expanded).length,180);
    assert.deepEqual(editorialErrors,[]);
    await editorialPage.close();
@@ -1539,7 +1566,54 @@ const dest = path.resolve('build/ui-previews');
    await deepPage.goto('http://127.0.0.1:'+server.address().port);
    await deepPage.evaluate(()=>detail('lavanda'));
    const deep=JSON.parse(await fs.readFile('editorial/premium-118-lavanda.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   const firstChapter='reading-'+deep.chapters[0].id,lastChapter='reading-'+deep.chapters.at(-1).id;
+   assert.match(await deepPage.locator('[data-reader-resume]').innerText(),/Leer monografía/);
+   await deepPage.locator('[data-reader-resume]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),firstChapter);
+   assert.match(await deepPage.locator('#readerLocation').innerText(),/Cap\. 1 de 12/);
+   await deepPage.locator('#readerSection').click();
+   assert.equal(await deepPage.locator('#readerIndexTabs [data-reader-index-view=chapters]').getAttribute('aria-pressed'),'true');
+   assert.deepEqual(await deepPage.locator('#readerIndexList [data-reader-index-target] span:last-child').allTextContents(),deep.chapters.map(c=>c.title));
+   assert.equal(await deepPage.locator('#readerIndexList [aria-current=location]').getAttribute('data-reader-index-target'),firstChapter);
+   for(const [textSize,theme] of [['normal','light'],['large','dark']]){
+     await deepPage.evaluate(([size,theme])=>{changeAppearance('text',size);changeAppearance('theme',theme)},[textSize,theme]);
+     for(const width of [320,360,393,480,768]){
+       await deepPage.setViewportSize({width,height:852});
+       assert.ok(await deepPage.evaluate(()=>{
+         const d=document.getElementById('readerIndexDialog'),l=document.getElementById('readerIndexList'),box=d.getBoundingClientRect();
+         return box.left>=-1&&box.right<=innerWidth+1&&box.top>=-1&&box.bottom<=innerHeight+1&&l.clientHeight>0&&l.scrollWidth<=l.clientWidth+1&&[...l.querySelectorAll('button')].every(b=>b.getBoundingClientRect().height>=44);
+       }),'Reader index geometry '+width+' '+textSize);
+     }
+   }
+   await deepPage.evaluate(()=>{changeAppearance('text','normal');changeAppearance('theme','light')});
+   await deepPage.setViewportSize({width:393,height:852});
+   await deepPage.screenshot({path:path.join(dest,'127-indice-capitulos.png')});
+   await deepPage.locator('#readerIndexList [data-reader-index-target="'+lastChapter+'"]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),lastChapter);
+   assert.match(await deepPage.locator('#readerLocation').innerText(),/Cap\. 12 de 12/);
+   await deepPage.locator('#readerSection').click();
+   const yBeforeClose=await deepPage.evaluate(()=>window.scrollY);
+   await deepPage.evaluate(()=>window.atlasBack());
+   assert.equal(await deepPage.locator('#readerIndexDialog').evaluate(d=>d.open),false);
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'readerSection');
+   assert.equal(await deepPage.evaluate(()=>window.scrollY),yBeforeClose);
+   await deepPage.locator('[data-reader-top]').click();
+   assert.match(await deepPage.locator('[data-reader-resume]').innerText(),/Continuar lectura/);
+   await deepPage.reload();
+   await deepPage.evaluate(()=>detail('lavanda'));
+   assert.match(await deepPage.locator('[data-reader-resume]').innerText(),/Cap\. 12 de 12/);
+   await deepPage.locator('[data-reader-resume]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),lastChapter);
+   await deepPage.locator('#readerSection').click();
+   await deepPage.locator('#readerIndexTabs [data-reader-index-view=sections]').click();
+   await deepPage.screenshot({path:path.join(dest,'128-indice-consulta-rapida.png')});
+   await deepPage.locator('#readerIndexList [data-reader-index-target=precautions]').click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'precautions');
+   await deepPage.evaluate(()=>detail('bergamota'));
+   assert.match(await deepPage.locator('[data-reader-resume]').innerText(),/Leer monografía/);
+   await deepPage.evaluate(()=>detail('lavanda'));
+
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),8);
@@ -1549,7 +1623,7 @@ const dest = path.resolve('build/ui-previews');
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing editorial photo or alternative text: '+img.src);}
    });
    assert.ok(await deepPage.locator('#longread .reading-photo figcaption').allTextContents().then(captions=>captions.every(c=>c.includes('generada por IA'))));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'85-lavanda-fotografia-editorial.png')});
 
    await deepPage.locator('#longread .reading-toc summary').click();
@@ -1577,14 +1651,14 @@ const dest = path.resolve('build/ui-previews');
    }
    await deepPage.setViewportSize({width:393,height:852});
    await deepPage.evaluate(()=>{changeAppearance('theme','dark');changeAppearance('text','large')});
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.ok(await deepPage.locator('#reading-descubrir .editorial-copy').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=21));
    assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
    await deepPage.screenshot({path:path.join(dest,'84-lavanda-lectura-oscura.png')});
    // Second edition uses the same accessible reader without leaking lavender-specific data.
    await deepPage.evaluate(()=>detail('arbol-te'));
    const teaDeep=JSON.parse(await fs.readFile('editorial/premium-119-arbol-te.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),9);
@@ -1593,7 +1667,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing tea-tree photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'86-arbol-te-lectura.png')});
    for(const c of teaDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1619,7 +1693,7 @@ const dest = path.resolve('build/ui-previews');
    // Third edition: verify all sources and paragraphs, images, search and responsive layout.
    await deepPage.evaluate(()=>detail('menta'));
    const mintDeep=JSON.parse(await fs.readFile('editorial/premium-120-menta.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),6);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1628,7 +1702,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing peppermint photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'88-menta-lectura.png')});
    for(const c of mintDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1655,7 +1729,7 @@ const dest = path.resolve('build/ui-previews');
    // Fourth edition: verify separate growth stages, all sources, images, search and responsive layout.
    await deepPage.evaluate(()=>detail('eucalipto'));
    const eucDeep=JSON.parse(await fs.readFile('editorial/premium-121-eucalipto.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),9);
@@ -1665,7 +1739,7 @@ const dest = path.resolve('build/ui-previews');
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing eucalyptus photo or alternative text: '+img.src);}
    });
    assert.notEqual(await deepPage.locator('#reading-botanica .reading-photo img').getAttribute('src'),await deepPage.locator('#reading-madurez .reading-photo img').getAttribute('src'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'90-eucalipto-lectura.png')});
    for(const c of eucDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1692,7 +1766,7 @@ const dest = path.resolve('build/ui-previews');
    // Fifth edition: verify chemical profile variation, all references, photos and responsive layout.
    await deepPage.evaluate(()=>detail('romero'));
    const rozDeep=JSON.parse(await fs.readFile('editorial/premium-122-romero.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1701,7 +1775,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing rosemary photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'92-romero-lectura.png')});
    for(const c of rozDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1731,7 +1805,7 @@ const dest = path.resolve('build/ui-previews');
    // Sixth edition: lemon extraction, safety, references, photos and responsive layout.
    await deepPage.evaluate(()=>detail('limon'));
    const lemDeep=JSON.parse(await fs.readFile('editorial/premium-123-limon.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1740,7 +1814,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing lemon photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'94-limon-lectura.png')});
    for(const c of lemDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1770,7 +1844,7 @@ const dest = path.resolve('build/ui-previews');
    // Seventh edition: bergamot chemical fraction distinctions, citations, photos and responsive layout.
    await deepPage.evaluate(()=>detail('bergamota'));
    const bergDeep=JSON.parse(await fs.readFile('editorial/premium-124-bergamota.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1779,7 +1853,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing bergamot photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'96-bergamota-lectura.png')});
    for(const c of bergDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1809,7 +1883,7 @@ const dest = path.resolve('build/ui-previews');
    // Eighth edition: frankincense, unique analytical data, citations, photos and responsive layout.
    await deepPage.evaluate(()=>detail('incienso'));
    const incDeep=JSON.parse(await fs.readFile('editorial/premium-125-incienso.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1818,7 +1892,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing frankincense photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'98-incienso-lectura.png')});
    for(const c of incDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1849,7 +1923,7 @@ const dest = path.resolve('build/ui-previews');
    // Ninth edition: German chamomile, botanical differences, citations, photos and responsive layout.
    await deepPage.evaluate(()=>detail('manzanilla-alemana'));
    const chamDeep=JSON.parse(await fs.readFile('editorial/premium-126-manzanilla-alemana.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1858,7 +1932,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing German chamomile photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'100-manzanilla-alemana-lectura.png')});
    for(const c of chamDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1888,7 +1962,7 @@ const dest = path.resolve('build/ui-previews');
    // Tenth edition: Roman chamomile, plant preparations, composition, citations and mobile layout.
    await deepPage.evaluate(()=>detail('manzanilla'));
    const romChamDeep=JSON.parse(await fs.readFile('editorial/premium-127-manzanilla.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1897,7 +1971,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing Roman chamomile photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'102-manzanilla-romana-lectura.png')});
    for(const c of romChamDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1928,7 +2002,7 @@ const dest = path.resolve('build/ui-previews');
    // Eleventh edition: ylang-ylang, oil fractions, chemistry, citations and mobile layout.
    await deepPage.evaluate(()=>detail('ylang-ylang'));
    const ylangDeep=JSON.parse(await fs.readFile('editorial/premium-128-ylang-ylang.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1937,7 +2011,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing ylang-ylang photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'104-ylang-ylang-lectura.png')});
    for(const c of ylangDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -1968,7 +2042,7 @@ const dest = path.resolve('build/ui-previews');
    // Twelfth edition: Damask rose, yield, preparation types, citations and mobile layout.
    await deepPage.evaluate(()=>detail('rosa-damasco'));
    const roseDeep=JSON.parse(await fs.readFile('editorial/premium-129-rosa-damasco.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),12);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -1977,7 +2051,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing Damask rose photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'106-rosa-damasco-lectura.png')});
    for(const c of roseDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2008,7 +2082,7 @@ const dest = path.resolve('build/ui-previews');
    // Thirteenth edition: neroli, four organs, clinical study, citations and mobile layout.
    await deepPage.evaluate(()=>detail('neroli'));
    const nerDeep=JSON.parse(await fs.readFile('editorial/premium-130-neroli.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2017,7 +2091,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing neroli photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'108-neroli-lectura.png')});
    for(const c of nerDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2048,7 +2122,7 @@ const dest = path.resolve('build/ui-previews');
    // Fourteenth edition: rose geranium, cultivar identity, chemistry and mobile layout.
    await deepPage.evaluate(()=>detail('geranio'));
    const gerDeep=JSON.parse(await fs.readFile('editorial/premium-131-geranio.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2057,7 +2131,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing geranium photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'110-geranio-lectura.png')});
    for(const c of gerDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2085,7 +2159,7 @@ const dest = path.resolve('build/ui-previews');
    // Fifteenth edition: palmarosa, harvest stages, organ chemistry and mobile layout.
    await deepPage.evaluate(()=>detail('palmarosa'));
    const palDeep=JSON.parse(await fs.readFile('editorial/premium-132-palmarosa.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2094,7 +2168,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing palmarosa photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'112-palmarosa-lectura.png')});
    for(const c of palDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2123,7 +2197,7 @@ const dest = path.resolve('build/ui-previews');
    // Sixteenth edition: patchouli, internal glands, drying, organ chemistry and mobile layout.
    await deepPage.evaluate(()=>detail('pachuli'));
    const patDeep=JSON.parse(await fs.readFile('editorial/premium-133-pachuli.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2132,7 +2206,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing pachuli photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'114-pachuli-lectura.png')});
    for(const c of patDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2161,7 +2235,7 @@ const dest = path.resolve('build/ui-previews');
    // Seventeenth edition: vetiver roots, soil conservation, fragrance chemistry and mobile layout.
    await deepPage.evaluate(()=>detail('vetiver'));
    const vetDeep=JSON.parse(await fs.readFile('editorial/premium-134-vetiver.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2170,7 +2244,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing vetiver photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'116-vetiver-lectura.png')});
    for(const c of vetDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2199,7 +2273,7 @@ const dest = path.resolve('build/ui-previews');
    // Eighteenth edition: sandalwood host ecology, heartwood, chemistry and mobile layout.
    await deepPage.evaluate(()=>detail('sandalo'));
    const sandDeep=JSON.parse(await fs.readFile('editorial/premium-135-sandalo.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2208,7 +2282,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing sandalo photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'118-sandalo-lectura.png')});
    for(const c of sandDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2239,7 +2313,7 @@ const dest = path.resolve('build/ui-previews');
    // Nineteenth edition: Atlas cedar forest, chemical variability, olfactometry and mobile layout.
    await deepPage.evaluate(()=>detail('cedro'));
    const atlDeep=JSON.parse(await fs.readFile('editorial/premium-136-cedro.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2248,7 +2322,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing cedro photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'120-cedro-lectura.png')});
    for(const c of atlDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);
@@ -2278,7 +2352,7 @@ const dest = path.resolve('build/ui-previews');
    // Twentieth edition: sweet orange peel anatomy, expression, chemistry and mobile layout.
    await deepPage.evaluate(()=>detail('naranja'));
    const oraDeep=JSON.parse(await fs.readFile('editorial/premium-137-naranja.json','utf8'));
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
    assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
    assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
@@ -2287,7 +2361,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing naranja photo or alternative text: '+img.src);}
    });
-   await deepPage.locator('#readerSection').selectOption('longread');
+   await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'122-naranja-lectura.png')});
    for(const c of oraDeep.chapters){
      const block=deepPage.locator('#reading-'+c.id);

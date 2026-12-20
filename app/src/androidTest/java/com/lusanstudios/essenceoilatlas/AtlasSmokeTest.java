@@ -194,7 +194,7 @@ public class AtlasSmokeTest {
       action(scenario,"document.querySelector('[data-reader-search-open]').click();document.querySelector('#readerTextQuery').value='lavanda';document.querySelector('#readerTextQuery').dispatchEvent(new Event('input',{bubbles:true}))");
       assertJs(scenario,"document.querySelector('#readerSearchDialog').open && document.querySelectorAll('.reader-search-result mark').length>0");
       // Exercise the real ordering: navigate before the browser dispatches its deferred dialog close event.
-      action(scenario,"window.__qaReaderClosed=false;document.querySelector('#readerSearchDialog').addEventListener('close',()=>{window.__qaReaderClosed=true},{once:true});window.atlasBack();document.querySelector('#readerSection').value='monograph';document.querySelector('#readerSection').dispatchEvent(new Event('change',{bubbles:true}))");
+      action(scenario,"window.__qaReaderClosed=false;document.querySelector('#readerSearchDialog').addEventListener('close',()=>{window.__qaReaderClosed=true},{once:true});window.atlasBack();document.querySelector('#readerSection').click();document.querySelector('#readerIndexList [data-reader-index-target=monograph]').click()");
       waitFor(scenario,"window.__qaReaderClosed && !document.querySelector('#readerSearchDialog').open");
       assertJs(scenario,"document.activeElement.id==='monograph'");
       assertJs(scenario,"document.querySelector('#evidence .editorial-copy').textContent.length>130");
@@ -202,6 +202,17 @@ public class AtlasSmokeTest {
       assertJs(scenario,"document.querySelector('#monograph details').open && document.querySelector('#monograph details a').getAttribute('href').startsWith('https://')");
       capture(scenario,"08-monografia");
       action(scenario,"document.querySelector('#monograph summary').click();document.querySelector('[data-reader-top]').click()");
+      action(scenario,"document.querySelector('#readerSection').click();document.querySelector('[data-reader-index-view=chapters]').click()");
+      assertJs(scenario,"document.querySelector('#readerIndexDialog').open && document.querySelectorAll('#readerIndexList [data-reader-index-target]').length===deepMonographs.lavanda.length");
+      capture(scenario,"09-indice-capitulos");
+      action(scenario,"document.querySelector('#readerIndexList [data-reader-index-target]').click()");
+      assertJs(scenario,"!document.querySelector('#readerIndexDialog').open && document.activeElement.id==='reading-'+deepMonographs.lavanda[0].id");
+      action(scenario,"document.querySelector('#readerSection').click()");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='detail' && !document.querySelector('#readerIndexDialog').open");
+      action(scenario,"document.querySelector('[data-reader-top]').click()");
+      assertJs(scenario,"document.querySelector('[data-reader-resume]').textContent.includes('Continuar lectura')");
+
       action(scenario,"document.querySelector('.detail-hero [data-photo=lavanda]').click()");
       waitFor(scenario,"document.querySelector('#photoViewer').open && document.querySelector('#photoViewer img').complete && document.querySelector('#photoViewer img').naturalWidth===720 && document.querySelector('#photoViewer img').naturalHeight===1080");
       nativeBack(scenario);
