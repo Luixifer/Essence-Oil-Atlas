@@ -1011,7 +1011,7 @@ const atlDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const atlArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/cedro-image-provenance.json'),'utf8'));
 assert.equal(atlDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(atlDeep.profileId,'cedro');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters,sandalo:sandDeep.chapters,cedro:atlDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.cedro)),atlDeep.chapters);
 assert.equal(atlDeep.chapters.length,13);
 assert.equal(new Set(atlDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(atlDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3485);
@@ -1053,6 +1053,55 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(atlOil))),atlDeep.c
 assert.doesNotMatch(atlPanel,/Kununurra \(2012\) · 32 árboles de 16 años|Carnarvon \(2023\)/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel,vetPanel,sandPanel])assert.doesNotMatch(panel,/Uehara et al. \(2017\) · olfatometría|Linares et al. \(2011\) · sensibilidad/);
 console.log('PASS: independent Atlas cedar chapters, 3485 words, 14 new sources, seven WebP images, seven contextual tables and preserved prior editions.');
+
+// Twentieth long-form edition: sweet orange fruit anatomy, peel oil recovery and authenticity.
+const oraDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-137-naranja.json'),'utf8'));
+const oraArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/naranja-image-provenance.json'),'utf8'));
+assert.equal(oraDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(oraDeep.profileId,'naranja');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters,sandalo:sandDeep.chapters,cedro:atlDeep.chapters,naranja:oraDeep.chapters});
+assert.equal(oraDeep.chapters.length,13);
+assert.equal(new Set(oraDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(oraDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3367);
+assert.equal(Object.keys(oraDeep.sources).length,18);
+const oraOil=d.oils.find(o=>o.id==='naranja'),oraPanel=d.longReadPanel(oraOil);
+assert.equal((oraPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((oraPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(oraOil).filter(x=>x[0]==='longread').length,1);
+for(const c of oraDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(oraPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(oraOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(oraDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('naranja').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(oraArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(oraArt.images).length,7);
+assert.equal((oraPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((oraPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((oraPanel.match(/class="reading-metrics"/g)||[]).length,7);
+assert.equal((oraPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(oraArt.images)){
+ assert.ok(oraDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/naranja/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.naranja[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(oraPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(oraArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.naranja)),{"botanica":["naranja","naranja-amarga","pummelo","neroli","petitgrain"],"olfato":["mandarina","limon","bergamota","pomelo","lima"]});
+for(const term of ["8.000–12.000","6,7 kg/t","85,32 / 60,44 %","4,25 / 17,28 %","94,5 %","24,5 / 114,2–138,8","200 pacientes","ISO 3140:2019","91 562 04 20","Citrus × aurantium f. aurantium"])assert.ok(oraPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(oraOil))),oraDeep.chapters);
+assert.doesNotMatch(oraPanel,/Linares et al. \(2011\) · sensibilidad|Uehara et al. \(2017\) · olfatometría/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel,vetPanel,sandPanel,atlPanel])assert.doesNotMatch(panel,/Knight, Klieber y Sedgley \(2001\)|Agriculture \(2023\) · polimetoxiflavonas/);
+console.log('PASS: independent sweet orange chapters, 3367 words, 18 new sources, seven WebP images, seven contextual tables and preserved prior editions.');
+
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
