@@ -1,0 +1,98 @@
+{
+  "profile": "vetiver",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/vetiver/vetiver-descubrir.webp",
+      "alt": "Mata de vetiver recreada en un paisaje tropical, con hojas lineales y erectas.",
+      "caption": "Mata de vetiver recreada en un paisaje tropical, con hojas lineales y erectas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 227400,
+      "sha256": "04f291f1a65f4e4cb0762bd23c8d77fc2042fb0c274be88677ced0f59092f35c",
+      "promptSummary": "Wide 16:9 horizontal fine botanical documentary photo, true vetiver grass Chrysopogon zizanioides in a wet tropical open landscape in South Asia at morning, densely tufted clumping bunchgrass, erect rigid narrow long green flat blades with somewhat arching sharp tips, robust tall culms, no creeping runners, authentic plain pasture, softly illuminated, close foreground clump, distant green hills. Not lemongrass swollen culinary stalks, not pampas grass, no pink flowers, no people, no text.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "botanica": {
+      "path": "photos/editorial/vetiver/vetiver-botanica.webp",
+      "alt": "Panículas de gramínea alargadas y estrechas, recreadas con espiguillas discretas; no es una muestra de herbario.",
+      "caption": "Panículas de gramínea alargadas y estrechas, recreadas con espiguillas discretas; no es una muestra de herbario.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 103844,
+      "sha256": "7a925b9d55ea62a1ae5f69d1e2fbad0397db34eadbdfe0288456a1124d8d8091",
+      "promptSummary": "Wide 16:9 documentary macro photograph of true mature Chrysopogon zizanioides vetiver grass with a narrow elongated brownish purplish contracted panicle, whorled branches with numerous very slender paired grass spikelets, erect slender stems, stiff linear narrow green leaves, natural tropical background. Realistically scaled grass reproductive inflorescence approximately 15–30 cm, not wheat ear, not decorative fluffy pampas, no bright petals. Natural daylight, accurate botanical style.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "raices": {
+      "path": "photos/editorial/vetiver/vetiver-raices.webp",
+      "alt": "Recreación de una mata levantada con una red densa de raíces fibrosas; no muestra tejidos microscópicos.",
+      "caption": "Recreación de una mata levantada con una red densa de raíces fibrosas; no muestra tejidos microscópicos.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 271354,
+      "sha256": "54008db26b13cd88a378c62da3dcc7e3dcfef1ea3247b08178f86f66542ea55c",
+      "promptSummary": "Wide 16:9 documentary photograph of one recently lifted vetiver Chrysopogon zizanioides clump resting on bare reddish soil with complete dense tangled mass of fine long wiry straw-tan roots descending from a compact crown and stiff narrow green leaves extending above and to side, fibrous root system much denser than typical grasses, no thick taproot or ginger rhizomes, no hands, realistic roots with a little soil, outdoor diffuse light, natural scale, single coherent plant.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "sostenibilidad": {
+      "path": "photos/editorial/vetiver/vetiver-sostenibilidad.webp",
+      "alt": "Bandas de vetiver recreadas siguiendo el contorno de una ladera agrícola tropical; no documentan una finca real.",
+      "caption": "Bandas de vetiver recreadas siguiendo el contorno de una ladera agrícola tropical; no documentan una finca real.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 244716,
+      "sha256": "614b7b67f9cebc57259e865be5d4b0944052e9977a75792bbffc9cb16229a905",
+      "promptSummary": "Wide 16:9 realistic documentary landscape photo of a tropical Haitian agricultural slope with narrow continuous dense established vetiver grass hedges following contour lines and alternating with cropped ground, dusky green stiff tussocks, red brown earth, tropical hillside in background, realistic conservation agroforestry practices, not a terraced rice paddy, no people, no text, natural daylight.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "cosecha": {
+      "path": "photos/editorial/vetiver/vetiver-cosecha.webp",
+      "alt": "Recreación de haces de raíces fibrosas acondicionadas sobre una superficie ventilada y protegida.",
+      "caption": "Recreación de haces de raíces fibrosas acondicionadas sobre una superficie ventilada y protegida.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 243258,
+      "sha256": "bd4316586132ebacd4fc3de5d1258663fcc4be984a8e3fc9867ff1a40726a75c",
+      "promptSummary": "Wide 16:9 documentary photograph of dark sun-dried tan-brown wiry long fibrous vetiver roots in loosely tied small bundles with a few cut green crowns on a woven drying rack under a simple airy rural roof, fresh earth removed, no huge thick roots or ginger, believable small agricultural drying operation, tropical light, no people or labels.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "destilacion": {
+      "path": "photos/editorial/vetiver/vetiver-destilacion.webp",
+      "alt": "Raíces junto a un destilador rural recreado; la escena no constituye un diseño técnico.",
+      "caption": "Raíces junto a un destilador rural recreado; la escena no constituye un diseño técnico.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 200664,
+      "sha256": "a5c66aec73499cde32009a32bd6999d729fee8bdb23cf906ddd3cdd9ca09906d",
+      "promptSummary": "Wide 16:9 high quality documentary photo inside a simple rural vetiver distillery, practical upright stainless steel steam distiller, sealed lid connected by pipe to visible condenser and receiver, loosely piled dry fine wiry roots of Chrysopogon zizanioides beside machine, tropical shed daylight, plausible apparatus, not a technical blueprint, no text or people.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "olfato": {
+      "path": "photos/editorial/vetiver/vetiver-olfato.webp",
+      "alt": "Frasco ámbar y fibras radiculares de vetiver sobre madera, en una composición aromática recreada.",
+      "caption": "Frasco ámbar y fibras radiculares de vetiver sobre madera, en una composición aromática recreada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 119986,
+      "sha256": "cd3b6db08e80939ad46de8740c6090d31e81b62ba99fc7cef4e0ed144844d2f9",
+      "promptSummary": "Wide 16:9 fine fragrance editorial photo, small plain closed amber essential oil bottle beside authentic fine tan brown tangled vetiver root strands and one slender green vetiver blade on dark natural wood, soft side lighting, refined earthy composition, natural tactile detail, no perfumes branding, no decorative flowers, no smoke, no label, no people.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    }
+  }
+}

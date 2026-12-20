@@ -2158,6 +2158,44 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Patchouli read overflow '+width);
    }
    console.log('PASS: sixteenth illustrated monograph, drying, organ chemistry, search, images, citations and mobile layout.');
+   // Seventeenth edition: vetiver roots, soil conservation, fragrance chemistry and mobile layout.
+   await deepPage.evaluate(()=>detail('vetiver'));
+   const vetDeep=JSON.parse(await fs.readFile('editorial/premium-134-vetiver.json','utf8'));
+   await deepPage.locator('#readerSection').selectOption('longread');
+   assert.equal(await deepPage.locator('#longread article.editorial-block').count(),13);
+   assert.equal(await deepPage.locator('#longread .reading-photo img').count(),7);
+   assert.equal(await deepPage.locator('#longread .reading-gallery img').count(),10);
+   assert.equal(await deepPage.locator('#longread .reading-metrics').count(),6);
+   await deepPage.evaluate(async()=>{
+     const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
+     for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing vetiver photo or alternative text: '+img.src);}
+   });
+   await deepPage.locator('#readerSection').selectOption('longread');
+   await deepPage.screenshot({path:path.join(dest,'116-vetiver-lectura.png')});
+   for(const c of vetDeep.chapters){
+     const block=deepPage.locator('#reading-'+c.id);
+     assert.deepEqual(await block.locator('.editorial-copy').allTextContents(),c.paragraphs);
+     await block.locator('summary').click();
+     const expected=await deepPage.evaluate(keys=>keys.map(k=>SOURCES[k][1]),c.sources);
+     assert.deepEqual(await block.locator('.editorial-reference-list a').evaluateAll(as=>as.map(a=>a.getAttribute('href'))),expected);
+     await block.locator('summary').click();
+   }
+   assert.match(await deepPage.locator('#reading-cosecha .reading-metrics').innerText(),/0,65–1,45 %/);
+   assert.match(await deepPage.locator('#reading-raices .reading-metrics').innerText(),/0,02 %/);
+   assert.match(await deepPage.locator('#reading-quimica .reading-metrics').innerText(),/8,4–13,3 %/);
+   assert.match(await deepPage.locator('#reading-autenticidad .reading-metrics').innerText(),/4 de 8/);
+   await deepPage.locator('[data-reader-search-open]').click();
+   await deepPage.locator('#readerTextQuery').fill('cavidades donde se acumula');
+   const vetSearch=deepPage.locator('#readerSearchResults [data-reader-search-result]').filter({hasText:'El pequeño ecosistema que participa en una gran fragancia'});
+   assert.equal(await vetSearch.count(),1);
+   await vetSearch.click();
+   assert.equal(await deepPage.evaluate(()=>document.activeElement.id),'reading-raices');
+   await deepPage.screenshot({path:path.join(dest,'117-vetiver-raices.png')});
+   for(const width of [320,360,393,480,768]){
+     await deepPage.setViewportSize({width,height:852});
+     assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Vetiver read overflow '+width);
+   }
+   console.log('PASS: seventeenth illustrated monograph, roots, oil chemistry, search, images, citations and mobile layout.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);

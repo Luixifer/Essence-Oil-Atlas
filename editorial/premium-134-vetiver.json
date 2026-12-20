@@ -1,0 +1,283 @@
+{
+  "edition": "0.1.134",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "vetiver",
+  "sources": {
+    "vetKew": [
+      "Royal Botanic Gardens, Kew · Chrysopogon zizanioides, taxonomía y distribución",
+      "https://powo.science.kew.org/taxon/396213-1"
+    ],
+    "vetFlora": [
+      "Kew · Flora Zambesiaca, descripción de hojas y panículas",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A396213-1/general-information"
+    ],
+    "vetProsea": [
+      "PROSEA · Vetiveria zizanioides, usos históricos, agricultura y destilación",
+      "https://prosea.prota4u.org/view.aspx?id=675"
+    ],
+    "vetUSDA": [
+      "USDA–NRCS · guía botánica y de conservación del cultivar Sunshine",
+      "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_chzi.pdf"
+    ],
+    "vetNCSU": [
+      "North Carolina State University Extension · características de Chrysopogon zizanioides",
+      "https://plants.ces.ncsu.edu/plants/chrysopogon-zizanioides/"
+    ],
+    "vetUNEP": [
+      "Programa de Naciones Unidas para el Medio Ambiente (2017) · cooperativas de vetiver y protección del suelo en Haití",
+      "https://www.unep.org/news-and-stories/story/surviving-hurricane-matthew"
+    ],
+    "vetNRC": [
+      "National Research Council (1993) · Vetiver Grass: A Thin Green Line Against Erosion",
+      "https://www.nationalacademies.org/read/2077/chapter/3"
+    ],
+    "vetUNIDO": [
+      "Organización de las Naciones Unidas para el Desarrollo Industrial · manual de la industria de aceites esenciales",
+      "https://downloads.unido.org/ot/48/08/4808413/20001-_21724.PDF"
+    ],
+    "vetAdams": [
+      "Adams et al. (2004) · comparación preliminar de aceite radicular con y sin microbiota asociada",
+      "https://doi.org/10.1016/j.bse.2004.03.013"
+    ],
+    "vetDelGiudice": [
+      "Del Giudice et al. (2008) · microbiota radicular e hipótesis de biogénesis del aceite",
+      "https://pubmed.ncbi.nlm.nih.gov/18662308/"
+    ],
+    "vetMassardo": [
+      "Massardo et al. (2006) · producción de aceite y crecimiento inicial de raíces en Campania",
+      "https://doi.org/10.1016/j.bse.2005.10.016"
+    ],
+    "vetYogendra": [
+      "Yogendra et al. (vol. 43, 2021) · cosechas y rendimientos de vetiver en Tamil Nadu",
+      "https://jmaps.in/static/media/articles/pdf/7_ND_DOI.pdf"
+    ],
+    "vetChampagnat": [
+      "Champagnat et al. (2006) · aceites comerciales de nueve procedencias",
+      "https://doi.org/10.1080/10412905.2006.9699129"
+    ],
+    "vetBurger": [
+      "Burger et al. (2017) · tres aceites de Réunion y estudios cosméticos in vitro",
+      "https://doi.org/10.3390/medicines4020041"
+    ],
+    "vetFilippi": [
+      "Filippi et al. (2013) · cromatografía de gases bidimensional y cuantificación",
+      "https://pubmed.ncbi.nlm.nih.gov/23522261/"
+    ],
+    "vetBelhassen": [
+      "Belhassen et al. (2014) · cromatografía-olfatometría de vetiver y acetato de vetiverilo",
+      "https://pubmed.ncbi.nlm.nih.gov/25408325/"
+    ],
+    "vetOuyang": [
+      "Ouyang et al. (2021) · identificación de una molécula de impacto olfativo por síntesis",
+      "https://doi.org/10.1002/anie.202014609"
+    ],
+    "vetCheaha": [
+      "Cheaha et al. (2016) · sueño y electroencefalograma en ratas Wistar",
+      "https://pubmed.ncbi.nlm.nih.gov/27069728/"
+    ],
+    "vetSchripsema": [
+      "Schripsema et al. (2022) · resonancia magnética nuclear y cromatografía para detectar adulterantes",
+      "https://doi.org/10.1016/j.talanta.2021.122928"
+    ],
+    "vetISO": [
+      "ISO 4716:2013 · aceite esencial de vetiver, confirmada en 2024",
+      "https://www.iso.org/standard/55965.html"
+    ],
+    "vetSCCSAVO": [
+      "SCCS (2019) · evaluación del aceite de vetiver acetilado, distinta del destilado natural",
+      "https://health.ec.europa.eu/publications/fragrance-ingredient-acetylated-vetiver-oil-avo-submission-iii_en"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El perfume que crece bajo la tierra",
+      "paragraphs": [
+        "Un paisaje de vetiver puede parecer, a primera vista, una pradera de hierbas altas. Las hojas se levantan en matas compactas, se curvan bajo el viento y apenas revelan el tesoro escondido debajo de ellas. Para comprender su aceite esencial hay que mirar hacia el suelo: entre multitud de raíces fibrosas se localizan sustancias aromáticas que, una vez recuperadas, han adquirido un lugar extraordinario en la perfumería. No es una madera ni una resina y, a diferencia de la palmarosa o la hierba limón, su principal interés aromático comercial se encuentra en la parte subterránea.",
+        "El destilado puede evocar raíces húmedas, madera seca, humo o una faceta dulce y balsámica. No significa que esos elementos se hayan añadido a la destilería: la impresión sensorial resulta de la combinación de numerosos compuestos vegetales. En la química de las fragancias, el vetiver desafía la intuición de que un olor reconocible pueda explicarse mediante una sola sustancia fácilmente identificable. Así, dos lotes de un mismo origen pueden conservar su carácter familiar y, sin embargo, ofrecer matices claramente distintos.",
+        "La historia de esta gramínea incluye oficios que no están relacionados directamente con los frascos de perfume: la confección de objetos a partir de sus raíces y la protección de parcelas frente a las lluvias. El perfume surge de un sistema vivo que interactúa con su entorno. Este recorrido no busca memorizar únicamente nombres químicos, sino entender cómo se conectan el paisaje, la planta, la labor del agricultor, la destilería y la evaluación de la materia aromática."
+      ],
+      "sources": [
+        "vetKew",
+        "vetProsea",
+        "vetBelhassen"
+      ]
+    },
+    {
+      "id": "identidad",
+      "title": "Chrysopogon y Vetiveria: dos nombres, una identidad de referencia",
+      "paragraphs": [
+        "Plants of the World Online acepta Chrysopogon zizanioides (L.) Roberty, perteneciente a la familia Poaceae. Linneo había descrito la planta en 1771 bajo el nombre Phalaris zizanioides; en 1903 Nash publicó la combinación Vetiveria zizanioides y en 1960 Roberty la situó en Chrysopogon. El epíteto específico ha sobrevivido a los cambios de género. Esta sucesión explica por qué artículos, antiguas etiquetas y listas de ingredientes utilizan denominaciones distintas para referirse al vetiver.",
+        "ISO 4716:2013 incluye expresamente el nombre aceptado y el sinónimo Vetiveria zizanioides. Es útil conservar ambos para la búsqueda documental, pero no extenderlos automáticamente a cualquier hierba de cultivo semejante. Kew sitúa la distribución nativa en el noreste de India hasta Indochina, incluyendo diversos territorios del sur y sudeste asiático. La amplia presencia contemporánea en América, África e islas de los océanos Índico y Pacífico refleja introducciones de la especie, no necesariamente áreas de origen botánico. Una procedencia comercial no es un nombre taxonómico.",
+        "También conviene distinguir el nombre de la especie de un cultivar seleccionado. La guía del Servicio de Conservación de Recursos Naturales estadounidense dedica sus observaciones a Sunshine, un tipo domesticado e incapaz de propagarse normalmente por semilla viable. Tal característica no permite afirmar que todas las poblaciones de Chrysopogon zizanioides sean estériles. Un producto identificado simplemente como vetiver no informa por sí mismo de la variedad agrícola, la edad de las raíces ni la forma de cultivo."
+      ],
+      "sources": [
+        "vetKew",
+        "vetFlora",
+        "vetISO",
+        "vetUSDA"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De las fibras olorosas de Asia al vetiver de Bourbon",
+      "paragraphs": [
+        "En el sur de Asia, el perfume de las raíces ha formado parte de la vida cotidiana desde antes de la expansión de la perfumería moderna. PROSEA documenta la confección de esteras, abanicos y pantallas con fibras radiculares; en India se conocen pantallas aromáticas llamadas tatties, concebidas también para favorecer el frescor. El objeto tejido y el aceite esencial pertenecen a formas distintas de aprovechar la planta. No son versiones equivalentes de un preparado medicinal y el uso tradicional no demuestra eficacia para tratar enfermedades.",
+        "El cultivo se extendió desde Asia por numerosas zonas tropicales y subtropicales. La isla de Réunion, conocida antiguamente como Bourbon, dio nombre al vetiver Bourbon, una denominación que persiste en el vocabulario de la perfumería. También existen tradiciones productivas de importancia en India, Java, Haití, China y otros lugares. Un libro histórico permite explicar la llegada de nuevos materiales al comercio, pero los datos de producción, precio y exportación de hace décadas no se deben presentar como cifras actuales.",
+        "En el sur de Haití, numerosas familias dependen de la venta de las raíces a las instalaciones que obtienen el aceite. Tras el paso del huracán Matthew, Naciones Unidas documentó proyectos destinados a reforzar cooperativas, trazabilidad y prácticas de conservación de suelo. Detrás del nombre de una procedencia hay relaciones de trabajo, decisiones de cultivo y una economía local. La calidad de un perfume puede apreciarse de forma más completa si no se separa su origen agrícola de su historia comercial."
+      ],
+      "sources": [
+        "vetProsea",
+        "vetKew",
+        "vetUNEP"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Una gramínea erecta, no una hierba cualquiera",
+      "paragraphs": [
+        "Vetiver forma macollas: numerosos brotes emergen cercanos unos de otros desde la base, creando una mata densa en lugar de una alfombra de tallos rastreros. Los tallos erectos están rodeados por vainas foliares y las hojas son largas, lineales y relativamente rígidas. Flora Zambesiaca describe plantas que pueden alcanzar dos metros o más, limbos de hasta noventa centímetros y anchuras de cuatro a veinte milímetros. El tamaño de una mata cambia con su edad, las condiciones ambientales y la procedencia del material vegetal.",
+        "Las inflorescencias son panículas de aspecto alargado y relativamente estrecho. Sus ramificaciones delgadas portan pequeñas espiguillas, bastante diferentes de las flores llamativas de una planta ornamental. La flora citada describe panículas de hasta treinta centímetros o más, con ramas dispuestas en grupos. Este detalle no contradice que ciertos cultivares se observen habitualmente sin producir semillas capaces de originar nuevas plantas. La aparición de una estructura floral y la fertilidad de las semillas son cuestiones distintas.",
+        "La semejanza con otras gramíneas aromáticas hace útil comparar órganos. Una hoja estrecha no demuestra identidad; la forma de la base, la arquitectura del conjunto floral, el hábito de crecimiento y la documentación botánica son necesarios cuando se pretende determinar una muestra. Para un aceite esencial de venta comercial, además de la identificación científica conviene medir las características del lote. La recreación de la planta florida de este capítulo ayuda a visualizar su aspecto, pero no constituye un espécimen reconocido por un herbario."
+      ],
+      "sources": [
+        "vetFlora",
+        "vetNCSU",
+        "vetUSDA",
+        "vetKew"
+      ]
+    },
+    {
+      "id": "raices",
+      "title": "El pequeño ecosistema que participa en una gran fragancia",
+      "paragraphs": [
+        "La red de raíces del vetiver está formada por fibras numerosas y largas, dispuestas de manera que pueden penetrar profundamente en su entorno. Parte de su peculiar química se origina en tejidos internos de la raíz. Del Giudice y sus colaboradores examinaron en 2008 mediante microscopía la relación entre estas estructuras y los microorganismos asociados. Detectaron bacterias estrechamente vinculadas con células y cavidades donde se acumula la esencia. Esta observación llevó a formular preguntas sobre la participación de la comunidad microbiana en el perfume.",
+        "Un experimento preliminar de Adams y colaboradores, publicado en 2004, comparó plantas Sunshine obtenidas mediante cultivo de tejidos para eliminar microorganismos con plantas convencionales. Tras cinco meses, los autores publicaron rendimientos de aceite del 0,02 % y 0,35 %, respectivamente, junto con perfiles químicos diferentes. Las plantas se cultivaron en sustratos esterilizados o no esterilizados según su grupo; por tanto, no es una comparación que por sí sola aísle el efecto de una única especie microbiana ni prediga la composición de una cosecha agrícola madura.",
+        "En la investigación de 2008, determinadas bacterias aisladas de raíces mostraron capacidad para transformar sesquiterpenos y modificar la expresión de una enzima vegetal implicada en su síntesis. Los resultados respaldan una hipótesis de interacción entre planta y microorganismos, no la afirmación de que toda la esencia la fabriquen las bacterias. Tampoco justifican añadir tierra, inocular cultivos domésticos o conservar raíces en malas condiciones. Una comunidad asociada a un organismo vivo no equivale a contaminación consentida de la materia prima ni a una ventaja sanitaria del aceite."
+      ],
+      "sources": [
+        "vetAdams",
+        "vetDelGiudice",
+        "vetMassardo"
+      ]
+    },
+    {
+      "id": "sostenibilidad",
+      "title": "La paradoja del vetiver: fijar el suelo o arrancar sus raíces",
+      "paragraphs": [
+        "Una banda de vetiver establecida siguiendo la forma de una ladera puede modificar el flujo superficial de agua. Sus numerosos tallos ofrecen resistencia al arrastre de sedimentos y una red radicular bien desarrollada ayuda a mantener la tierra en su sitio. La guía del USDA describe estas bandas vegetales como una de las prácticas de conservación en su ámbito de trabajo. No basta, sin embargo, con plantar una mata aislada: continuidad, establecimiento de la barrera, características de la pendiente y mantenimiento influyen en su funcionamiento.",
+        "En la producción de aceite, la misma estructura que protege el terreno es la parte que se extrae. Cuando se levantan simultáneamente muchas matas de una parcela inclinada, se remueve tierra que puede quedar expuesta al agua de lluvia. Un programa que conserva vetiver en bandas permanentes tiene objetivos distintos de una explotación donde se comercializan sus raíces. La paradoja aparece con especial claridad en la historia del cultivo haitiano, recogida por el National Research Council y posteriormente por iniciativas de Naciones Unidas.",
+        "Por eso, una etiqueta que declare carácter sostenible merece información verificable. El origen de las raíces, la renovación de parcelas, el manejo de zonas pendientes y la conservación de franjas vegetales permanentes son cuestiones más concretas que una fotografía de un campo verde. Naciones Unidas ha descrito proyectos para localizar parcelas y apoyar sistemas de trazabilidad y protección del suelo. Eso no certifica por extensión todos los frascos de una procedencia. También deben mantenerse separadas las plantas empleadas para producir perfume de las utilizadas en proyectos de tratamiento de suelos contaminados."
+      ],
+      "sources": [
+        "vetUSDA",
+        "vetNRC",
+        "vetUNEP",
+        "vetProsea"
+      ]
+    },
+    {
+      "id": "cosecha",
+      "title": "La edad de cosecha no es un número grabado en piedra",
+      "paragraphs": [
+        "Al cultivar vetiver para perfumería importa la cantidad de raíces, pero también qué fracción de aceite puede recuperarse de ellas y qué composición presenta. Un manual industrial de Naciones Unidas sitúa el desarrollo favorable de las raíces en muchos ambientes tropicales alrededor de quince a dieciocho meses. Es una referencia agronómica histórica y no un plazo válido para cualquier parcela. El propio manual advierte que el clima, los suelos, la nutrición y la madurez pueden modificar considerablemente los resultados.",
+        "Massardo y colaboradores estudiaron durante dos años plantas Sunshine trasplantadas en primavera en Campania, al sur de Italia. El rendimiento se mantuvo aproximadamente en 0,30 gramos de aceite por cien gramos de raíces durante los primeros seis meses, duplicándose durante los dos siguientes antes de disminuir en meses fríos. En sus análisis encontraron cuarenta y nueve componentes. Los autores relacionaron el patrón con el crecimiento de las raíces y las temperaturas ambientales. No supone que el máximo de un cultivo mediterráneo deba coincidir con el de una explotación tropical.",
+        "En campos de Nochikadu, Tamil Nadu, Yogendra y colaboradores compararon cosechas entre 2017 y 2019. La recuperación de aceite varió entre 0,65 y 1,45 % según los meses investigados; el rendimiento radicular registrado osciló entre 5,13 y 8,0 toneladas por hectárea. El texto comunica rendimientos de aceite de 35,94 a 100,36 litros por hectárea. Cada medida responde a una pregunta diferente: proporción de aceite recuperado, masa de raíces y volumen producido por superficie. No es correcto multiplicar los extremos de distintos meses para inventar un rendimiento de campo."
+      ],
+      "sources": [
+        "vetMassardo",
+        "vetYogendra",
+        "vetUNIDO",
+        "vetProsea"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "El viaje de las raíces desde el campo a la destilería",
+      "paragraphs": [
+        "A diferencia de un aceite exprimido de la piel de un cítrico, el vetiver se obtiene normalmente por destilación de raíces y material basal aromático. Una vez levantadas las matas, se retira la tierra adherida, se acondiciona y seca la materia vegetal según el proceso adoptado. Las raíces llegan a la destilería como una masa fibrosa, cuyo manejo es muy diferente del de una carga de flores. Que el destilado evoque tierra no significa que se deba destilar el barro adherido: la limpieza de la materia prima es parte de su control de calidad.",
+        "La obtención mediante vapor exige poner en contacto la carga vegetal y el vapor, condensar las sustancias arrastradas y recuperar el aceite de la fase acuosa. PROSEA documenta procesos históricos de duración muy variable entre Java, Réunion y el sur de India y observa un cambio de densidad entre las fracciones iniciales y tardías del destilado. Una parte importante del trabajo industrial consiste en recuperar y reunir las fracciones de manera controlada. Su composición relativa puede diferir en función del momento y de las condiciones de extracción.",
+        "En investigación se emplea también la hidrodestilación de pequeñas cantidades de raíz, en contacto con el agua, para evaluar el aceite presente en una muestra. Yogendra y colaboradores recuperaron el aceite de raíces preparadas mediante un equipo de laboratorio y un disolvente durante el procedimiento analítico. Eso no es idéntico a una operación comercial de vapor directo ni convierte los resultados en instrucciones para elaborar esencia en casa. Las operaciones que producen fracciones rectificadas o derivados químicos deben documentarse por separado: no es lo mismo un aceite integral que una materia obtenida al modificarlo."
+      ],
+      "sources": [
+        "vetProsea",
+        "vetUNIDO",
+        "vetYogendra",
+        "vetFilippi"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Una multitud de sesquiterpenos tras un olor reconocible",
+      "paragraphs": [
+        "El análisis de vetiver revela una mezcla muy elaborada de hidrocarburos y derivados oxigenados de sesquiterpenos. Entre los nombres de referencia aparecen khusimol, vetiselinenol, alfa-vetivona, beta-vetivona y beta-vetispireno. Los dos primeros son alcoholes; las vetivonas son cetonas, y el vetispireno es un hidrocarburo. La lista refleja distintos tipos de moléculas y no significa que los constituyentes aparezcan siempre en el mismo orden de abundancia. En una esencia cuya mezcla alcanza gran complejidad, los compuestos minoritarios tampoco deben ignorarse.",
+        "En el trabajo de Champagnat y colaboradores de 2006 se compararon aceites de nueve procedencias. Los autores identificaron unos ciento diez compuestos, principalmente sesquiterpenos, y publicaron para khusimol valores de 3,4 a 13,7 %, frente a 2,5 a 6,3 % de alfa-vetivona. Por otro lado, Burger y colaboradores encontraron en 2017, en tres aceites comerciales de Réunion, entre 0,6 y 8,9 % de khusimol y entre 8,4 y 13,3 % de alfa-vetivona. Los intervalos ilustran la diversidad entre trabajos y no son límites para declarar auténtico un lote.",
+        "Filippi y colaboradores mostraron en 2013 que muchos de los componentes se superponen cuando se intenta separarlos mediante cromatografía convencional. Emplearon técnicas bidimensionales y calibración interna para mejorar la identificación y cuantificación. También observaron transformaciones de ciertos alcoholes durante un modo de inyección cromatográfica. Una tabla de porcentajes es el resultado de un método que tiene condiciones y limitaciones, no una fotografía transparente de cada molécula. Los datos cuantitativos de dos informes pueden diferir tanto por la procedencia de las muestras como por la técnica utilizada."
+      ],
+      "sources": [
+        "vetChampagnat",
+        "vetBurger",
+        "vetFilippi"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "La búsqueda de la molécula que da carácter al perfume",
+      "paragraphs": [
+        "El vetiver suele describirse con facetas amaderadas, terrosas, secas y ahumadas. Al comparar dos frascos, una de esas facetas puede dominar en uno y pasar casi desapercibida en otro. Un perfume elaborado a partir de madera de cedro, raíces de vetiver o hojas de pachulí puede compartir impresiones de bosque, aunque el origen y los perfiles químicos sean completamente diferentes. La galería de este capítulo ayuda a comparar esos materiales sin sugerir que se sustituyan ni que las similitudes de olor tengan implicaciones terapéuticas.",
+        "Un punto especialmente fascinante es la búsqueda de las moléculas que aportan la impresión característica del vetiver. Belhassen y colaboradores combinaron en 2014 separaciones cromatográficas y olfatometría para investigar qué sustancias distinguía una nariz en cada fracción. Sus resultados cuestionaron la idea de que la khusimona, citada durante mucho tiempo como componente representativo del perfume, fuera la única responsable. Un compuesto puede producir una contribución importante incluso cuando apenas pesa en la composición global.",
+        "En un trabajo de Ouyang y colaboradores publicado en 2021 se confirmó mediante síntesis y evaluación olfativa el interés del compuesto (+)-2-epi-ziza-6(13)en-3-ona. Se comunicó un umbral de detección de 29 picogramos por litro de aire para la molécula evaluada. El picogramo es una billonésima de gramo: esa cifra da una idea de la sensibilidad de la percepción olfativa. No es una concentración para utilizar en una habitación, ni un dato de toxicidad, ni prueba de un efecto biológico sobre el comportamiento humano. Identificar un odorante particularmente potente tampoco reconstruye todo el perfil de la mezcla de origen."
+      ],
+      "sources": [
+        "vetBelhassen",
+        "vetOuyang",
+        "vetProsea",
+        "vetBurger"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "El laboratorio no es una consulta médica",
+      "paragraphs": [
+        "El vetiver se presenta a veces en textos divulgativos como aroma relajante. Esa afirmación no debe confundirse con un resultado clínico específico. Cheaha y colaboradores realizaron en 2016 un estudio de electroencefalograma y sueño en ratas Wistar adultas. En las condiciones ensayadas observaron aumento del tiempo de vigilia y reducción del sueño de ondas lentas, además de cambios en señales eléctricas cerebrales. El hallazgo aporta una pregunta interesante sobre la actividad sensorial en ese modelo, pero no es un estudio de personas que sufran insomnio, problemas de atención o ansiedad.",
+        "No podemos invertir ese resultado y recomendar el aceite para permanecer despierto, ni reinterpretarlo como prueba de que ayuda a dormir. La diferencia entre roedores instrumentados y seres humanos que usan un producto aromático es crucial. Además, una señal electroencefalográfica no equivale por sí misma a una mejoría de la salud; el significado de un cambio depende del contexto de exposición, el estado del organismo y la valoración de resultados clínicos relevantes. El atlas no traslada las concentraciones del experimento a instrucciones domésticas.",
+        "El equipo de Burger exploró en 2017 tres muestras comerciales de Réunion con ensayos de interés cosmético y antimicrobiano. No encontró una aportación cosmética innovadora especialmente significativa aparte del olor, aunque observó actividad en laboratorio frente a determinadas cepas bacterianas Gram positivas y una cepa de Candida glabrata. Un ensayo en medio de cultivo no permite afirmar que el aceite cure una infección cutánea o sustituya un conservante aprobado. Es necesario probar formulaciones reales, sus riesgos, su estabilidad y su eficacia con métodos adecuados antes de proponer un uso sanitario."
+      ],
+      "sources": [
+        "vetCheaha",
+        "vetBurger"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La autenticidad exige algo más que un cromatograma bonito",
+      "paragraphs": [
+        "ISO 4716:2013 establece características para evaluar la calidad de aceites esenciales identificados como Chrysopogon zizanioides de varias regiones productivas, enumeradas en su ficha pública: Réunion, China, Haití, Indonesia, Madagascar, Brasil y Comoras. La edición figura como confirmada en 2024. No hemos consultado el texto íntegro de pago; por tanto, el atlas no reproduce requisitos técnicos no verificados ni establece que las muestras de los artículos cumplen la totalidad de la norma. Un valor publicado en bibliografía experimental no debe presentarse como un límite ISO.",
+        "Schripsema y colaboradores analizaron ocho aceites comerciales en un estudio publicado en 2022. Encontraron seis tipos de adulterantes distribuidos en cuatro muestras y compararon la cromatografía de gases con la resonancia magnética nuclear de hidrógeno y carbono. En aquella investigación, ambas modalidades de resonancia permitieron detectar los seis materiales ajenos identificados; la cromatografía de gases no detectó la adición de aceites vegetales. La diferencia se entiende si se recuerda que una técnica centrada en volátiles puede no mostrar adecuadamente ciertas sustancias de poca volatilidad.",
+        "No puede interpretarse el resultado de ocho muestras como la frecuencia de fraude de toda la industria ni usarlo para sospechar automáticamente de un país. Una prueba bien realizada ofrece información de una muestra y puede ayudar a seleccionar otros análisis. En la compra de un aceite integral son importantes la denominación de la especie, las raíces utilizadas, la procedencia, el método, el lote y la transparencia sobre rectificación o transformación. El aroma agradable no basta para distinguir un destilado natural de una composición elaborada para imitarlo."
+      ],
+      "sources": [
+        "vetSchripsema",
+        "vetISO",
+        "vetFilippi",
+        "vetChampagnat"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Aceite de raíz y vetiver acetilado no son lo mismo",
+      "paragraphs": [
+        "El Comité Científico de Seguridad de los Consumidores de la Unión Europea recoge en su informe histórico sobre alérgenos de fragancia datos clínicos de sensibilización al aceite de vetiver. En un estudio de 1976 se registró una reacción positiva en doscientos pacientes; en otro de 1986, realizado en ochenta y seis pacientes previamente positivos a una mezcla de fragancias, hubo nueve reacciones positivas. Son grupos seleccionados y pruebas clínicas históricas, no estimaciones de incidencia en el público general. No deben reproducirse como pruebas caseras de tolerancia.",
+        "Existe además un dictamen del mismo comité de 2019 sobre aceite de vetiver acetilado, un ingrediente de perfumería obtenido por transformación química. Su conclusión de seguridad se refiere a un material concreto bajo condiciones de uso cosmético determinadas. La toxicidad por inhalación no se evaluó por falta de datos, según la propia opinión. No es correcto trasladar sus conclusiones al aceite esencial natural de raíz que trata esta ficha, ni inferir la seguridad de preparaciones caseras a partir de la autorización técnica de otro ingrediente.",
+        "El aceite esencial es una mezcla concentrada: no se recomienda ingerirlo ni aplicarlo puro. Debe mantenerse identificado, cerrado y fuera del alcance infantil y animal, evitando ojos, mucosas y piel dañada. ANSES desaconseja de forma general los aceites esenciales en niños y embarazadas; durante lactancia, enfermedades respiratorias, alergias o tratamientos, solicita orientación sanitaria. En caso de ingestión accidental consulta sin demora al Servicio de Información Toxicológica en España (91 562 04 20); ante síntomas graves llama al 112. La revisión sanitaria profesional independiente permanece pendiente antes de la comercialización."
+      ],
+      "sources": [
+        "geraniumAllergens",
+        "vetSCCSAVO",
+        "safetyAnses",
+        "safetySitSpain",
+        "safety112EU"
+      ]
+    }
+  ]
+}
