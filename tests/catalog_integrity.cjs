@@ -963,7 +963,7 @@ const sandDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/prem
 const sandArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/sandalo-image-provenance.json'),'utf8'));
 assert.equal(sandDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(sandDeep.profileId,'sandalo');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters,sandalo:sandDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.sandalo)),sandDeep.chapters);
 assert.equal(sandDeep.chapters.length,13);
 assert.equal(new Set(sandDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(sandDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3385);
@@ -1005,6 +1005,54 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(sandOil))),sandDeep
 assert.doesNotMatch(sandPanel,/Adams et al\. \(2004\) · comparación experimental|Schripsema et al\. \(2022\) · ocho aceites comerciales/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel,vetPanel])assert.doesNotMatch(panel,/Kununurra \(2012\) · 32 árboles de 16 años|Kucharska et al\. \(2021\) · seis aceites comerciales/);
 console.log('PASS: independent sandalwood chapters, 3385 words, 18 new sources, seven WebP images, seven contextual tables and preserved prior editions.');
+
+// Nineteenth long-form edition: Atlas cedar botany, forest conservation, and olfactometry.
+const atlDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-136-cedro.json'),'utf8'));
+const atlArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/cedro-image-provenance.json'),'utf8'));
+assert.equal(atlDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(atlDeep.profileId,'cedro');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters,sandalo:sandDeep.chapters,cedro:atlDeep.chapters});
+assert.equal(atlDeep.chapters.length,13);
+assert.equal(new Set(atlDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(atlDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3485);
+assert.equal(Object.keys(atlDeep.sources).length,14);
+const atlOil=d.oils.find(o=>o.id==='cedro'),atlPanel=d.longReadPanel(atlOil);
+assert.equal((atlPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((atlPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(atlOil).filter(x=>x[0]==='longread').length,1);
+for(const c of atlDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(atlPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(atlOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(atlDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('cedro').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(atlArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(atlArt.images).length,7);
+assert.equal((atlPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((atlPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((atlPanel.match(/class="reading-metrics"/g)||[]).length,7);
+assert.equal((atlPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(atlArt.images)){
+ assert.ok(atlDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/cedro/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.cedro[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(atlPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(atlArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.cedro)),{"botanica":["cedro","cedro-himalaya","cedro-libano","cedro-virginia","cedro-texas"],"olfato":["sandalo","vetiver","pachuli","cipres","incienso"]});
+for(const term of ["2,5–2,6 mL/100 g","7,4–16,4 %","40,19 %","10,49 %","32","4-acetil-1-metilciclohexeno","19 de 43 (44 %)","6 de 41 (15 %)","ISO 4724:2004","ISO 4725:2004","En Peligro","91 562 04 20"])assert.ok(atlPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(atlOil))),atlDeep.chapters);
+assert.doesNotMatch(atlPanel,/Kununurra \(2012\) · 32 árboles de 16 años|Carnarvon \(2023\)/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel,vetPanel,sandPanel])assert.doesNotMatch(panel,/Uehara et al. \(2017\) · olfatometría|Linares et al. \(2011\) · sensibilidad/);
+console.log('PASS: independent Atlas cedar chapters, 3485 words, 14 new sources, seven WebP images, seven contextual tables and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
