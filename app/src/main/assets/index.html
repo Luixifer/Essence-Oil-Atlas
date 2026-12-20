@@ -472,9 +472,11 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
 .reader-screen .longread .reading-metrics{margin:14px 0;padding:10px 13px;border:1px solid var(--line);border-radius:12px}
 .reader-screen .longread .reading-metrics h4{margin:0 0 8px;font-size:16px}
 .reader-screen .longread .reading-metrics dl{margin:0}
-.reader-screen .longread .reading-metrics dl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:baseline}
-.reader-screen .longread .reading-metrics dt,.reader-screen .longread .reading-metrics dd{margin:0;font:inherit;overflow-wrap:anywhere}
-.reader-screen .longread .reading-metrics dd{font-weight:650;font-variant-numeric:tabular-nums}
+/* Keep short pairs on one line; long values move below their label instead of compressing it. */
+.reader-screen .longread .reading-metrics dl>div{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:12px;row-gap:4px;padding:9px 0;border-top:1px solid var(--line);align-items:baseline}
+.reader-screen .longread .reading-metrics dt,.reader-screen .longread .reading-metrics dd{margin:0;font:inherit;max-width:100%;overflow-wrap:anywhere;word-break:normal;text-align:start}
+.reader-screen .longread .reading-metrics dt{flex:1 1 auto;min-width:min(100%,7.5rem)}
+.reader-screen .longread .reading-metrics dd{flex:0 1 auto;min-width:0;font-weight:650;font-variant-numeric:tabular-nums}
 .reader-screen .longread .reading-metrics .muted{margin:8px 0 0;font-size:14px;line-height:1.5}
 :root[data-text-size=large] main.reader-screen .longread .editorial-block h3{font-size:25px}
 :root[data-text-size=large] main.reader-screen .longread .reading-deck{font-size:19px}
