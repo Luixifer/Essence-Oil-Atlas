@@ -915,7 +915,7 @@ const vetDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premi
 const vetArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/vetiver-image-provenance.json'),'utf8'));
 assert.equal(vetDeep.status,'editorial-draft-not-professionally-reviewed');
 assert.equal(vetDeep.profileId,'vetiver');
-assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters});
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs.vetiver)),vetDeep.chapters);
 assert.equal(vetDeep.chapters.length,13);
 assert.equal(new Set(vetDeep.chapters.map(c=>c.id)).size,13);
 assert.equal(vetDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3301);
@@ -957,6 +957,54 @@ assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(vetOil))),vetDeep.c
 assert.doesNotMatch(vetPanel,/Tripathi y Hazarika \(2014\) · resultado agronómico|EFSA \(2025\) · cinco lotes de un aditivo para piensos/);
 for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel])assert.doesNotMatch(panel,/Adams et al\. \(2004\) · comparación experimental|Schripsema et al\. \(2022\) · ocho aceites comerciales/);
 console.log('PASS: independent vetiver chapters, 3301 words, 21 sources, seven WebP images, six contextual tables and preserved prior editions.');
+
+// Eighteenth long-form edition: sandalwood host ecology, heartwood and fragrance chemistry.
+const sandDeep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-135-sandalo.json'),'utf8'));
+const sandArt=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/sandalo-image-provenance.json'),'utf8'));
+assert.equal(sandDeep.status,'editorial-draft-not-professionally-reviewed');
+assert.equal(sandDeep.profileId,'sandalo');
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepMonographs)),{lavanda:deep.chapters,'arbol-te':teaDeep.chapters,menta:mintDeep.chapters,eucalipto:eucDeep.chapters,romero:rozDeep.chapters,limon:lemDeep.chapters,bergamota:bergDeep.chapters,incienso:incDeep.chapters,'manzanilla-alemana':chamDeep.chapters,manzanilla:romChamDeep.chapters,'ylang-ylang':ylangDeep.chapters,'rosa-damasco':roseDeep.chapters,neroli:nerDeep.chapters,geranio:gerDeep.chapters,palmarosa:palDeep.chapters,pachuli:patDeep.chapters,vetiver:vetDeep.chapters,sandalo:sandDeep.chapters});
+assert.equal(sandDeep.chapters.length,13);
+assert.equal(new Set(sandDeep.chapters.map(c=>c.id)).size,13);
+assert.equal(sandDeep.chapters.flatMap(c=>c.paragraphs).join(' ').split(/\s+/).length,3385);
+assert.equal(Object.keys(sandDeep.sources).length,18);
+const sandOil=d.oils.find(o=>o.id==='sandalo'),sandPanel=d.longReadPanel(sandOil);
+assert.equal((sandPanel.match(/data-editorial-part="reading-/g)||[]).length,13);
+assert.equal((sandPanel.match(/data-jump="reading-/g)||[]).length,13);
+assert.equal(d.readerSectionsFor(sandOil).filter(x=>x[0]==='longread').length,1);
+for(const c of sandDeep.chapters){
+ assert.ok(c.title.length>12&&c.paragraphs.length>=3&&c.sources.length>=2);
+ assert.ok(sandPanel.includes('id="reading-'+c.id+'"'));
+ for(const paragraph of c.paragraphs)assert.ok(paragraph.length>100);
+ for(const key of c.sources){assert.ok(d.sources[key]?.[1].startsWith('https://'),key);assert.ok(d.editorialReferenceKeys(sandOil).includes(key),key);}
+}
+for(const [key,value] of Object.entries(sandDeep.sources)){
+ assert.deepEqual(JSON.parse(JSON.stringify(d.sources[key])),value);
+ assert.ok(d.sourceDirectoryMatches('sandalo').some(x=>x.key===key&&x.profileCount===1),key);
+}
+assert.equal(sandArt.status,'ai-generated-editorial-recreations');
+assert.equal(Object.keys(sandArt.images).length,7);
+assert.equal((sandPanel.match(/class="reading-photo"/g)||[]).length,7);
+assert.equal((sandPanel.match(/class="reading-gallery"/g)||[]).length,2);
+assert.equal((sandPanel.match(/class="reading-metrics"/g)||[]).length,7);
+assert.equal((sandPanel.match(/Recreación generada por IA/g)||[]).length,7);
+for(const [chapter,a] of Object.entries(sandArt.images)){
+ assert.ok(sandDeep.chapters.some(c=>c.id===chapter));
+ assert.ok(a.path.startsWith('photos/editorial/sandalo/'));
+ const bytes=fs.readFileSync(path.join(root,a.path));
+ assert.equal(bytes.length,a.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),a.sha256);
+ assert.equal(bytes.subarray(0,4).toString(),'RIFF');assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+ assert.deepEqual(JSON.parse(JSON.stringify(d.chapterPhotos.sandalo[chapter])),{path:a.path,alt:a.alt,caption:a.caption,width:a.width,height:a.height});
+ assert.ok(sandPanel.includes('src="'+a.path+'"'));
+}
+assert.ok(Object.values(sandArt.images).reduce((n,a)=>n+a.bytes,0)<1500000);
+assert.deepEqual(JSON.parse(JSON.stringify(d.readingGalleries.sandalo)),{"botanica":["sandalo","sandalo-australiano","amyris","cedro","palo-santo"],"olfato":["vetiver","pachuli","incienso","mirra","rosa-damasco"]});
+for(const term of ['ISO 3518:2025','ISO 22769:2022','5,8 kg','43,7 kg','6,2 %','2,9 %','54,0 / 38,1 %','1,6 / 25,4 %','34 intervenciones','0 de 6','1,5 %','91 562 04 20','SaCYP736A167','haustorios'])assert.ok(sandPanel.includes(term),term);
+assert.deepEqual(JSON.parse(JSON.stringify(d.deepChaptersFor(sandOil))),sandDeep.chapters);
+assert.doesNotMatch(sandPanel,/Adams et al\. \(2004\) · comparación experimental|Schripsema et al\. \(2022\) · ocho aceites comerciales/);
+for(const panel of [deepPanel,teaPanel,mintPanel,eucPanel,rozPanel,lemPanel,bergPanel,incPanel,chamPanel,romChamPanel,ylangPanel,rosePanel,nerPanel,gerPanel,palPanel,patPanel,vetPanel])assert.doesNotMatch(panel,/Kununurra \(2012\) · 32 árboles de 16 años|Kucharska et al\. \(2021\) · seis aceites comerciales/);
+console.log('PASS: independent sandalwood chapters, 3385 words, 18 new sources, seven WebP images, seven contextual tables and preserved prior editions.');
 
 const directory=d.sourceDirectoryRecords();
 assert.equal(directory.length,Object.keys(d.sources).length);
