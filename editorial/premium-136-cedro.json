@@ -1,0 +1,257 @@
+{
+  "edition": "0.1.136",
+  "status": "editorial-draft-not-professionally-reviewed",
+  "profileId": "cedro",
+  "sources": {
+    "atlKew": [
+      "Royal Botanic Gardens, Kew · Cedrus atlantica, nombre aceptado y sinónimos",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A50881822-1"
+    ],
+    "atlOregon": [
+      "Oregon State University · Cedrus atlantica, hábito, hojas y conos",
+      "https://landscapeplants.oregonstate.edu/plants/cedrus-atlantica"
+    ],
+    "atlOregonGenus": [
+      "Oregon State University · comparación morfológica de cedros verdaderos",
+      "https://treespnw.forestry.oregonstate.edu/conifer_genera/true_cedar.html"
+    ],
+    "atlFsc": [
+      "Field Studies Council · guía de identificación del cedro del Atlas",
+      "https://conifers.fscbiodiversity.uk/kb/Text/Cedrus%20atlantica"
+    ],
+    "atlEuforgen": [
+      "EUFORGEN · ecología y recursos genéticos de Cedrus atlantica",
+      "https://www.euforgen.org/species/cedrus-atlantica/"
+    ],
+    "atlRbge": [
+      "Royal Botanic Garden Edinburgh · distribución y amenazas de Cedrus atlantica",
+      "https://threatenedconifers.rbge.org.uk/conifers/cedrus-atlantica"
+    ],
+    "atlLinares": [
+      "Linares et al. (2011) · sensibilidad a la sequía en bosques del Atlas Medio",
+      "https://www.mdpi.com/1999-4907/2/3/777"
+    ],
+    "atlAberchane": [
+      "Aberchane, Fechtal y Chaouch (2004) · aceite de madera de siete procedencias marroquíes",
+      "https://doi.org/10.1080/10412905.2004.9698793"
+    ],
+    "atlAgris": [
+      "FAO AGRIS · registro bibliográfico del estudio de aceite de cedro marroquí",
+      "https://agris.fao.org/search/en/providers/122535/records/65df3fbf7c7033e84bed1d73"
+    ],
+    "atlIsoVirginia": [
+      "ISO 4724:2004 · aceite de madera de Juniperus virginiana",
+      "https://www.iso.org/standard/32033.html"
+    ],
+    "atlIsoTexas": [
+      "ISO 4725:2004 · aceite de madera de Juniperus mexicana",
+      "https://www.iso.org/standard/34879.html"
+    ],
+    "atlCork": [
+      "University College Cork · cedro del Atlas, patrimonio y usos históricos de la madera",
+      "https://www.ucc.ie/en/tree-explorers/trees/a-z/cedrusatlantica/"
+    ],
+    "atlUehara": [
+      "Uehara et al. (2017) · olfatometría de aceite de madera del cedro del Atlas",
+      "https://pubmed.ncbi.nlm.nih.gov/28968531/"
+    ],
+    "atlBoudarene": [
+      "Boudarene et al. (2004) · análisis de aceites de ramillas, acículas y madera de Argelia",
+      "https://doi.org/10.1080/10412905.2004.9698790"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "descubrir",
+      "title": "El aroma de un bosque que tarda décadas en crecer",
+      "paragraphs": [
+        "Imaginemos el interior de un bosque de montaña en el norte de África: coronas de agujas verdes y azuladas, grandes ramas casi horizontales y troncos que prolongan su vida durante generaciones. El cedro del Atlas es una de las coníferas que mejor evocan ese paisaje. Sin embargo, la fragancia de un aceite obtenido de su madera no equivale al aire de un bosque vivo. La destilación selecciona una colección de moléculas de un material concreto, mientras que en el bosque se mezclan las emanaciones de numerosas plantas, el suelo y la humedad.",
+        "Una manera de apreciar este aceite es compararlo mentalmente con los otros aromas de coníferas. El pino y el abeto de acículas suelen aportar una impresión inicial fresca, aérea y resinosa; la madera del cedro del Atlas se asocia a un fondo más seco, cálido y denso. Son descripciones de perfumería, no propiedades físicas medidas ni promesas de efectos sobre el organismo. Su perfil químico, rico en ciertos sesquiterpenos, explica por qué no debemos esperar que huela exactamente igual a un destilado de hojas.",
+        "Importa de qué bosque o plantación procede la madera, qué parte se aprovechó y cómo se destiló. La conservación no es un asunto marginal: a diferencia de una especie herbácea cosechada en meses, una conífera de gran porte necesita mucho tiempo para reemplazar su biomasa. El valor cultural y ambiental del paisaje no cabe dentro del pequeño volumen de aceite obtenido."
+      ],
+      "sources": [
+        "atlKew",
+        "atlRbge",
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "identidad",
+      "title": "Por qué no todos los aceites de cedro son cedro",
+      "paragraphs": [
+        "Cedrus atlantica (Endl.) G.Manetti ex Carrière es el nombre aceptado en la base Plants of the World Online de Kew. La publicación del nombre se remonta a 1855 y entre sus antecedentes nomenclaturales figura Pinus atlantica. Otras clasificaciones sitúan el cedro norteafricano como subespecie del cedro del Líbano, Cedrus libani subsp. atlantica. Estas diferencias reflejan criterios taxonómicos, no necesariamente errores de etiquetado. Lo esencial es que se documente la entidad botánica empleada y que una denominación histórica pueda relacionarse con la interpretación actual.",
+        "La verdadera confusión aparece cuando se aplica la palabra cedro a árboles de otro género. Los cedros del Atlas, del Himalaya y del Líbano son pináceas; los productos Virginia y Texas se fabrican habitualmente a partir de enebros de la familia Cupressaceae. Sus aceites no son equivalentes por compartir un nombre comercial. Incluso cuando dos especies pertenecen al género Cedrus, sus perfiles pueden solaparse sin ser idénticos y la procedencia influye en la composición. El nombre latino y el órgano destilado son más informativos que una ilustración de un árbol en el envase.",
+        "Las variedades ornamentales de follaje azulado tampoco constituyen por sí mismas un tipo químico de perfumería. Una selección de jardín como 'Glauca' describe características hortícolas; no demuestra que su madera tenga más himachalenos o que produzca mejor aceite. Un catálogo serio distingue identidad taxonómica, selección hortícola y lote comercial, y no utiliza una fotografía de acículas plateadas como certificado de autenticidad. Las imágenes comparativas ayudan a situar las alternativas botánicas, pero no sustituye un ejemplar de herbario identificado."
+      ],
+      "sources": [
+        "atlKew",
+        "atlOregon",
+        "atlOregonGenus",
+        "atlIsoVirginia",
+        "atlIsoTexas"
+      ]
+    },
+    {
+      "id": "historia",
+      "title": "De las montañas al taller de carpintería",
+      "paragraphs": [
+        "Mucho antes de que el consumidor conociera el cedro en frascos pequeños, su madera formaba parte de una economía material. En Marruecos se empleó para trabajos de carpintería y decoración arquitectónica. Entre los ejemplos descritos por University College Cork se encuentran monumentos históricos de Marrakech, como la madrasa Ben Youssef. En ese contexto el interés por la madera no se reduce a su olor: su textura, disponibilidad, estructura y comportamiento como material eran importantes para quienes trabajaban con ella.",
+        "El valor de aquellos edificios no autoriza a atribuir cualquier referencia antigua al cedro del Atlas. Los textos históricos que hablan simplemente de cedro pueden referirse a otros árboles o a intercambios comerciales de madera sin identificación botánica moderna. El cedro del Líbano posee su propia tradición cultural en el Mediterráneo oriental. Tampoco se debe identificar de manera automática un ungüento antiguo o un material de embalsamamiento con el aceite esencial actual, ya que las preparaciones históricas y las técnicas analíticas modernas son realidades distintas.",
+        "La introducción del árbol en jardines europeos muestra otra dimensión de su historia. Su silueta y determinadas selecciones azuladas lo hicieron atractivo como ornamental; en una localidad fuera del Atlas podemos contemplar un ejemplar vivo sin que el aceite comercial proceda de él. El origen nativo de una especie, el lugar donde crece un ejemplar y el país donde se envasa un destilado son tres datos independientes. Esta distinción es particularmente útil al interpretar etiquetas de aspecto tradicional o nombres geográficos utilizados como reclamo."
+      ],
+      "sources": [
+        "atlCork",
+        "atlKew",
+        "atlOregon",
+        "atlFsc"
+      ]
+    },
+    {
+      "id": "botanica",
+      "title": "Acículas agrupadas y una arquitectura que cambia con la edad",
+      "paragraphs": [
+        "En el campo, un cedro del Atlas joven suele presentar una copa aproximadamente piramidal. A medida que envejece, la disposición de los pisos de ramas puede abrirse y dar una silueta mucho más ancha y aplanada. Su tronco desarrolla una corteza rugosa; las grandes ramas forman soportes para ramificaciones menores con numerosas agujas persistentes. Se trata de una conífera de la familia Pinaceae, no de un árbol de hojas anchas cuyo nombre popular aluda únicamente al olor de su madera.",
+        "Una característica especialmente interesante es la existencia de dos clases de brotes. En los brotes de extensión, las acículas aparecen de manera individual a lo largo de la ramilla. En brotes muy cortos y leñosos se reúnen formando densos penachos. La descripción de Oregon State University indica una longitud aproximada de dos centímetros y grupos de diez a veinte hojas; otras guías registran cifras algo distintas. Un recuento en una sola ramilla no es una clave infalible, pues la edad del brote y la variación individual importan.",
+        "El cedro del Himalaya ofrece un contraste práctico: con frecuencia presenta un extremo de rama y una guía principal más péndulos y agujas más largas. El cedro del Líbano se parece mucho más al norteafricano, por lo que la identificación exige considerar varios caracteres a la vez. El color azulado del follaje aparece también en formas cultivadas y puede verse alterado por la luz de la fotografía. La identificación profesional combina caracteres vegetativos y reproductores, procedencia de la planta y, cuando es necesario, evidencia genética."
+      ],
+      "sources": [
+        "atlOregon",
+        "atlOregonGenus",
+        "atlFsc"
+      ]
+    },
+    {
+      "id": "reproduccion",
+      "title": "Las piñas que no suelen caer enteras",
+      "paragraphs": [
+        "Los cedros no producen los frutos carnosos propios de muchas angiospermas. Sus estructuras reproductoras son conos. Los pequeños conos masculinos o polínicos se distinguen de los femeninos que desarrollan semillas; en el Atlas, la liberación del polen tiene lugar habitualmente en otoño, según la descripción dendrológica de Oregon State University. La imagen de esta ficha representa conos femeninos en distintos estadios: su posición erguida, sobre el eje de la rama, es un buen detalle que buscar cuando se observa un árbol vivo.",
+        "Los conos de semillas tienen una forma que recuerda a un pequeño barril. El proceso de maduración requiere tiempo, indicado como aproximadamente dos años en esa misma guía. Al madurar, las escamas se desprenden en el propio árbol y liberan las semillas. Queda el eje, en lugar de producirse necesariamente la caída de una piña intacta como ocurre con determinadas especies de pino. Esta particularidad explica por qué buscar todos los caracteres reproductores debajo del cedro puede conducir a una observación incompleta.",
+        "La reproducción es asimismo una cuestión forestal. Encontrar árboles adultos con semillas no garantiza que existan suficientes ejemplares jóvenes creciendo bajo ellos. La disponibilidad de micrositios favorables, el agua, la competencia y el pastoreo pueden condicionar el establecimiento. Los conos y las acículas tienen identidad química propia y podrían estudiarse por separado; en este atlas la definición de aceite de cedro del Atlas se limita al destilado de madera. No trasladamos automáticamente un estudio realizado con conos o follaje a la materia prima aquí descrita."
+      ],
+      "sources": [
+        "atlOregon",
+        "atlOregonGenus",
+        "atlFsc",
+        "atlRbge"
+      ]
+    },
+    {
+      "id": "bosque",
+      "title": "Bosques de montaña, sequía y conservación",
+      "paragraphs": [
+        "El área natural del cedro del Atlas se extiende por montañas de Marruecos y Argelia, con poblaciones separadas en distintos macizos. EUFORGEN sitúa los ambientes de la especie habitualmente entre unos 1.300 y 2.600 metros de altitud, con gran amplitud de precipitaciones anuales. Es una referencia biogeográfica, no un rango obligatorio para el superviviente de jardín ni una receta de plantación. En montaña pueden cambiar muy rápidamente las condiciones de humedad, exposición al viento, profundidad del suelo y duración de las nevadas.",
+        "Los anillos de crecimiento conservan información sobre el pasado del árbol. Linares y colaboradores estudiaron cuatro parcelas en el Atlas Medio y obtuvieron testigos de 32 cedros vivos para reconstruir cambios de crecimiento en relación con el clima. Detectaron una tendencia de declive desde comienzos de los años ochenta y mayor sensibilidad a la sequía. Al combinar la dendrocronología con datos de estructura forestal, pudieron observar diferencias entre rodales y características de los árboles. El resultado no significa que todas las poblaciones de toda la cordillera sigan una trayectoria idéntica.",
+        "Los autores plantearon que la falta de agua, el aprovechamiento de madera y el pastoreo pueden favorecer cambios de composición hacia especies más tolerantes. El Royal Botanic Garden Edinburgh recoge la evaluación de Cedrus atlantica en la categoría En Peligro. Las amenazas incluyen explotación forestal, incendios, presión del pastoreo, regeneración insuficiente y estrés climático. La fragmentación refuerza el interés de conservar distintas poblaciones y sus recursos genéticos. No significa que todo material de esta especie sea ilegítimo, pero su conservación no puede quedar al margen del comercio.",
+        "Una posible vía es valorizar subproductos de una industria maderera legítima, con trazabilidad de los restos hasta la entrada de madera autorizada. Pero la expresión subproducto no demuestra por sí sola que la fuente sea sostenible. Como comprador se puede solicitar información sobre país y zona de aprovechamiento, naturaleza de los restos y sistema de gestión o verificación aplicado al lote. Cuando no existe documentación suficiente, hay motivos para preferir una cadena de suministro mejor descrita, aunque la presentación del aceite menos transparente resulte más atractiva."
+      ],
+      "sources": [
+        "atlEuforgen",
+        "atlRbge",
+        "atlLinares",
+        "kewAtlasCedar"
+      ]
+    },
+    {
+      "id": "madera",
+      "title": "Lo que viaja del aserradero al alambique",
+      "paragraphs": [
+        "Una fracción fundamental del aroma comercial procede de la madera y no de las agujas del cedro. Los residuos de aserrado, las virutas y otras fracciones leñosas representan materiales que pueden estudiarse como fuente aromática. La ficha bibliográfica de FAO AGRIS del trabajo de Aberchane y colaboradores incluye el serrín entre sus descriptores. Esto nos acerca a la realidad de un destilado de madera: en vez de recoger flores delicadas se trabaja con partículas lignificadas, cuya superficie y humedad condicionan el transporte de calor y masa.",
+        "El duramen y la albura tienen distinta historia fisiológica dentro del tronco. La fracción interna ya no desempeña el mismo papel conductor que la madera más reciente; su composición de extractivos puede diferir. Sin una descripción exacta del material utilizado en un experimento, no es correcto convertir el resultado en una afirmación acerca de todo el duramen de la especie. Tocón, raíces, ramas, madera de tronco y residuos mixtos tampoco deberían agruparse indiscriminadamente bajo una supuesta concentración característica. La comparación exige conocer cómo se construyó la muestra. Boudarene y colaboradores investigaron por separado material de acículas, ramillas y madera de Argelia mediante cromatografía; el resumen comunica diferencias cualitativas y cuantitativas. Los intervalos de ese conjunto heterogéneo no son una especificación exclusiva para el aceite de madera.",
+        "La investigación marroquí publicada en 2004 encontró diferencias entre siete procedencias y señaló que las muestras de Adrej, Tounfite, Tamjilt y Ajdir ofrecieron los mayores rendimientos de aquel conjunto. El dato tiene interés histórico y experimental; no permite recomendar una zona de extracción actual, ni clasificar permanentemente las montañas por calidad del perfume. Los muestreos representan determinados materiales en unas condiciones analíticas concretas. Una etiqueta que especifique el origen de un lote aporta información útil, pero todavía necesita explicar la preparación de la madera y el control químico."
+      ],
+      "sources": [
+        "atlAberchane",
+        "atlAgris",
+        "cedarReview2026",
+        "atlBoudarene"
+      ]
+    },
+    {
+      "id": "destilacion",
+      "title": "Extraer el perfume conservando su identidad",
+      "paragraphs": [
+        "Al introducir vapor en un lecho de madera fragmentada, parte de sus moléculas volátiles pasa a la corriente caliente y después se recupera mediante condensación. En la hidrodestilación, por el contrario, el agua caliente entra en contacto directo con el material. La diferencia no es meramente terminológica: los tiempos de contacto, la distribución térmica, la preparación de las partículas y la duración de la destilación pueden influir en el extracto final. Este capítulo describe principios industriales, no instrucciones para destilar aceites en casa.",
+        "En el estudio de Aberchane, Fechtal y Chaouch ambos procedimientos dieron rendimientos aproximadamente equivalentes, en torno a 2,5–2,6 mL/100 g. Se trata de volumen recuperado por masa de muestra y no de un porcentaje en masa. Para convertir entre ambas formas de expresión harían falta datos como la densidad del aceite y la base de humedad del material. Tampoco debe deducirse de este resultado que cualquier equipo o cualquier lote de madera vaya a proporcionar el mismo volumen de aceite.",
+        "La cantidad obtenida no es la única medida de interés. Un productor podría recuperar más volumen mediante cambios de proceso sin reproducir exactamente el perfil olfativo anterior. La destilación, la separación de fases y el almacenamiento forman parte de la historia del producto. Las operaciones posteriores de rectificación o fraccionamiento pueden modificarlo, por lo que conviene declararlas. Un aceite esencial destilado de madera, una fracción enriquecida y una composición de perfume reconstruida pueden ser materias primas útiles, siempre que cada una se venda con una denominación transparente."
+      ],
+      "sources": [
+        "atlAberchane",
+        "atlAgris",
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "quimica",
+      "title": "Himachalenos y atlantonas: la firma de las muestras",
+      "paragraphs": [
+        "Entre las moléculas que aparecen en la madera destilada del cedro del Atlas destacan los himachalenos. Alfa, beta y gamma designan estructuras isoméricas diferenciadas de hidrocarburos sesquiterpénicos; no son grados de pureza ni distintas concentraciones de una misma molécula. Las atlantonas son compuestos sesquiterpénicos oxigenados, con grupos cetona. El prefijo que distingue un isómero geométrico, como (E) en la alfa-atlantona, no es una ornamentación del nombre. La precisión de estas denominaciones tiene consecuencias cuando se contrastan tablas químicas.",
+        "El estudio de 2004, con siete orígenes, informó de intervalos de abundancia para cuatro componentes destacados. Especialmente interesante es la variación del (E)-alfa-atlantona, del 5,2 al 29,5 %. No debe sumarse el extremo superior de cada intervalo: esos extremos pueden proceder de aceites distintos. La tabla de Ailli y colaboradores, publicada en 2023, ofrece un ejemplo independiente con 40,19 % de beta-himachaleno, 15,74 % de alfa y 10,49 % de gamma. El resultado de gamma incluso rebasa el intervalo de 2004.",
+        "Este contraste recuerda por qué conviene documentar método, procedencia y modo de expresión. Un porcentaje de abundancia relativa cromatográfica depende de cómo se cuantificó y no equivale automáticamente a gramos exactos de compuesto por cien gramos de aceite. La identificación suele apoyarse en espectros de masas e índices de retención, combinados con referencias apropiadas. Un pico muy abundante no basta para una identificación de especie. La tabla reúne resultados de estudios distintos sin convertirlos en una especificación de comercialización ni extrapolarlos a los componentes que no se analizaron."
+      ],
+      "sources": [
+        "atlAberchane",
+        "atlasWoodAilli2023",
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "olfato",
+      "title": "Aprender a distinguir las maderas con la nariz",
+      "paragraphs": [
+        "Un vocabulario aromático útil no necesita imponer a todos los lectores la misma percepción. En el cedro del Atlas podemos explorar una sensación de madera seca, un fondo cálido y un matiz resinoso o balsámico, según el lote y la experiencia individual. La comparación con una viruta recién cortada ayuda a evocar la familia olfativa, aunque el destilado no reproduzca todos los olores de una superficie de madera. Es preferible utilizar metáforas reconocibles y describir cómo cambia una impresión antes que asignar al aceite una nota emocional universal.",
+        "La biblioteca de maderas de Essence Oil Atlas permite comparar el carácter del cedro con el sándalo blanco, el vetiver y el pachulí. Sus materias de partida son diferentes: madera, raíces y hojas, respectivamente. Sus moléculas características tampoco son las mismas. Un cedro de Virginia o Texas ofrece una comparación todavía más relevante, ya que su denominación coincide parcialmente y sin embargo puede mostrar perfiles de sesquiterpenos distintos. Que una nota recuerde a otra no permite concluir que los aceites procedan del mismo género.",
+        "En perfumería se distingue entre la primera impresión de una composición y las facetas que persisten al pasar el tiempo. La abundancia de hidrocarburos de quince carbonos en estos aceites permite entender su papel habitual como fondo aromático frente a numerosos destilados ricos en monoterpenos. Pero la persistencia también depende de la formulación, el soporte, la volatilidad individual y los umbrales de percepción. No confundamos un compuesto mayoritario en cromatografía con el que necesariamente domina la experiencia olfativa: una sustancia minoritaria puede ser perceptible en concentraciones muy pequeñas. En 2017, Uehara y colaboradores realizaron un análisis olfatométrico de dilución de extracto con doce evaluadores. Identificaron la vestitenona y el 4-acetil-1-metilciclohexeno como los odorantes de mayor potencia en sus ensayos. Este hallazgo es particularmente valioso: las moléculas que suelen aparecer en los primeros puestos de una lista cromatográfica no son necesariamente las que mejor explican el olor. No implica que todos los lotes tengan el mismo equilibrio olfativo."
+      ],
+      "sources": [
+        "atlAberchane",
+        "cedarReview2026",
+        "atlasWoodAilli2023",
+        "atlUehara"
+      ]
+    },
+    {
+      "id": "autenticidad",
+      "title": "La documentación que un nombre comercial no puede sustituir",
+      "paragraphs": [
+        "Al comparar frascos de cedro es útil reunir, antes que nada, nombre botánico, parte vegetal, país de origen, número de lote, fecha y método de extracción. La información suma valor cuando se conecta a un certificado analítico del mismo lote. Un informe genérico adjunto a toda la línea comercial no prueba que la muestra que se compró tenga aquella composición. La cromatografía puede mostrar componentes habituales de los aceites leñosos, pero la interpretación requiere una referencia adecuada para la especie y experiencia analítica.",
+        "Por el parecido de los nombres comerciales hay un error fácil de cometer al consultar normas técnicas. ISO 4724:2004 se refiere al aceite de madera de cedro de Virginia, identificado como Juniperus virginiana. ISO 4725:2004 se refiere al cedro de Texas, Juniperus mexicana según la nomenclatura empleada por la norma. Ambas fueron confirmadas en 2023. Su alcance no es el aceite de Cedrus atlantica. Aplicar sus límites al cedro del Atlas sería evaluar la materia aromática equivocada aunque el análisis esté correctamente realizado.",
+        "Entre los problemas de autenticidad que conviene investigar figuran la sustitución por una madera más económica, la adición de fracciones de otros aceites, la dilución no declarada y el uso de un perfume compuesto presentado como destilado puro. Un resultado fuera de un intervalo publicado no demuestra por sí solo fraude; un resultado dentro tampoco demuestra ausencia de adiciones. La lectura conjunta del patrón químico, las propiedades físicas y la documentación de origen ofrece más información que un único marcador. Esta monografía no impone límites analíticos propios ni afirma haber certificado lotes comerciales."
+      ],
+      "sources": [
+        "atlIsoVirginia",
+        "atlIsoTexas",
+        "atlAberchane",
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "investigacion",
+      "title": "De una mezcla experimental a la pregunta correcta",
+      "paragraphs": [
+        "Un ensayo dermatológico publicado en 1998 por Hay, Jamieson y Ormerod estudió la alopecia areata durante siete meses. Participaron inicialmente 86 personas asignadas al azar a dos grupos. Uno recibió una mezcla de aceites esenciales de tomillo, romero, lavanda y cedro sobre aceites portadores de jojoba y pepita de uva; el otro utilizó los portadores sin esa mezcla aromática. Se evaluaron imágenes sucesivas mediante dermatólogos. Es un diseño más informativo que un testimonio personal, pero no permite aislar la contribución de cada uno de los cuatro aceites.",
+        "En las cifras del resultado principal comunicado mejoraron 19 de 43 personas del grupo aromático (44 %) frente a 6 de 41 del control (15 %), con p = 0,008. Los denominadores del análisis suman 84, no los 86 inicialmente asignados. Mantener ambos datos evita presentar como completo un seguimiento que el resumen no cuantifica de ese modo. La condición estudiada tampoco equivale a cualquier pérdida de cabello: la alopecia areata es una entidad clínica determinada y no debe confundirse con la caída de patrón androgenético.",
+        "Los trabajos de caracterización de aceites pueden incluir ensayos biológicos de laboratorio, como los descritos en el artículo de Ailli y colaboradores de 2023. Estos experimentos plantean hipótesis sobre una muestra examinada bajo condiciones controladas, pero no acreditan un tratamiento en personas ni prueban que otro frasco reproduzca aquella actividad. Hay una distancia entre un efecto experimental, una aplicación cosmética formulada y una intervención clínica validada. Esta ficha no recomienda aplicar el aceite al cuero cabelludo para tratar ninguna enfermedad ni sustituye la evaluación dermatológica."
+      ],
+      "sources": [
+        "cedarAlopecia98",
+        "atlasWoodAilli2023",
+        "cedarReview2026"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "title": "Disfrutar del aroma sin atribuirle funciones médicas",
+      "paragraphs": [
+        "El perfil químico de una madera no constituye una evaluación toxicológica completa. Los aceites esenciales son materiales concentrados y su uso depende del producto, la vía de exposición, el contexto y la sensibilidad individual. ANSES advierte de riesgos y precauciones generales relacionados con estos productos. Que un aceite se haya utilizado tradicionalmente en perfumería no demuestra que se pueda ingerir, aplicar sin diluir o utilizar como medicamento. Esta ficha no establece una pauta terapéutica ni una concentración doméstica universal.",
+        "Los datos de adultos de un ensayo no avalan automáticamente el uso durante el embarazo, la lactancia o la infancia, ni en personas con enfermedades respiratorias o dermatológicas. Las precauciones que aparecen en un producto formulado tienen que interpretarse de acuerdo con su finalidad y etiquetado. Si existe una reacción cutánea, ocular o respiratoria, hay que interrumpir la exposición y solicitar orientación sanitaria apropiada; las personas con síntomas graves necesitan atención urgente. El diagnóstico de una alergia no puede resolverse mediante una descripción olfativa o una prueba casera improvisada.",
+        "Mantener los frascos cerrados, correctamente identificados y fuera del alcance infantil evita confusiones y exposiciones accidentales. Ante una posible intoxicación, el Servicio de Información Toxicológica en España atiende en el 91 562 04 20; en una emergencia grave se utiliza el 112. Conviene conservar el recipiente o su información de lote para que los profesionales puedan identificar el material. Los estudios citados en esta monografía sirven para comprender la materia prima y sus límites, y la revisión profesional independiente de seguridad sigue siendo un requisito previo a su comercialización."
+      ],
+      "sources": [
+        "safetyAnses",
+        "safetySitSpain",
+        "safety112EU",
+        "cedarAlopecia98"
+      ]
+    }
+  ]
+}
