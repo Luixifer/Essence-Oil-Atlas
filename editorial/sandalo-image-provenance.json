@@ -1,0 +1,98 @@
+{
+  "profile": "sandalo",
+  "status": "ai-generated-editorial-recreations",
+  "generator": "OpenAI image generation",
+  "images": {
+    "descubrir": {
+      "path": "photos/editorial/sandalo/sandalo-descubrir.webp",
+      "alt": "Recreación de un árbol de sándalo blanco en un paisaje de bosque tropical abierto; no documenta un ejemplar real.",
+      "caption": "Recreación de un árbol de sándalo blanco en un paisaje de bosque tropical abierto; no documenta un ejemplar real.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 269684,
+      "sha256": "2fc79fe320e7f053071cbf0e35a8379bf8b34ae35597a04bc09d5441e1cb7e3d",
+      "promptSummary": "Wide 16:9 horizontal authentic botanical documentary photograph of a mature Santalum album L. East Indian white sandalwood evergreen small tree, modest spreading crown, slender gray-brown slightly rough bark, many simple opposite smooth slender elliptic green leaves, no conifer needles, no huge tropical leaves, among dry tropical mixed woodland in southern India, gentle early morning daylight, realistic unstyled forest context. One tree dominant, no flowers if too distant, no humans, text or labels.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "botanica": {
+      "path": "photos/editorial/sandalo/sandalo-botanica.webp",
+      "alt": "Rama recreada con hojas simples opuestas y flores pequeñas verdosas y purpúreas; no constituye un espécimen identificado.",
+      "caption": "Rama recreada con hojas simples opuestas y flores pequeñas verdosas y purpúreas; no constituye un espécimen identificado.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 62930,
+      "sha256": "c8344235f662127c511e3a90f1f6f7dde50095658f42de8ddd51c87d1920a3e2",
+      "promptSummary": "Wide 16:9 macro botanical documentary photograph true Santalum album, East Indian white sandalwood: small clusters of tiny four-lobed dark reddish purple star-shaped flowers about 4–6 mm, plus some pale green young flowers, among opposite smooth simple elliptic to ovate-elliptic bright green leaves 4–9 cm long, entire margins, pinnate fine veins, slender branch. Natural diffuse sunlight, believable scale, flowers much smaller than leaves, no large ornamental petals, no labels, no people, no graphics.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "frutos": {
+      "path": "photos/editorial/sandalo/sandalo-frutos.webp",
+      "alt": "Drupas redondeadas recreadas en distintas tonalidades de maduración sobre una rama de hojas elípticas.",
+      "caption": "Drupas redondeadas recreadas en distintas tonalidades de maduración sobre una rama de hojas elípticas.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 64820,
+      "sha256": "e743ef25e9ad285a665c958fee87f787da83f74d3e9c8cb395692b4d71bf58cc",
+      "promptSummary": "Wide 16:9 close documentary botanical photograph of white sandalwood Santalum album branch carrying a few round drupe fruits about 1 to 1.5 cm, ripening from reddish purple to deep purple-black, each on small stalk, opposite simple elliptic smooth entire green leaves with delicate veins on slender twigs. Natural garden background, realistic scale and texture, soft daylight. No blueberries or wax coatings, no blossoms, no text.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "cultivo": {
+      "path": "photos/editorial/sandalo/sandalo-cultivo.webp",
+      "alt": "Vivero recreado con sándalos jóvenes y posibles hospedadoras en las mismas macetas; las conexiones radiculares no son visibles.",
+      "caption": "Vivero recreado con sándalos jóvenes y posibles hospedadoras en las mismas macetas; las conexiones radiculares no son visibles.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 166438,
+      "sha256": "e975d4b57908e62472e881146d2dad13c824b932cf07bc083141d40dc7bc40a0",
+      "promptSummary": "Wide 16:9 authentic agricultural documentary photograph in a tropical Australian sandalwood nursery, healthy young Santalum album saplings with opposite simple elliptic smooth green leaves in black nursery pots beside small leafy host seedlings growing in the same containers, orderly simple shade-cloth nursery with some light, believable modest working facility, no labels or people. Not showing underground connections, no invented grafts or scientific diagrams.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "duramen": {
+      "path": "photos/editorial/sandalo/sandalo-duramen.webp",
+      "alt": "Sección transversal de madera recreada: duramen central cálido y albura periférica clara; no permite identificar la especie ni medir el aceite.",
+      "caption": "Sección transversal de madera recreada: duramen central cálido y albura periférica clara; no permite identificar la especie ni medir el aceite.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 114948,
+      "sha256": "2503bc21a1797fa2e305e4b29f7fd6e38ea90afd2ff1d1df452421c27ff9a80b",
+      "promptSummary": "Wide 16:9 fine documentary wood photograph, clean freshly cross-sawn section of a small diameter mature East Indian white sandalwood Santalum album tree trunk, distinct golden tan to warm brown central heartwood surrounded by substantial pale cream sapwood with thin gray brown bark, several authentic irregular small wood chips nearby on simple workshop table. Natural wood grain and modest diameter, no dyed red wood, no giant tree, no printed labels, no people.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "destilacion": {
+      "path": "photos/editorial/sandalo/sandalo-destilacion.webp",
+      "alt": "Madera acondicionada junto a un equipo de destilación de vapor recreado; no es un diseño de ingeniería.",
+      "caption": "Madera acondicionada junto a un equipo de destilación de vapor recreado; no es un diseño de ingeniería.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 112252,
+      "sha256": "bb0b195143d30cee25a99f03a8051568b80c7c2046da2970ae8d908d025d1243",
+      "promptSummary": "Wide 16:9 documentary realistic photograph of an actual-looking small modern sandalwood oil processing facility with a stainless-steel closed upright steam distillation vessel, curved pipe leading to external condenser and closed receiver, a wooden bin of pale and golden tan chipped sandalwood heartwood near vessel, well-lit clean practical workshop, natural window light, no text, no humans, not an engineering diagram.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    },
+    "olfato": {
+      "path": "photos/editorial/sandalo/sandalo-olfato.webp",
+      "alt": "Frasco ámbar y fragmentos de madera aromática de tonalidad cálida en una composición fotográfica recreada.",
+      "caption": "Frasco ámbar y fragmentos de madera aromática de tonalidad cálida en una composición fotográfica recreada.",
+      "width": 1200,
+      "height": 675,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "bytes": 101168,
+      "sha256": "7776ad93c558d6d265d1a13aa1730ead9d474c2251e805e1fec45b482fea4c8a",
+      "promptSummary": "Wide 16:9 high end tactile documentary fragrance photograph of a simple small closed amber glass essential oil bottle beside a few genuine golden tan sandalwood heartwood chips and fine wood shavings on dark aged wood, soft warm side light, restrained realistic composition, natural wood grain, no gold props, no smoke, no label, no flowers, no people.",
+      "visualReview": "Revisada visualmente en relación con la descripción botánica; recreación divulgativa, no espécimen identificado, micrografía o registro de un lugar real."
+    }
+  }
+}
