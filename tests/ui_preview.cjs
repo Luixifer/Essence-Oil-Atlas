@@ -2315,6 +2315,64 @@ const dest = path.resolve('build/ui-previews');
      assert.ok(await deepPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Sweet orange read overflow '+width);
    }
    console.log('PASS: twentieth illustrated monograph, fruit anatomy, peel oil recovery, search, images, citations and mobile layout.');
+   // Regression from a physical Samsung: a long dd squeezed the dt "Límite" into one letter per line.
+   const metricProfiles=await deepPage.evaluate(()=>Object.keys(deepMonographs));
+   assert.ok(metricProfiles.length>=20);
+   let metricTables=0,metricRows=0;
+   for(const id of metricProfiles){
+     await deepPage.evaluate(id=>detail(id),id);
+     for(const [textSize,theme] of [['normal','light'],['large','dark']]){
+       await deepPage.evaluate(([size,theme])=>{changeAppearance('text',size);changeAppearance('theme',theme)},[textSize,theme]);
+       for(const width of [320,360,393,480,768]){
+         await deepPage.setViewportSize({width,height:852});
+         const result=await deepPage.evaluate(()=>{
+           const rows=[...document.querySelectorAll('#longread .reading-metrics dl>div')];
+           const issues=[];
+           const minimum=7.5*parseFloat(getComputedStyle(document.documentElement).fontSize);
+           for(const row of rows){
+             const dt=row.querySelector('dt'),dd=row.querySelector('dd');
+             const label=dt.getBoundingClientRect(),value=dd.getBoundingClientRect(),bounds=row.getBoundingClientRect();
+             const inside=box=>box.width>0&&box.left>=bounds.left-1&&box.right<=bounds.right+1&&box.top>=bounds.top-1&&box.bottom<=bounds.bottom+1;
+             const adjacent=label.right<=value.left+1||label.bottom<=value.top+1;
+             if(!inside(label)||!inside(value)||!adjacent||label.width+1<Math.min(minimum,bounds.width)||dt.scrollWidth>dt.clientWidth+1||dd.scrollWidth>dd.clientWidth+1){
+               issues.push({label:dt.textContent,value:dd.textContent,labelWidth:label.width,valueWidth:value.width,rowWidth:bounds.width});
+             }
+           }
+           return {issues,rows:rows.length,tables:document.querySelectorAll('#longread .reading-metrics').length};
+         });
+         assert.ok(result.rows>0,id+' missing metrics');
+         assert.deepEqual(result.issues,[],id+' metrics '+width+'px '+textSize);
+         if(width===320&&textSize==='normal'){metricRows+=result.rows;metricTables+=result.tables;}
+       }
+     }
+   }
+   await deepPage.evaluate(()=>{detail('bergamota');changeAppearance('text','normal');changeAppearance('theme','light')});
+   const wat=deepPage.locator('#reading-investigacion .reading-metrics').filter({hasText:'Estudio cruzado de Watanabe et al. (2015)'});
+   assert.equal(await wat.count(),1);
+   const limit=wat.locator('dl>div').filter({has:deepPage.locator('dt',{hasText:/^Límite$/})});
+   assert.equal(await limit.count(),1);
+   assert.equal(await limit.locator('dd').innerText(),'Resultados transitorios, no eficacia clínica sostenida');
+   await deepPage.setViewportSize({width:320,height:852});
+   await deepPage.evaluate(()=>{changeAppearance('text','large')});
+   assert.ok(await limit.evaluate(row=>{
+     const dt=row.querySelector('dt'),dd=row.querySelector('dd');
+     const label=dt.getBoundingClientRect(),value=dd.getBoundingClientRect();
+     return label.height<=parseFloat(getComputedStyle(dt).lineHeight)+1&&value.top>=label.bottom-1;
+   }),'Bergamot label must stay on one line with the long value below at 320px');
+   await wat.evaluate(el=>el.scrollIntoView({block:'center'}));
+   await wat.screenshot({path:path.join(dest,'124-bergamota-tabla-320-grande.png')});
+   await deepPage.setViewportSize({width:393,height:852});
+   await deepPage.evaluate(()=>{changeAppearance('text','normal')});
+   await wat.evaluate(el=>el.scrollIntoView({block:'center'}));
+   await wat.screenshot({path:path.join(dest,'125-bergamota-tabla-393.png')});
+   // Keep compact numeric pairs aligned when enough room exists.
+   await deepPage.setViewportSize({width:768,height:852});
+   const participant=wat.locator('dl>div').first();
+   assert.ok(await participant.evaluate(row=>{
+     const a=row.querySelector('dt').getBoundingClientRect(),b=row.querySelector('dd').getBoundingClientRect();
+     return Math.abs(a.top-b.top)<=1&&a.right<=b.left;
+   }),'Short pairs must still align on a single row');
+   console.log('PASS: responsive editorial metrics, '+metricTables+' tables / '+metricRows+' rows, all premium profiles, five widths and two appearances.');
    await deepPage.evaluate(()=>detail('lavandin'));
    assert.equal(await deepPage.locator('#longread').count(),0);
    assert.deepEqual(deepErrors,[]);
