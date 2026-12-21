@@ -2672,6 +2672,98 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await uxPage.evaluate(()=>screen),'blends');
    assert.deepEqual(uxErrors,[]);await uxPage.close();
    console.log('PASS: compact home, retained section routes, image decoding, responsive controls, independent library search and calculator return.');
+   // Reading continuity and genuinely navigable cross-references, including the original search result.
+   const continuityPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const continuityErrors=[];continuityPage.on('pageerror',e=>continuityErrors.push(String(e)));
+   await continuityPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await continuityPage.goto('http://127.0.0.1:'+server.address().port);
+   assert.equal(await continuityPage.locator('[data-home-resume]').count(),0);
+   await continuityPage.locator('#homeSearch').fill('lavanda verdadera');
+   await continuityPage.locator('#homeSearchForm button[type=submit]').click();
+   await continuityPage.locator('[data-atlas-hit="lavanda:profile"]').click();
+   const chapters=await continuityPage.evaluate(()=>deepMonographs.lavanda.map(c=>c.id));
+   await continuityPage.locator('[data-reader-resume]').click();
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.id),'reading-'+chapters[0]);
+   await continuityPage.locator('#reading-'+chapters[0]+' [data-reader-chapter="reading-'+chapters[1]+'"]').click();
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.id),'reading-'+chapters[1]);
+   await continuityPage.locator('#reading-'+chapters[1]+' [data-reader-chapter="reading-'+chapters[0]+'"]').click();
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.id),'reading-'+chapters[0]);
+   await continuityPage.evaluate(()=>readerJump('reading-botanica'));
+   const related=continuityPage.locator('#reading-botanica [data-related-profile=espliego]');
+   assert.equal(await continuityPage.locator('#reading-botanica [data-related-profile=lavanda]').count(),0);
+   await continuityPage.locator('#reading-botanica .editorial-citations summary').click();
+   await related.evaluate(el=>el.scrollIntoView({block:'center'}));
+   await continuityPage.screenshot({path:path.join(dest,'137-galeria-enlazada.png')});
+   await related.click();
+   assert.equal(await continuityPage.evaluate(()=>current.id),'espliego');
+   assert.match(await continuityPage.locator('#main .back').innerText(),/Lavanda verdadera/);
+   const familyLink=continuityPage.locator('.related-family [data-related-profile]').first();
+   const familyKey=await familyLink.getAttribute('data-related-key');
+   const familyId=await familyLink.getAttribute('data-related-profile');
+   await familyLink.click();assert.equal(await continuityPage.evaluate(()=>current.id),familyId);
+   await continuityPage.locator('#main [data-reader-return]').click();
+   assert.equal(await continuityPage.evaluate(()=>current.id),'espliego');
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.dataset.relatedKey),familyKey);
+   await continuityPage.evaluate(()=>window.atlasBack());
+   assert.equal(await continuityPage.evaluate(()=>current.id),'lavanda');
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.dataset.relatedKey),'botanica:espliego');
+   assert.equal(await continuityPage.locator('#reading-botanica .editorial-citations').evaluate(d=>d.open),true);
+   await continuityPage.evaluate(()=>window.atlasBack());
+   assert.equal(await continuityPage.evaluate(()=>screen),'atlas-search');
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.dataset.atlasHit),'lavanda:profile');
+   // Resume from the last exact chapter after reloading the document.
+   await continuityPage.locator('[data-atlas-hit="lavanda:profile"]').click();
+   await continuityPage.evaluate(()=>readerJump('reading-'+deepMonographs.lavanda.at(-1).id));
+   const lastId='reading-'+chapters.at(-1);
+   await continuityPage.locator('#'+lastId+' [data-reader-chapter=monograph]').click();
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.id),'monograph');
+   await continuityPage.locator('#nav [data-go=home]').click();
+   assert.match(await continuityPage.locator('[data-home-resume]').innerText(),/Lavanda verdadera/);
+   await continuityPage.reload();
+   assert.match(await continuityPage.locator('[data-home-resume]').innerText(),/Continuar lectura/);
+   await continuityPage.locator('[data-home-resume]').click();
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.id),lastId);
+   assert.match(await continuityPage.locator('#main .back').innerText(),/Inicio/);
+   await continuityPage.evaluate(()=>window.atlasBack());
+   assert.equal(await continuityPage.evaluate(()=>screen),'home');
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.dataset.homeResume),'1');
+   for(const [theme,size] of [['light','normal'],['dark','large']]){
+     await continuityPage.evaluate(([theme,size])=>{changeAppearance('theme',theme);changeAppearance('text',size)},[theme,size]);
+     for(const width of [320,360,393,480,768]){
+       await continuityPage.setViewportSize({width,height:852});
+       assert.ok(await continuityPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Resume card overflow '+theme+'/'+width);
+     }
+     await continuityPage.setViewportSize({width:393,height:852});
+     await continuityPage.screenshot({path:path.join(dest,'138-retomar-lectura-'+theme+'.png')});
+     await continuityPage.locator('[data-home-resume]').click();
+     await continuityPage.evaluate(()=>readerJump('reading-'+deepMonographs.lavanda[1].id));
+     for(const width of [320,360,393,480,768]){
+       await continuityPage.setViewportSize({width,height:852});
+       assert.ok(await continuityPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth&&[...document.querySelectorAll('.chapter-step')].every(b=>b.getBoundingClientRect().height>=44&&b.getBoundingClientRect().width>=44)),'Chapter step layout '+theme+'/'+width);
+     }
+     await continuityPage.setViewportSize({width:393,height:852});
+     await continuityPage.locator('#reading-'+chapters[1]+' .chapter-steps').evaluate(e=>e.scrollIntoView({block:'center'}));
+     await continuityPage.screenshot({path:path.join(dest,'139-capitulos-anterior-siguiente-'+theme+'.png')});
+     await continuityPage.evaluate(()=>window.atlasBack());
+     assert.equal(await continuityPage.evaluate(()=>screen),'home');
+   }
+   // Catalog context is restored too, and an intentional module switch discards the temporary trail.
+   await continuityPage.locator('#nav [data-go=library]').click();
+   await continuityPage.locator('#search').fill('lavanda verdadera');
+   await continuityPage.locator('#results [data-oil=lavanda]').click();
+   await continuityPage.locator('#reading-botanica [data-related-profile=espliego]').click();
+   await continuityPage.evaluate(()=>window.atlasBack());
+   await continuityPage.evaluate(()=>window.atlasBack());
+   assert.equal(await continuityPage.locator('#search').inputValue(),'lavanda verdadera');
+   assert.equal(await continuityPage.evaluate(()=>document.activeElement.dataset.oil),'lavanda');
+   await continuityPage.locator('#results [data-oil=lavanda]').click();
+   await continuityPage.locator('#reading-botanica [data-related-profile=espliego]').click();
+   await continuityPage.locator('#nav [data-go=academy]').click();
+   assert.equal(await continuityPage.evaluate(()=>relatedTrail.length),0);
+   await continuityPage.evaluate(()=>{localStorage.setItem('eoa.lastReading',JSON.stringify({id:'invalid',chapter:'invalid'}))});
+   await continuityPage.reload();assert.equal(await continuityPage.locator('[data-home-resume]').count(),0);
+   assert.deepEqual(continuityErrors,[]);await continuityPage.close();
+   console.log('PASS: persistent exact-chapter resume, adjacent chapter controls, live gallery links, nested native back, source disclosure and original search/catalog context.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
