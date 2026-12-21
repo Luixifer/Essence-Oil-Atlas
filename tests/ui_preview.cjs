@@ -270,8 +270,15 @@ const dest = path.resolve('build/ui-previews');
      if(await quickTab.isVisible()&&await quickTab.getAttribute('aria-pressed')!=='true')await quickTab.click();
      const sections=await page.locator('#readerIndexList [data-reader-index-target]').evaluateAll(nodes=>nodes.map(n=>n.dataset.readerIndexTarget));
      await page.locator('[data-reader-index-close]').click();
-     const expectedReaderSections=carrier?['monograph','identity','precautions','lipids','physical','evidence','storage','references','my-note']:['aroma',...(['rosa-damasco','manzanilla'].includes(id)?['longread']:[]),'monograph','identity','chemistry','evidence','precautions','storage','references','my-note'];
+     const expectedReaderSections=carrier?['identity','precautions','lipids','physical','monograph','evidence','storage','references','my-note']:['aroma','precautions','identity','chemistry','monograph','evidence','storage','references','my-note',...(['rosa-damasco','manzanilla'].includes(id)?['longread']:[])];
      assert.deepEqual(sections,expectedReaderSections,id+' reader sections');
+     assert.deepEqual(await page.locator('#main .reader-section[id]').evaluateAll(nodes=>nodes.map(n=>n.id)),expectedReaderSections,id+' rendered section order');
+     assert.deepEqual(await page.locator('.reader-quick [data-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.jump)),['precautions','identity',carrier?'lipids':'chemistry']);
+     for(const target of ['precautions','identity',carrier?'lipids':'chemistry']){
+       await page.evaluate(()=>window.scrollTo(0,0));
+       await page.locator('.reader-quick [data-jump="'+target+'"]').click();
+       assert.equal(await page.evaluate(()=>document.activeElement.id),target);
+     }
      for(const section of sections){
        await jumpIndex(page,section);
        assert.equal(await page.evaluate(()=>document.activeElement.id),section,'Focus on section '+section);
@@ -2764,6 +2771,42 @@ const dest = path.resolve('build/ui-previews');
    await continuityPage.reload();assert.equal(await continuityPage.locator('[data-home-resume]').count(),0);
    assert.deepEqual(continuityErrors,[]);await continuityPage.close();
    console.log('PASS: persistent exact-chapter resume, adjacent chapter controls, live gallery links, nested native back, source disclosure and original search/catalog context.');
+   const readerDesignPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const readerDesignErrors=[];readerDesignPage.on('pageerror',e=>readerDesignErrors.push(String(e)));
+   await readerDesignPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await readerDesignPage.goto('http://127.0.0.1:'+server.address().port);
+   for(const [id,carrier] of [['lavanda',false],['abeto-balsamico-corteza',false],['carrier-jojoba',true]]){
+     await readerDesignPage.evaluate(([id,carrier])=>{if(carrier){carrierCurrent=carriers.find(c=>c.id===id);go('carrier-detail');}else detail(id)},[id,carrier]);
+     for(const [theme,size] of [['light','normal'],['dark','large']]){
+       await readerDesignPage.evaluate(([theme,size])=>{changeAppearance('theme',theme);changeAppearance('text',size)},[theme,size]);
+       for(const width of [320,360,393,480,768]){
+         await readerDesignPage.setViewportSize({width,height:852});
+         assert.ok(await readerDesignPage.evaluate(()=>{
+           const hero=document.querySelector('.reader-hero'),image=hero.querySelector('.photo-open,.missing-photo'),identity=hero.querySelector('.detail-copy'),notice=hero.querySelector('.profile-notice'),photo=image.getBoundingClientRect(),copy=identity.getBoundingClientRect(),info=notice.getBoundingClientRect(),frame=hero.getBoundingClientRect();
+           const touch=[...hero.querySelectorAll('button'),...document.querySelectorAll('.reader-quick-link')];
+           return document.documentElement.scrollWidth<=innerWidth&&photo.width>=44&&photo.height>=44&&copy.left>=photo.right-1&&info.top>=Math.max(photo.bottom,copy.bottom)-1&&info.width>=frame.width-3&&touch.every(b=>b.getBoundingClientRect().width>=44&&b.getBoundingClientRect().height>=44)&&[...hero.querySelectorAll('h1,em,.profile-notice,.reader-facts>div,.reader-action,.reader-quick-link')].every(e=>e.scrollWidth<=e.clientWidth+1);
+         }),'Compact profile geometry '+id+'/'+theme+'/'+size+'/'+width);
+       }
+       await readerDesignPage.setViewportSize({width:393,height:852});
+       await readerDesignPage.evaluate(()=>window.scrollTo(0,0));
+       await readerDesignPage.waitForFunction(()=>document.querySelector('.detail-photo')?.complete&&document.querySelector('.detail-photo')?.naturalWidth>0);
+       await readerDesignPage.screenshot({path:path.join(dest,'140-ficha-reorganizada-'+id+'-'+theme+'.png')});
+       if(id==='lavanda'){
+         const sectionOrder=await readerDesignPage.locator('#main .reader-section[id]').evaluateAll(nodes=>nodes.map(x=>x.id));
+         assert.ok(sectionOrder.indexOf('precautions')<sectionOrder.indexOf('chemistry')&&sectionOrder.indexOf('my-note')<sectionOrder.indexOf('longread'));
+         await readerDesignPage.locator('.reader-quick [data-jump=precautions]').click();
+         assert.equal(await readerDesignPage.evaluate(()=>document.activeElement.id),'precautions');
+         await readerDesignPage.locator('[data-reader-top]').click();
+         await readerDesignPage.locator('[data-reader-resume]').click();
+         assert.ok(await readerDesignPage.evaluate(()=>document.activeElement.id.startsWith('reading-')));
+         assert.ok(await readerDesignPage.evaluate(()=>parseFloat(getComputedStyle(document.querySelector('#longread .editorial-copy')).lineHeight)>=29));
+         await readerDesignPage.screenshot({path:path.join(dest,'141-lectura-lavanda-'+theme+'.png')});
+         await readerDesignPage.locator('[data-reader-top]').click();
+       }
+     }
+   }
+   assert.deepEqual(readerDesignErrors,[]);await readerDesignPage.close();
+   console.log('PASS: compact portrait and readable facts, quick access, actual index order, unchanged reading route and dark/large layout at five widths.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
