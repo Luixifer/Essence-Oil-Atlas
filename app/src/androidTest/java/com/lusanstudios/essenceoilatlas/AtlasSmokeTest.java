@@ -188,6 +188,12 @@ public class AtlasSmokeTest {
       assertJs(scenario,"oils.length===150 && carriers.length===30 && blendProfiles.length===200 && academyModules.length===30");
       waitFor(scenario,"document.querySelector('.home-hero img').complete && document.querySelector('.home-hero img').naturalWidth>0");
       capture(scenario,"01-inicio-offline");
+      assertJs(scenario,"document.querySelector('#main h1').textContent==='Biblioteca' && document.querySelectorAll('#main .home-gallery .home-card').length===2 && document.querySelectorAll('#main [data-go=library]').length===1");
+      action(scenario,"document.querySelector('#nav [data-go=blends]').click();document.querySelector('[data-go=calculator]').click()");
+      assertJs(scenario,"screen==='calculator' && document.querySelector('#nav [aria-current=page]').dataset.go==='blends' && document.querySelector('#main .warn').textContent.includes('No recomienda una dilución segura')");
+      nativeBack(scenario);
+      assertJs(scenario,"screen==='blends'");
+      action(scenario,"document.querySelector('#nav [data-go=home]').click()");
       selectLavender(scenario);
       capture(scenario,"02-ficha");
       assertJs(scenario,"Object.keys(expandedMonographs).length===180 && expandedMonographs['manzanilla-alemana'].sections.length===3 && expandedMonographs['carrier-borraja'].sections.length===3 && expandedMonographs['canela-hoja'].sections.length===3 && expandedMonographs['carrier-canamo'].sections.length===3 && expandedMonographs['yuzu'].sections.length===3 && expandedMonographs['carrier-albaricoque'].sections.length===3 && expandedMonographs['sandalo'].sections.length===3 && expandedMonographs['mirra'].sections.length===3 && expandedMonographs['incienso-papyrifera'].sections.length===3 && expandedMonographs['hinojo'].sections.length===3 && expandedMonographs['angelica-raiz'].sections.length===3 && expandedMonographs['macis'].sections.length===3 && expandedMonographs['picea-negra'].sections.length===3 && expandedMonographs['pino-mugo'].sections.length===3 && expandedMonographs['eucalipto-limon'].sections.length===3 && expandedMonographs['melaleuca-ericifolia'].sections.length===3 && expandedMonographs['cantueso'].sections.length===3 && expandedMonographs['hisopo'].sections.length===3 && expandedMonographs['menta-acuatica'].sections.length===3 && expandedMonographs['lippia-alba'].sections.length===3 && expandedMonographs['tagetes-minuta'].sections.length===3 && expandedMonographs['pimienta-jamaica'].sections.length===3 && oils.every(o=>expandedMonographs[o.id]?.sections.length===3) && carriers.every(c=>expandedMonographs[c.id]?.sections.length===3) && carrierLipids['carrier-avellana'].acids[0][1]===83.76 && document.querySelectorAll('#monograph .editorial-copy').length===3");
@@ -231,6 +237,7 @@ public class AtlasSmokeTest {
       // The carrier library uses the same full-card layout, with its own view preference.
       action(scenario,"document.querySelector('[data-go=carriers]').click()");
       waitFor(scenario,"screen==='carriers' && document.querySelectorAll('#carrierResults .carrier-entry').length===30");
+      assertJs(scenario,"document.querySelector('.library-switch [aria-current=page]').textContent.includes('Portadores') && document.querySelectorAll('.library-switch [data-go=library]').length===1");
       action(scenario,"document.querySelector('[data-carrier-layout=grid]').click();document.querySelector('#carrierSearch').value='jojoba';document.querySelector('#carrierSearch').dispatchEvent(new Event('input',{bubbles:true}))");
       waitFor(scenario,"document.querySelector('#carrierResults').dataset.layout==='grid' && !!document.querySelector('#carrierResults [data-carrier=carrier-jojoba]')");
       action(scenario,"document.querySelector('#carrierResults [data-carrier=carrier-jojoba] img').click()");
