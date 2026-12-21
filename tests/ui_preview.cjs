@@ -484,7 +484,7 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await page.locator('.detail-hero h1').innerText(),title);
    }
    await page.locator('#nav [data-go="home"]').click();
-   await page.locator('#main [data-go="safety"]').click();
+   await page.locator('header [data-go="safety"]').click();
    assert.equal(await page.locator('#main .back').getAttribute('data-go'),'home');
    assert.equal(await page.evaluate(()=>window.atlasBack()),true);
    assert.equal(await page.evaluate(()=>screen),'home');
@@ -1354,9 +1354,11 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await a11yPage.locator('#private-note-count').innerText(),n+' '+(n===1?'ficha con anotaciones':'fichas con anotaciones'));
      assert.equal(await a11yPage.locator('.collection-actions [data-go=inventory] small').innerText(),n+' '+(n===1?'frasco registrado':'frascos registrados'));
      assert.deepEqual(await a11yPage.locator('.collection-overview span').allTextContents(),n===1?['Favorito','Frasco','Observación']:['Favoritos','Frascos','Observaciones']);
-     await a11yPage.evaluate(()=>go('home'));
-     assert.match(await a11yPage.locator('.home-tools [data-go=collection]').innerText(),new RegExp(n+' '+(n===1?'perfil guardado':'perfiles guardados')));
-     assert.match(await a11yPage.locator('.home-tools [data-go=inventory]').innerText(),new RegExp(n+' '+(n===1?'frasco registrado':'frascos registrados')));
+     await a11yPage.locator('#nav [data-go=home]').click();
+     assert.equal(await a11yPage.locator('#main [data-go=collection], #main [data-go=inventory]').count(),0);
+     await a11yPage.locator('#nav [data-go=collection]').click();
+     assert.deepEqual(await a11yPage.locator('.collection-overview strong').allTextContents(),[String(n),String(n),String(n)]);
+     assert.equal(await a11yPage.locator('.collection-actions [data-go=inventory] small').innerText(),n+' '+(n===1?'frasco registrado':'frascos registrados'));
      if(n===1){await a11yPage.evaluate(()=>go('collection'));await a11yPage.screenshot({path:path.join(dest,'73-coleccion-singular.png')});}
    }
    await a11yPage.locator('#nav [data-go=library]').click();
@@ -2621,6 +2623,55 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(atlasErrors,[]);
    await atlasPage.close();
    console.log('PASS: global search, direct chapter/section jumps, carrier results, table values, privacy, responsive layout and return state.');
+   const uxPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const uxErrors=[];uxPage.on('pageerror',e=>uxErrors.push(String(e)));
+   await uxPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await uxPage.goto('http://127.0.0.1:'+server.address().port);
+   assert.equal(await uxPage.locator('#main h1').innerText(),'Biblioteca');
+   assert.equal(await uxPage.locator('#main [data-go=library]').count(),1);
+   assert.equal(await uxPage.locator('#main [data-go=carriers]').count(),1);
+   assert.equal(await uxPage.locator('#main [data-open-deep-catalog]').count(),1);
+   assert.equal(await uxPage.locator('#main [data-go=blends], #main [data-go=academy], #main [data-go=collection], #main [data-go=inventory], #main [data-go=perfume], #main [data-go=calculator], #main [data-go=safety]').count(),0);
+   for(const [theme,size] of [['light','normal'],['dark','large']]){
+     await uxPage.evaluate(([theme,size])=>{changeAppearance('theme',theme);changeAppearance('text',size)},[theme,size]);
+     for(const width of [320,360,393,480,768]){
+       await uxPage.setViewportSize({width,height:852});
+       assert.ok(await uxPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Home overflow '+theme+'/'+width);
+       assert.ok(await uxPage.evaluate(()=>[...document.querySelectorAll('.home-primary,.home-gallery button,.home-quick-tools button')].every(b=>b.getBoundingClientRect().height>=44&&b.getBoundingClientRect().width>=44)));
+     }
+     await uxPage.setViewportSize({width:393,height:852});
+     await uxPage.waitForFunction(()=>[...document.querySelectorAll('.home-primary img,.home-gallery img')].length===3&&[...document.querySelectorAll('.home-primary img,.home-gallery img')].every(img=>img.complete&&img.naturalWidth>0));
+     await uxPage.screenshot({path:path.join(dest,'135-inicio-compacto-'+theme+'.png')});
+   }
+   await uxPage.locator('.home-primary').click();
+   assert.match(await uxPage.locator('.library-switch [aria-current=page]').innerText(),/Esenciales.*150/s);
+   await uxPage.locator('#search').fill('lavanda');
+   await uxPage.locator('.library-switch [data-go=carriers]').click();
+   assert.match(await uxPage.locator('.library-switch [aria-current=page]').innerText(),/Portadores.*30/s);
+   assert.equal(await uxPage.locator('#nav [aria-current=page]').getAttribute('data-go'),'library');
+   await uxPage.locator('#carrierSearch').fill('jojoba');
+   await uxPage.screenshot({path:path.join(dest,'136-biblioteca-portadores.png')});
+   await uxPage.locator('.library-switch [data-go=library]').click();
+   assert.equal(await uxPage.locator('#search').inputValue(),'lavanda');
+   await uxPage.locator('.library-switch [data-go=carriers]').click();
+   assert.equal(await uxPage.locator('#carrierSearch').inputValue(),'jojoba');
+   await uxPage.evaluate(()=>window.atlasBack());
+   assert.equal(await uxPage.evaluate(()=>screen),'library');
+   await uxPage.locator('#nav [data-go=blends]').click();
+   assert.equal(await uxPage.locator('[data-go=perfume]').count(),1);
+   await uxPage.locator('[data-go=calculator]').click();
+   assert.equal(await uxPage.locator('#nav [aria-current=page]').getAttribute('data-go'),'blends');
+   assert.match(await uxPage.locator('#main .warn').innerText(),/No recomienda una dilución segura/);
+   await uxPage.locator('#vol').fill('100');await uxPage.locator('#pct').fill('2');
+   await uxPage.locator('#calc button[type=submit]').click();
+   assert.ok(await uxPage.locator('#calcResult').isVisible());
+   await uxPage.locator('#main .back').click();
+   assert.equal(await uxPage.evaluate(()=>screen),'blends');
+   await uxPage.locator('[data-go=calculator]').click();
+   await uxPage.evaluate(()=>window.atlasBack());
+   assert.equal(await uxPage.evaluate(()=>screen),'blends');
+   assert.deepEqual(uxErrors,[]);await uxPage.close();
+   console.log('PASS: compact home, retained section routes, image decoding, responsive controls, independent library search and calculator return.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
