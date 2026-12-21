@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -2036,3 +2036,14 @@ for(const o of all){
  assert.ok(d.readerQuickLinks(carrier).includes('data-jump="'+(carrier?'lipids':'chemistry')+'"'));
 }
 console.log('PASS: all 180 profiles retain direct access to essential reference sections.');
+
+// The dedicated personal index is a deduplicated union; note text is never a search field.
+vm.runInContext("saved=['lavanda','carrier-jojoba'];notes={lavanda:'QA private phrase',romero:'QA private phrase'}",ctx);
+const personalIds=(...args)=>Array.from(d.collectionProfiles(...args),o=>o.id).sort();
+assert.deepEqual(personalIds('','all','all'),['carrier-jojoba','lavanda','romero']);
+assert.deepEqual(personalIds('','saved','all'),['carrier-jojoba','lavanda']);
+assert.deepEqual(personalIds('','notes','all'),['lavanda','romero']);
+assert.deepEqual(personalIds('','all','carrier'),['carrier-jojoba']);
+assert.deepEqual(personalIds('rÓméro','notes','essential'),['romero']);
+assert.deepEqual(personalIds('QA private phrase','all','all'),[]);
+console.log('PASS: personal profile identity index, deduplication, filters and private text isolation.');
