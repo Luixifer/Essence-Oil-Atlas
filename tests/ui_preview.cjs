@@ -484,7 +484,7 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await page.locator('.detail-hero h1').innerText(),title);
    }
    await page.locator('#nav [data-go="home"]').click();
-   await page.locator('#main [data-go="safety"]').click();
+   await page.locator('header [data-go="safety"]').click();
    assert.equal(await page.locator('#main .back').getAttribute('data-go'),'home');
    assert.equal(await page.evaluate(()=>window.atlasBack()),true);
    assert.equal(await page.evaluate(()=>screen),'home');
