@@ -21,7 +21,12 @@ const dest = path.resolve('build/ui-previews');
  let browser;
  try{
    browser=await chromium.launch({headless:true});
-   const page=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const newContinuousPage=async()=>{
+     const p=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+     await p.addInitScript(()=>{if(location.protocol==='http:'&&localStorage.getItem('eoa.readerLayout')===null)localStorage.setItem('eoa.readerLayout',JSON.stringify('full'));});
+     return p;
+   };
+   const page=await newContinuousPage();
    const errors=[];
    page.on('pageerror',e=>errors.push(String(e)));
    await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
@@ -270,7 +275,7 @@ const dest = path.resolve('build/ui-previews');
      if(await quickTab.isVisible()&&await quickTab.getAttribute('aria-pressed')!=='true')await quickTab.click();
      const sections=await page.locator('#readerIndexList [data-reader-index-target]').evaluateAll(nodes=>nodes.map(n=>n.dataset.readerIndexTarget));
      await page.locator('[data-reader-index-close]').click();
-     const expectedReaderSections=carrier?['identity','precautions','lipids','physical','monograph','evidence','storage','references','my-note']:['aroma','precautions','identity','chemistry','monograph','evidence','storage','references','my-note',...(['rosa-damasco','manzanilla'].includes(id)?['longread']:[])];
+     const expectedReaderSections=carrier?['identity','precautions','monograph','lipids','physical','evidence','references','storage','my-note']:['aroma','precautions','identity','monograph',...(['rosa-damasco','manzanilla'].includes(id)?['longread']:[]),'chemistry','evidence','references','storage','my-note'];
      assert.deepEqual(sections,expectedReaderSections,id+' reader sections');
      assert.deepEqual(await page.locator('#main .reader-section[id]').evaluateAll(nodes=>nodes.map(n=>n.id)),expectedReaderSections,id+' rendered section order');
      assert.deepEqual(await page.locator('.reader-quick [data-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.jump)),['precautions','identity',carrier?'lipids':'chemistry']);
@@ -1321,7 +1326,7 @@ const dest = path.resolve('build/ui-previews');
    console.log('PASS: decoded all '+imageAudit.total+' catalog and cover images');
    assert.deepEqual(errors,[]);
    // Independent browser storage fixture: valid local records survive alongside malformed entries.
-   const recoveryPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const recoveryPage=await newContinuousPage();
    const recoveryErrors=[];
    recoveryPage.on('pageerror',e=>recoveryErrors.push(String(e)));
    await recoveryPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
@@ -1346,7 +1351,7 @@ const dest = path.resolve('build/ui-previews');
    await recoveryPage.close();
    console.log('PASS: malformed local records isolated across five collections without startup writes.');
    // Language and keyboard/screen-reader focus contract; entirely isolated private QA data.
-   const a11yPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const a11yPage=await newContinuousPage();
    const a11yErrors=[];
    a11yPage.on('pageerror',e=>a11yErrors.push(String(e)));
    await a11yPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
@@ -1426,7 +1431,7 @@ const dest = path.resolve('build/ui-previews');
    await a11yPage.close();
    console.log('PASS: singular/plural at 0/1/2, heading and dialog focus, both comparators, quiz keyboard, blend selection and live status.');
    // Carrier catalog shares the visual system, with independent view choice and return context.
-   const carrierPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const carrierPage=await newContinuousPage();
    const carrierErrors=[];
    carrierPage.on('pageerror',e=>carrierErrors.push(String(e)));
    await carrierPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
@@ -1519,7 +1524,7 @@ const dest = path.resolve('build/ui-previews');
    await carrierPage.close();
    console.log('PASS: 30 carrier cards, independent persisted list/grid, sorting, filters, full-card touch, restored search/position/focus, back origin and safe removal.');
    // Source-linked monographs: every paragraph rendered, citations discoverable and reader navigation.
-   const editorialPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const editorialPage=await newContinuousPage();
    const editorialErrors=[];
    editorialPage.on('pageerror',e=>editorialErrors.push(String(e)));
    await editorialPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
@@ -1587,7 +1592,7 @@ const dest = path.resolve('build/ui-previews');
    await editorialPage.close();
    console.log('PASS: 180 extended monographs, 900 field-specific source disclosures, filters, navigation, responsive reading and dark/large text.');
    // Long-form chapter index, search in later paragraphs, linked sources and small screens.
-   const deepPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const deepPage=await newContinuousPage();
    const deepErrors=[];deepPage.on('pageerror',e=>deepErrors.push(String(e)));
    await deepPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await deepPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2480,7 +2485,7 @@ const dest = path.resolve('build/ui-previews');
    await deepPage.close();
    console.log('PASS: lavender long-form layout, chapter jumps, all paragraph search, citations, accessible text and mobile widths.');
    // Offline safety center and responsive indexed bibliography.
-   const safetyPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const safetyPage=await newContinuousPage();
    const safetyErrors=[];safetyPage.on('pageerror',e=>safetyErrors.push(String(e)));
    await safetyPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await safetyPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2527,7 +2532,7 @@ const dest = path.resolve('build/ui-previews');
    console.log('PASS: safety contacts, bibliography pagination, normalized matching, empty results, focus, back navigation, responsive and dark/large views.');
 
    // Global atlas search finds public content and preserves the exact results route.
-   const atlasPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const atlasPage=await newContinuousPage();
    const atlasErrors=[];atlasPage.on('pageerror',e=>atlasErrors.push(String(e)));
    await atlasPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await atlasPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2633,7 +2638,7 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(atlasErrors,[]);
    await atlasPage.close();
    console.log('PASS: global search, direct chapter/section jumps, carrier results, table values, privacy, responsive layout and return state.');
-   const uxPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const uxPage=await newContinuousPage();
    const uxErrors=[];uxPage.on('pageerror',e=>uxErrors.push(String(e)));
    await uxPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await uxPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2683,7 +2688,7 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(uxErrors,[]);await uxPage.close();
    console.log('PASS: compact home, retained section routes, image decoding, responsive controls, independent library search and calculator return.');
    // Reading continuity and genuinely navigable cross-references, including the original search result.
-   const continuityPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const continuityPage=await newContinuousPage();
    const continuityErrors=[];continuityPage.on('pageerror',e=>continuityErrors.push(String(e)));
    await continuityPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await continuityPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2774,7 +2779,7 @@ const dest = path.resolve('build/ui-previews');
    await continuityPage.reload();assert.equal(await continuityPage.locator('[data-home-resume]').count(),0);
    assert.deepEqual(continuityErrors,[]);await continuityPage.close();
    console.log('PASS: persistent exact-chapter resume, adjacent chapter controls, live gallery links, nested native back, source disclosure and original search/catalog context.');
-   const readerDesignPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const readerDesignPage=await newContinuousPage();
    const readerDesignErrors=[];readerDesignPage.on('pageerror',e=>readerDesignErrors.push(String(e)));
    await readerDesignPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await readerDesignPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2796,7 +2801,7 @@ const dest = path.resolve('build/ui-previews');
        await readerDesignPage.screenshot({path:path.join(dest,'140-ficha-reorganizada-'+id+'-'+theme+'.png')});
        if(id==='lavanda'){
          const sectionOrder=await readerDesignPage.locator('#main .reader-section[id]').evaluateAll(nodes=>nodes.map(x=>x.id));
-         assert.ok(sectionOrder.indexOf('precautions')<sectionOrder.indexOf('chemistry')&&sectionOrder.indexOf('my-note')<sectionOrder.indexOf('longread'));
+         assert.ok(sectionOrder.indexOf('precautions')<sectionOrder.indexOf('monograph')&&sectionOrder.indexOf('monograph')<sectionOrder.indexOf('longread')&&sectionOrder.indexOf('longread')<sectionOrder.indexOf('chemistry')&&sectionOrder.indexOf('references')<sectionOrder.indexOf('my-note'));
          await readerDesignPage.locator('.reader-quick [data-jump=precautions]').click();
          assert.equal(await readerDesignPage.evaluate(()=>document.activeElement.id),'precautions');
          await readerDesignPage.locator('[data-reader-top]').click();
@@ -2810,7 +2815,7 @@ const dest = path.resolve('build/ui-previews');
    }
    assert.deepEqual(readerDesignErrors,[]);await readerDesignPage.close();
    console.log('PASS: compact portrait and readable facts, quick access, actual index order, unchanged reading route and dark/large layout at five widths.');
-   const contextPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const contextPage=await newContinuousPage();
    const contextErrors=[];contextPage.on('pageerror',e=>contextErrors.push(String(e)));
    await contextPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await contextPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2903,7 +2908,7 @@ const dest = path.resolve('build/ui-previews');
    await contextPage.screenshot({path:path.join(dest,'142-comparador-regreso-contextual.png')});
    assert.deepEqual(contextErrors,[]);await contextPage.close();
    console.log('PASS: nested essential/carrier comparison routes, selected pair and focus, search and gallery origin, native back, list tab scroll and state invalidation.');
-   const personalPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const personalPage=await newContinuousPage();
    const personalErrors=[];personalPage.on('pageerror',e=>personalErrors.push(String(e)));
    await personalPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
    await personalPage.goto('http://127.0.0.1:'+server.address().port);
@@ -2982,6 +2987,107 @@ const dest = path.resolve('build/ui-previews');
    }
    assert.deepEqual(personalErrors,[]);await personalPage.close();
    console.log('PASS: unified private profiles, private note isolation, filters, linked inventory/journal and return focus at five widths.');
+   // Clean install: area view is the default, with only relevant content visible. All sections stay indexed.
+   const areasPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const areaErrors=[];areasPage.on('pageerror',e=>areaErrors.push(String(e)));
+   await areasPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await areasPage.goto('http://127.0.0.1:'+server.address().port);
+   const visibleAreas=()=>areasPage.locator('.reader-area:visible').evaluateAll(els=>els.map(el=>el.dataset.readerArea));
+   const selectArea=async(key)=>{
+     await areasPage.locator('[data-reader-area-open="'+key+'"]').click();
+     assert.deepEqual(await visibleAreas(),[key]);
+     assert.equal(await areasPage.locator('[data-reader-area-open="'+key+'"]').getAttribute('aria-pressed'),'true');
+     assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'reader-area-'+key);
+   };
+   await areasPage.evaluate(()=>detail('lavanda'));
+   assert.deepEqual(await visibleAreas(),['consult']);
+   assert.equal(await areasPage.locator('#precautions').isVisible(),true);
+   assert.equal(await areasPage.locator('#longread').isVisible(),false);
+   assert.equal(await areasPage.locator('#my-note').isVisible(),false);
+   assert.equal(await areasPage.locator('#longread article.editorial-block').count(),12);
+   await areasPage.locator('#readerSection').click();
+   assert.equal(await areasPage.locator('#readerIndexList .reader-index-area-label').count(),4);
+   assert.equal(await areasPage.locator('#readerIndexList [data-reader-index-target]').count(),10);
+   await areasPage.locator('[data-reader-index-target=chemistry]').click();
+   assert.deepEqual(await visibleAreas(),['science']);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'chemistry');
+   assert.equal(await areasPage.locator('#precautions').isVisible(),false);
+   await jumpIndex(areasPage,'precautions');
+   assert.deepEqual(await visibleAreas(),['consult']);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'precautions');
+   // Hidden chapters are still searchable, and opening their result reveals the reading area.
+   const areaChapter=await areasPage.evaluate(()=>deepMonographs.lavanda.find(c=>c.id==='botanica'));
+   await areasPage.locator('[data-reader-search-open]').click();
+   await areasPage.locator('#readerTextQuery').fill(areaChapter.paragraphs[0].split(/\s+/).slice(0,5).join(' '));
+   const areaChapterHit=areasPage.locator('.reader-search-result').filter({has:areasPage.locator('strong',{hasText:areaChapter.title})});
+   assert.equal(await areaChapterHit.count(),1);
+   await areaChapterHit.click();
+   assert.deepEqual(await visibleAreas(),['reading']);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'reading-botanica');
+   const areaRelated=areasPage.locator('#reading-botanica [data-related-profile=espliego]');
+   await areaRelated.click();
+   assert.deepEqual(await visibleAreas(),['consult']);
+   await areasPage.evaluate(()=>window.atlasBack());
+   assert.deepEqual(await visibleAreas(),['reading']);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.dataset.relatedKey),'botanica:espliego');
+   await selectArea('science');
+   await areasPage.locator('[data-compare-oil=lavanda]').click();
+   await areasPage.evaluate(()=>window.atlasBack());
+   assert.deepEqual(await visibleAreas(),['science']);
+   await selectArea('personal');
+   await areasPage.locator('#note').fill('Texto privado QA excluido del índice');
+   await areasPage.locator('[data-note=lavanda]').click();
+   await areasPage.locator('[data-stock-new=lavanda]').click();
+   await areasPage.evaluate(()=>window.atlasBack());
+   assert.deepEqual(await visibleAreas(),['personal']);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.dataset.stockNew),'lavanda');
+   assert.equal(await areasPage.locator('#note').inputValue(),'Texto privado QA excluido del índice');
+   await areasPage.locator('[data-reader-search-open]').click();
+   await areasPage.locator('#readerTextQuery').fill('Texto privado QA excluido del índice');
+   assert.equal(await areasPage.locator('.reader-search-result').count(),0);
+   await areasPage.evaluate(()=>window.atlasBack());
+   // All four areas remain readable and thumb-sized at five widths and with enlarged text.
+   for(const [id,carrier] of [['lavanda',false],['abeto-balsamico-corteza',false],['carrier-jojoba',true]]){
+     await areasPage.evaluate(([id,carrier])=>{if(carrier)openCarrier(id);else detail(id)},[id,carrier]);
+     for(const [theme,size] of [['light','normal'],['dark','large']]){
+       await areasPage.evaluate(([theme,size])=>{changeAppearance('theme',theme);changeAppearance('text',size)},[theme,size]);
+       for(const key of ['consult','reading','science','personal']){
+         await selectArea(key);
+         for(const width of [320,360,393,480,768]){
+           await areasPage.setViewportSize({width,height:852});
+           assert.ok(await areasPage.evaluate(()=>{
+             const active=document.querySelector('.reader-area:not([hidden])');
+             const bar=document.querySelector('.reader-sticky');
+             return document.documentElement.scrollWidth<=innerWidth&&active.scrollWidth<=active.clientWidth+1&&[...bar.querySelectorAll('button')].every(b=>b.getBoundingClientRect().width>=44&&b.getBoundingClientRect().height>=44&&b.scrollWidth<=b.clientWidth+1);
+           }),'Grouped reader overflow or touch target '+id+'/'+key+'/'+theme+'/'+size+'/'+width);
+         }
+         if(id==='lavanda'){
+           await areasPage.setViewportSize({width:393,height:852});
+           await areasPage.evaluate(key=>selectReaderArea(key),key);
+           await areasPage.screenshot({path:path.join(dest,'144-ficha-'+key+'-'+theme+'.png')});
+         }
+       }
+     }
+   }
+   await areasPage.locator('[data-reader-layout=full]').click();
+   assert.deepEqual(await visibleAreas(),['consult','reading','science','personal']);
+   await areasPage.reload();await areasPage.evaluate(()=>detail('lavanda'));
+   assert.deepEqual(await visibleAreas(),['consult','reading','science','personal']);
+   await areasPage.locator('[data-reader-layout=groups]').click();
+   assert.deepEqual(await visibleAreas(),['consult']);
+   await areasPage.reload();await areasPage.evaluate(()=>detail('lavanda'));
+   assert.deepEqual(await visibleAreas(),['consult']);
+   // Global search opens a chapter in the correct area directly, not the initial consultation panel.
+   await areasPage.locator('#nav [data-go=home]').click();
+   await areasPage.locator('#homeSearch').fill('cavidades ya formadas');
+   await areasPage.locator('#homeSearchForm button[type=submit]').click();
+   await areasPage.locator('[data-atlas-hit="naranja:reading-flavedo"]').click();
+   assert.deepEqual(await visibleAreas(),['reading']);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'reading-flavedo');
+   await areasPage.evaluate(()=>window.atlasBack());
+   assert.equal(await areasPage.locator('#atlasQuery').inputValue(),'cavidades ya formadas');
+   assert.deepEqual(areaErrors,[]);await areasPage.close();
+   console.log('PASS: grouped reader default, four areas for both types, all-area search and index, private data isolation, return context, five widths and persisted full view.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
