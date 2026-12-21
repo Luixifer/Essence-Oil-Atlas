@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerResumeInfo,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerResumeInfo,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -1514,6 +1514,28 @@ assert.equal(d.oils.length,150);assert.equal(d.carriers.length,30);
 assert.equal(Object.keys(d.expandedMonographs).length,180);
 assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'monograph')).length,150);
 assert.equal(d.oils.filter(o=>d.catalogFilterMatches(o,'deep')).length,20);
+const atlasIndex=d.atlasRecords();
+assert.equal(atlasIndex.profiles.length,180);
+assert.equal(atlasIndex.content.filter(r=>r.kind==='chapter').length,Object.values(d.deepMonographs).flat().length);
+assert.equal(atlasIndex.byKey.size,atlasIndex.profiles.length+atlasIndex.content.length);
+assert.ok(atlasIndex.content.length>=1600);
+assert.deepEqual(JSON.parse(JSON.stringify(d.atlasMatches('mānuka').profiles.map(x=>x.record.key))),JSON.parse(JSON.stringify(d.atlasMatches('manuka').profiles.map(x=>x.record.key))));
+assert.equal(d.atlasMatches('lavanda verdadera').profiles[0].record.profileId,'lavanda');
+assert.equal(d.atlasMatches('jojoba').profiles[0].record.profileId,'carrier-jojoba');
+assert.equal(d.atlasMatches('cavidades ya formadas').content[0].record.key,'naranja:reading-flavedo');
+const study=d.atlasMatches('41 mujeres sanas').content[0].record;
+assert.equal(study.key,'bergamota:reading-investigacion');
+assert.match(d.atlasSnippet(study,'41 mujeres sanas'),/<mark>41 mujeres sanas<\/mark>/);
+assert.ok(d.atlasMatches('geranio citronelol').content.some(x=>x.record.profileId==='geranio'));
+assert.equal(d.atlasMatches('zz-nada-1234').content.length,0);
+assert.equal(d.atlasMatches('a').profiles.length,0);
+for(const r of atlasIndex.content){
+ assert.ok(d.oils.some(o=>o.id===r.profileId)||d.carriers.some(c=>c.id===r.profileId));
+ const o=[...d.oils,...d.carriers].find(o=>o.id===r.profileId);
+ if(r.kind==='chapter')assert.ok(d.deepChaptersFor(o).some(c=>'reading-'+c.id===r.target));
+ else assert.ok(d.readerSectionsFor(o,r.carrier).some(([id])=>id===r.target));
+}
+
 for(const o of [...d.oils,...d.carriers]){
  const carrier=d.carriers.includes(o);
  assert.deepEqual(JSON.parse(JSON.stringify(d.readerIndexEntries(o,carrier).map(({id,label})=>[id,label]))),JSON.parse(JSON.stringify(d.readerSectionsFor(o,carrier))));

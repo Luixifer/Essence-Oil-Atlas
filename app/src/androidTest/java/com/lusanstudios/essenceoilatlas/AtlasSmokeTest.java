@@ -89,8 +89,8 @@ public class AtlasSmokeTest {
 
   private static void selectLavender(ActivityScenario<MainActivity> scenario) throws Exception {
     action(scenario,"document.querySelector('#homeSearch').value='lavanda verdadera';document.querySelector('#homeSearchForm button').click()");
-    waitFor(scenario,"screen==='library' && !!document.querySelector('#results [data-oil=lavanda]')");
-    action(scenario,"document.querySelector('#results [data-oil=lavanda]').click()");
+    waitFor(scenario,"screen==='atlas-search' && !!document.querySelector('[data-atlas-hit=\"lavanda:profile\"]')");
+    action(scenario,"document.querySelector('[data-atlas-hit=\"lavanda:profile\"]').click()");
     waitFor(scenario,"screen==='detail' && document.querySelector('.detail-photo').complete && document.querySelector('.detail-photo').naturalWidth===720 && document.querySelector('.detail-photo').naturalHeight===1080");
   }
 
@@ -218,8 +218,16 @@ public class AtlasSmokeTest {
       nativeBack(scenario);
       waitFor(scenario,"screen==='detail' && !document.querySelector('#photoViewer').open");
       nativeBack(scenario);
-      waitFor(scenario,"screen==='library' && document.querySelector('#search').value==='lavanda verdadera'");
-      assertJs(scenario,"!!document.querySelector('#results [data-oil=lavanda]')");
+      waitFor(scenario,"screen==='atlas-search' && document.querySelector('#atlasQuery').value==='lavanda verdadera'");
+      assertJs(scenario,"document.activeElement.dataset.atlasHit==='lavanda:profile'");
+      action(scenario,"document.querySelector('#atlasQuery').value='cavidades ya formadas';document.querySelector('#atlasQuery').dispatchEvent(new Event('input',{bubbles:true}))");
+      waitFor(scenario,"!!document.querySelector('[data-atlas-hit=\"naranja:reading-flavedo\"]')");
+      action(scenario,"document.querySelector('[data-atlas-hit=\"naranja:reading-flavedo\"]').click()");
+      assertJs(scenario,"screen==='detail' && current.id==='naranja' && document.activeElement.id==='reading-flavedo'");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='atlas-search' && document.querySelector('#atlasQuery').value==='cavidades ya formadas'");
+      action(scenario,"document.querySelector('#nav [data-go=library]').click();document.querySelector('#search').value='lavanda verdadera';document.querySelector('#search').dispatchEvent(new Event('input',{bubbles:true}))");
+      waitFor(scenario,"screen==='library' && !!document.querySelector('#results [data-oil=lavanda]')");
       // The carrier library uses the same full-card layout, with its own view preference.
       action(scenario,"document.querySelector('[data-go=carriers]').click()");
       waitFor(scenario,"screen==='carriers' && document.querySelectorAll('#carrierResults .carrier-entry').length===30");
