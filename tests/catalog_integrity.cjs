@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerResumeInfo,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -2007,3 +2007,20 @@ assert.match(d.carrierLipids['carrier-avellana'].summary,/tabla 2.*83,76.*84,08/
 assert.ok(all.every(o=>d.monographFor(o)),'Every oil must have an expanded monograph');
 console.log('PASS: 180 expanded monographs, 900 distinct paragraphs with field-specific references, 150 essential and 30 carrier oils unchanged.');
 console.log(`PASS: ${d.oils.length} essential oils, ${d.carriers.length} carriers, ${all.length-pending.size+1} WebP assets, ${pending.size} pending, ${d.academyModules.length} modules, ${d.blendProfiles.length} aromatic ideas.`);
+
+// Reader continuity remains a local validated preference; chapter navigation never edits editorial records.
+assert.equal(d.homeResumeCard(),'');
+assert.equal(d.validatedLastReading({id:'__proto__',chapter:'botanica'}),null);
+assert.equal(d.validatedLastReading({id:'lavanda',chapter:'missing'}),null);
+assert.deepEqual(JSON.parse(JSON.stringify(d.validatedLastReading({id:'lavanda',chapter:deep.chapters[0].id,ignored:'private'}))),{id:'lavanda',chapter:deep.chapters[0].id});
+for(const o of d.oils.filter(o=>d.deepChaptersFor(o))){
+ const chapters=d.deepChaptersFor(o),panel=d.longReadPanel(o);
+ assert.equal((panel.match(/class="chapter-steps"/g)||[]).length,chapters.length);
+ assert.equal((panel.match(/data-reader-chapter="monograph"/g)||[]).length,1);
+ assert.ok(panel.includes('data-reader-chapter="reading-'+chapters[1].id+'"'));
+ for(const c of chapters){for(const id of d.readingGalleries[o.id]?.[c.id]||[]){
+  if(id===o.id)assert.ok(!panel.includes('data-related-key="'+c.id+':'+id+'"'));
+  else assert.ok(panel.includes('data-related-key="'+c.id+':'+id+'"'));
+ }}
+}
+console.log('PASS: validated local read position, adjacent chapter links and real cross-referenced profiles.');
