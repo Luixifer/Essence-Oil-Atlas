@@ -222,6 +222,12 @@ public class AtlasSmokeTest {
       waitFor(scenario,"screen==='detail' && !document.querySelector('#readerIndexDialog').open");
       action(scenario,"document.querySelector('[data-reader-top]').click()");
       assertJs(scenario,"document.querySelector('[data-reader-resume]').textContent.includes('Continuar lectura')");
+      action(scenario,"document.querySelector('[data-compare-oil=lavanda]').click();const s=document.querySelector('#cb');s.value='romero';s.dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('.comparison-cards [data-oil=romero]').click()");
+      assertJs(scenario,"screen==='detail' && current.id==='romero' && !!document.querySelector('[data-comparison-return]')");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='compare' && document.querySelector('#ca').value==='lavanda' && document.querySelector('#cb').value==='romero'");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='detail' && current.id==='lavanda' && document.activeElement.dataset.compareOil==='lavanda'");
 
       action(scenario,"readerJump('reading-botanica');document.querySelector('#reading-botanica [data-related-profile=espliego]').click()");
       assertJs(scenario,"screen==='detail' && current.id==='espliego' && document.querySelector('[data-reader-return]').textContent.includes('Lavanda')");
