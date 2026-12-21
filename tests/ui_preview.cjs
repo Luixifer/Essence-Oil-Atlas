@@ -63,6 +63,21 @@ const dest = path.resolve('build/ui-previews');
    await page.evaluate(()=>{query='obsoleta';family='Especiado';catalogFilter='missing-photo';sort='family';});
    await page.locator('#homeSearch').fill('mānuka');
    await page.locator('#homeSearchForm button[type=submit]').click();
+   assert.equal(await page.evaluate(()=>screen),'atlas-search');
+   assert.equal(await page.locator('#atlasQuery').inputValue(),'mānuka');
+   assert.equal(await page.locator('[data-atlas-hit="manuka:profile"]').count(),1);
+   await page.locator('[data-atlas-hit="manuka:profile"]').click();
+   assert.equal(await page.evaluate(()=>current.id),'manuka');
+   await page.locator('#main .back').click();
+   assert.equal(await page.locator('#atlasQuery').inputValue(),'mānuka');
+   assert.equal(await page.evaluate(()=>document.activeElement.dataset.atlasHit),'manuka:profile');
+   await page.evaluate(()=>window.atlasBack());
+   assert.equal(await page.locator('#homeSearch').inputValue(),'mānuka');
+   await page.locator('#nav [data-go="library"]').click();
+   // Searching the whole atlas must not overwrite the independent catalog filters.
+   assert.equal(await page.locator('#search').inputValue(),'obsoleta');
+   await page.locator('[data-catalog-reset]').first().click();
+   await page.locator('#search').fill('mānuka');
    assert.equal(await page.locator('#search').inputValue(),'mānuka');
    assert.equal(await page.locator('#catalogFilter').inputValue(),'all');
    assert.equal(await page.locator('#sort').inputValue(),'relevance');
@@ -2498,6 +2513,105 @@ const dest = path.resolve('build/ui-previews');
    assert.deepEqual(safetyErrors,[]);
    await safetyPage.close();
    console.log('PASS: safety contacts, bibliography pagination, normalized matching, empty results, focus, back navigation, responsive and dark/large views.');
+
+   // Global atlas search finds public content and preserves the exact results route.
+   const atlasPage=await browser.newPage({viewport:{width:393,height:852},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:'es-ES'});
+   const atlasErrors=[];atlasPage.on('pageerror',e=>atlasErrors.push(String(e)));
+   await atlasPage.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:')?route.continue():route.abort());
+   await atlasPage.goto('http://127.0.0.1:'+server.address().port);
+   await atlasPage.locator('#homeSearch').fill('fototoxicidad');
+   await atlasPage.locator('#homeSearchForm button[type=submit]').click();
+   assert.equal(await atlasPage.locator('#atlasQuery').inputValue(),'fototoxicidad');
+   assert.ok(await atlasPage.locator('#atlasSearchResults [data-atlas-hit]').count()>0);
+   assert.ok(await atlasPage.locator('#atlasSearchResults [data-atlas-hit]').count()<=14);
+   await atlasPage.locator('.atlas-search-tabs [data-atlas-scope=content]').click();
+   assert.ok(await atlasPage.locator('#atlasSearchResults [data-atlas-hit]').count()>0);
+   for(const [textSize,theme] of [['normal','light'],['large','dark']]){
+     await atlasPage.evaluate(([size,theme])=>{changeAppearance('text',size);changeAppearance('theme',theme)},[textSize,theme]);
+     for(const width of [320,360,393,480,768]){
+       await atlasPage.setViewportSize({width,height:852});
+       assert.ok(await atlasPage.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Global search overflow '+width+' '+textSize);
+       assert.ok(await atlasPage.locator('.atlas-hit,.atlas-search-tabs button').evaluateAll(nodes=>nodes.every(x=>x.getBoundingClientRect().height>=44)));
+     }
+   }
+   await atlasPage.setViewportSize({width:393,height:852});
+   await atlasPage.evaluate(()=>{changeAppearance('text','normal');changeAppearance('theme','light')});
+   await atlasPage.screenshot({path:path.join(dest,'129-busqueda-global-fototoxicidad.png')});
+   await atlasPage.locator('#atlasQuery').fill('linalool');
+   await atlasPage.locator('[data-atlas-more]').waitFor();
+   assert.equal(await atlasPage.locator('[data-atlas-hit]').count(),24);
+   await atlasPage.locator('[data-atlas-more]').click();
+   assert.equal(await atlasPage.locator('[data-atlas-hit]').count(),48);
+   const laterHit=atlasPage.locator('[data-atlas-hit]').nth(28);
+   const laterKey=await laterHit.getAttribute('data-atlas-hit');
+   await laterHit.evaluate(el=>el.scrollIntoView({block:'center'}));
+   const atlasY=await atlasPage.evaluate(()=>window.scrollY);
+   assert.ok(atlasY>500);
+   await laterHit.click();
+   await atlasPage.evaluate(()=>window.atlasBack());
+   assert.equal(await atlasPage.locator('#atlasQuery').inputValue(),'linalool');
+   assert.equal(await atlasPage.locator('[data-atlas-hit]').count(),48);
+   assert.equal(await atlasPage.evaluate(()=>document.activeElement.dataset.atlasHit),laterKey);
+   assert.ok(Math.abs((await atlasPage.evaluate(()=>window.scrollY))-atlasY)<=4,'Global result scroll not restored');
+   await atlasPage.locator('#atlasQuery').fill('jojoba');
+   await atlasPage.locator('.atlas-search-tabs [data-atlas-scope=profiles]').click();
+   await atlasPage.locator('[data-atlas-hit="carrier-jojoba:profile"]').click();
+   assert.equal(await atlasPage.evaluate(()=>carrierCurrent.id),'carrier-jojoba');
+   await atlasPage.evaluate(()=>window.atlasBack());
+   assert.equal(await atlasPage.locator('#atlasQuery').inputValue(),'jojoba');
+   await atlasPage.locator('.atlas-search-tabs [data-atlas-scope=content]').click();
+
+   await atlasPage.locator('#atlasQuery').fill('cavidades ya formadas');
+   const chapter=atlasPage.locator('[data-atlas-hit="naranja:reading-flavedo"]');
+   await chapter.waitFor();
+   assert.match(await chapter.innerText(),/cavidades ya formadas/i);
+   assert.ok(await chapter.locator('mark').count());
+   await chapter.click();
+   assert.equal(await atlasPage.evaluate(()=>current.id),'naranja');
+   assert.equal(await atlasPage.evaluate(()=>document.activeElement.id),'reading-flavedo');
+   assert.equal(await atlasPage.locator('#reading-flavedo[data-reader-match]').count(),1);
+   assert.ok(await atlasPage.evaluate(()=>document.activeElement.getBoundingClientRect().top>=document.querySelector('.reader-sticky').getBoundingClientRect().bottom-2));
+   await atlasPage.evaluate(()=>window.atlasBack());
+   assert.equal(await atlasPage.locator('#atlasQuery').inputValue(),'cavidades ya formadas');
+   assert.equal(await atlasPage.evaluate(()=>document.activeElement.dataset.atlasHit),'naranja:reading-flavedo');
+   assert.equal(await atlasPage.locator('.atlas-search-tabs [data-atlas-scope=content]').getAttribute('aria-pressed'),'true');
+   // A carrier's specific editorial block opens within its own reader, not the essential library.
+   await atlasPage.locator('#atlasQuery').fill('ésteres de cera');
+   const carrierHit=atlasPage.locator('[data-atlas-hit^="carrier-jojoba:monograph:"]').first();
+   await carrierHit.waitFor();
+   const carrierKey=await carrierHit.getAttribute('data-atlas-hit');
+   await carrierHit.click();
+   assert.equal(await atlasPage.evaluate(()=>carrierCurrent.id),'carrier-jojoba');
+   assert.equal(await atlasPage.evaluate(()=>document.activeElement.dataset.editorialPart),carrierKey.split(':').at(-1));
+   await atlasPage.locator('#main .back').click();
+   assert.equal(await atlasPage.evaluate(()=>document.activeElement.dataset.atlasHit),carrierKey);
+   // Exact number in a scientific table, not a generated answer.
+   await atlasPage.locator('#atlasQuery').fill('41 mujeres sanas');
+   await atlasPage.locator('[data-atlas-hit="bergamota:reading-investigacion"]').click();
+   assert.equal(await atlasPage.evaluate(()=>document.activeElement.id),'reading-investigacion');
+   // A private note can never enter index results, even after the index has been built.
+   await atlasPage.locator('#note').fill('secretoatlasglobal776');
+   await atlasPage.locator('[data-note=bergamota]').click();
+   await atlasPage.evaluate(()=>window.atlasBack());
+   await atlasPage.locator('#atlasQuery').fill('secretoatlasglobal776');
+   await atlasPage.waitForFunction(()=>document.querySelector('#atlasSearchStatus').textContent.includes('No se han encontrado'));
+   assert.equal(await atlasPage.locator('[data-atlas-hit]').count(),0);
+   await atlasPage.locator('#atlasQuery').fill('<img src=x>');
+   await atlasPage.waitForFunction(()=>document.querySelector('#atlasSearchStatus').textContent.includes('No se han encontrado'));
+   assert.equal(await atlasPage.locator('#atlasSearchResults img').count(),0);
+   await atlasPage.locator('[data-atlas-clear]').click();
+   assert.equal(await atlasPage.locator('#atlasQuery').inputValue(),'');
+   assert.match(await atlasPage.locator('#atlasSearchStatus').innerText(),/al menos dos/);
+   await atlasPage.evaluate(()=>window.atlasBack());
+   await atlasPage.locator('#nav [data-go=library]').click();
+   await atlasPage.locator('#search').fill('lavanda');
+   await atlasPage.locator('[data-atlas-open]').click();
+   assert.equal(await atlasPage.locator('#atlasQuery').inputValue(),'lavanda');
+   await atlasPage.evaluate(()=>window.atlasBack());
+   assert.equal(await atlasPage.locator('#search').inputValue(),'lavanda');
+   assert.deepEqual(atlasErrors,[]);
+   await atlasPage.close();
+   console.log('PASS: global search, direct chapter/section jumps, carrier results, table values, privacy, responsive layout and return state.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
