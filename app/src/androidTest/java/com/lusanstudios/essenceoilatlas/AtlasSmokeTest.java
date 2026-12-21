@@ -229,6 +229,11 @@ public class AtlasSmokeTest {
       nativeBack(scenario);
       waitFor(scenario,"screen==='detail' && current.id==='lavanda' && document.activeElement.dataset.compareOil==='lavanda'");
 
+      action(scenario,"document.querySelector('[data-stock-new=lavanda]').click()");
+      assertJs(scenario,"screen==='stock-editor' && document.querySelector('[data-personal-return]').textContent.includes('Lavanda')");
+      nativeBack(scenario);
+      waitFor(scenario,"screen==='detail' && current.id==='lavanda' && document.activeElement.dataset.stockNew==='lavanda'");
+
       action(scenario,"readerJump('reading-botanica');document.querySelector('#reading-botanica [data-related-profile=espliego]').click()");
       assertJs(scenario,"screen==='detail' && current.id==='espliego' && document.querySelector('[data-reader-return]').textContent.includes('Lavanda')");
       nativeBack(scenario);
