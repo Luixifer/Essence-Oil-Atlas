@@ -260,8 +260,8 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await page.locator('.reader-hero h1').count(),1);
      assert.equal(await page.locator('.reader-action').count(),3);
      assert.equal(await page.locator('.reader-facts dt').count(),2);
-     assert.match(await page.locator('.reader-hero .status').innerText(),/revisión profesional pendiente/);
-     assert.match(await page.locator('.reader-hero .photo-credit').innerText(),/No utilizar para identificar especies/);
+     assert.equal(await page.locator('.reader-hero [data-faq-open=edicion]').count(),1);
+     assert.match(await page.locator('.reader-hero .photo-credit').innerText(),/Recreación generada por IA/);
      for(const width of [320,360,393,480,768]){
        await page.setViewportSize({width,height:852});
        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Reader overflow '+id+' at '+width);
@@ -3164,6 +3164,34 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await areasPage.locator('#atlasQuery').inputValue(),'cavidades ya formadas');
    assert.deepEqual(areaErrors,[]);await areasPage.close();
    console.log('PASS: grouped reader default, single-chapter index, previous/next, editorial photo viewer, back restoration, all premium editions, full reading and hidden-content search.');
+   // Central FAQ: contextual help does not change screen state or weaken specific precautions.
+   {
+     const faqPage=await browser.newPage({viewport:{width:393,height:852}}),errors=[];faqPage.on('pageerror',e=>errors.push(String(e)));
+     await faqPage.goto('http://127.0.0.1:'+server.address().port);
+     const dialog=faqPage.locator('#faqDialog');
+     await faqPage.locator('.home-faq').click();
+     assert.equal(await dialog.isVisible(),true);assert.equal(await dialog.locator('.faq-item').count(),14);
+     await dialog.locator('#faqSearch').fill('composicion');assert.ok(await dialog.locator('[data-faq-id=datos]').count());
+     await dialog.locator('#faqSearch').fill('zzzz-no-existe');assert.match(await dialog.locator('#faqResults').innerText(),/No hay preguntas/);
+     await dialog.locator('#faqAll').click();assert.equal(await dialog.locator('.faq-item').count(),14);assert.equal(await dialog.locator('#faqSearch').inputValue(),'');
+     await faqPage.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.faqOpen),'all');
+     await faqPage.locator('[data-go=compare]').click();await faqPage.locator('#cb').selectOption('clavo');
+     assert.doesNotMatch(await faqPage.locator('#main').innerText(),/Contrasta perfiles documentados/);
+     await faqPage.locator('[data-faq-open=comparador]').click();assert.equal(await dialog.locator('.faq-item[open]').count(),1);assert.match(await dialog.innerText(),/No determina compatibilidad ni seguridad de mezclas/);
+     for(const [theme,size] of [['light','normal'],['dark','large']]) {
+      await faqPage.evaluate(([t,s])=>{changeAppearance('theme',t);changeAppearance('text',s)},[theme,size]);
+      for(const width of [320,360,393,480,768]){await faqPage.setViewportSize({width,height:852});assert.ok(await dialog.evaluate(d=>{const r=d.getBoundingClientRect();return r.width<=innerWidth&&r.left>=0&&r.right<=innerWidth&&d.scrollWidth<=d.clientWidth+1&&[...d.querySelectorAll('button:not([hidden]),input,summary')].every(e=>e.getBoundingClientRect().height>=44)}),theme+'/'+size+'/'+width);}
+     }
+     await faqPage.setViewportSize({width:393,height:852});await faqPage.evaluate(()=>window.atlasBack());assert.equal(await dialog.isVisible(),false);assert.equal(await faqPage.locator('#cb').inputValue(),'clavo');assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.faqOpen),'comparador');
+     await faqPage.locator('.comparison-cards [data-oil=lavanda]').click();assert.match(await faqPage.locator('.reader-hero .photo-credit').innerText(),/Recreación generada por IA/);
+     await faqPage.locator('.reader-hero [data-faq-open=edicion]').click();assert.match(await dialog.innerText(),/revisión profesional independiente sigue pendiente/);
+     await dialog.locator('[data-faq-close]').click();
+     assert.ok(await faqPage.locator('#precautions').count());assert.ok(await faqPage.locator('#precautions').innerText());
+     await faqPage.locator('header [data-go=safety]').click();assert.match(await faqPage.locator('#main').innerText(),/Exposición accidental/);
+     await faqPage.locator('#main [data-faq-open=all]').click();assert.equal(await dialog.locator('.faq-item').count(),14);await dialog.locator('[data-faq-close]').click();
+     await faqPage.locator('#nav [data-go=blends]').click();await faqPage.locator('[data-go=calculator]').click();assert.match(await faqPage.locator('#main .warn').innerText(),/No recomienda una dilución segura/);
+     assert.deepEqual(errors,[]);await faqPage.close();console.log('PASS: Chromium FAQ interaction, filtering, Escape, Android back bridge, focus, selected comparison, precaution and calculator, 10 layout combinations.');
+   }
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

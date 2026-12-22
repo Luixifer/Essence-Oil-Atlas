@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes,faqTopics,faqMatches,faqLink,profileHero,compareScreen,homeScreen})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -2084,3 +2084,23 @@ for(const o of all){
 }
 assert.ok(chapterCount>=240&&photoActionCount>=140);
 console.log('PASS: '+chapterCount+' chapter entries with reading time/position and '+photoActionCount+' original image links.');
+
+// Shared FAQ retains general guidance while data and specific precautions remain in place.
+assert.equal(d.faqTopics.length,14);
+assert.equal(new Set(d.faqTopics.map(x=>x.id)).size,14);
+assert.equal(d.faqMatches('COMPATIBILIDAD','comparador').length,1);
+assert.ok(d.faqMatches('composicion').some(x=>x.id==='datos'));
+assert.equal(d.faqMatches('zzzz-no-existe').length,0);
+assert.match(d.faqTopics.find(x=>x.id==='comparador').answer.join(' '),/No determina compatibilidad ni seguridad de mezclas/);
+assert.match(d.faqTopics.find(x=>x.id==='edicion').answer.join(' '),/revisión profesional independiente sigue pendiente/);
+assert.match(d.faqTopics.find(x=>x.id==='fotografias').answer.join(' '),/no deben utilizarse para identificar especies/);
+assert.match(d.homeScreen(),/data-faq-open="all"/);
+for(const o of [...d.oils,...d.carriers]){
+ const hero=d.profileHero(o,o.id.startsWith('carrier-'));
+ assert.match(hero,/data-faq-open="edicion"/);
+ assert.doesNotMatch(hero,/Borrador · revisión profesional pendiente/);
+}
+assert.match(d.safetyScreen(),/Exposición accidental/);
+assert.match(d.safetyScreen(),/data-faq-open="all"/);
+assert.match(html,/No recomienda una dilución segura/);
+console.log('PASS: shared offline FAQ, retained safety entry points and 180 compact profile headers.');
