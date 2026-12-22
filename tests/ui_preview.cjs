@@ -1319,9 +1319,9 @@ const dest = path.resolve('build/ui-previews');
        assert.ok(await contrast('#search','#search')>=4.5);
      }
      if(name==='ficha'){
-       assert.ok(await contrast('#aroma p','#aroma')>=4.5);
+       assert.ok(await contrast('#aroma h2','#aroma')>=4.5);
        assert.ok(await contrast('.reader-action','.reader-action')>=4.5);
-       assert.ok(await page.locator('#aroma p').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=16),'Secondary reading copy at least 16px');
+       assert.ok(await page.locator('#aroma h2').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=16),'Aromatic descriptor at least 16px');
        assert.ok(await page.locator('#evidence > p, #evidence .editorial-copy').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18),'Main reading copy at least 18px');
        await page.waitForFunction(()=>document.querySelector('.detail-photo').complete&&document.querySelector('.detail-photo').naturalWidth>0);
      }
@@ -3191,12 +3191,36 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await dialog.isVisible(),true);assert.equal(await dialog.locator('.faq-item').count(),14);
      await dialog.locator('#faqSearch').fill('valores universales');assert.equal(await dialog.locator('[data-faq-id=datos]').count(),1);
      assert.match(await dialog.locator('[data-faq-id=datos]').innerText(),/valores universales/);
+     await dialog.locator('#faqSearch').fill('IA');assert.equal(await dialog.locator('.faq-item').count(),1);
+     assert.equal(await dialog.locator('[data-faq-id=fotografias]').count(),1);
      await dialog.locator('#faqSearch').fill('inteligencia artificial');assert.equal(await dialog.locator('[data-faq-id=fotografias]').count(),1);
      assert.match(await dialog.locator('[data-faq-id=fotografias]').innerText(),/generadas mediante inteligencia artificial/);
      assert.match(await dialog.locator('[data-faq-id=fotografias]').innerText(),/no deben utilizarse para identificar especies/);
      await dialog.locator('#faqSearch').fill('zzzz-no-existe');assert.match(await dialog.locator('#faqResults').innerText(),/No hay preguntas/);
      await dialog.locator('#faqAll').click();assert.equal(await dialog.locator('.faq-item').count(),14);assert.equal(await dialog.locator('#faqSearch').inputValue(),'');
      await faqPage.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.faqOpen),'all');
+     // The general atlas search offers matching FAQ without mixing it with profile or chapter results.
+     await faqPage.locator('#homeSearch').fill('IA');
+     await faqPage.locator('#homeSearchForm button[type=submit]').click();
+     const faqHit=faqPage.locator('#atlasFaqResults [data-atlas-faq]');
+     await faqHit.waitFor({state:'visible'});
+     assert.match(await faqHit.innerText(),/Cómo se han creado las imágenes/);
+     await faqHit.click();
+     assert.equal(await dialog.locator('#faqSearch').inputValue(),'IA');
+     assert.equal(await dialog.locator('.faq-item[open]').count(),1);
+     assert.match(await dialog.innerText(),/generadas mediante inteligencia artificial/);
+     await faqPage.evaluate(()=>window.atlasBack());
+     assert.equal(await dialog.isVisible(),false);
+     assert.equal(await faqPage.locator('#atlasQuery').inputValue(),'IA');
+     assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.atlasFaq),'1');
+     await faqPage.locator('[data-atlas-scope=profiles]').click();
+     assert.equal(await faqHit.count(),0);
+     await faqPage.locator('[data-atlas-scope=all]').click();
+     await faqHit.waitFor({state:'visible'});
+     await faqPage.locator('#atlasQuery').fill('zzzz-no-existe');
+     await faqPage.waitForFunction(()=>document.querySelector('#atlasSearchStatus').textContent.includes('No se han encontrado'));
+     assert.equal(await faqHit.count(),0);
+     await faqPage.locator('#nav [data-go=home]').click();
      await faqPage.locator('[data-go=compare]').click();await faqPage.locator('#cb').selectOption('clavo');
      assert.doesNotMatch(await faqPage.locator('#main').innerText(),/Contrasta perfiles documentados/);
      await faqPage.locator('[data-faq-open=comparador]').click();assert.equal(await dialog.locator('.faq-item[open]').count(),1);assert.match(await dialog.innerText(),/No determina compatibilidad ni seguridad de mezclas/);

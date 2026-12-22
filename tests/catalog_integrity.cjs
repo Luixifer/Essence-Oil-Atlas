@@ -2091,6 +2091,8 @@ assert.equal(new Set(d.faqTopics.map(x=>x.id)).size,14);
 assert.equal(d.faqMatches('COMPATIBILIDAD','comparador').length,1);
 assert.ok(d.faqMatches('composicion').some(x=>x.id==='datos'));
 assert.equal(d.faqMatches('zzzz-no-existe').length,0);
+assert.deepEqual(Array.from(d.faqMatches('IA'),x=>x.id),['fotografias']);
+assert.deepEqual(Array.from(d.faqMatches('inteligencia artificial'),x=>x.id),['fotografias']);
 assert.match(d.faqTopics.find(x=>x.id==='comparador').answer.join(' '),/No determina compatibilidad ni seguridad de mezclas/);
 assert.match(d.faqTopics.find(x=>x.id==='edicion').answer.join(' '),/revisión profesional independiente sigue pendiente/);
 assert.match(d.faqTopics.find(x=>x.id==='fotografias').answer.join(' '),/no deben utilizarse para identificar especies/);
