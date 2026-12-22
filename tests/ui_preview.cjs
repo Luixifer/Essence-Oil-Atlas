@@ -158,7 +158,8 @@ const dest = path.resolve('build/ui-previews');
      if(p.type==='quantitative-sample'){
        assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
        assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
-       assert.match(await panel.innerText(),/No son valores universales/);
+       assert.equal(await panel.locator('[data-faq-open=datos]').count(),1);
+       assert.match(await panel.innerText(),/Componentes seleccionados de la muestra citada/);
      }else{
        assert.equal(await panel.locator('.chem-row').count(),0,p.id);
        assert.match(await panel.innerText(),/Identificación cualitativa/);
@@ -189,7 +190,8 @@ const dest = path.resolve('build/ui-previews');
      if(p.type==='quantitative-sample'){
        assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
        assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
-       assert.match(await panel.innerText(),/No son valores universales/);
+       assert.equal(await panel.locator('[data-faq-open=datos]').count(),1);
+       assert.match(await panel.innerText(),/Componentes seleccionados de la muestra citada/);
      }else{
        assert.equal(await panel.locator('.chem-row').count(),0,p.id);
        assert.match(await panel.innerText(),/Identificación cualitativa/);
@@ -214,7 +216,8 @@ const dest = path.resolve('build/ui-previews');
      if(p.type==='quantitative-sample'){
        assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
        assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
-       assert.match(await panel.innerText(),/No son valores universales/);
+       assert.equal(await panel.locator('[data-faq-open=datos]').count(),1);
+       assert.match(await panel.innerText(),/Componentes seleccionados de la muestra citada/);
      }else{
        assert.equal(await panel.locator('.chem-row').count(),0,p.id);
        assert.match(await panel.innerText(),/Identificación cualitativa/);
@@ -239,7 +242,8 @@ const dest = path.resolve('build/ui-previews');
      if(p.type==='quantitative-sample'){
        assert.equal(await panel.locator('.chem-row').count(),p.quantitativeSample.values.length,p.id);
        assert.ok((await panel.innerText()).includes(p.quantitativeSample.context),p.id);
-       assert.match(await panel.innerText(),/No son valores universales/);
+       assert.equal(await panel.locator('[data-faq-open=datos]').count(),1);
+       assert.match(await panel.innerText(),/Componentes seleccionados de la muestra citada/);
      }else{
        assert.equal(await panel.locator('.chem-row').count(),0,p.id);
        assert.match(await panel.innerText(),/Identificación cualitativa/);
@@ -260,8 +264,8 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await page.locator('.reader-hero h1').count(),1);
      assert.equal(await page.locator('.reader-action').count(),3);
      assert.equal(await page.locator('.reader-facts dt').count(),2);
-     assert.equal(await page.locator('.reader-hero [data-faq-open=edicion]').count(),1);
-     assert.match(await page.locator('.reader-hero .photo-credit').innerText(),/Recreación generada por IA/);
+     assert.equal(await page.locator('#references [data-faq-open=edicion]').count(),1);
+     assert.equal(await page.locator('.reader-hero .profile-notice,.reader-hero .photo-credit').count(),0);
      for(const width of [320,360,393,480,768]){
        await page.setViewportSize({width,height:852});
        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Reader overflow '+id+' at '+width);
@@ -1067,7 +1071,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      if(id==='melisa'||id==='mirto')await capture('39-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1077,7 +1082,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('40-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1095,7 +1101,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('41-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1112,7 +1119,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth>0&&img.naturalHeight>0;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth>0;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      if(["carrier-ciruela","carrier-rosa-mosqueta","carrier-nuez","carrier-macadamia","carrier-avellana"].includes(id))await capture('42-foto-'+id);
      await page.locator('[data-close-photo]').click();
      await page.locator('[data-go="carriers"]').first().click();
@@ -1132,7 +1140,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('44-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1142,7 +1151,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('45-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1152,7 +1162,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('46-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1164,7 +1175,8 @@ const dest = path.resolve('build/ui-previews');
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('47-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1175,11 +1187,12 @@ const dest = path.resolve('build/ui-previews');
    for(const id of ["menta-silvestre","menta-acuatica","mastranzo","monarda-roja","lavanda-dentada"]){
      await page.evaluate(id=>detail(id),id);
      assert.equal(await page.locator('#chemistry .chem-row').count(),await page.evaluate(id=>chemistry[id].length,id));
-     assert.match(await page.locator('#chemistry').innerText(),/muestra descrita/);
+     assert.match(await page.locator('#chemistry').innerText(),/muestra citada/);
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('53-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1192,12 +1205,13 @@ const dest = path.resolve('build/ui-previews');
        assert.equal(await page.locator('#chemistry [data-component]').count(),3);
      }else{
        assert.equal(await page.locator('#chemistry .chem-row').count(),await page.evaluate(id=>chemistry[id].length,id));
-       assert.match(await page.locator('#chemistry').innerText(),/muestra descrita/);
+       assert.match(await page.locator('#chemistry').innerText(),/muestra citada/);
      }
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('54-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1210,12 +1224,13 @@ const dest = path.resolve('build/ui-previews');
        assert.equal(await page.locator('#chemistry [data-component]').count(),await page.evaluate(id=>qualitativeChemistry[id].names.length,id));
      }else{
        assert.equal(await page.locator('#chemistry .chem-row').count(),await page.evaluate(id=>chemistry[id].length,id));
-       assert.match(await page.locator('#chemistry').innerText(),/muestra descrita/);
+       assert.match(await page.locator('#chemistry').innerText(),/muestra citada/);
      }
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('55-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1229,12 +1244,13 @@ const dest = path.resolve('build/ui-previews');
        assert.equal(await page.locator('#chemistry [data-component]').count(),await page.evaluate(id=>qualitativeChemistry[id].names.length,id));
      }else{
        assert.equal(await page.locator('#chemistry .chem-row').count(),await page.evaluate(id=>chemistry[id].length,id));
-       assert.match(await page.locator('#chemistry').innerText(),/muestra descrita/);
+       assert.match(await page.locator('#chemistry').innerText(),/muestra citada/);
      }
      await page.waitForFunction(()=>{const img=document.querySelector('.detail-photo');return img&&img.complete&&img.naturalWidth===508&&img.naturalHeight===508;});
      await page.locator('.detail-hero [data-photo="'+id+'"]').click();
      await page.waitForFunction(()=>{const img=document.querySelector('#photoViewer img');return img&&img.complete&&img.naturalWidth===508;});
-     assert.match(await page.locator('#photoViewer').innerText(),/Imagen generada por IA/i);
+     assert.doesNotMatch(await page.locator('#photoViewer').innerText(),/generad[ao] por IA/i);
+     assert.ok((await page.locator('#photoViewerCaption').innerText()).trim().length>0);
      await capture('56-foto-'+id);
      await page.locator('[data-close-photo]').click();
    }
@@ -1654,7 +1670,7 @@ const dest = path.resolve('build/ui-previews');
      const imgs=[...document.querySelectorAll('#longread .reading-photo img,#longread .reading-gallery img')];
      for(const img of imgs){img.loading='eager';await img.decode();if(!img.naturalWidth||!img.alt)throw Error('Missing editorial photo or alternative text: '+img.src);}
    });
-   assert.ok(await deepPage.locator('#longread .reading-photo figcaption').allTextContents().then(captions=>captions.every(c=>c.includes('generada por IA'))));
+   assert.ok(await deepPage.locator('#longread .reading-photo figcaption').allTextContents().then(captions=>captions.every(c=>c.trim()&&!/generad[ao] por IA/i.test(c))));
    await jumpIndex(deepPage,'longread');
    await deepPage.screenshot({path:path.join(dest,'85-lavanda-fotografia-editorial.png')});
 
@@ -2790,9 +2806,9 @@ const dest = path.resolve('build/ui-previews');
        for(const width of [320,360,393,480,768]){
          await readerDesignPage.setViewportSize({width,height:852});
          assert.ok(await readerDesignPage.evaluate(()=>{
-           const hero=document.querySelector('.reader-hero'),image=hero.querySelector('.photo-open,.missing-photo'),identity=hero.querySelector('.detail-copy'),notice=hero.querySelector('.profile-notice'),photo=image.getBoundingClientRect(),copy=identity.getBoundingClientRect(),info=notice.getBoundingClientRect(),frame=hero.getBoundingClientRect();
+           const hero=document.querySelector('.reader-hero'),image=hero.querySelector('.photo-open,.missing-photo'),identity=hero.querySelector('.detail-copy'),facts=hero.querySelector('.reader-facts'),photo=image.getBoundingClientRect(),copy=identity.getBoundingClientRect(),info=facts.getBoundingClientRect(),frame=hero.getBoundingClientRect();
            const touch=[...hero.querySelectorAll('button'),...document.querySelectorAll('.reader-quick-link')];
-           return document.documentElement.scrollWidth<=innerWidth&&photo.width>=44&&photo.height>=44&&copy.left>=photo.right-1&&info.top>=Math.max(photo.bottom,copy.bottom)-1&&info.width>=frame.width-3&&touch.every(b=>b.getBoundingClientRect().width>=44&&b.getBoundingClientRect().height>=44)&&[...hero.querySelectorAll('h1,em,.profile-notice,.reader-facts>div,.reader-action,.reader-quick-link')].every(e=>e.scrollWidth<=e.clientWidth+1);
+           return document.documentElement.scrollWidth<=innerWidth&&photo.width>=44&&photo.height>=44&&copy.left>=photo.right-1&&info.top>=Math.max(photo.bottom,copy.bottom)-1&&info.width>=frame.width-3&&touch.every(b=>b.getBoundingClientRect().width>=44&&b.getBoundingClientRect().height>=44)&&[...hero.querySelectorAll('h1,em,.reader-facts>div,.reader-action,.reader-quick-link')].every(e=>e.scrollWidth<=e.clientWidth+1);
          }),'Compact profile geometry '+id+'/'+theme+'/'+size+'/'+width);
        }
        await readerDesignPage.setViewportSize({width:393,height:852});
@@ -3031,7 +3047,8 @@ const dest = path.resolve('build/ui-previews');
    await focusedPhoto.click();
    assert.equal(await areasPage.locator('#photoViewer').evaluate(el=>el.open),true);
    assert.equal(await areasPage.locator('#photoViewer img').getAttribute('src'),sourcePhotoPath);
-   assert.match(await areasPage.locator('#photoViewerCaption').innerText(),/Recreación generada por IA/);
+   assert.equal(await areasPage.locator('#photoViewerCaption').innerText(),await areasPage.locator('#'+focusedChapterIds[0]+' figcaption').innerText());
+   assert.doesNotMatch(await areasPage.locator('#photoViewerCaption').innerText(),/generad[ao] por IA/i);
    await areasPage.waitForFunction(()=>document.querySelector('#photoViewer img').complete&&document.querySelector('#photoViewer img').naturalWidth>0);
    await areasPage.evaluate(()=>window.atlasBack());
    assert.equal(await areasPage.locator('#photoViewer').evaluate(el=>el.open),false);
@@ -3169,9 +3186,14 @@ const dest = path.resolve('build/ui-previews');
      const faqPage=await browser.newPage({viewport:{width:393,height:852}}),errors=[];faqPage.on('pageerror',e=>errors.push(String(e)));
      await faqPage.goto('http://127.0.0.1:'+server.address().port);
      const dialog=faqPage.locator('#faqDialog');
+     assert.equal(await faqPage.locator('.home-photo-credit').count(),0);
      await faqPage.locator('.home-faq').click();
      assert.equal(await dialog.isVisible(),true);assert.equal(await dialog.locator('.faq-item').count(),14);
-     await dialog.locator('#faqSearch').fill('composicion');assert.ok(await dialog.locator('[data-faq-id=datos]').count());
+     await dialog.locator('#faqSearch').fill('valores universales');assert.equal(await dialog.locator('[data-faq-id=datos]').count(),1);
+     assert.match(await dialog.locator('[data-faq-id=datos]').innerText(),/valores universales/);
+     await dialog.locator('#faqSearch').fill('inteligencia artificial');assert.equal(await dialog.locator('[data-faq-id=fotografias]').count(),1);
+     assert.match(await dialog.locator('[data-faq-id=fotografias]').innerText(),/generadas mediante inteligencia artificial/);
+     assert.match(await dialog.locator('[data-faq-id=fotografias]').innerText(),/no deben utilizarse para identificar especies/);
      await dialog.locator('#faqSearch').fill('zzzz-no-existe');assert.match(await dialog.locator('#faqResults').innerText(),/No hay preguntas/);
      await dialog.locator('#faqAll').click();assert.equal(await dialog.locator('.faq-item').count(),14);assert.equal(await dialog.locator('#faqSearch').inputValue(),'');
      await faqPage.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.faqOpen),'all');
@@ -3183,10 +3205,11 @@ const dest = path.resolve('build/ui-previews');
       for(const width of [320,360,393,480,768]){await faqPage.setViewportSize({width,height:852});assert.ok(await dialog.evaluate(d=>{const r=d.getBoundingClientRect();return r.width<=innerWidth&&r.left>=0&&r.right<=innerWidth&&d.scrollWidth<=d.clientWidth+1&&[...d.querySelectorAll('button:not([hidden]),input,summary')].every(e=>e.getBoundingClientRect().height>=44)}),theme+'/'+size+'/'+width);}
      }
      await faqPage.setViewportSize({width:393,height:852});await faqPage.evaluate(()=>window.atlasBack());assert.equal(await dialog.isVisible(),false);assert.equal(await faqPage.locator('#cb').inputValue(),'clavo');assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.faqOpen),'comparador');
-     await faqPage.locator('.comparison-cards [data-oil=lavanda]').click();assert.match(await faqPage.locator('.reader-hero .photo-credit').innerText(),/Recreación generada por IA/);
-     await faqPage.locator('.reader-hero [data-faq-open=edicion]').click();assert.match(await dialog.innerText(),/revisión profesional independiente sigue pendiente/);
+     await faqPage.locator('.comparison-cards [data-oil=lavanda]').click();assert.equal(await faqPage.locator('.reader-hero .profile-notice,.reader-hero .photo-credit').count(),0);
+     await faqPage.locator('[data-reader-area-open=science]').click();
+     await faqPage.locator('#references [data-faq-open=edicion]').click();assert.match(await dialog.innerText(),/revisión profesional independiente sigue pendiente/);
      await dialog.locator('[data-faq-close]').click();
-     assert.ok(await faqPage.locator('#precautions').count());assert.ok(await faqPage.locator('#precautions').innerText());
+     await faqPage.locator('[data-reader-area-open=consult]').click();assert.ok(await faqPage.locator('#precautions').isVisible());assert.ok(await faqPage.locator('#precautions').innerText());
      await faqPage.locator('header [data-go=safety]').click();assert.match(await faqPage.locator('#main').innerText(),/Exposición accidental/);
      await faqPage.locator('#main [data-faq-open=all]').click();assert.equal(await dialog.locator('.faq-item').count(),14);await dialog.locator('[data-faq-close]').click();
      await faqPage.locator('#nav [data-go=blends]').click();await faqPage.locator('[data-go=calculator]').click();assert.match(await faqPage.locator('#main .warn').innerText(),/No recomienda una dilución segura/);
