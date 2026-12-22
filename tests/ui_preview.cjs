@@ -3213,19 +3213,28 @@ const dest = path.resolve('build/ui-previews');
      assert.equal(await dialog.isVisible(),false);
      assert.equal(await faqPage.locator('#atlasQuery').inputValue(),'IA');
      assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.atlasFaq),'1');
-     await faqPage.locator('[data-atlas-scope=profiles]').click();
+     await faqPage.locator('.atlas-search-tabs [data-atlas-scope=profiles]').click();
      assert.equal(await faqHit.count(),0);
-     await faqPage.locator('[data-atlas-scope=all]').click();
+     await faqPage.locator('.atlas-search-tabs [data-atlas-scope=all]').click();
      await faqHit.waitFor({state:'visible'});
+     // A FAQ-only lookup must not present a contradictory empty result card.
+     await faqPage.locator('#atlasQuery').fill('cómo se han creado las imágenes');
+     await faqPage.waitForFunction(()=>document.querySelector('#atlasSearchStatus').textContent.includes('Sin coincidencias en fichas ni textos.'));
+     assert.equal(await faqHit.count(),1);
+     assert.equal(await faqPage.locator('#atlasSearchResults').innerHTML(),'');
      await faqPage.locator('#atlasQuery').fill('zzzz-no-existe');
      await faqPage.waitForFunction(()=>document.querySelector('#atlasSearchStatus').textContent.includes('No se han encontrado'));
      assert.equal(await faqHit.count(),0);
      await faqPage.locator('#nav [data-go=home]').click();
-     await faqPage.locator('[data-go=compare]').click();await faqPage.locator('#cb').selectOption('clavo');
+     await faqPage.locator('#main [data-go=compare]').click();await faqPage.locator('#cb').selectOption('clavo');
      assert.doesNotMatch(await faqPage.locator('#main').innerText(),/Contrasta perfiles documentados/);
      await faqPage.locator('[data-faq-open=comparador]').click();assert.equal(await dialog.locator('.faq-item[open]').count(),1);assert.match(await dialog.innerText(),/No determina compatibilidad ni seguridad de mezclas/);
      for(const [theme,size] of [['light','normal'],['dark','large']]) {
       await faqPage.evaluate(([t,s])=>{changeAppearance('theme',t);changeAppearance('text',s)},[theme,size]);
+      if(size==='large'){
+       assert.ok(await dialog.locator('.faq-item summary').evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18));
+       assert.ok(await dialog.locator('.faq-answer p').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize)>=18));
+      }
       for(const width of [320,360,393,480,768]){await faqPage.setViewportSize({width,height:852});assert.ok(await dialog.evaluate(d=>{const r=d.getBoundingClientRect();return r.width<=innerWidth&&r.left>=0&&r.right<=innerWidth&&d.scrollWidth<=d.clientWidth+1&&[...d.querySelectorAll('button:not([hidden]),input,summary')].every(e=>e.getBoundingClientRect().height>=44)}),theme+'/'+size+'/'+width);}
      }
      await faqPage.setViewportSize({width:393,height:852});await faqPage.evaluate(()=>window.atlasBack());assert.equal(await dialog.isVisible(),false);assert.equal(await faqPage.locator('#cb').inputValue(),'clavo');assert.equal(await faqPage.evaluate(()=>document.activeElement.dataset.faqOpen),'comparador');
