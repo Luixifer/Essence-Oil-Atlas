@@ -201,6 +201,17 @@ public class AtlasSmokeTest {
       capture(scenario,"10-ciencia-por-apartados");
       action(scenario,"document.querySelector('#readerSection').click();document.querySelector('#readerIndexList [data-reader-index-target=precautions]').click()");
       assertJs(scenario,"!document.querySelector('[data-reader-area=consult]').hidden && document.activeElement.id==='precautions'");
+      action(scenario,"document.querySelector('[data-reader-area-open=reading]').click()");
+      assertJs(scenario,"document.querySelector('#longread .reading-toc').open && document.querySelectorAll('#longread article:not([hidden])').length===0 && document.querySelector('#monograph').hidden");
+      action(scenario,"document.querySelector('#longread .reading-toc button').click()");
+      assertJs(scenario,"document.querySelectorAll('#longread article:not([hidden])').length===1 && document.activeElement.id==='reading-'+deepMonographs.lavanda[0].id && document.querySelector('.reading-directory').hidden");
+      capture(scenario,"11-lectura-capitulo");
+      action(scenario,"document.querySelector('#longread article:not([hidden]) [data-reading-photo]').click()");
+      waitFor(scenario,"document.querySelector('#photoViewer').open && document.querySelector('#photoViewer img').complete && document.querySelector('#photoViewer img').naturalWidth>0");
+      nativeBack(scenario);
+      waitFor(scenario,"!document.querySelector('#photoViewer').open && document.querySelectorAll('#longread article:not([hidden])').length===1 && document.activeElement.dataset.readingPhoto===deepMonographs.lavanda[0].id");
+      action(scenario,"document.querySelector('#longread article:not([hidden]) .reading-directory-back').click()");
+      assertJs(scenario,"document.querySelectorAll('#longread article:not([hidden])').length===0 && !document.querySelector('.reading-directory').hidden");
       action(scenario,"document.querySelector('[data-reader-layout=full]').click();document.querySelector('[data-reader-top]').click()");
       assertJs(scenario,"readerLayout==='full' && document.querySelectorAll('.reader-area:not([hidden])').length===4");
       capture(scenario,"02-ficha");

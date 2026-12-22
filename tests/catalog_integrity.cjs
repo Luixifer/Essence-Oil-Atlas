@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -2064,3 +2064,23 @@ for(const o of all){
  assert.ok(!d.readerAreaPanel(o,'consult','CONTENT').includes('hidden'));
 }
 console.log('PASS: four coherent areas, default consultation and complete indexes for all 180 profiles.');
+
+// Chapter focus uses the original complete article DOM and explicit directory/photo targets.
+let chapterCount=0,photoActionCount=0;
+for(const o of all){
+ const chapters=d.deepChaptersFor(o),panel=d.longReadPanel(o);
+ assert.equal(d.readerReadingFor(o),chapters?'directory':'summary');
+ if(!chapters)continue;
+ assert.equal((panel.match(/class="chapter-header"/g)||[]).length,chapters.length);
+ assert.equal((panel.match(/class="chapter-index-copy"/g)||[]).length,chapters.length);
+ for(const [i,c] of chapters.entries()){
+  assert.ok(d.chapterMinutes(c)>=1);
+  assert.ok(panel.includes('Capítulo '+(i+1)+' de '+chapters.length+' · ≈ '+d.chapterMinutes(c)+' min'));
+  const picture=d.chapterPhotos[o.id]?.[c.id];
+  if(picture){assert.ok(panel.includes('data-reading-photo="'+c.id+'"'));photoActionCount++;}
+  chapterCount++;
+ }
+ assert.equal((panel.match(/data-reading-photo="/g)||[]).length,Object.keys(d.chapterPhotos[o.id]||{}).length);
+}
+assert.ok(chapterCount>=240&&photoActionCount>=140);
+console.log('PASS: '+chapterCount+' chapter entries with reading time/position and '+photoActionCount+' original image links.');
