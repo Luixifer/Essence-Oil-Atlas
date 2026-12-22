@@ -3005,6 +3005,48 @@ const dest = path.resolve('build/ui-previews');
    assert.equal(await areasPage.locator('#longread').isVisible(),false);
    assert.equal(await areasPage.locator('#my-note').isVisible(),false);
    assert.equal(await areasPage.locator('#longread article.editorial-block').count(),12);
+   const visibleReadingChapters=()=>areasPage.locator('#longread article.editorial-block:visible').evaluateAll(els=>els.map(el=>el.id));
+   await selectArea('reading');
+   assert.equal(await areasPage.locator('#longread .reading-directory').isVisible(),true);
+   assert.equal(await areasPage.locator('#longread .reading-toc').evaluate(el=>el.open),true);
+   assert.equal(await areasPage.locator('#longread .reading-toc button:visible').count(),12);
+   assert.equal(await areasPage.locator('#monograph').isVisible(),false);
+   assert.deepEqual(await visibleReadingChapters(),[]);
+   await areasPage.screenshot({path:path.join(dest,'145-lectura-directorio-lavanda.png')});
+   await areasPage.locator('.reading-summary-link').click();
+   assert.equal(await areasPage.locator('#monograph').isVisible(),true);
+   assert.equal(await areasPage.locator('#longread').isVisible(),false);
+   await areasPage.locator('.reading-summary-back button').click();
+   assert.deepEqual(await visibleReadingChapters(),[]);
+   const focusedChapterIds=await areasPage.evaluate(()=>deepMonographs.lavanda.map(c=>'reading-'+c.id));
+   await areasPage.locator('.reading-toc [data-jump="'+focusedChapterIds[0]+'"]').click();
+   assert.deepEqual(await visibleReadingChapters(),[focusedChapterIds[0]]);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.id),focusedChapterIds[0]);
+   assert.equal(await areasPage.locator('.reading-directory').isVisible(),false);
+   assert.equal(await areasPage.locator('#monograph').isVisible(),false);
+   assert.match(await areasPage.locator('#'+focusedChapterIds[0]+' .chapter-meta').innerText(),/Capítulo 1 de 12/);
+   await areasPage.screenshot({path:path.join(dest,'146-lectura-capitulo-lavanda.png')});
+   const focusedPhoto=areasPage.locator('#'+focusedChapterIds[0]+' [data-reading-photo]');
+   const sourcePhotoPath=await focusedPhoto.locator('img').getAttribute('src');
+   await focusedPhoto.click();
+   assert.equal(await areasPage.locator('#photoViewer').evaluate(el=>el.open),true);
+   assert.equal(await areasPage.locator('#photoViewer img').getAttribute('src'),sourcePhotoPath);
+   assert.match(await areasPage.locator('#photoViewerCaption').innerText(),/Recreación generada por IA/);
+   await areasPage.waitForFunction(()=>document.querySelector('#photoViewer img').complete&&document.querySelector('#photoViewer img').naturalWidth>0);
+   await areasPage.evaluate(()=>window.atlasBack());
+   assert.equal(await areasPage.locator('#photoViewer').evaluate(el=>el.open),false);
+   assert.equal(await areasPage.evaluate(()=>document.activeElement.dataset.readingPhoto),focusedChapterIds[0].slice(8));
+   assert.deepEqual(await visibleReadingChapters(),[focusedChapterIds[0]]);
+   await areasPage.locator('#'+focusedChapterIds[0]+' [data-reader-chapter="'+focusedChapterIds[1]+'"]').click();
+   assert.deepEqual(await visibleReadingChapters(),[focusedChapterIds[1]]);
+   assert.match(await areasPage.locator('#'+focusedChapterIds[1]+' .chapter-meta').innerText(),/Capítulo 2 de 12/);
+   await areasPage.locator('#'+focusedChapterIds[1]+' [data-reader-chapter="'+focusedChapterIds[0]+'"]').click();
+   assert.deepEqual(await visibleReadingChapters(),[focusedChapterIds[0]]);
+   await areasPage.evaluate(()=>window.atlasBack());
+   assert.deepEqual(await visibleReadingChapters(),[]);
+   assert.equal(await areasPage.locator('.reading-directory').isVisible(),true);
+   assert.equal(await areasPage.locator('[data-reader-resume]').isVisible(),true);
+   await selectArea('consult');
    await areasPage.locator('#readerSection').click();
    assert.equal(await areasPage.locator('#readerIndexList .reader-index-area-label').count(),4);
    assert.equal(await areasPage.locator('#readerIndexList [data-reader-index-target]').count(),10);
@@ -3024,12 +3066,14 @@ const dest = path.resolve('build/ui-previews');
    await areaChapterHit.click();
    assert.deepEqual(await visibleAreas(),['reading']);
    assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'reading-botanica');
+   assert.deepEqual(await visibleReadingChapters(),['reading-botanica']);
    const areaRelated=areasPage.locator('#reading-botanica [data-related-profile=espliego]');
    await areaRelated.click();
    assert.deepEqual(await visibleAreas(),['consult']);
    await areasPage.evaluate(()=>window.atlasBack());
    assert.deepEqual(await visibleAreas(),['reading']);
    assert.equal(await areasPage.evaluate(()=>document.activeElement.dataset.relatedKey),'botanica:espliego');
+   assert.deepEqual(await visibleReadingChapters(),['reading-botanica']);
    await selectArea('science');
    await areasPage.locator('[data-compare-oil=lavanda]').click();
    await areasPage.evaluate(()=>window.atlasBack());
@@ -3069,10 +3113,41 @@ const dest = path.resolve('build/ui-previews');
        }
      }
    }
+   const premiumReadingIds=await areasPage.evaluate(()=>Object.keys(deepMonographs));
+   for(const id of premiumReadingIds){
+     await areasPage.evaluate(id=>detail(id),id);
+     await selectArea('reading');
+     const expected=await areasPage.evaluate(()=>deepChaptersFor(current).map(c=>'reading-'+c.id));
+     assert.deepEqual(await areasPage.locator('.reading-toc button').evaluateAll(nodes=>nodes.map(el=>el.dataset.jump)),expected);
+     assert.deepEqual(await visibleReadingChapters(),[]);
+     for(const target of [expected[0],expected.at(-1)]){
+       await areasPage.locator('.reading-toc [data-jump="'+target+'"]').click();
+       assert.deepEqual(await visibleReadingChapters(),[target]);
+       assert.equal(await areasPage.evaluate(()=>document.activeElement.id),target);
+       assert.equal(await areasPage.locator('#'+target+' .editorial-copy').count(),await areasPage.evaluate(target=>deepChaptersFor(current).find(c=>'reading-'+c.id===target).paragraphs.length,target));
+       for(const width of [320,393,768]){
+         await areasPage.setViewportSize({width,height:852});
+         assert.ok(await areasPage.evaluate(target=>{
+           const chapter=document.getElementById(target);
+           const mainWidth=document.documentElement.scrollWidth;
+           return mainWidth<=innerWidth&&chapter.scrollWidth<=chapter.clientWidth+1&&[...chapter.querySelectorAll('button')].filter(el=>el.getClientRects().length).every(el=>el.getBoundingClientRect().height>=44&&el.getBoundingClientRect().width>=44);
+         },target),id+' isolated chapter overflow/touch '+width);
+       }
+       if(target===expected.at(-1)){
+         await areasPage.locator('#'+target+' [data-reader-chapter=monograph]').click();
+         assert.equal(await areasPage.locator('#monograph').isVisible(),true);
+         assert.deepEqual(await visibleReadingChapters(),[]);
+         await areasPage.locator('.reading-summary-back button').click();
+       }else await areasPage.locator('#'+target+' .reading-directory-back').click();
+       assert.equal(await areasPage.locator('.reading-directory').isVisible(),true);
+     }
+   }
+   await areasPage.setViewportSize({width:393,height:852});
    await areasPage.locator('[data-reader-layout=full]').click();
    assert.deepEqual(await visibleAreas(),['consult','reading','science','personal']);
    await areasPage.reload();await areasPage.evaluate(()=>detail('lavanda'));
    assert.deepEqual(await visibleAreas(),['consult','reading','science','personal']);
+   assert.equal((await visibleReadingChapters()).length,12);
    await areasPage.locator('[data-reader-layout=groups]').click();
    assert.deepEqual(await visibleAreas(),['consult']);
    await areasPage.reload();await areasPage.evaluate(()=>detail('lavanda'));
@@ -3084,10 +3159,11 @@ const dest = path.resolve('build/ui-previews');
    await areasPage.locator('[data-atlas-hit="naranja:reading-flavedo"]').click();
    assert.deepEqual(await visibleAreas(),['reading']);
    assert.equal(await areasPage.evaluate(()=>document.activeElement.id),'reading-flavedo');
+   assert.deepEqual(await visibleReadingChapters(),['reading-flavedo']);
    await areasPage.evaluate(()=>window.atlasBack());
    assert.equal(await areasPage.locator('#atlasQuery').inputValue(),'cavidades ya formadas');
    assert.deepEqual(areaErrors,[]);await areasPage.close();
-   console.log('PASS: grouped reader default, four areas for both types, all-area search and index, private data isolation, return context, five widths and persisted full view.');
+   console.log('PASS: grouped reader default, single-chapter index, previous/next, editorial photo viewer, back restoration, all premium editions, full reading and hidden-content search.');
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
