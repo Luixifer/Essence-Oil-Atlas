@@ -195,6 +195,14 @@ public class AtlasSmokeTest {
       assertJs(scenario,"screen==='blends'");
       action(scenario,"document.querySelector('#nav [data-go=home]').click()");
       selectLavender(scenario);
+      assertJs(scenario,"readerLayout==='groups' && document.querySelectorAll('.reader-area:not([hidden])').length===1 && !document.querySelector('[data-reader-area=consult]').hidden && document.querySelector('[data-reader-area=reading]').hidden && document.querySelector('[data-reader-area=personal]').hidden");
+      action(scenario,"document.querySelector('[data-reader-area-open=science]').click()");
+      assertJs(scenario,"!document.querySelector('[data-reader-area=science]').hidden && document.querySelector('[data-reader-area=consult]').hidden && document.activeElement.id==='reader-area-science'");
+      capture(scenario,"10-ciencia-por-apartados");
+      action(scenario,"document.querySelector('#readerSection').click();document.querySelector('#readerIndexList [data-reader-index-target=precautions]').click()");
+      assertJs(scenario,"!document.querySelector('[data-reader-area=consult]').hidden && document.activeElement.id==='precautions'");
+      action(scenario,"document.querySelector('[data-reader-layout=full]').click();document.querySelector('[data-reader-top]').click()");
+      assertJs(scenario,"readerLayout==='full' && document.querySelectorAll('.reader-area:not([hidden])').length===4");
       capture(scenario,"02-ficha");
       assertJs(scenario,"document.querySelector('.reader-quick-links').children.length===3 && document.querySelector('#precautions').compareDocumentPosition(document.querySelector('#longread')) & Node.DOCUMENT_POSITION_FOLLOWING");
       action(scenario,"document.querySelector('.reader-quick [data-jump=precautions]').click()");
@@ -281,6 +289,8 @@ public class AtlasSmokeTest {
     try(ActivityScenario<MainActivity> scenario=ActivityScenario.launch(MainActivity.class)){
       startClean(scenario);
       selectLavender(scenario);
+      action(scenario,"document.querySelector('[data-reader-area-open=personal]').click()");
+      assertJs(scenario,"!document.querySelector('[data-reader-area=personal]').hidden");
       action(scenario,"document.querySelector('[data-save=lavanda]').click();const note=document.querySelector('#note');note.value='Nota QA privada';note.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('[data-note=lavanda]').click()");
       assertJs(scenario,"saved.includes('lavanda') && notes.lavanda==='Nota QA privada'");
       action(scenario,"document.querySelector('[data-stock-new=lavanda]').click();document.querySelector('#brand').value='Lote QA';document.querySelector('#amount').value='10';document.querySelector('#inventoryForm').requestSubmit()");

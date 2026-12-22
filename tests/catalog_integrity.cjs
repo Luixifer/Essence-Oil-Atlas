@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -2030,7 +2030,8 @@ for(const o of all){
  const carrier=o.id.startsWith('carrier-'),nav=d.readerSectionsFor(o,carrier).map(([id])=>id);
  assert.ok(nav.indexOf('precautions')<nav.indexOf(carrier?'lipids':'chemistry'));
  assert.ok(nav.indexOf('identity')<nav.indexOf(carrier?'lipids':'chemistry'));
- if(d.deepChaptersFor(o))assert.equal(nav.at(-1),'longread');
+ if(d.deepChaptersFor(o))assert.equal(nav.indexOf('longread'),nav.indexOf('monograph')+1);
+ assert.equal(nav.at(-1),'my-note');
  assert.ok(d.readerQuickLinks(carrier).includes('data-jump="precautions"'));
  assert.ok(d.readerQuickLinks(carrier).includes('data-jump="identity"'));
  assert.ok(d.readerQuickLinks(carrier).includes('data-jump="'+(carrier?'lipids':'chemistry')+'"'));
@@ -2047,3 +2048,19 @@ assert.deepEqual(personalIds('','all','carrier'),['carrier-jojoba']);
 assert.deepEqual(personalIds('rÓméro','notes','essential'),['romero']);
 assert.deepEqual(personalIds('QA private phrase','all','all'),[]);
 console.log('PASS: personal profile identity index, deduplication, filters and private text isolation.');
+
+// The area model is deterministic, complete and shares the same index targets for both profile types.
+for(const o of all){
+ const carrier=o.id.startsWith('carrier-'),areas=d.readerAreaSections(o,carrier),nav=d.readerSectionsFor(o,carrier);
+ assert.deepEqual(Array.from(areas,a=>a.key),['consult','reading','science','personal']);
+ assert.deepEqual(JSON.parse(JSON.stringify(areas.flatMap(a=>a.sections))),JSON.parse(JSON.stringify(nav)));
+ assert.ok(areas[0].sections.some(([id])=>id==='precautions')&&areas[0].sections.some(([id])=>id==='identity'));
+ assert.ok(areas[1].sections.some(([id])=>id==='monograph'));
+ assert.equal(areas[1].sections.some(([id])=>id==='longread'),Boolean(d.deepChaptersFor(o)));
+ assert.ok(areas[2].sections.some(([id])=>id===(carrier?'lipids':'chemistry'))&&areas[2].sections.some(([id])=>id==='evidence')&&areas[2].sections.some(([id])=>id==='references'));
+ assert.deepEqual(Array.from(areas[3].sections,x=>x[0]),['storage','my-note']);
+ assert.equal(d.readerAreaFor(o),'consult');
+ assert.ok(d.readerAreaPanel(o,'reading','CONTENT').includes('hidden'));
+ assert.ok(!d.readerAreaPanel(o,'consult','CONTENT').includes('hidden'));
+}
+console.log('PASS: four coherent areas, default consultation and complete indexes for all 180 profiles.');
