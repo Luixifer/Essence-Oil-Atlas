@@ -325,3 +325,6 @@ El buscador general ofrece acceso contextual a las preguntas frecuentes coincide
 
 ## 0.1.151 · Ayuda accesible y cierre de regresiones
 Las búsquedas con coincidencia únicamente en preguntas frecuentes no añaden una tarjeta vacía de resultados documentales; se muestra la pregunta relacionada. Preguntas y respuestas de FAQ respetan el tamaño de letra grande (18 px), con controles de búsqueda legibles y desplazamiento dentro del diálogo. Se corrige el selector ambiguo de una prueba de navegación en el buscador general, que confundía la pestaña Fichas con el botón Ver todos. Se mantienen los contenidos, fotografías, fuentes, protecciones y la estructura de las 180 fichas.
+
+## 0.1.152 · Marcadores de lectura
+Los capítulos de las monografías extensas se pueden guardar individualmente desde su cabecera. Los índices muestran los capítulos guardados y Mi colección reúne los marcadores, ordenados del más reciente al más antiguo, con búsqueda por aceite o título y acceso directo al capítulo. La navegación de regreso conserva lista, filtro y foco. Los datos se guardan exclusivamente en el dispositivo y se recuperan sin reescribir registros válidos al iniciar. Se conservan el contenido, las imágenes y las precauciones existentes; la revisión profesional sigue pendiente.
