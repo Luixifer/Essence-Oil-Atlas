@@ -3248,6 +3248,87 @@ const dest = path.resolve('build/ui-previews');
      await faqPage.locator('#nav [data-go=blends]').click();await faqPage.locator('[data-go=calculator]').click();assert.match(await faqPage.locator('#main .warn').innerText(),/No recomienda una dilución segura/);
      assert.deepEqual(errors,[]);await faqPage.close();console.log('PASS: Chromium FAQ interaction, filtering, Escape, Android back bridge, focus, selected comparison, precaution and calculator, 10 layout combinations.');
    }
+   // Chapter bookmarks: independent of favorites and last-read position, persistent and contextual.
+   {
+    const p=await browser.newPage({viewport:{width:393,height:852}}),errors=[];
+    p.on('pageerror',e=>errors.push(String(e)));
+    const url='http://127.0.0.1:'+server.address().port;
+    await p.goto(url);
+    const bookmarks=await p.evaluate(()=>[{id:'lavanda',chapter:deepMonographs.lavanda[0].id},{id:'lavanda',chapter:deepMonographs.lavanda[1].id},{id:'romero',chapter:deepMonographs.romero[0].id}]);
+    for(const entry of bookmarks){
+     await p.evaluate(({id,chapter})=>{detail(id);readerJump('reading-'+chapter)},entry);
+     const toggle=p.locator('#reading-'+entry.chapter+' [data-reading-bookmark]');
+     assert.equal(await toggle.getAttribute('aria-pressed'),'false');
+     await toggle.click();
+     assert.equal(await toggle.getAttribute('aria-pressed'),'true');
+     assert.match(await toggle.innerText(),/Guardado/);
+     assert.equal(await p.locator('#longread [data-reading-bookmark-mark="'+entry.chapter+'"]').getAttribute('hidden'),null);
+     assert.equal(await p.evaluate(()=>document.activeElement.dataset.readingBookmark),entry.chapter);
+    }
+    assert.deepEqual(await p.evaluate(()=>JSON.parse(localStorage.getItem('eoa.readingBookmarks'))),[...bookmarks].reverse());
+    // The modal chapter index also exposes the saved state.
+    await p.locator('#readerSection').click();
+    await p.locator('#readerIndexTabs [data-reader-index-view=chapters]').click();
+    assert.equal(await p.locator('#readerIndexList [data-reading-bookmark-mark]').count(),1);
+    await p.evaluate(()=>window.atlasBack());
+    await p.reload();
+    await p.locator('#nav [data-go=collection]').click();
+    const shortcut=p.locator('.collection-actions [data-go=reading-bookmarks]');
+    assert.match(await shortcut.innerText(),/3 capítulos guardados/);
+    await shortcut.click();
+    assert.equal(await p.locator('[data-bookmark-open]').count(),3);
+    await p.locator('#bookmarkSearch').fill('LAVANDA');
+    assert.equal(await p.locator('[data-bookmark-open]').count(),2);
+    const target=bookmarks[1],key=target.id+':'+target.chapter;
+    const card=p.locator('[data-bookmark-open="'+key+'"]');
+    await card.click();
+    assert.equal(await p.locator('#reading-'+target.chapter).isVisible(),true);
+    assert.equal(await p.locator('#longread article:visible').count(),1);
+    assert.equal(await p.evaluate(()=>document.activeElement.id),'reading-'+target.chapter);
+    for(const [theme,size] of [['light','normal'],['dark','large']]){
+     await p.evaluate(([t,s])=>{changeAppearance('theme',t);changeAppearance('text',s)},[theme,size]);
+     for(const width of [320,360,393,480,768]){
+      await p.setViewportSize({width,height:852});
+      assert.ok(await p.locator('#reading-'+target.chapter+' .chapter-title-row').evaluate(row=>{const b=row.querySelector('button').getBoundingClientRect(),r=row.getBoundingClientRect();return b.width>=44&&b.height>=44&&r.right<=innerWidth+1&&row.scrollWidth<=row.clientWidth+1}),theme+'/'+size+'/'+width);
+     }
+    }
+    await p.setViewportSize({width:393,height:852});
+    await p.evaluate(()=>window.atlasBack());
+    assert.equal(await p.locator('#bookmarkSearch').inputValue(),'LAVANDA');
+    assert.equal(await p.evaluate(()=>document.activeElement.dataset.bookmarkOpen),key);
+    for(const width of [320,360,393,480,768]){
+     await p.setViewportSize({width,height:852});
+     assert.ok(await p.locator('.bookmark-results').evaluate(list=>list.scrollWidth<=list.clientWidth+1&&[...list.querySelectorAll('button')].every(b=>b.getBoundingClientRect().height>=44&&b.scrollWidth<=b.clientWidth+1)),String(width));
+    }
+    await p.setViewportSize({width:393,height:852});
+    await card.click();
+    const toggle=p.locator('#reading-'+target.chapter+' [data-reading-bookmark]');
+    await toggle.click();assert.equal(await toggle.getAttribute('aria-pressed'),'false');
+    await p.evaluate(()=>window.atlasBack());
+    assert.equal(await p.locator('[data-bookmark-open]').count(),1);
+    assert.equal(await p.locator('#bookmarkSearch').inputValue(),'LAVANDA');
+    await p.locator('#bookmarkSearch').fill('sin coincidencia zzzz');
+    assert.equal(await p.locator('[data-bookmark-open]').count(),0);
+    assert.match(await p.locator('#bookmarkResults').innerText(),/No hay marcadores/);
+    await p.evaluate(()=>window.atlasBack());
+    assert.match(await shortcut.innerText(),/2 capítulos guardados/);
+    const malformed=JSON.stringify([bookmarks[0],bookmarks[0],null,{id:'invalid',chapter:'unknown'}]);
+    await p.evaluate(raw=>localStorage.setItem('eoa.readingBookmarks',raw),malformed);
+    await p.reload();
+    await p.locator('#nav [data-go=collection]').click();
+    assert.equal(await p.evaluate(()=>localStorage.getItem('eoa.readingBookmarks')),malformed);
+    assert.match(await shortcut.innerText(),/1 capítulo guardado/);
+    assert.ok(await p.locator('#storageRecoveryNotice').isVisible());
+    await shortcut.click();
+    await p.locator('[data-bookmark-open]').click();
+    await p.locator('#reading-'+bookmarks[0].chapter+' [data-reading-bookmark]').click();
+    await p.evaluate(()=>window.atlasBack());
+    assert.match(await p.locator('#bookmarkResults').innerText(),/Explorar monografías/);
+    assert.equal(await p.locator('#bookmarkSearch').isVisible(),false);
+    assert.equal(await p.evaluate(()=>localStorage.getItem('eoa.readingBookmarks')),'[]');
+    assert.deepEqual(errors,[]);
+    await p.close();console.log('PASS: chapter bookmarks, persistent storage, exact chapter entry, filter/focus return, malformed record recovery and responsive layout.');
+   }
    console.log('PASS: journal create, reload, search, edit, filter, delete and UI screenshots.');
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));}
 })().catch(e=>{console.error(e);process.exitCode=1;});

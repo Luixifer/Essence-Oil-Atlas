@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes,faqTopics,faqMatches,faqLink,profileHero,compareScreen,homeScreen,esc})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,validatedReadingBookmarks,readingBookmarkRecords,isReadingBookmarked,bookmarkButton,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes,faqTopics,faqMatches,faqLink,profileHero,compareScreen,homeScreen,esc})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -2108,3 +2108,18 @@ assert.match(d.safetyScreen(),/Exposición accidental/);
 assert.match(d.safetyScreen(),/data-faq-open="all"/);
 assert.match(html,/No recomienda una dilución segura/);
 console.log('PASS: shared offline FAQ, retained safety entry points and 180 compact profile headers.');
+// Chapter bookmarks are ordered, deduplicated and scoped to real long-form chapters.
+const bookmarkA={id:'lavanda',chapter:d.deepMonographs.lavanda[0].id},bookmarkB={id:'romero',chapter:d.deepMonographs.romero[0].id};
+const originalBookmarks=memory.get('eoa.readingBookmarks');
+assert.deepEqual(JSON.parse(JSON.stringify(d.validatedReadingBookmarks([bookmarkA,bookmarkA,null,{id:'invalid',chapter:'bad'},bookmarkB]))),[bookmarkA,bookmarkB]);
+assert.equal(d.validatedReadingBookmarks({bad:true}).length,0);
+assert.equal(memory.get('eoa.readingBookmarks'),originalBookmarks,'validation must not overwrite storage');
+assert.equal(d.readingBookmarkRecords().length,0);
+assert.equal(d.isReadingBookmarked(bookmarkA.id,bookmarkA.chapter),false);
+assert.match(d.bookmarkButton(d.oils.find(o=>o.id===bookmarkA.id),d.deepMonographs.lavanda[0]),/aria-pressed="false"/);
+for(const o of d.oils){
+ const chapters=d.deepChaptersFor(o)||[],panel=d.longReadPanel(o);
+ assert.equal((panel.match(/data-reading-bookmark="/g)||[]).length,chapters.length);
+ assert.equal((panel.match(/data-reading-bookmark-mark="/g)||[]).length,chapters.length);
+}
+console.log('PASS: valid chapter bookmark identities, duplicate isolation, no storage rewrite and one control per complete chapter.');
