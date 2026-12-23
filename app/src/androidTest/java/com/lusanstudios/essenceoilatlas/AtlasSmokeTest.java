@@ -245,6 +245,11 @@ public class AtlasSmokeTest {
       assertJs(scenario,"screen==='detail' && current.id==='romero' && !!document.querySelector('[data-comparison-return]')");
       nativeBack(scenario);
       waitFor(scenario,"screen==='compare' && document.querySelector('#ca').value==='lavanda' && document.querySelector('#cb').value==='romero'");
+      action(scenario,"document.querySelector('[data-faq-open=comparador]').click()");
+      assertJs(scenario,"document.querySelector('#faqDialog').open && document.querySelector('#faqResults').textContent.includes('No determina compatibilidad ni seguridad de mezclas') && !document.querySelector('#main').textContent.includes('Contrasta perfiles documentados')");
+      nativeBack(scenario);
+      waitFor(scenario,"!document.querySelector('#faqDialog').open && screen==='compare' && document.querySelector('#cb').value==='romero' && document.activeElement.dataset.faqOpen==='comparador'");
+
       nativeBack(scenario);
       waitFor(scenario,"screen==='detail' && current.id==='lavanda' && document.activeElement.dataset.compareOil==='lavanda'");
 

@@ -8,7 +8,7 @@ assert.notEqual(clean,script,'Expected final render()');
 const memory=new Map();
 const ctx={document:{getElementById:()=>({}),addEventListener:()=>{}},window:{},localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)},console};
 vm.createContext(ctx);
-const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes})',ctx);
+const d=vm.runInContext(clean+'\n;({oils,carriers,labels:labelInfo,families:botanicalFamilies,chemistry,chemistrySources,chemistrySampleContext,profileReferenceKeys,qualitativeChemistry,noPhoto:[...noPhoto],carrierSources,carrierLipids,carrierPhotoMatches,sources:SOURCES,academyModules,blendProfiles,perfumeNotes,catalogMatches,catalogRank,catalogFilterMatches,privateNoteCounts,favoriteCounts,noteWithUpdate,journalValid,journalMatch,journalCard,store,load,familyAtlas,familyMembers,familyScreen,relatedFamily,componentEntries,componentMembers,componentMatches,oilComponents,chemicalGlossary,componentRecords,componentRecordPanel,academyLessons,markLesson,lessonExample,expandedMonographs,monographFor,monographPanel,monographReferenceKeys,editorialReferenceKeys,readerSectionsFor,readerIndexEntries,readerQuickLinks,readerResumeInfo,validatedLastReading,homeResumeCard,chapterSteps,atlasRecords,atlasMatches,atlasSnippet,evidencePanel,precautionExpansion,readerTextSnippet,deepMonographs,deepChaptersFor,deepReferenceKeys,longReadPanel,chapterPhotos,readingGalleries,sourceDirectoryRecords,sourceDirectoryMatches,sourceDirectoryPage,safetyScreen,collectionProfiles,readerAreaSections,readerAreaFor,readerAreaPanel,readerReadingFor,chapterMinutes,faqTopics,faqMatches,faqLink,profileHero,compareScreen,homeScreen,esc})',ctx);
 
 // Independently validated long-form edition; the earlier review audit remains intact.
 const deep=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/premium-118-lavanda.json'),'utf8'));
@@ -26,7 +26,7 @@ assert.equal(art.status,'ai-generated-editorial-recreations');
 assert.equal(Object.keys(art.images).length,8);
 assert.equal((deepPanel.match(/class="reading-photo"/g)||[]).length,8);
 assert.equal((deepPanel.match(/class="reading-gallery"/g)||[]).length,2);
-assert.equal((deepPanel.match(/Recreación generada por IA/g)||[]).length,8);
+assert.doesNotMatch(deepPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(art.images)){
  assert.ok(deep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/lavanda/'));
@@ -146,7 +146,7 @@ assert.equal(Object.keys(mintArt.images).length,6);
 assert.equal((mintPanel.match(/class="reading-photo"/g)||[]).length,6);
 assert.equal((mintPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((mintPanel.match(/class="reading-metrics"/g)||[]).length,3);
-assert.equal((mintPanel.match(/Recreación generada por IA/g)||[]).length,6);
+assert.doesNotMatch(mintPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(mintArt.images)){
  assert.ok(mintDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/menta/'));
@@ -199,7 +199,7 @@ assert.equal(Object.keys(eucArt.images).length,7);
 assert.equal((eucPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((eucPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((eucPanel.match(/class="reading-metrics"/g)||[]).length,3);
-assert.equal((eucPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(eucPanel,/Recreación generada por IA/);
 assert.notEqual(eucArt.images.botanica.sha256,eucArt.images.madurez.sha256);
 for(const [chapter,a] of Object.entries(eucArt.images)){
  assert.ok(eucDeep.chapters.some(c=>c.id===chapter));
@@ -253,7 +253,7 @@ assert.equal(Object.keys(rozArt.images).length,7);
 assert.equal((rozPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((rozPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((rozPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((rozPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(rozPanel,/Recreación generada por IA/);
 assert.ok(rozArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(rozArt.images)){
  assert.ok(rozDeep.chapters.some(c=>c.id===chapter));
@@ -307,7 +307,7 @@ assert.equal(Object.keys(lemArt.images).length,7);
 assert.equal((lemPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((lemPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((lemPanel.match(/class="reading-metrics"/g)||[]).length,3);
-assert.equal((lemPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(lemPanel,/Recreación generada por IA/);
 assert.ok(lemArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(lemArt.images)){
  assert.ok(lemDeep.chapters.some(c=>c.id===chapter));
@@ -364,7 +364,7 @@ assert.equal(Object.keys(bergArt.images).length,7);
 assert.equal((bergPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((bergPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((bergPanel.match(/class="reading-metrics"/g)||[]).length,3);
-assert.equal((bergPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(bergPanel,/Recreación generada por IA/);
 assert.ok(bergArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(bergArt.images)){
  assert.ok(bergDeep.chapters.some(c=>c.id===chapter));
@@ -423,7 +423,7 @@ assert.equal(Object.keys(incArt.images).length,7);
 assert.equal((incPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((incPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((incPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((incPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(incPanel,/Recreación generada por IA/);
 assert.ok(incArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(incArt.images)){
  assert.ok(incDeep.chapters.some(c=>c.id===chapter));
@@ -483,7 +483,7 @@ assert.equal(Object.keys(chamArt.images).length,7);
 assert.equal((chamPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((chamPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((chamPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((chamPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(chamPanel,/Recreación generada por IA/);
 assert.ok(chamArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(chamArt.images)){
  assert.ok(chamDeep.chapters.some(c=>c.id===chapter));
@@ -545,7 +545,7 @@ assert.equal(Object.keys(romChamArt.images).length,7);
 assert.equal((romChamPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((romChamPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((romChamPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((romChamPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(romChamPanel,/Recreación generada por IA/);
 assert.ok(romChamArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(romChamArt.images)){
  assert.ok(romChamDeep.chapters.some(c=>c.id===chapter));
@@ -606,7 +606,7 @@ assert.equal(Object.keys(ylangArt.images).length,7);
 assert.equal((ylangPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((ylangPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((ylangPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((ylangPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(ylangPanel,/Recreación generada por IA/);
 assert.ok(ylangArt.images.fracciones);
 for(const [chapter,a] of Object.entries(ylangArt.images)){
  assert.ok(ylangDeep.chapters.some(c=>c.id===chapter));
@@ -667,7 +667,7 @@ assert.equal(Object.keys(roseArt.images).length,7);
 assert.equal((rosePanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((rosePanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((rosePanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((rosePanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(rosePanel,/Recreación generada por IA/);
 assert.ok(roseArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(roseArt.images)){
  assert.ok(roseDeep.chapters.some(c=>c.id===chapter));
@@ -727,7 +727,7 @@ assert.equal(Object.keys(nerArt.images).length,7);
 assert.equal((nerPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((nerPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((nerPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((nerPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(nerPanel,/Recreación generada por IA/);
 assert.ok(nerArt.images.preparaciones);
 for(const [chapter,a] of Object.entries(nerArt.images)){
  assert.ok(nerDeep.chapters.some(c=>c.id===chapter));
@@ -795,7 +795,7 @@ assert.equal(Object.keys(gerArt.images).length,7);
 assert.equal((gerPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((gerPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((gerPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((gerPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(gerPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(gerArt.images)){
  assert.ok(gerDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/geranio/'));
@@ -843,7 +843,7 @@ assert.equal(Object.keys(palArt.images).length,7);
 assert.equal((palPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((palPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((palPanel.match(/class="reading-metrics"/g)||[]).length,4);
-assert.equal((palPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(palPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(palArt.images)){
  assert.ok(palDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/palmarosa/'));
@@ -891,7 +891,7 @@ assert.equal(Object.keys(patArt.images).length,7);
 assert.equal((patPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((patPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((patPanel.match(/class="reading-metrics"/g)||[]).length,5);
-assert.equal((patPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(patPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(patArt.images)){
  assert.ok(patDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/pachuli/'));
@@ -939,7 +939,7 @@ assert.equal(Object.keys(vetArt.images).length,7);
 assert.equal((vetPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((vetPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((vetPanel.match(/class="reading-metrics"/g)||[]).length,6);
-assert.equal((vetPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(vetPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(vetArt.images)){
  assert.ok(vetDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/vetiver/'));
@@ -987,7 +987,7 @@ assert.equal(Object.keys(sandArt.images).length,7);
 assert.equal((sandPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((sandPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((sandPanel.match(/class="reading-metrics"/g)||[]).length,7);
-assert.equal((sandPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(sandPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(sandArt.images)){
  assert.ok(sandDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/sandalo/'));
@@ -1035,7 +1035,7 @@ assert.equal(Object.keys(atlArt.images).length,7);
 assert.equal((atlPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((atlPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((atlPanel.match(/class="reading-metrics"/g)||[]).length,7);
-assert.equal((atlPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(atlPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(atlArt.images)){
  assert.ok(atlDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/cedro/'));
@@ -1083,7 +1083,7 @@ assert.equal(Object.keys(oraArt.images).length,7);
 assert.equal((oraPanel.match(/class="reading-photo"/g)||[]).length,7);
 assert.equal((oraPanel.match(/class="reading-gallery"/g)||[]).length,2);
 assert.equal((oraPanel.match(/class="reading-metrics"/g)||[]).length,7);
-assert.equal((oraPanel.match(/Recreación generada por IA/g)||[]).length,7);
+assert.doesNotMatch(oraPanel,/Recreación generada por IA/);
 for(const [chapter,a] of Object.entries(oraArt.images)){
  assert.ok(oraDeep.chapters.some(c=>c.id===chapter));
  assert.ok(a.path.startsWith('photos/editorial/naranja/'));
@@ -2077,10 +2077,34 @@ for(const o of all){
   assert.ok(d.chapterMinutes(c)>=1);
   assert.ok(panel.includes('Capítulo '+(i+1)+' de '+chapters.length+' · ≈ '+d.chapterMinutes(c)+' min'));
   const picture=d.chapterPhotos[o.id]?.[c.id];
-  if(picture){assert.ok(panel.includes('data-reading-photo="'+c.id+'"'));photoActionCount++;}
+  if(picture){assert.ok(panel.includes('data-reading-photo="'+c.id+'"'));assert.ok(panel.includes('<figcaption>'+d.esc(picture.caption)+'</figcaption>'));photoActionCount++;}
   chapterCount++;
  }
  assert.equal((panel.match(/data-reading-photo="/g)||[]).length,Object.keys(d.chapterPhotos[o.id]||{}).length);
 }
 assert.ok(chapterCount>=240&&photoActionCount>=140);
 console.log('PASS: '+chapterCount+' chapter entries with reading time/position and '+photoActionCount+' original image links.');
+
+// Shared FAQ retains general guidance while data and specific precautions remain in place.
+assert.equal(d.faqTopics.length,14);
+assert.equal(new Set(d.faqTopics.map(x=>x.id)).size,14);
+assert.equal(d.faqMatches('COMPATIBILIDAD','comparador').length,1);
+assert.ok(d.faqMatches('composicion').some(x=>x.id==='datos'));
+assert.equal(d.faqMatches('zzzz-no-existe').length,0);
+assert.deepEqual(Array.from(d.faqMatches('IA'),x=>x.id),['fotografias']);
+assert.deepEqual(Array.from(d.faqMatches('inteligencia artificial'),x=>x.id),['fotografias']);
+assert.match(d.faqTopics.find(x=>x.id==='comparador').answer.join(' '),/No determina compatibilidad ni seguridad de mezclas/);
+assert.match(d.faqTopics.find(x=>x.id==='edicion').answer.join(' '),/revisión profesional independiente sigue pendiente/);
+assert.match(d.faqTopics.find(x=>x.id==='fotografias').answer.join(' '),/no deben utilizarse para identificar especies/);
+assert.match(d.homeScreen(),/data-faq-open="all"/);
+assert.doesNotMatch(d.homeScreen(),/Recreaciones editoriales generadas por IA/);
+assert.match(d.faqTopics.find(x=>x.id==='fotografias').answer.join(' '),/generadas mediante inteligencia artificial/);
+for(const o of [...d.oils,...d.carriers]){
+ const hero=d.profileHero(o,o.id.startsWith('carrier-'));
+ assert.doesNotMatch(hero,/class="profile-notice"|Recreación generada por IA/);
+ assert.doesNotMatch(hero,/Borrador · revisión profesional pendiente/);
+}
+assert.match(d.safetyScreen(),/Exposición accidental/);
+assert.match(d.safetyScreen(),/data-faq-open="all"/);
+assert.match(html,/No recomienda una dilución segura/);
+console.log('PASS: shared offline FAQ, retained safety entry points and 180 compact profile headers.');
